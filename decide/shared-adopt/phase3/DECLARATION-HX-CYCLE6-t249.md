@@ -349,3 +349,8 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 **Balance walk** from $44.014 with every pod at cap, against the $10 floor (balance minus that pod's cap, read fresh before each create): G3 $44.01 - 3.53 = $40.48; G4 $40.48 - 1.50 = $38.98; G5 $38.98 - 3.53 = $35.45; G6 $35.45 - 3.53 = $31.92; training pods to $24.12; rerun pod $24.12 - 1.50 = **$22.62, the tightest check, $12.62 above the floor**. Storage drift about $0.24/day is not in the walk.
 
 **Stop conditions (unchanged from R-33 item 4):** (a) a G2-type cap hit on any pod is a stop and report; a rerun is escalated by the reviewer to Justin. (b) A Mistral reset above $3.37 would cross $85: not the case ($1.50).
+
+**Amendment 2 record lines added under R-34 (a record, not a change):**
+- G3 attempt 1 host-start failure: **$0.388**, excluded from the cap basis (as G1 attempt 1's $0.005 was); the Qwen cap stays $3.53. Justin's rerun decision: `headext/evidence/c6-g3/JUSTIN-G3-RERUN-t252s1611.md` (2026-11-30 12:34 NPT, card t252s1611).
+- Cumulative GPU **$61.029**; envelope at most **$82.42** ($21.39 remaining at every cap), $2.58 under the $85 stop line; balance walk from **$43.665**: G3 $40.14, G4 $38.64, G5 $35.11, G6 $31.58, training pods to $23.78, rerun check $23.78 - $1.50 = **$22.28, the tightest**, $12.28 above the floor.
+- Reviewer check line: **R-34** (comment 7271680681).
