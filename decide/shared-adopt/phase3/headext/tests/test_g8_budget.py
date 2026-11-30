@@ -7,12 +7,12 @@ Q, M = "qwen3-30b-a3b-2507", "mistral-small-3.2"
 
 
 def test_qwen_pod_fits_its_cap():
-    assert B.cap_for("G1", [Q]) == 3.53   # R-33: 1.5 x (1.352 + 1.001) = 3.5295
+    assert B.cap_for("G1", [Q]) == 2.33   # R-35: 1.5 x G3 attempt 2 observed $1.551 = 2.3265 (was 3.53 under R-33)
     assert B.estimate_minutes([Q]) == 33
-    assert B.estimate_usd([Q], 2.49) <= 3.53
-    assert B.estimate_usd([Q], 2.69) <= 3.53
-    assert B.fixed_overhead_usd([Q], 2.69) <= 3.53
-    assert round(3.53 / 2.69 * 60, 1) == 78.7   # cap minutes at the billed rate, as the driver derives them
+    assert B.estimate_usd([Q], 2.49) <= 2.33
+    assert B.estimate_usd([Q], 2.69) <= 2.33
+    assert B.fixed_overhead_usd([Q], 2.69) <= 2.33
+    assert round(2.33 / 2.69 * 60, 1) == 52.0   # cap minutes at the billed rate, as the driver derives them
 
 
 def test_mistral_pod_fits_its_cap():
@@ -20,13 +20,13 @@ def test_mistral_pod_fits_its_cap():
     assert B.estimate_minutes([M]) == 32
     assert B.estimate_usd([M], 2.69) <= 1.50
     assert B.fixed_overhead_usd([M], 2.69) <= 1.50   # 33.0 min stated overhead = $1.48
-    assert B.estimate_usd([M, Q], 2.69) <= 3.53
+    assert B.estimate_usd([M, Q], 2.69) <= 2.33
 
 
 def test_topup_cap_and_both_writers():
-    assert B.cap_for("G6", [Q]) == 3.53
+    assert B.cap_for("G6", [Q]) == 2.33
     assert B.cap_for("G6", [M]) == 1.50
-    assert B.cap_for("G6", [M, Q]) == 3.53   # higher of the writers it loads
+    assert B.cap_for("G6", [M, Q]) == 2.33   # higher of the writers it loads
     assert B.fixed_overhead_minutes([M, Q]) == 37.0
     assert B.estimate_minutes([M, Q]) == 37
-    assert B.estimate_usd([M, Q], 2.49) <= 3.53
+    assert B.estimate_usd([M, Q], 2.49) <= 2.33

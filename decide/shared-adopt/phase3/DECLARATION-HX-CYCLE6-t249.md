@@ -354,3 +354,10 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - G3 attempt 1 host-start failure: **$0.388**, excluded from the cap basis (as G1 attempt 1's $0.005 was); the Qwen cap stays $3.53. Justin's rerun decision: `headext/evidence/c6-g3/JUSTIN-G3-RERUN-t252s1611.md` (2026-11-30 12:34 NPT, card t252s1611).
 - Cumulative GPU **$61.029**; envelope at most **$82.42** ($21.39 remaining at every cap), $2.58 under the $85 stop line; balance walk from **$43.665**: G3 $40.14, G4 $38.64, G5 $35.11, G6 $31.58, training pods to $23.78, rerun check $23.78 - $1.50 = **$22.28, the tightest**, $12.28 above the floor.
 - Reviewer check line: **R-34** (comment 7271680681).
+
+**Amendment 2 record lines added under R-35 (a record, not a change; reviewer check line R-35, comment 7272864415):**
+- **Qwen cap reset to $2.33** (G5, and G6 if Qwen loads) from G3 attempt 2 observed **$1.551** (pod `ur2mascdputxrx`, 34.6 min, clean; attempt 1's $0.388 excluded): 1.5 x $1.551 = $2.3265, to the cent $2.33; above the $1.50 floor and the 26.9 min overhead ($1.21 at $2.69/h); 52.0 min at $2.69/h. Supersedes the $3.53 figure (from G1 observed $2.353). Mistral cap unchanged at **$1.50**. G6 rule unchanged: the higher of the caps of the writers it loads ($2.33 if Qwen, else $1.50). `headext_g8_budget.py` `CAPS` re-pinned.
+- G4 attempt 1 download stall: **$0.970** (pod `649wy5w0mcmye5`, 21.6 min, terminated before the cap, classified a pod failure by R-35 item 3), excluded from the cap basis; Mistral cap unchanged.
+- Cumulative GPU **$63.550**; envelope at most **$79.01** ($15.46 remaining at every cap: G4 $1.50 + G5 $2.33 + G6 $2.33 + training 5 x $1.56 = $7.80 + rerun $1.50), $5.99 under the $85 stop line, $20.99 under the $100 ceiling.
+- Balance walk from **$40.96** against the $10 floor: G4 $39.46, G5 $37.13, G6 $34.80, training pods to $27.00, rerun check $27.00 - $1.50 = **$25.50, the tightest**, $15.50 above the floor.
+- Reviewer check line: **R-35** (comment 7272864415).
