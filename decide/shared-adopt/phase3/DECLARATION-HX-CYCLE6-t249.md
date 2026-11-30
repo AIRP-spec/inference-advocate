@@ -389,3 +389,11 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - Cumulative GPU **$66.192**; envelope at most **$77.26** ($11.07 remaining at every cap: G6 $1.77 + training 5 x $1.56 = $7.80 + rerun $1.50), $7.74 under the $85 stop line, $22.74 under the $100 ceiling.
 - Balance walk from **$38.26** (09:49Z read) against the $10 floor: G6 $36.49, training pods to $28.69, rerun check $28.69 - $1.50 = **$27.19, the tightest**, $17.19 above the floor.
 - Reviewer check line: **R-37** (comment 7275695939).
+
+**Amendment 2 record lines added under R-38 (a record, not a change; reviewer check line R-38, comment 7276912379):**
+- **G6 attempt 1: operator path error**, **$0.568** (pod `51o3o6zf4ujufk`, 12.7 min, 0 rows), terminated before the cap, classified a pod failure by R-38; **excluded from the cap basis**. Cause: the relative `--topup-file` was read by the parent from `phase3/` and passed unchanged to a `cwd=headext/` subprocess. Evidence commit `5c93824`.
+- **G6 cap unchanged at $1.77** (the higher of Mistral $1.77 and Qwen $1.50); 39.5 min at $2.69/h, stated overhead 37.0 min = $1.66.
+- Cumulative GPU **$66.760** (balance delta **$66.965**); envelope at most **$77.83** ($11.07 remaining at every cap: G6 attempt 2 $1.77 + training 5 x $1.56 = $7.80 + rerun $1.50), $7.17 under the $85 stop line, $22.17 under the $100 ceiling.
+- Balance walk from **$37.676** (10:54Z read) against the $10 floor: G6 $35.91, training pods to $28.11, rerun check $28.11 - $1.50 = **$26.61, the tightest**, $16.61 above the floor.
+- Driver: `--topup-file` resolved to an absolute path right after `parse_args()` (`resolve_topup`), and a `TOPUP <absolute path> sha256=<first 12>` line logged beside the `POD G6` line; test `tests/test_g8_topup_path.py`. G6 attempt 2 is `--attempt 2`, fresh pod, no `--reuse-from`.
+- Reviewer check line: **R-38** (comment 7276912379).

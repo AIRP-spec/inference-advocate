@@ -78,6 +78,11 @@ def ledger_spent():
             tot += float(f[8])
     return tot
 def sha(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def resolve_topup(p):
+    """R-38 item 1: absolute path (or None) so the generate subprocess (cwd=HERE) reads the same file as the parent."""
+    return os.path.abspath(p) if p else p
 def ssh_base(ip, port):
     return ["ssh", "-i", KEY, "-o", "StrictHostKeyChecking=no", "-o", "UserKnownHostsFile=/dev/null", "-o", "LogLevel=ERROR",
             "-o", "ServerAliveInterval=30", "-o", "ConnectTimeout=20", "-p", str(port), f"root@{ip}"]
@@ -195,6 +200,7 @@ def main():
     ap.add_argument("--topup-file")
     ap.add_argument("--reuse-from", help="out dir of an earlier attempt of the SAME pod: reuse its gen/items and any checker whose labels+contradict are complete; skip those phases")
     a = ap.parse_args(); a.stage = "gen"
+    a.topup_file = resolve_topup(a.topup_file)   # R-38 item 1: the driver decides, not the operator (subprocesses run with cwd=HERE)
     NAME = f"hx-c6-{a.pod.lower()}" + (f"-{a.attempt}" if a.attempt > 1 else ""); OUT = ROOT + "/out-" + NAME
     os.makedirs(f"{ROOT}/logs", exist_ok=True); os.makedirs(f"{OUT}/logs", exist_ok=True)
     LOG = open(f"{ROOT}/logs/{NAME}.log", "a")
@@ -209,6 +215,7 @@ def main():
     jobs_by_w = {w: hs.build_g8_jobs(spec, a.pod, w, topup) for w in writers}   # refuses held kinds before anything is spent
     if not all(jobs_by_w.values()): raise SystemExit("ABORT: a writer has no jobs")
     if cap > B.cap_for(a.pod, writers) + 1e-9: raise SystemExit(f"ABORT: cap ${cap} exceeds the declared cap ${B.cap_for(a.pod, writers)} for {a.pod}")
+    if a.topup_file: log(f"TOPUP {a.topup_file} sha256={sha(a.topup_file)[:12]}")
     log(f"POD {a.pod} writers={writers} jobs={ {w: len(j) for w, j in jobs_by_w.items()} } rows={ {w: sum(2 if x['pair'] else 1 for x in j) for w, j in jobs_by_w.items()} }")
     mf = {m["key"]: m for m in json.load(open(f"{V3}/collect/models.selfhost.json"))["models"]}
     bal0, cum0, pins = precheck(a.signed, cap, writers)
