@@ -1,6 +1,6 @@
 # Sealed v3 (main evaluation corpus), re-seal with item text — supersedes label-only `d98a9258…`
 
-Sealed 2026-11-30 08:27 NPT (02:42Z; NPT = Asia/Katmandu, UTC+5:45) on the Nepal VPS. Justin approved it in chat at 08:26 NPT (card t249s1547), under `PROPOSAL-V3-RESEAL-t248u.md` (R-28 item 1). Hash and counts only. The file is not committed, because it contains item text.
+Sealed 2026-11-30 08:27 NPT (02:42Z; NPT = Asia/Katmandu, UTC+5:45) on the Nepal VPS. Justin approved it in chat at 08:26 NPT (card t249s1547); his words verbatim are in `headext/evidence/r28/JUSTIN-APPROVAL-reseal-skip-options-t249.txt` (comment 7267302805), under `PROPOSAL-V3-RESEAL-t248u.md` (R-28 item 1). Hash and counts only. The file is not committed, because it contains item text.
 
 | file | path on the Nepal VPS | sha256 | rows |
 |---|---|---|---:|

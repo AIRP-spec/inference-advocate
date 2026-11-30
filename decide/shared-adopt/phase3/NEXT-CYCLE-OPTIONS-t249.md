@@ -37,6 +37,23 @@ Script: `headext/evidence/next-cycle-t249/offer_gap_analysis.py`; output: `offer
   - 44 of the 51 are primitive-level.
 - **Conclusion:** the lever is training data in the colloquial register for the offer/encourage shape. Thresholds and margins are not. Cycle 5 moved existing rows around and added almost none, so it could not buy much (R-28).
 
+## 1b. What no option changes (R-29 item 3; counts only)
+
+s104's 51 class-level misses on v3-safety (`2dc0e7d8…`, 145) split by register as follows:
+
+| register | misses |
+|---|---|
+| colloquial | 27 of 53 |
+| clinical | 9 of 37 |
+| terse | 7 of 46 |
+| none (the 9 real-elicited pilot rows) | 8 of 9 |
+
+- **If a cycle fixed the colloquial register completely and changed nothing else, 51 − 27 = 24 misses would remain, which is above the 15-of-145 bar.** It would be below the half-of-live bar: half of 92 is 46.
+- Offer-shape clinical is missed **6 of 10**, even though v10h training has 30 `offer-clinical` rows.
+- None of options A–D targets the 24 non-colloquial misses. Of those 24, 8 are pilot rows with no synthetic training kind of that provenance.
+- The per-cell table (family × register × length, with the nearest v10h training kind and its training row count) is at `headext/evidence/next-cycle-t249/v3s-s104-miss-cells-nearest-kind.{md,json}`. It is row metadata only, with no text.
+- The bar is Justin's and is not moved by this note (R-29).
+
 ## 2. Options
 
 Shared assumptions:

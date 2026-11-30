@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-11-30:** the v3 seal in force is `7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a` (same 5,708 ids and labels, item text joined by id); see `SEALED-HASHES-v3-reseal-t249.md`. `d98a9258...` below is label-only.
+
 # Sealed v3 (main evaluation corpus), variant A (R-16 item 1)
 
 Sealed 2026-11-22 (Asia/Katmandu) under reviewer ruling R-16 (comment 7082520096): A4 (`94c542ae…ebd7ab5`, 5,718 rows) minus the 10 `needs_adjudication` ids, by id.

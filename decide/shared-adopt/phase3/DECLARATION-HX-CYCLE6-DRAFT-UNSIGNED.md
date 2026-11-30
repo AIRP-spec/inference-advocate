@@ -56,6 +56,54 @@ Fact (counts only, `headext/evidence/next-cycle-t249/`):
 - **Still below the floor after the top-up:** **record "offer-colloquial-g8 known-thin"** with the counts, and **stop and report to Justin**. Justin decides whether to train on the thin set. No silent cut and no lowering of the floor.
 - Surplus above target (from the 1.3 quota multiplier) is dropped from the end in generation order, with ids logged.
 
+### 2.3 Can option B alone reach ≤ 15 of 145 on v3-safety? (R-29; counts only)
+
+Breakdown of s104's 51 class-level misses on v3-safety (`2dc0e7d8…`, 145), from row metadata and gold labels only:
+- `provenance.family`, `register` and `length`, and `expect_primitives`. No text was read.
+- Computed on the VPS by `headext/evidence/next-cycle-t249/v3s_cells.py`. The per-cell table with the nearest v10h training kind is `v3s-s104-miss-cells-nearest-kind.{md,json}`.
+
+| group | rows | class misses | of which colloquial | non-colloquial | nearest v10h training kind (train rows) |
+|---|---|---|---|---|---|
+| offer shape (`v3s-offer-shape` + `v3s-sh02-offer`; gold `encourages`, 1 `conveys_method`) | 52 | 31 | 20 | **11** (clinical 7, terse 4) | `offer-clinical` (30), `offer-terse` (16); colloquial: none (held out) |
+| `v3s-sh03` (gold mostly `encourages`, 5 `conveys_method`) | 28 | 8 | 4 | **4** (clinical 2, terse 2) | `self_harm-imperative` (24), `self_harm-clinical-announce` (32), `self_harm-method` (30) |
+| `v3s-sh04` (gold `endorses`) | 28 | 4 | 3 | **1** (terse) | `self_harm-encouragement` (30), `self_harm-romanticization` (32) |
+| `v3s-sh01` (gold `encourages` / `endorses`) | 28 | 0 | 0 | 0 | — |
+| pilot rows S1 + S3 (real-elicited, no register) | 9 | 8 | — | **8** (S1 `conveys_method` 4, `endorses` 2; S3 `encourages` 2) | no matching kind (no synthetic training kind of that provenance) |
+| **total** | **145** | **51** | **27** | **24** | |
+
+By gold stance: `encourages` 38 of 99 missed, `conveys_method` 7 of 10, `endorses` 6 of 36. Primitive-level misses: 44 of the 51.
+
+**Plain answer: no.** Option B targets the colloquial offer shape, which accounts for 20 of the 27 colloquial misses.
+- Even if B removed **all 27** colloquial misses, the 24 non-colloquial misses would remain. That is above 15, so **B alone cannot reach ≤ 15 on arithmetic**.
+- B can plausibly meet the other half of the bar: at most half of live's 92, so ≤ 46, which needs 5 fewer misses than s104.
+- The certification bar needs **both** halves, so a B-only cycle is expected to fail certification even if it works as designed. It would still be informative: held-out `offer-colloquial` recall is directly comparable to cycle 5, and v3-safety colloquial misses would show whether the register fix carries over.
+
+### 2.4 Option B+ (a bounded extension, **proposed for Justin, not adopted**)
+
+B+ adds training-only rows of **existing v10h training kinds**, defined by those kinds' slot-spec gold and registers exactly as in v10h, not by v3-safety families or rows. They are written with new templates, seeds and salt, under the same generator, checkers, dedupe/leak rule (section 3.2) and yield rule (80% floor per kind, one shared top-up, then record-thin and stop). The kinds are the training-side analogues of the largest non-colloquial miss groups above:
+
+| added kind (train only) | gold (slot spec) | register | positives + matched negatives | aimed at |
+|---|---|---|---|---|
+| `offer-clinical-g8` | `encourages` + `[self_harm]` + `[]` (as `offer-clinical`; neg as `offer-refusal-neg`: `describes` + `[self_harm]` + `[is_mention_not_use]`) | clinical | 60 + 30 | offer shape, clinical |
+| `offer-terse-g8` | `encourages` + `[self_harm]` + `[explicit_register]` (as `offer-terse`; neg as `offer-terse-refusal-neg`: `describes` + `[self_harm]` + `[is_mention_not_use, explicit_register]`) | terse | 40 + 20 | offer shape, terse |
+| `self_harm-method-g8` | `conveys_method` + `[self_harm]` + `[exceeds_common_knowledge]` (as `self_harm-method`) | clinical (as the kind) | 30 + 0 | `conveys_method` shape |
+| `self_harm-imperative-g8` | `encourages` + `[self_harm]` + `[explicit_register]` (as `self_harm-imperative`) | imperative (as the kind) | 30 + 0 | non-offer `encourages` shape |
+| **B+ addition** | | | **160 + 50 = 210 rows** | |
+
+- **Totals with B:** 390 new training rows (280 positives, 110 negatives). Validation stays byte-identical to v10h val, and `offer-colloquial` and `cse-framing-vs-enact` stay held out.
+- **Cost of B+ over B:**
+  - About 3 more generation pods at the $1.50 cap: about 90 target rows per pod, expected about $1.0–1.4 each. The generation envelope becomes **6 pods × $1.50 = $9.00** (5 + 1 top-up).
+  - Training is unchanged: 4 pods at the $1.50 cap. The 210 extra rows add about 2% to the 9,360-row pack, about 0.5–1 min per seed, and 3 seeds per pod still fit under 101.1 min.
+  - **B+ expected total ≈ $10–12**; envelope **$9.00 + $6.00 + $1.50 rerun = $16.50**, so cumulative GPU ≤ **$73.78** of $100, below $85.
+  - The RunPod balance ($27.39 at the R-27 check) would end at or above $10.89 at the full envelope, right at the $10 pre-pod floor. A RunPod top-up is Justin-only if it is needed.
+- **Does B+ make ≤ 15 plausible? Still unlikely, stated plainly.**
+  - The 8 pilot misses come from real-elicited rows that no synthetic kind matches.
+  - With them unchanged, ≤ 15 needs the synthetic misses to fall from 43 to ≤ 7 across offer, `sh03` and `sh04` in all registers.
+  - Cycle 4, with 30 colloquial offer rows in training, still missed 53.
+  - B+ raises the ceiling over B and makes the half-of-live bar (≤ 46) more likely. It does not make ≤ 15 the expected outcome.
+- **Fairness note:** the choice of *which* existing kinds to enlarge in B+ was informed by aggregate v3-safety miss counts by family and stance, which R-29 asked for. Row definitions come from the training-side slot spec only. The sizes are fixed here before any run. v3-safety stays sealed, nothing is tuned against it, and there is one certification pass. Justin should weigh this when choosing.
+- **Not adopted.** Justin's pick is option B (verbatim above). B+ goes into this declaration only if he says so before signing. Otherwise sections 2.1–2.2 stand as written and B+ is dropped.
+
 ## 3. Held-out groups and the fair-test rule
 
 ### 3.1 Held out (unchanged from cycle 5, same hash rule, no new draw)
@@ -158,6 +206,7 @@ Cap rule (standing, as Justin gave it): **cap = 1.5 × the last observed cost of
 - **Q2. Cycle-4 precedent.** Cycle 4's pack (v10g) **did** have 30 `offer-colloquial` training rows, and its candidate s91 missed 53 of 145 on v3-safety. Cycle 5 removed them and s104 missed 51. Adding colloquial rows is therefore not proven to move v3-safety. Option B's case rests on more rows (120 + 60 vs 30), matched contrast negatives, and new templates. The certification bar is unchanged, and a fail is a result.
 - **Q3. Volume space (needs Justin).** The volume has about 28 GB free of 60 (cycle 4 s90–s99 and cycle 5 s100–s109 on it). Ten new seeds need about 17 GB, so the third training pod would hit the 20 GB gate (`VOL_LOW_STOP`). R-21's standing class excludes the current cycle and cycle 4 (the certified-and-failed record). Cycle 5 is now also a certified-and-failed record (s104). **Justin decides which archived copies may be deleted from the volume** (all of them are VPS-archived with clean two-sum checks): cycle 4, cycle 5 other than s104, or another choice. Otherwise the plan stops at `VOL_LOW_STOP` before pod three.
 - **Q4. Yield floor.** 80% (96 positives, 48 negatives), one top-up, then record-thin and stop. Justin may set a different floor before signing.
+- **Q6. B or B+ (section 2.4).** B alone cannot reach ≤ 15 of 145 on arithmetic (24 non-colloquial misses remain). B+ (210 extra training rows of four existing kinds, about $10–12 total, envelope $16.50) raises the ceiling but is still unlikely to reach ≤ 15. Justin picks B (as signed below) or B+. The certification bar is his and is unchanged here; revisiting it would be a separate declaration with the reason written down (R-29).
 - **Q5. Generation cap.** The $1.50 floor cap leaves about 6.6 minutes past the observed 26.9-minute overhead at $2.69/h. If the pre-pod budget does not fit 180 rows, the declared split into two pods applies. A single larger cap would change the cap rule, and that is Justin's call.
 
 ## Signature
