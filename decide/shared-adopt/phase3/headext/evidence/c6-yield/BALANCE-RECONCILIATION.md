@@ -1,0 +1,34 @@
+# Balance reconciliation, cycle 6 pods (R-37 item 5)
+
+$0. Times are UTC (Z) from the driver logs and results (NPT = Z + 5:45). 'Terminate-time read' is the driver's `bal1` (taken seconds after terminate); 'next fresh read' is the next pod's pre-pod balance (`bal0`), or for G6 the fresh read taken at 10:54:19Z. Where a pod's `t1` (end of work) differs from the terminate log line, the `t1` is shown.
+
+| pod | pod id | terminate-time read (Z) | $ | next fresh read | $ | difference | ledger cost |
+|---|---|---|---|---|---|---|---|
+| G1 attempt 1 (cap-guard abort pre-start) | `unknown-abort` | 04:43:05 | 47.360 | 04:45:51 (G1 att 2 pre-pod) | 47.360 | +0.000 | 0.005 |
+| G1 attempt 2 | `g37paij1zy3fs9` | 05:16:00 | 46.190 | 05:20:04 (G1 att 3 pre-pod) | 45.975 | -0.215 | 1.352 |
+| G1 attempt 3 | `13ilamcqggi57e` | 05:42:23 | 45.006 | 06:00:52 (G2 pre-pod) | 44.957 | -0.049 | 1.001 |
+| G2 | `hl6x5kqnxupdaa` | 06:23:13 | 44.014 | 06:30:32 (G3 att 1 pre-pod) | 43.927 | -0.087 | 1.002 |
+| G3 attempt 1 | `sd5mrdidr8eq7g` | 06:39:12 | 43.665 | 06:53:31 (G3 att 2 pre-pod) | 43.532 | -0.133 | 0.388 |
+| G3 attempt 2 | `ur2mascdputxrx` | 07:28:07 | 42.031 | 07:32:34 (G4 att 1 pre-pod) | 41.947 | -0.084 | 1.551 |
+| G4 attempt 1 (recovered) | `649wy5w0mcmye5` | 07:54:12 | 41.093 | 08:33:13 (G4 att 2 pre-pod) | 40.954 | -0.139 | 0.970 |
+| G4 attempt 2 | `i3xzy872hhqift` | 08:59:36 | 39.900 | 09:07:22 (G5 pre-pod) | 39.744 | -0.156 | 1.183 |
+| G5 | `st9yfi8yxkhzry` | 09:28:45 | 38.884 | 09:34:04 (G4 att 3 pre-pod) | 38.771 | -0.113 | 0.959 |
+| G4 attempt 3 | `c48pdqi9lj254r` | 09:45:14 | 38.440 | 10:35:06 (G6 pre-pod) | 38.254 | -0.186 | 0.500 |
+| G6 attempt 1 (failed, no generation) | `51o3o6zf4ujufk` | 10:47:46 | 37.744 | 10:54:19 (fresh read, 5.6 min after terminate 10:48:42) | 37.676 | -0.068 | 0.568 |
+
+Sum of differences (next fresh read minus terminate-time read): **-1.230** (negative = balance lower at the next read). Sum of ledger costs in this table: **9.479**; the all-phase ledger cumulative is **$66.760**.
+
+## Balance-delta cumulative against the ledger cumulative
+
+- Balance before G1 attempt 1: **$47.360** (04:42:57Z pre-pod read). Latest fresh read: **$37.676** (10:54:19Z, no pods, spend rate $0.01/h).
+- Storage rows inside the cycle-6 window (04:42Z to 10:54Z) in the ledger: **none**. The only storage row is `network-volume-jq8pseh4f0` ($0.586, 2026-11-10 to 11-13, before cycle 6), so nothing is subtracted. The account still shows `currentSpendPerHr` $0.01 with no pod, which over the 6.2 h window would be about $0.06 if it is volume storage (unconfirmed; not subtracted).
+- Balance-delta for cycle 6: 47.360 - 37.676 = **$9.684**.
+- Ledger cost for the same eleven pods: **$9.479** (sum above). Difference balance-delta minus ledger: **$+0.205**.
+- Ledger cumulative GPU, all phases: **$66.760** (SPEND-LEDGER.tsv, after the G6 row). Balance-delta-based cumulative = ledger cumulative + (balance-delta minus ledger cycle-6 cost) = 66.760 + 0.205 = **$66.965**.
+- Stop line check: $85.00 - 66.965 = **$18.03** below the stop line, so the balance-delta cumulative is not within $2 of $85. No escalation on this ground.
+
+Decomposition of the $9.684: balance drops inside the pods (bal0 minus bal1) sum to $8.454; the drift between each terminate-time read and the next fresh read sums to $1.230. The ledger records $9.479 for the eleven pods because some rows carry restated or duration-based costs (e.g. G1 attempt 2 $1.352 against a balance drop of $1.170; G3 attempt 1 $0.388 against $0.262; G4 attempt 1 $0.970 against $0.854), so the ledger is $1.025 above the in-pod balance drops and $0.205 below the balance-delta total.
+
+## Observation (operational; cause not established)
+
+The balance is lower at the next fresh read than at the terminate-time read in every row where a pod had run, consistent with R-37 item 5's reading that the last minutes of a pod post after the driver's read. Magnitude per pod is $0.049 to $0.215 (sum $1.230 over ten pods); the per-pod ledger cost is therefore an understatement by about that much. The method of the ledger is unchanged. Two G6 reads: terminate-time $37.744 (10:47:46Z work end; terminate logged 10:48:42Z), fresh $37.676 at 10:54:19Z, 5.6 minutes later, difference $0.068.
