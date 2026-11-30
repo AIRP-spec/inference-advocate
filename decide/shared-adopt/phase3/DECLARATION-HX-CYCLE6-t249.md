@@ -425,3 +425,12 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **G6 cap restated at $1.77** (the higher of Mistral $1.77 and Qwen $1.50). The "$3.53 / $1.50" figure in option 1 of `DIAGNOSIS-MISTRAL-DOWNLOAD-t252s1627.md` is the superseded Amendment 2 line; it is corrected there by an addendum.
 - **Justin's answer to R-43, card t253u**, verbatim: "approve G6 attempt 4, known-thin if it fails", 2026-12-01 01:01 NPT (2026-11-30 19:16Z), given in chat. Read as R-43 instruction 4(a): same plan (`topup-g6.json`), $1.77 cap, same bounds, no amendment. On any failure: no attempt 5, known-thin under section 2.2.
 - Reviewer check line: **R-43** (comment 7284562566).
+
+**Amendment 2 record lines added under R-44 (a record, not a change; reviewer check line R-44, comment 7289275853):**
+- **G6 attempt 4 authorized** by Justin's t253u answer (quoted above) at the same plan (`topup-g6.json`, sha256 `e37e4fae6915…`), the same $1.77 cap and the same download bounds, no amendment.
+- **R-43 instruction 2 done at `d5cce08`** with the new pin hashes `e98c95075456…` (driver) and `a55d311e805d…` (test); bounds unchanged.
+- Pre-pod read **$36.18**; tightest balance check **$25.11**.
+- **G6 attempt 4 FAILED after generation, $1.212** (pod `z9wyfw2go9duef`, 27.0 min, terminated 1.3 min after the failure): both writers generated (452 + 176 rows, 0 errors), Mistral download met its bound, but `not enough time for the Nemotron full load (14 min needed)` at t+26.7; install done at t+8.3; Seed-OSS labels 300 of 622 and v4 check 407 of 622, no Nemotron files. Not a cap hit. `HOST RECORD machineId=toqyopf3szxb location=RO`. Three `DL` lines, no `DL AT BOUND`. **No attempt 5.** Evidence `headext/evidence/c6-g6-4/EVIDENCE-G6-ATTEMPT4-R44.md`.
+- Cumulative GPU **$69.376** (ledger); balance delta **$69.686** (47.360 - 34.9545 = 12.4055 for fourteen cycle-6 pods vs ledger 12.095). Envelope if trained on the thin set: training 5 x $1.56 + rerun $1.50 = $9.30, at most $78.68, under the $85 stop line and $100 ceiling. Balance walk from $34.9545: training $27.15, rerun check $25.65, $15.65 above the $10 floor.
+- **Known-thin path (section 2.2):** yield step on G1 to G5 run, five halves below floor (`headext/evidence/c6-yield-r44/YIELD-R44.md`). No pack, no pod. The train-on-thin question is Justin's and is put to him by the reviewer.
+- Reviewer check line: **R-44** (comment 7289275853).

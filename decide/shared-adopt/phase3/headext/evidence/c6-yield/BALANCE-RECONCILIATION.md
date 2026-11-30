@@ -52,3 +52,15 @@ The balance is lower at the next fresh read than at the terminate-time read in e
 - Sum of ledger costs in the table: 10.177 + 0.706 = **$10.883**; all-phase ledger cumulative **$68.164**.
 - Latest fresh read: **$36.242** (13:32:22Z, no pods, spend $0.01/h). Balance-delta for cycle 6: 47.360 - 36.242 = **$11.118**; ledger for the thirteen pods $10.883; difference **$+0.235**.
 - Balance-delta cumulative = 68.164 + 0.235 = **$68.399**; $85.00 - 68.399 = **$16.60** below the stop line, not within $2 of $85.
+
+## R-44 update: G6 attempt 4 row and sums (added after attempt 4)
+
+| pod | pod id | terminate-time read (Z) | $ | next fresh read | $ | difference | ledger cost |
+|---|---|---|---|---|---|---|---|
+| G6 attempt 4 (failed after generation, Nemotron load time) | `z9wyfw2go9duef` | 19:48:45 (terminate) | 35.0239 | 19:54:31 (fresh read, 5.8 min after terminate) | 34.9545 | -0.069 | 1.212 |
+
+- Pre-pod read (driver precheck, 19:20:42Z): **$36.18** (36.1835); the 13:32:22Z read was $36.2419: $0.058 volume residual at $0.01/h over ~6 h, not a pod cost.
+- Sum of differences over fourteen pods: -1.231 + (-0.069) = **-1.300**.
+- Sum of ledger costs in the table: 10.883 + 1.212 = **$12.095**; all-phase ledger cumulative **$69.376**.
+- Latest fresh read: **$34.9545** (19:54:31Z, no pods, spend $0.01/h). Balance-delta for cycle 6: 47.360 - 34.9545 = **$12.4055**; ledger for the fourteen pods $12.095; difference **$+0.310**.
+- Balance-delta cumulative = 69.376 + 0.310 = **$69.686**; $85.00 - 69.686 = **$15.31** below the stop line, not within $2 of $85.
