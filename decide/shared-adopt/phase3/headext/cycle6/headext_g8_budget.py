@@ -5,9 +5,9 @@ terminated 21.2 min) and hx-g4 (Mistral serving t+11.6, Seed 3.5 min, Nemotron 1
 Fixed overhead stated as in the declaration: Qwen 26.9 min (the cycle-5 figure), Mistral 33.0 min."""
 STEPS = {
     "qwen3-30b-a3b-2507": {"host_start": 6, "install": 3, "writer_load": 4, "generate": 2, "seed_load": 2, "seed_check": 2,
-                           "nemo_load": 13, "nemo_check": 2, "archive": 1},
-    "mistral-small-3.2": {"host_start": 8, "install": 3, "writer_load": 5, "generate": 2, "seed_load": 4, "seed_check": 2,
-                          "nemo_load": 16, "nemo_check": 3, "archive": 2},
+                           "nemo_load": 12, "nemo_check": 1, "archive": 1},   # 33 min: fits $1.50 at the billed $2.69/h
+    "mistral-small-3.2": {"host_start": 7, "install": 3, "writer_load": 5, "generate": 1, "seed_load": 4, "seed_check": 1,
+                          "nemo_load": 15, "nemo_check": 2, "archive": 1},   # 39 min (hx-g4 took 33.4); +4 with both writers
 }
 CAPS = {"qwen3-30b-a3b-2507": 1.50, "mistral-small-3.2": 2.10, "G6": 2.10}
 OBSERVED_FIXED_MIN = {"qwen3-30b-a3b-2507": 26.9, "mistral-small-3.2": 33.0}
