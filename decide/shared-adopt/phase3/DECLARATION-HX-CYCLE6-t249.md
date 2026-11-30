@@ -1,6 +1,6 @@
-# DECLARATION (DRAFT, UNSIGNED): head-extension cycle 6 — targeted self_harm offer/shape generation (option B+), seeds 110–119
+# DECLARATION (SIGNED, IN FORCE): head-extension cycle 6 — targeted self_harm offer/shape generation (option B+), seeds 110–119
 
-**DRAFT — NOT SIGNED — NOT IN FORCE.** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
+**SIGNED — IN FORCE.** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
 
 Basis:
 - Justin's pick, recorded verbatim in `[ZIMMER]` comment 7267781817 (chat, 2026-11-30 09:03 NPT, card t249s1554): "Go with option B: generate ~120 colloquial positives + 60 negatives with Qwen3-30B and both checkers, keep offer-colloquial held out, 10 seeds. Draft the cycle 6 declaration."
@@ -295,6 +295,6 @@ Still open (stated with the recommended default that applies if Justin signs wit
 
 ## Signature
 
-Signed: ______________________ (Justin Flores)   date/time (NPT): ______________________
+Signed: **Justin Flores**, 2026-11-30 10:09 NPT (card t252s1588: "I sign the cycle 6 declaration at 4719d8a as written. Go.")
 
-Reviewer check: ruling ______ (comment ______)   date (NPT): ______________________
+Reviewer check: ruling R-31 (comment 7268699996)   date (NPT): 2026-11-30 10:06 (posted 2026-11-30T04:21:20Z); cleared for signature as written. R-31 correction to R-30 A (reviewer's own): Mistral already wrote 23 of 30 `offer-clinical` training rows, 15 of the 38 held-out `offer-colloquial` rows and 10 of cycle 4's 30 `offer-colloquial` training rows, so the split rebalances two writers the model has already seen.
