@@ -83,6 +83,20 @@ def dl_progress_line(k, r, now, t0, t_pf, prev=None):
             f"procs {r['procs']}; log: {r['tail']}")
 
 
+# R-42 item 2(b) / R-43 item 2: host identity, a second query after the A32 POD RECORD check (never inside it).
+# Fields checked against the RunPod schema by validation on 2026-12-01 (introspection is disabled): Pod.machineId,
+# Machine.podHostId / dataCenterId / location / gpuDisplayName. A record only; any error logs "HOST RECORD unavailable".
+HOST_RECORD_Q = "query($p: PodFilter) { pod(input: $p) { id machineId machine { podHostId dataCenterId location gpuDisplayName } } }"
+
+
+def host_record_line(rec, err=None):
+    if err is not None or not isinstance(rec, dict):
+        return "HOST RECORD unavailable" + (f": {repr(err)[:160]}" if err is not None else ": no pod record")
+    m = rec.get("machine") or {}
+    return (f"HOST RECORD machineId={rec.get('machineId')} podHostId={m.get('podHostId')} dataCenterId={m.get('dataCenterId')} "
+            f"location={m.get('location')} gpu={str(m.get('gpuDisplayName')).replace(' ', '_')}")
+
+
 def log(*a):
     s = time.strftime("%H:%M:%S") + " " + " ".join(str(x) for x in a)
     print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
@@ -315,6 +329,8 @@ def main():
                 raise RuntimeError("pod is not on-demand SECURE (A32)")
         except RuntimeError: raise
         except Exception as e: log("pod record read failed (continuing; created via podFindAndDeployOnDemand SECURE):", repr(e)[:200])
+        try: log(host_record_line(rp.gql(HOST_RECORD_Q, {"p": {"podId": pid}})["pod"]))
+        except Exception as e: log(host_record_line(None, e))
         ip = port = None
         for _ in range(48):  # 8 min: a host that has not started by then is abandoned (attempt 1 waited 16 min, t232u run)
             try: s = rp.status(pid)
