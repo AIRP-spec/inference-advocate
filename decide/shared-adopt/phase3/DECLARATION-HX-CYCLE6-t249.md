@@ -370,3 +370,22 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - Driver: Nemotron phase guarded on reuse (`REUSE nemotron-3-super labels + contradict from <src>`; `nemotron_may_start` skipped when reused), test in `tests/test_g8_reuse.py`; the mirror case of R-32 item 5, the reviewer's gap.
 - Reviewer check line: **R-36** (this ruling's comment).
 - Observed afterwards (not part of the R-36 basis): G5 actual **$0.959** (pod `st9yfi8yxkhzry`, commit `380626b`); cumulative **$65.692**.
+
+**Amendment 2 record lines added under R-37 (a record, not a change; reviewer check line R-37, comment 7275695939):**
+- **Qwen cap reset to $1.50** from G5 observed **$0.959** (pod `st9yfi8yxkhzry`, 21.4 min, clean; 1.5 x $0.959 = $1.44, the $1.50 floor binds; supersedes the $2.33 figure from G3). 33.5 min at $2.69/h, above the 26.9-min Qwen overhead ($1.21). `headext_g8_budget.py` `CAPS` and `test_g8_budget` updated (`cap_for("G6", [M, Q])` is now $1.77).
+- **G4 attempt 3** observed **$0.500** (pod `c48pdqi9lj254r`, 11.2 min, checker-only reuse; 1.5 x = $0.75, the $1.50 floor binds). **G4 accepted on attempt 3.**
+- **G6: both writers, cap $1.77** (the higher of Mistral $1.77 and Qwen $1.50); stated overhead with both writers 37.0 min = **$1.66** at $2.69/h, $0.11 under the cap.
+- **G6 sizing rule:** units only, no singles. For each short half, unit jobs = ceil(2 x U / s), U the half's complete-unit shortfall from target, s the half's observed complete-unit survival in G1 to G5, capped at 100 by the id space (top-up unit samples 400 to 499 Qwen, 900 to 999 Mistral). The five rows (plan file `headext/cycle6/topup-g6.json`):
+
+| half | U (of floor) | s observed | 2U/s | unit jobs | rows | expected complete units |
+|---|---|---|---|---|---|---|
+| `offer-clinical-g8` Mistral | 11 (8) | 4/20 = 0.20 | 110 | 100 | 200 | 20 |
+| `offer-colloquial-g8` Mistral | 18 (12) | 12/39 = 0.31 | 117 | 100 | 200 | 31 |
+| `offer-terse-g8` Mistral | 5 (3) | 5/13 = 0.38 | 26 | 26 | 52 | 10 |
+| `offer-clinical-g8` Qwen | 6 (3) | 9/20 = 0.45 | 26.7 | 27 | 54 | 12 |
+| `offer-terse-g8` Qwen | 7 (5) | 3/13 = 0.23 | 60.7 | 61 | 122 | 14 |
+
+- Mistral 226 unit jobs (452 rows), Qwen 88 (176 rows): 314 jobs, 628 rows.
+- Cumulative GPU **$66.192**; envelope at most **$77.26** ($11.07 remaining at every cap: G6 $1.77 + training 5 x $1.56 = $7.80 + rerun $1.50), $7.74 under the $85 stop line, $22.74 under the $100 ceiling.
+- Balance walk from **$38.26** (09:49Z read) against the $10 floor: G6 $36.49, training pods to $28.69, rerun check $28.69 - $1.50 = **$27.19, the tightest**, $17.19 above the floor.
+- Reviewer check line: **R-37** (comment 7275695939).

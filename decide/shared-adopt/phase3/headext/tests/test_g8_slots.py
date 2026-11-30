@@ -72,3 +72,33 @@ def test_amendment1_drops_self_harm_method_g8():
     t = c6.targets(spec)
     assert sum(v["pos"] + v["neg"] for v in t.values()) == 360
     assert sum(math.ceil(0.8 * v["pos"] - 1e-9) + math.ceil(0.8 * v["neg"] - 1e-9) for v in t.values()) == 288
+
+
+def test_g6_topup_plan_r37():
+    """R-37 item 2(b): the G6 plan file builds 226 Mistral and 88 Qwen unit jobs, no singles, samples in the top-up id space,
+    and no top-up row id (either arm) equals any row id of G1-G5 (computed from the spec; no data read)."""
+    plan = json.loads((HERE / "cycle6" / "topup-g6.json").read_text())
+    jm = hs.build_g8_jobs(SPEC, "G6", M, plan)
+    jq = hs.build_g8_jobs(SPEC, "G6", Q, plan)
+    assert len(jm) == 226 and len(jq) == 88
+    assert all(j["pair"] for j in jm + jq)                       # units only, no single jobs
+    assert all(900 <= j["sample"] <= 999 for j in jm)
+    assert all(400 <= j["sample"] <= 499 for j in jq)
+    assert len(hs.build_g8_jobs(SPEC, "G6", None, plan)) == 314
+
+    def row_ids(jobs):
+        ids = set()
+        for j in jobs:
+            k = next(x for x in SPEC["kinds"] if x["id"] == j["kind"])
+            if j["pair"]:
+                ids |= {f"{a['id_prefix']}{j['sample']:03d}" for a in k["arms"]}
+            else:
+                ids.add(j["id"])
+        return ids
+
+    top = row_ids(jm + jq)
+    assert len(top) == 2 * 314
+    used = set()
+    for pod in ("G1", "G2", "G3", "G4", "G5"):
+        used |= row_ids(hs.build_g8_jobs(SPEC, pod))
+    assert not (top & used)
