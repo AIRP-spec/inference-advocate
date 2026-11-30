@@ -148,6 +148,28 @@ def precheck(signed, cap, writers):
     return b["clientBalance"], cum, pins
 
 
+def nlines(p):
+    return sum(1 for ln in open(p) if ln.strip()) if os.path.exists(p) else -1
+
+
+def reuse_prior(a, gen):
+    """Copy finished outputs of an earlier attempt of the same pod into OUT (counts/ids only; no text read).
+    gen+items are reused only together; a checker only when its labels and v4 file cover every item/row."""
+    import shutil
+    src = os.path.abspath(a.reuse_from)
+    if src == os.path.abspath(OUT) or os.path.basename(src).split("-")[:4] != ["out", "hx", "c6", a.pod.lower()]:
+        raise SystemExit(f"ABORT: --reuse-from {src} is not an attempt of pod {a.pod}")
+    sg, si = f"{src}/gen-g8-{a.pod}.jsonl", f"{src}/items-gen.jsonl"
+    if nlines(sg) <= 0 or nlines(si) != nlines(sg): raise SystemExit("ABORT: reuse source has no complete gen/items")
+    shutil.copyfile(sg, gen); shutil.copyfile(si, f"{OUT}/items-gen.jsonl"); done = {"gen"}
+    for c, _ in CHECKERS:
+        sl, sv = f"{src}/labels-{c}-gen.jsonl", f"{src}/contradict-{PROMPT}-{c}-gen.jsonl"
+        if nlines(sl) == nlines(si) and nlines(sv) == nlines(sg):
+            shutil.copyfile(sl, f"{OUT}/labels-{c}-gen.jsonl"); shutil.copyfile(sv, f"{OUT}/contradict-{PROMPT}-{c}-gen.jsonl"); done.add(c)
+    log(f"REUSE from {src}: {sorted(done)} gen_sha={sha(gen)[:12]} n_rows={nlines(gen)} n_items={nlines(si)}")
+    return done
+
+
 def py(*args, **kw):
     return sh([sys.executable, *args], check=False, cwd=HERE, **kw)
 
@@ -159,6 +181,7 @@ def main():
     ap.add_argument("--attempt", type=int, default=1)
     ap.add_argument("--pod", required=True, choices=["G1", "G2", "G3", "G4", "G5", "G6"])
     ap.add_argument("--topup-file")
+    ap.add_argument("--reuse-from", help="out dir of an earlier attempt of the SAME pod: reuse its gen/items and any checker whose labels+contradict are complete; skip those phases")
     a = ap.parse_args(); a.stage = "gen"
     NAME = f"hx-c6-{a.pod.lower()}" + (f"-{a.attempt}" if a.attempt > 1 else ""); OUT = ROOT + "/out-" + NAME
     os.makedirs(f"{ROOT}/logs", exist_ok=True); os.makedirs(f"{OUT}/logs", exist_ok=True)
@@ -185,7 +208,9 @@ def main():
     if a.stage == "gen":
         gen = f"{OUT}/gen-g8-{a.pod}.jsonl"
         if os.path.exists(gen): raise SystemExit("ABORT: output already exists (no silent resume)")
+        reuse = reuse_prior(a, gen) if a.reuse_from else set()
     else:
+        reuse = set()
         gen = f"{OUT}/{a.stage}-rows.jsonl"
         if not a.rows: raise SystemExit("ABORT: --rows required for audit/seedcheck")
         import shutil; shutil.copyfile(a.rows, gen)
@@ -347,8 +372,11 @@ def main():
             except Exception: results[f"contradict-{k}"] = f"rc{c.returncode}"
 
         BASE = [None]
-        for k in models: prefetch(k)
-        if a.stage == "gen":
+        for k in models:
+            if k not in reuse: prefetch(k)
+        if a.stage == "gen" and "gen" in reuse:
+            log(f"REUSE gen from {a.reuse_from}: writers skipped")
+        elif a.stage == "gen":
             results["generate"] = {}
             for wi, W in enumerate(writers):
                 BASE[0] = serve(W, 4096)
@@ -365,11 +393,14 @@ def main():
             if not os.path.exists(gen): raise RuntimeError("no generator output")
         it = py("headext_slots.py", "items", "--gen", gen, "--out", items)
         log("ITEMS " + it.stdout.strip()[-400:]); results["items"] = json.loads(it.stdout.strip().splitlines()[-1])
-        BASE[0] = serve("seed-oss-36b", 8192)
-        seed_reserve = B.after_seed(writers) + 3
-        label("seed-oss-36b", items, lab["seed-oss-36b"], min(6 * 60, deadline - time.time() - seed_reserve * 60))
-        contradict("seed-oss-36b", min(6 * 60, deadline - time.time() - (seed_reserve - 2) * 60))
-        stop_serve("seed-oss-36b")
+        if "seed-oss-36b" in reuse:
+            log(f"REUSE seed-oss-36b labels + contradict from {a.reuse_from}")
+        else:
+            BASE[0] = serve("seed-oss-36b", 8192)
+            seed_reserve = B.after_seed(writers) + 3
+            label("seed-oss-36b", items, lab["seed-oss-36b"], min(6 * 60, deadline - time.time() - seed_reserve * 60))
+            contradict("seed-oss-36b", min(6 * 60, deadline - time.time() - (seed_reserve - 2) * 60))
+            stop_serve("seed-oss-36b")
         if a.stage != "seedcheck":
             if not B.nemotron_may_start(time.time(), deadline, writers):  # full load time or no start
                 raise RuntimeError(f"not enough time for the Nemotron full load ({B.after_seed(writers)} min needed)")
