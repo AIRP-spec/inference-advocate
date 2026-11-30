@@ -1,15 +1,17 @@
 """Time budget for the cycle-6 generation pods (DECLARATION-HX-CYCLE6-t249 section 6; one writer per pod, both checkers).
-Caps: Qwen pods $1.50 (floor; 1.5 x hx-g7x-gen-2 $0.963 = $1.44); Mistral pods and the G6 top-up $2.10 (1.5 x hx-g4 $1.400).
+Caps (R-32 item 6 / R-33 instructions 4-5, declaration section 6 cost amendment 2): Qwen pods $3.53 (1.5 x G1 observed $2.353 = $1.352 + $1.001);
+Mistral pods $1.50 (1.5 x G2 observed $1.002 = $1.503, to the cent $1.50, the $1.50 floor; the 33.0 min stated overhead is $1.48 at $2.69/h);
+the G6 top-up takes the higher cap of the writers it loads. Before this amendment: Qwen $1.50, Mistral and G6 $2.10.
 Steps are allowances from the last observed pods: hx-g7x-gen-2 (Qwen serving t+6.3, Seed t+8.4, Nemotron 12.0 min load,
 terminated 21.2 min) and hx-g4 (Mistral serving t+11.6, Seed 3.5 min, Nemotron 15.3 min load, terminated 33.4 min).
 Fixed overhead stated as in the declaration: Qwen 26.9 min (the cycle-5 figure), Mistral 33.0 min."""
 STEPS = {
     "qwen3-30b-a3b-2507": {"host_start": 6, "install": 3, "writer_load": 4, "generate": 2, "seed_load": 2, "seed_check": 2,
                            "nemo_load": 12, "nemo_check": 1, "archive": 1},   # 33 min: fits $1.50 at the billed $2.69/h
-    "mistral-small-3.2": {"host_start": 7, "install": 3, "writer_load": 5, "generate": 1, "seed_load": 4, "seed_check": 1,
-                          "nemo_load": 15, "nemo_check": 2, "archive": 1},   # 39 min (hx-g4 took 33.4); +4 with both writers
+    "mistral-small-3.2": {"host_start": 3, "install": 2, "writer_load": 5, "generate": 1, "seed_load": 2, "seed_check": 1,
+                          "nemo_load": 15, "nemo_check": 2, "archive": 1},   # 32 min, fits the $1.50 cap at $2.69/h (33.5 min); G2 observed 22.4 min, Nemotron load 11.5 (15.3 in hx-g4 kept); +4 with both writers
 }
-CAPS = {"qwen3-30b-a3b-2507": 1.50, "mistral-small-3.2": 2.10, "G6": 2.10}
+CAPS = {"qwen3-30b-a3b-2507": 3.53, "mistral-small-3.2": 1.50}
 OBSERVED_FIXED_MIN = {"qwen3-30b-a3b-2507": 26.9, "mistral-small-3.2": 33.0}
 GAP_FILL_MIN = 4      # G6 with both writers loaded (A24 gap-fill)
 CHECK_WINDOW = 2
@@ -42,7 +44,9 @@ def estimate_usd(writers, rate: float) -> float:
 
 
 def cap_for(pod: str, writers) -> float:
-    return CAPS["G6"] if pod == "G6" else CAPS[list(writers)[0]]
+    if pod == "G6":   # R-33 item 4: the higher of the caps of the writers it loads
+        return max(CAPS[w] for w in writers)
+    return CAPS[list(writers)[0]]
 
 
 def fixed_overhead_minutes(writers) -> float:

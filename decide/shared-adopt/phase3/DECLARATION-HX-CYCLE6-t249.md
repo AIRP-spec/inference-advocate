@@ -1,6 +1,6 @@
 # DECLARATION (SIGNED, IN FORCE): head-extension cycle 6 — targeted self_harm offer/shape generation (option B+), seeds 110–119
 
-**SIGNED — IN FORCE, as amended by Amendment 1 (2026-11-30 11:09 NPT; end of file).** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
+**SIGNED — IN FORCE, as amended by Amendment 1 (2026-11-30 11:09 NPT; end of file) and the section 6 cost amendment (Amendment 2, reviewer-confirmed under R-32 item 6 / R-33; end of file).** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
 
 Basis:
 - Justin's pick, recorded verbatim in `[ZIMMER]` comment 7267781817 (chat, 2026-11-30 09:03 NPT, card t249s1554): "Go with option B: generate ~120 colloquial positives + 60 negatives with Qwen3-30B and both checkers, keep offer-colloquial held out, 10 seeds. Draft the cycle 6 declaration."
@@ -331,3 +331,21 @@ Reviewer check: ruling R-31 (comment 7268699996)   date (NPT): 2026-11-30 10:06 
   - The spec's `held_kinds` entry stays, so a dropped kind can never be built by mistake. Tests: `tests/test_g8_slots.py::test_amendment1_drops_self_harm_method_g8` and `::test_held_kind_still_blocks_unless_dropped`.
 - **Unchanged:** everything else, including caps (G4 Mistral $2.10, G5 Qwen $1.50), the one-top-up rule, seeds s110–s119, the scorer, the selection rule, the certification bars, the reserve rule, the ceiling ($100) and the stop line ($85).
 
+## Amendment 2 (section 6 cost amendment, no gate, bar, recipe or selection rule changed): caps reset from observed cost
+Reviewer check line: **R-33** (comment 7270584228), confirming R-32 item 6 under this declaration's own cap rule. Not a Justin signature item: the restated envelope crosses neither the $85 stop line nor the $10 balance floor.
+
+**Qwen cap (G3, G5 and any later Qwen pod).** G1 observed cost for the cap basis = attempt 2 $1.352 + attempt 3 $1.001 = **$2.353** (attempt 1's $0.005 excluded; the ledger total is $2.358). 1.5 x $2.353 = $3.5295, to the cent **$3.53**; above the $1.50 floor and above the 26.9 min overhead ($1.21). Minute allowance at the billed rate at create time, as the driver derives it: 78.7 min at $2.69/h.
+
+**Mistral cap (G4; G6 if it loads only Mistral).** G2 observed cost = **$1.002** (22.36 min, pod `hl6x5kqnxupdaa`, clean). 1.5 x $1.002 = $1.5036, to the cent **$1.50**. Floors: $1.50 and the stated 33.0 min overhead at the billed rate ($1.48 at $2.69/h); the cap is $1.50, which is 33.5 min at $2.69/h. Reset at or below the $3.37 line in R-33 item 4(b), so it is confirmed by R-33 and needs no further ruling.
+
+**G6 top-up cap** = the higher of the caps of the writers it loads: **$3.53** if Qwen loads, otherwise the Mistral cap in force ($1.50).
+
+**Mistral minute allowance (derived, driver estimate guard).** At cap $1.50 the old 39 min allowance ($1.75 at $2.69/h) would be refused by the driver's own guard (as G1 attempt 1 was). The allowance is set from observation to 32 min: host start 3, install 2, writer load 5, generate 1, Seed-OSS load 2, label+contradict 1, Nemotron load 15 (G2 observed 11.5, hx-g4 15.3 kept), Nemotron check 2, archive 1. G2 observed 22.4 min for 137 rows; G4 is 75 rows. The in-pod and box watchdogs bound the pod at the cap whatever the allowance. Qwen allowances unchanged at 33 min. This is a derived-allowance change the reviewer did not spell out; flagged to the reviewer in the PR comment.
+
+**Envelope restated** (cumulative GPU **$60.641** after G2 = $59.639 + $1.002; balance $44.014 after G2, read by the driver at terminate):
+G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7.80 + rerun $1.50 = **$21.39 remaining at every cap; at most $82.03 cumulative**, $2.97 under the $85 stop line, $17.97 under the $100 ceiling.
+(R-33's pre-G2 figure was $24.09 remaining, at most $83.73, with G2 at $2.10 and G4 at $2.10; the difference is G2 observed $1.002 against $2.10 and G4 $1.50 against $2.10.)
+
+**Balance walk** from $44.014 with every pod at cap, against the $10 floor (balance minus that pod's cap, read fresh before each create): G3 $44.01 - 3.53 = $40.48; G4 $40.48 - 1.50 = $38.98; G5 $38.98 - 3.53 = $35.45; G6 $35.45 - 3.53 = $31.92; training pods to $24.12; rerun pod $24.12 - 1.50 = **$22.62, the tightest check, $12.62 above the floor**. Storage drift about $0.24/day is not in the walk.
+
+**Stop conditions (unchanged from R-33 item 4):** (a) a G2-type cap hit on any pod is a stop and report; a rerun is escalated by the reviewer to Justin. (b) A Mistral reset above $3.37 would cross $85: not the case ($1.50).
