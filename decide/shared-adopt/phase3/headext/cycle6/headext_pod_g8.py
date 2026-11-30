@@ -209,6 +209,7 @@ def main():
         gen = f"{OUT}/gen-g8-{a.pod}.jsonl"
         if os.path.exists(gen): raise SystemExit("ABORT: output already exists (no silent resume)")
         reuse = reuse_prior(a, gen) if a.reuse_from else set()
+        if "gen" in reuse: reuse |= set(writers)   # no writer prefetch when its rows are reused
     else:
         reuse = set()
         gen = f"{OUT}/{a.stage}-rows.jsonl"
