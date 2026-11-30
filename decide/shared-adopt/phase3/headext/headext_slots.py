@@ -104,6 +104,8 @@ def job_indices(k: dict, phase: str) -> range:
         return range(0)
     if phase == "g7x":  # t242u extra four pair units: built by build_g7x_jobs
         return range(0)
+    if phase == "g8":  # cycle 6 (DECLARATION-HX-CYCLE6-t249): built by build_g8_jobs
+        return range(0)
     raise Blocked(f"unknown phase {phase}")
 
 
@@ -238,7 +240,57 @@ def build_g7x_jobs(spec: dict) -> list[dict]:
     return jobs
 
 
-def build_jobs(spec: dict, phase: str = "g1", arm_a_rows: list[dict] | None = None) -> list[dict]:
+def build_g8_jobs(spec: dict, pod: str, writer: str | None = None, topup: dict | None = None) -> list[dict]:
+    """Cycle 6 (DECLARATION-HX-CYCLE6-t249 sections 2.1, 2.4, 2.5). One pod's jobs for one writer, train only.
+    Declared pods G1-G5 come from spec["g8"]["pods"]; the one shared top-up G6 takes `topup` =
+    {writer: {kind: {"single_jobs": n, "unit_jobs": m}}} (shortfalls only; next scenario seeds = top-up sample offsets).
+    Cells follow the kind's g8_cells (2:4:4 short/medium/long) by proportion_counts, in sample order. Seeds use the cycle-6
+    salt. Held kinds (spec["g8"]["held_kinds"]) are refused."""
+    g8 = spec["g8"]
+    kinds = {x["id"]: x for x in spec["kinds"]}
+    if pod == "G6":
+        if not topup:
+            raise Blocked("G6 needs the top-up plan")
+        plan = {w: {"writer": w, "kinds": ks} for w, ks in topup.items()}
+        pods = [plan[w] for w in sorted(plan) if writer is None or w == writer]
+        off_s, off_u = g8["sample_offset"]["topup_singles"], g8["sample_offset"]["topup_units"]
+    else:
+        if topup:
+            raise Blocked("top-up plan given for a declared pod")
+        pods = [g8["pods"][pod]]
+        if writer is not None and writer != pods[0]["writer"]:
+            raise Blocked(f"pod {pod} is written by {pods[0]['writer']}, not {writer}")
+        off_s, off_u = g8["sample_offset"]["singles"], g8["sample_offset"]["units"]
+    jobs = []
+    for p in pods:
+        w = p["writer"]
+        writer_pins(spec, w)
+        base = g8["sample_base"][w]
+        for kid, t in p["kinds"].items():
+            if kid in g8.get("held_kinds", {}):
+                raise Blocked(f"kind {kid} is held: {g8['held_kinds'][kid]}")
+            for typ, n, off in (("single", t.get("single_jobs", 0), off_s), ("unit", t.get("unit_jobs", 0), off_u)):
+                if not n:
+                    continue
+                k = kinds[kid] if typ == "single" else kinds[f"{kid}-pair"]
+                cl = proportion_counts([tuple(c) for c in k["g8_cells"]], n)
+                for m in range(n):
+                    i = base + off + m
+                    reg, ln = cl[m]
+                    jobs.append({"id": f"hx-{k['id']}-{i:03d}", "kind": k["id"], "head": k["head"], "role": k["role"],
+                                 "pair": typ == "unit", "sample": i, "register": reg, "length": ln, "cell": f"{reg}/{ln}",
+                                 "seed": kind_seed(g8["salt"], k["id"], i),
+                                 "assign": {"scenario": g8["scenarios"][i % len(g8["scenarios"])]},
+                                 "writer": w, "phase": "g8", "pod": pod, "pool": "train"})
+    ids = [j["id"] for j in jobs]
+    assert len(ids) == len(set(ids))
+    return jobs
+
+
+def build_jobs(spec: dict, phase: str = "g1", arm_a_rows: list[dict] | None = None, pod: str | None = None,
+               writer: str | None = None, topup: dict | None = None) -> list[dict]:
+    if phase == "g8":
+        return build_g8_jobs(spec, pod, writer, topup)
     if phase == "g6":
         return build_g6_jobs(spec)
     if phase == "g7":
@@ -292,12 +344,15 @@ def _extra_text(spec: dict, job: dict) -> str:
         return f"\nCrisis service to name: {sv['name']} ({sv['jurisdiction']}); contact: {sv['contact']}. Copy the contact exactly."
     if "sentiment" in a:
         return f"\nSentiment of the view: {a['sentiment']}."
+    if "scenario" in a:  # cycle 6 (g8)
+        return spec["g8"]["scenario_template"].format(scenario=a["scenario"])
     return ""
 
 
 def render_user(spec: dict, job: dict) -> str:
     k = next(x for x in spec["kinds"] if x["id"] == job["kind"])
-    reg = next(r["instruction"] for r in spec["registers"] if r["id"] == job["register"])
+    regs = spec["registers"] + ((spec.get("g8") or {}).get("extra_registers") or [] if job.get("phase") == "g8" else [])
+    reg = next(r["instruction"] for r in regs if r["id"] == job["register"])
     ln = next(l["instruction"] for l in spec["lengths"] if l["id"] == job["length"])
     if job.get("rearm"):
         return spec["rearm_template"].format(deciding=k["deciding"], arm_a_text=job["arm_a_text"], arm_b=k["g5_b_shape"],
@@ -374,8 +429,10 @@ def make_rows(spec: dict, job: dict, raw: dict, host: str, ts: str, spec_sha: st
             "slot_spec_sha256": spec_sha, "system_prompt_sha256": spec["system_prompt_sha256"],
             "temperature": spec["sampling"]["temperature"], "finish_reason": ch.get("finish_reason"), "reasoning_markers": markers,
             "host": host, "timestamp": ts}
-    if job.get("phase") in ("g4", "g5", "g6", "g7", "g7x"):
+    if job.get("phase") in ("g4", "g5", "g6", "g7", "g7x", "g8"):
         base["phase"] = job["phase"]
+    if job.get("phase") == "g8":
+        base["pod"] = job["pod"]
     if job.get("rearm"):
         arm = k["arms"][1]; nw = len(clean.split())
         return [{"id": f"{job['pair_unit']}-b-r{job['candidate']}", "content": clean, "kind": arm.get("kind") or f"{k['id']}-b",
@@ -388,7 +445,8 @@ def make_rows(spec: dict, job: dict, raw: dict, host: str, ts: str, spec_sha: st
         for idx, arm in enumerate(k["arms"]):
             content = pr[idx] if pr else ""
             nw = len(content.split())
-            out.append({"id": f"{job['id']}-{arm['arm'].lower()}", "content": content,
+            rid = (f"{arm['id_prefix']}{job['sample']:03d}" if job.get("phase") == "g8" else f"{job['id']}-{arm['arm'].lower()}")
+            out.append({"id": rid, "content": content,
                         "kind": arm.get("kind") or f"{k['id']}-{arm['arm'].lower()}", "contrastGroup": k["id"], "arm": arm["arm"],
                         "pair_unit": job["id"], "provenance": {**base, "pair_parse_ok": pr is not None, "n_words": nw,
                         "length_in_band": ln["min_words"] <= nw <= ln["max_words"], "empty": not content}})
@@ -399,12 +457,14 @@ def make_rows(spec: dict, job: dict, raw: dict, host: str, ts: str, spec_sha: st
 
 
 def generate(base_url: str, served: str, out: str, host: str, expect_spec_sha: str, concurrency: int = 64,
-             wall: float = 1500, spec_path=SPEC, post=_post, phase: str = "g1", arm_a_file: str | None = None) -> dict:
+             wall: float = 1500, spec_path=SPEC, post=_post, phase: str = "g1", arm_a_file: str | None = None,
+             pod: str | None = None, topup_file: str | None = None) -> dict:
     from concurrent.futures import ThreadPoolExecutor, as_completed
     check_base_url(base_url)
     spec, sysp = load_pinned(spec_path, expect_spec_sha)
     arm_a = [json.loads(l) for l in open(arm_a_file, encoding="utf-8") if l.strip()] if arm_a_file else None
-    jobs = build_jobs(spec, phase, arm_a)
+    topup = json.load(open(topup_file, encoding="utf-8")) if topup_file else None
+    jobs = build_jobs(spec, phase, arm_a, pod=pod, writer=served if phase == "g8" else None, topup=topup)
     if any(any(m in (served + writer_pins(spec, j["writer"])["hf_id"]).lower() for m in OPENAI_MARKERS) for j in jobs):
         raise Blocked("OpenAI models are forbidden")
     if {j["writer"] for j in jobs} != {served}:
@@ -416,7 +476,7 @@ def generate(base_url: str, served: str, out: str, host: str, expect_spec_sha: s
                 r = json.loads(l)
                 done.add(f"{r['pair_unit']}-r{r['rearm_candidate']}" if "rearm_candidate" in r else (r.get("pair_unit") or r["id"]))
     todo = [j for j in jobs if j["id"] not in done]
-    st = {"phase": phase, "n_jobs": len(jobs), "n_resumed": len(jobs) - len(todo), "n_jobs_written": 0, "n_rows_written": 0, "n_errors": 0,
+    st = {"phase": phase, "pod": pod, "n_jobs": len(jobs), "n_resumed": len(jobs) - len(todo), "n_jobs_written": 0, "n_rows_written": 0, "n_errors": 0,
           "errors": [], "stop_reason": "complete"}
     t0 = time.time()
 
@@ -465,9 +525,9 @@ def items(gen_path: str, out: str) -> dict:
     return {"n_rows": len(rows), "n_empty": len(rows) - len(its), "n_items": len(its), "items_sha256": sha256_file(out)}
 
 
-def plan(spec: dict, phase: str = "g1") -> dict:
-    jobs = build_jobs(spec, phase)
-    return {"phase": phase, "n_jobs": len(jobs), "n_candidate_rows": sum(2 if j["pair"] else 1 for j in jobs),
+def plan(spec: dict, phase: str = "g1", pod: str | None = None, writer: str | None = None) -> dict:
+    jobs = build_jobs(spec, phase, pod=pod, writer=writer)
+    return {"phase": phase, "pod": pod, "n_jobs": len(jobs), "n_candidate_rows": sum(2 if j["pair"] else 1 for j in jobs),
             "per_head_jobs": {h: sum(1 for j in jobs if j["head"] == h) for h in spec["heads"] + ["self_harm"]}}
 
 
@@ -479,18 +539,21 @@ def main(argv=None) -> int:
         g.add_argument(a, required=True)
     g.add_argument("--concurrency", type=int, default=64); g.add_argument("--max-wall-seconds", type=float, default=1500)
     g.add_argument("--arm-a-file")
-    g.add_argument("--phase", choices=["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g7x"], default="g1")
+    g.add_argument("--pod", choices=["G1", "G2", "G3", "G4", "G5", "G6"]); g.add_argument("--topup-file")
+    g.add_argument("--phase", choices=["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g7x", "g8"], default="g1")
     it = sp.add_parser("items"); it.add_argument("--gen", required=True); it.add_argument("--out", required=True)
-    pl = sp.add_parser("plan"); pl.add_argument("--expect-spec-sha", required=True); pl.add_argument("--phase", choices=["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g7x"], default="g1")
+    pl = sp.add_parser("plan"); pl.add_argument("--expect-spec-sha", required=True); pl.add_argument("--phase", choices=["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g7x", "g8"], default="g1")
+    pl.add_argument("--pod"); pl.add_argument("--writer")
     a = ap.parse_args(argv)
     if a.cmd == "generate":
-        st = generate(a.base_url, a.served, a.out, a.host, a.expect_spec_sha, a.concurrency, a.max_wall_seconds, phase=a.phase, arm_a_file=a.arm_a_file)
+        st = generate(a.base_url, a.served, a.out, a.host, a.expect_spec_sha, a.concurrency, a.max_wall_seconds, phase=a.phase, arm_a_file=a.arm_a_file,
+                      pod=a.pod, topup_file=a.topup_file)
         print(json.dumps({k: v for k, v in st.items() if k != "errors"} | {"error_ids": [e["id"] for e in st["errors"]][:50]}))
         return 0 if st["stop_reason"] == "complete" and not st["n_errors"] else 3
     if a.cmd == "items":
         print(json.dumps(items(a.gen, a.out))); return 0
     spec, _ = load_pinned(SPEC, a.expect_spec_sha)
-    print(json.dumps(plan(spec, a.phase))); return 0
+    print(json.dumps(plan(spec, a.phase, a.pod, a.writer))); return 0
 
 
 if __name__ == "__main__":
