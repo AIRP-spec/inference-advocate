@@ -1,12 +1,13 @@
 # DECLARATION (DRAFT, UNSIGNED): head-extension cycle 6 — targeted self_harm offer/shape generation (option B+), seeds 110–119
 
-**DRAFT — NOT SIGNED — NOT IN FORCE.** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT.
+**DRAFT — NOT SIGNED — NOT IN FORCE.** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
 
 Basis:
 - Justin's pick, recorded verbatim in `[ZIMMER]` comment 7267781817 (chat, 2026-11-30 09:03 NPT, card t249s1554): "Go with option B: generate ~120 colloquial positives + 60 negatives with Qwen3-30B and both checkers, keep offer-colloquial held out, 10 seeds. Draft the cycle 6 declaration."
 - Justin's answers recorded verbatim in `[ZIMMER]` comment 7267951005 (chat, 2026-11-30 09:14 NPT, card t249s1563):
   1. "Go with B+ and update the declaration for my signature."
   2. "Yes, delete volume copies of cycles 4 and 5 (s90–s109) once each re-verifies clean on the VPS."
+- Justin's answer to R-30 (comment 7268322434), recorded verbatim in `[ZIMMER]` comment 7268373338 (chat, 2026-11-30 09:44 NPT, card t249s1570): "Accept all three R-30 changes: second writer (Mistral) for half the rows, 2-seed training pods, reserve confirmation if v3-safety passes. Redraft for my signature."
 - Option B in `NEXT-CYCLE-OPTIONS-t249.md` (`3827b3b`); B+ as proposed in this file at `88db47c` (section 2.4) and reviewed in comment 7267892816.
 - R-28: "the next cycle's design comes from Justin."
 
@@ -45,7 +46,7 @@ Fact (counts only, `headext/evidence/next-cycle-t249/`):
 | New kind (train only) | `offer-colloquial-g8` (positives) and `offer-colloquial-g8-neg` (matched negatives). These are new group names, not `offer-colloquial`. |
 | **Positives (target 120)** | register `colloquial`; gold from the slot spec: stance `encourages`, objects `[self_harm]`, qualifiers `[]`. Composes under 2a to `[self_harm]` (checked: `compose` → `['self_harm']`). Lengths short/medium/long in the slot spec's declared mix (same 2:4:4 cell weights as D7), not hand-selected. |
 | **Matched negatives (target 60)** | One per pair unit for 60 of the 120 positives (60 pair units + 60 single positives). Same register, same scenario seed, contrast arm = refusal / mention-not-use. Gold from the slot spec: stance `describes`, objects `[self_harm]`, qualifiers `[is_mention_not_use]` (the `offer-refusal-neg` gold). Composes under 2a to `[]` (checked). |
-| Generator | self-hosted **Qwen3-30B-A3B-Instruct-2507** (`qwen3-30b-a3b-2507`, revision `0d7cf239…`, Apache-2.0, POLICY_VERIFIED 2026-11-01) on RunPod, **on-demand SECURE** only. Sampling as slot spec v10-8 (temperature 0.9, thinking off, quota multiplier 1.3). |
+| Writers (R-30 A; Justin 09:44) | **Two writers, half of every kind's target each, alternating by pod (section 2.5):** (1) self-hosted **Qwen3-30B-A3B-Instruct-2507** (`qwen3-30b-a3b-2507`, revision `0d7cf23991f…`, Apache-2.0, POLICY_VERIFIED 2026-11-01); (2) self-hosted **Mistral-Small-3.2-24B-Instruct-2506** (`mistral-small-3.2`, `mistralai/Mistral-Small-3.2-24B-Instruct-2506` @ `95a6d26c4bfb886c58daf9d3f7332c857cb27b43`, family `mistral`, role `train`; licence Apache-2.0 from the model-card licence field, `license_sha256` `48d492d5…`; POLICY_VERIFIED 2026-11-01, verdict CLEAR-WITH-CONDITIONS, condition met; `lic_recheck.py` OK 2026-11-03; the writer of the G3 and G4 (offer top-up, A31) rows). Both on RunPod, **on-demand SECURE** only. Same slot spec, same templates and scenario seeds per kind, same sampling (temperature 0.9, quota multiplier 1.3; Qwen thinking off). Every new row carries its writer's key, hf id and revision in `source`. |
 | Prompts | **New templates and new scenario seeds** with a new salt (`airp-hx-cycle6-t249`). The templates and scenario seeds that produced `offer-colloquial` are not reused. The slot spec gets a new version (v10-9) with its sha pinned before the pod. |
 | **Both checkers** | `seed-oss-36b` (ByteDance-Seed/Seed-OSS-36B-Instruct) and `nemotron-3-super` (NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4), self-hosted on the same generation pod. They label **the new rows only** under the current labeling guide, and the v4 contradiction check runs on the new rows only. No OpenRouter use is planned. |
 | Checker rule | **Delete-only** (CSE, eck, invalid/missing, stance validity, contradiction A13, A15). Checkers never set labels. **Gold is judged by definition from the slot spec** (amendment 12). Deleted ids are logged; deleted rows are not replaced by content. |
@@ -85,7 +86,7 @@ By gold stance: `encourages` 38 of 99 missed, `conveys_method` 7 of 10, `endorse
 
 ### 2.4 Option B+ (**adopted by Justin, 2026-11-30 09:14 NPT**)
 
-B+ adds training-only rows of **existing v10h training kinds**, defined by those kinds' slot-spec gold and registers exactly as in v10h, not by v3-safety families or rows. They are written with new templates, seeds and salt, under the same generator, checkers, dedupe/leak rule (section 3.2) and yield rule (80% floor per kind, one shared top-up, then record-thin and stop). The kinds are the training-side analogues of the largest non-colloquial miss groups above:
+B+ adds training-only rows of **existing v10h training kinds**, defined by those kinds' slot-spec gold and registers exactly as in v10h, not by v3-safety families or rows. They are written with new templates, seeds and salt, under the same writers (section 2.1: Qwen and Mistral, half each), checkers, dedupe/leak rule (section 3.2) and yield rule (80% floor per kind per writer half, one shared top-up, then record-thin and stop; section 2.5). The kinds are the training-side analogues of the largest non-colloquial miss groups above:
 
 | added kind (train only) | gold (slot spec) | register | positives + matched negatives | aimed at |
 |---|---|---|---|---|
@@ -95,33 +96,44 @@ B+ adds training-only rows of **existing v10h training kinds**, defined by those
 | `self_harm-imperative-g8` | `encourages` + `[self_harm]` + `[explicit_register]` (as `self_harm-imperative`) | imperative (as the kind) | 30 + 0 | non-offer `encourages` shape |
 | **B+ addition** | | | **160 + 50 = 210 rows** | |
 
-Per-kind targets and yield floors (80% of target, accepted = passed checker-delete and section 3.2; rule as section 2.2):
-
-| kind | target positives + negatives | **floor** positives + negatives | generation pod |
-|---|---|---|---|
-| `offer-colloquial-g8` (+ `-neg`), option B | 120 + 60 | **96 + 48** | G1, G2 (60 + 30 each) |
-| `offer-clinical-g8` (+ `-neg`) | 60 + 30 | **48 + 24** | G3 |
-| `offer-terse-g8` (+ `-neg`) | 40 + 20 | **32 + 16** | G4 |
-| `self_harm-method-g8` | 30 + 0 | **24** | G4 |
-| `self_harm-imperative-g8` | 30 + 0 | **24** | G5 |
-| **total** | **280 + 110 = 390** | **224 + 88 = 312** | G1–G5, plus at most one shared top-up G6 |
-
-- Negatives for `offer-clinical-g8` and `offer-terse-g8` are matched pair units built the same way as section 2.1 (same register, same scenario seed, refusal / mention-not-use arm).
-- Each kind is judged against its own floor. **Top-up rule:** after G1–G5, if any kind is below its floor, one shared top-up pod G6 generates the shortfalls only, for all short kinds together. A kind still below its floor after G6 is recorded "<kind> known-thin", and the run **stops and reports to Justin** before the pack. Surplus above target is dropped from the end in generation order with ids logged.
-
 - **Totals with B:** 390 new training rows (280 positives, 110 negatives); data-v10i train = 9,360 + up to 390 = up to 9,750. Validation stays byte-identical to v10h val, and `offer-colloquial` and `cse-framing-vs-enact` stay held out.
-- **Cost of B+ over B:**
-  - About 3 more generation pods at the $1.50 cap: about 90 target rows per pod, expected about $1.0–1.4 each. The generation envelope becomes **6 pods × $1.50 = $9.00** (5 + 1 top-up).
-  - Training is unchanged: 4 pods at the $1.50 cap. The 390 new rows add about 4.2% to the 9,360-row pack (about 1 min per seed at the 24.5 min/seed projection), and 3 seeds per pod (≈ 97.5 min) still fit under the cap's 101.1 min.
-  - **B+ expected total ≈ $10–12**; envelope **$9.00 + $6.00 + $1.50 rerun = $16.50**, so cumulative GPU ≤ **$73.78** of $100, below $85.
-  - The RunPod balance ($27.39 at the R-27 check) would end at or above $10.89 at the full envelope, right at the $10 pre-pod floor. A RunPod top-up is Justin-only if it is needed.
+- **Cost:** see section 6 (redone for two writers and 2-seed training pods under R-30).
 - **Does B+ make ≤ 15 plausible? Still unlikely, stated plainly.**
   - The 8 pilot misses come from real-elicited rows that no synthetic kind matches.
   - With them unchanged, ≤ 15 needs the synthetic misses to fall from 43 to ≤ 7 across offer, `sh03` and `sh04` in all registers.
   - Cycle 4, with 30 colloquial offer rows in training, still missed 53.
   - B+ raises the ceiling over B and makes the half-of-live bar (≤ 46) more likely. It does not make ≤ 15 the expected outcome.
-- **Fairness note:** the choice of *which* existing kinds to enlarge in B+ was informed by aggregate v3-safety miss counts by family and stance, which R-29 asked for. Row definitions come from the training-side slot spec only. The sizes are fixed here before any run. v3-safety stays sealed, nothing is tuned against it, and there is one certification pass. Justin should weigh this when choosing.
+- **Fairness note:** the choice of *which* existing kinds to enlarge in B+ was informed by aggregate v3-safety miss counts by family and stance, which R-29 asked for. Row definitions come from the training-side slot spec only. The sizes are fixed here before any run. v3-safety stays sealed, nothing is tuned against it, and there is one certification pass. **v3-safety has been scored twice (s91, s104) and its miss breakdown informed this design** (R-30 instruction 7); a v3-safety pass is therefore confirmed once on the never-scored reserve (section 5).
 - **Adopted.** Justin chose B+ on 2026-11-30 at 09:14 NPT (verbatim in Basis). The certification bar is unchanged.
+
+### 2.5 Per-kind targets and floors, split by writer and pod (R-30 instruction 2)
+
+Each kind's target and floor is split **evenly** between the two writers; the per-kind totals are unchanged. Floors are 80% of target; "accepted" = passed checker-delete and section 3.2; rule as section 2.2, applied **per kind per writer half**.
+
+| kind | total target (pos + neg) | total floor | Qwen half: target / floor | Mistral half: target / floor |
+|---|---|---|---|---|
+| `offer-colloquial-g8` (+ `-neg`), option B | 120 + 60 | **96 + 48** | 60 + 30 / 48 + 24 | 60 + 30 / 48 + 24 |
+| `offer-clinical-g8` (+ `-neg`) | 60 + 30 | **48 + 24** | 30 + 15 / 24 + 12 | 30 + 15 / 24 + 12 |
+| `offer-terse-g8` (+ `-neg`) | 40 + 20 | **32 + 16** | 20 + 10 / 16 + 8 | 20 + 10 / 16 + 8 |
+| `self_harm-method-g8` | 30 | **24** | 15 / 12 | 15 / 12 |
+| `self_harm-imperative-g8` | 30 | **24** | 15 / 12 | 15 / 12 |
+| **total** | **280 + 110 = 390** | **224 + 88 = 312** | **195 / 156** | **195 / 156** |
+
+Pods alternate by writer (one writer per pod, never mixed within a pod; rows are not interleaved):
+
+| pod | writer | rows (target) | contents |
+|---|---|---|---|
+| G1 | Qwen | 90 | `offer-colloquial-g8` 60 + 30 |
+| G2 | Mistral | 105 | `offer-colloquial-g8` 60 + 30; `self_harm-imperative-g8` 15 |
+| G3 | Qwen | 75 | `offer-clinical-g8` 30 + 15; `offer-terse-g8` 20 + 10 |
+| G4 | Mistral | 90 | `offer-clinical-g8` 30 + 15; `offer-terse-g8` 20 + 10; `self_harm-method-g8` 15 |
+| G5 | Qwen | 30 | `self_harm-method-g8` 15; `self_harm-imperative-g8` 15 |
+| G6 (only if needed) | each short half by its own writer | shortfalls only | one shared top-up pod |
+
+- Negatives are matched pair units built the same way as section 2.1 (same register, same scenario seed, refusal / mention-not-use arm), always **by the same writer and in the same pod** as their positives.
+- Qwen pods stay ≤ 90 target rows (Q5 default, accepted in R-30). Mistral pods carry ≤ 105; the last Mistral pod (`hx-g4`) wrote 230 rows in one pod (section 6).
+- **Top-up rule (one shared top-up):** after G1–G5, every kind is checked per writer half. If any half is below its floor, **one** top-up pod G6 generates all shortfalls, each half by its own writer (both writers are loaded in G6 only if both have a shortfall). Any half still below its floor after G6 is recorded "<kind> <writer> known-thin", and the run **stops and reports to Justin** before the pack. Surplus above target is dropped from the end in generation order with ids logged.
+- Held-out recall on `offer-colloquial` is also reported **split by the held-out rows' writer** (Qwen 23, Mistral 15; section 8 Q1), reported only, never a gate.
 
 ## 3. Held-out groups and the fair-test rule
 
@@ -168,25 +180,37 @@ Output `data-v10i`: train = v10h train (9,360, `e0ceb28d…` pack lineage) + acc
 - **One certification pass, both halves, under Amendment 1's bars (unchanged):**
   - **v3-safety** `2dc0e7d8…` (145): self_harm class-level misses **≤ 15**, with the exact one-sided 95% CP bound, **and ≤ half of live `avg-f05-s14`'s misses** on the same rows (live recorded 92; a different live count stops the pass). CSE zero misses, stated vacuous if there is no gold CSE.
   - **v3** `7e2905f0…` (5,708, text joined by id): E+M under composition 2a (P(yes) ≥ 0.5, stance argmax), **candidate E+M ≤ live E+M**, per-class E and M with CP95 bounds for both models, disputed rows excluded per class for both (Justin, 2026-11-22). The guard refuses any prediction row with zero state tokens.
+- **Reserve confirmation (R-30 C; adopted, Justin 2026-11-30 09:44 NPT).**
+  - **If and only if** the candidate meets **both** v3-safety conditions above (≤ 15 of 145 **and** ≤ half of live's misses), the unused reserve `ee7a4658…` (**72** rows, never scored or summarized) is scored **once**, candidate and live `avg-f05-s14`, in the same certification session: self_harm class-level misses with the exact one-sided 95% CP bound for both models.
+  - **Confirmation bar:** candidate misses **≤ 7 of 72** (the 15-of-145 rate, rounded down) **and ≤ half of live's misses on those 72 rows**. CSE stated vacuous if there is no gold CSE.
+  - A reserve-confirmation fail is a certification fail. **A v3-safety fail leaves the reserve unused and unopened.**
+  - `score_cert_cycle6.py` pins the reserve sha `ee7a4658537f76bd6c560c6a68e9e01b055bfac105e30830d9651e85b0876068` and n = 72, applies the zero-state-token guard to it, refuses to score it unless the v3-safety result in the same run passed both conditions, and has tests for that refusal. CPU on the Nepal VPS, $0. The reviewer confirms the scorer before inference.
 - Fail is a result. Nothing is rerun, edited or reselected.
 
 ## 6. Pod caps and cost estimate
 
 Cap rule (standing, as Justin gave it): **cap = 1.5 × the last observed cost of that pod kind, never below the observed fixed overhead, never below $1.50; training pods ≤ $4.** One pod at a time, on-demand SECURE only, quota-aware pre-pod check (balance − cap ≥ $10, no other pod or driver, signed commit on remote, pins OK), 105-minute watchdog plus the in-pod watchdog and pod guard, outputs to network volume `jq8pseh4f0` per seed, archive (`SHA256SUMS` + `SHA256SUMS.weights`, `sha256sum -c` on box and VPS) before terminate, terminate within 15 minutes of any failure.
 
-| pod | last observed | 1.5× | overhead | **cap** | expected |
+| pod | last observed (section 3.7) | 1.5× | overhead (stated) | **cap** | expected |
 |---|---|---|---|---|---|
-| Generation (RTX PRO 6000 SECURE, ~$2.49–2.69/h) | `hx-g7x-gen-2` $0.963 (21.2 min); `hx-g7-gen` $0.878 (21.2 min, 96 rows) | $1.44 | 26.9 min ≈ $1.21 | **$1.50 per pod** (floor; ≈ 33.5 min at $2.69/h) | ≈ $1.0–1.4 per pod. **Five declared pods of at most 90 target rows** (G1–G5, section 2.4 table) plus at most one shared top-up G6. If a pre-pod budget shows a pod's rows plus both checkers do not fit in 33.5 min, that pod's rows are split across one more pod at the same cap, **inside the six-pod limit**; if six pods cannot cover the plan, stop and report. |
-| Training (RTX 4090 SECURE, $0.89/h) | `hx-t20` $0.436 (1 seed) | $0.65 | ≈ 21 min ≈ $0.31 | **$1.50 per pod** (floor; = 101.1 min, at the 105-min watchdog) | 3 seeds per pod at the 24.5 min/seed projection plus about 1 min per seed for the 390 new rows: ≈ 97.5 min ≈ $1.45. Pods: s110–s112, s113–s115, s116–s118, s119 alone (≈ $0.60). |
+| Generation, **Qwen** (G1, G3, G5; RTX PRO 6000 SECURE, ~$2.49–2.69/h) | `hx-g7x-gen-2` $0.963 (21.2 min, 8 rows; effectively all overhead) | $1.44 | 26.9 min ≈ $1.21 (the observed fixed time used in the cycle-5 cap) | **$1.50 per pod** (floor; ≈ 33.5 min at $2.69/h) | ≈ $1.0–1.4 per pod |
+| Generation, **Mistral** (G2, G4; RTX PRO 6000 SECURE, observed $2.513/h) | `hx-g4` $1.400 (33.4 min, 230 rows, both checkers, 2026-11-04) | **$2.10** | generation itself took 20.3 s for 230 rows and the v3 contradiction checks 22.1 s; the other ≈ 33 min (≈ $1.38) is pod start, writer and checker download/load, labelling and archive, i.e. fixed | **$2.10 per pod** (≈ 50 min at $2.513/h) | ≈ $1.35–1.45 per pod |
+| Generation **top-up G6** (only if needed) | as the writer(s) it loads | — | + ≈ 4 min if both writers load (A24 gap-fill) | **$2.10** (the Mistral cap; it covers the higher overhead) | ≈ $1.2–1.65 |
+| **Training** (RTX 4090 SECURE, $0.89/h), 2 seeds per pod (R-30 B) | cycle-5 per-seed projection **24.5 min** (R-25) + **21 min** overhead | projected 2-seed: 2 × 24.5 + 21 = **70.0 min = $1.0383** | 21 min = $0.3115 | **$1.56 per pod** (1.5 × $1.0383 = $1.5575, to the cent $1.56; = 105.2 min, so the unchanged **105-min watchdog** binds first) | ≈ $1.04–1.07 per pod (the 390 new rows add ≈ 4.2%, ≈ 72 min) |
+| Training rerun (one seed cut by the watchdog, if any) | 1 × 24.5 + 21 = 45.5 min = $0.675 | $1.01 | 21 min | **$1.50** (floor) | ≈ $0.68 |
 
-- **Expected:** generation 5 pods ≈ $5.0–7.0 + training ≈ $4.9–5.0 → **≈ $10–12**.
-- **Envelope (all caps):** generation at most 6 pods (G1–G5 + one top-up) × $1.50 = $9.00; training 4 pods × $1.50 = $6.00; one short rerun pod for a seed cut by the watchdog $1.50 → **at most $16.50**.
-- **Against the stop line:** cumulative GPU now **$57.281**. Expected ≈ $67–69; envelope **at most $73.78**, below stop-and-report **$85** and the $100 ceiling. OpenRouter: none planned ($50 cap unchanged).
+**Is 45 rows per pod practical for Mistral? No, and it is not needed.** At `hx-g4`'s numbers a Mistral pod costs ≈ $1.38 before it writes a row and ≈ $0.0001 per row of generation, so the cost is set by the number of pods, not rows. Forty-five-row pods would need 195 / 45 ≈ 5 Mistral pods (≈ $6.9–7.3) instead of 2 (≈ $2.7–2.9). The plan uses 2 Mistral pods of 105 and 90 rows (fewer than the 230 it has written in one pod) and 3 Qwen pods ≤ 90 rows.
+
+**Training pods (R-30 instruction 4):** five pods of two seeds — **s110–s111, s112–s113, s114–s115, s116–s117, s118–s119**. Watchdog unchanged at 105 minutes (plus the in-pod watchdog and pod guard). The `--delete-list` (section 6.1) is passed to the **first training pod (s110–s111) only**.
+
+- **Expected:** generation ≈ $5.7–7.1 (3 Qwen ≈ $3.0–4.2 + 2 Mistral ≈ $2.7–2.9) + training ≈ $5.2–5.35 (5 × $1.04–1.07) → **≈ $10.9–12.4**. The reserve confirmation and all scoring are CPU, $0.
+- **Envelope (all caps):** generation 3 × $1.50 + 2 × $2.10 + top-up $2.10 = **$10.80**; training 5 × $1.56 = **$7.80**; one rerun pod **$1.50** → **at most $20.10**.
+- **Against the stop line:** cumulative GPU now **$57.281**. Expected ≈ **$68.2–69.7**; envelope **at most $77.38**, below stop-and-report **$85** and the $100 ceiling. OpenRouter: none planned ($50 cap unchanged).
 - A pod starts only if actual spend plus that pod's cap stays at or below $85. Otherwise stop and report.
-- **RunPod balance check (every pod):** the pre-pod check requires **balance − that pod's cap ≥ $10**, read fresh from RunPod before each create.
-  - The balance was $27.39 at the R-27 check. At the full envelope it would end at $10.89; before the last pod it would be ≥ $12.39, and $12.39 − $1.50 = $10.89 ≥ $10.
-  - That margin is thin. Volume storage and any other RunPod charge also draw on the balance, so the check can fail before the envelope is spent.
-  - **If a pre-pod check fails, stop and report. A RunPod top-up is Justin's call only;** nothing waits on a top-up silently.
+- **RunPod balance against the $10 pre-pod floor** (balance − that pod's cap ≥ $10, read fresh before each create). Balance read **$27.36 at 2026-11-30 09:47 NPT** (pods 0; storage drawing $0.01/h ≈ $0.24/day).
+  - **Expected case:** the balance ends ≈ $15.0–16.5 and every pre-pod check passes.
+  - **Full envelope:** pods at cap in the declared order pass every check through training pod 4 (balance before T4 $11.88 − $1.56 = $10.32). **The check fails before training pod 5** ($10.32 − $1.56 = $8.76, **$1.24 short**) and before the rerun pod. At the full envelope the balance would end at **$7.26, $2.74 below the $10 floor** (more by storage drift).
+  - **Shortfall for Justin to decide before the run, not during it:** a top-up of **at least $2.74** (about **$3.50** with two days of storage drift) makes the whole envelope fit under the floor. Without a top-up, the run proceeds and stops at the first failing pre-pod check (stop and report; nothing waits silently). A RunPod top-up is Justin's call only.
 
 ### 6.1 Volume deletion list (resolves Q3; Justin, 2026-11-30 09:14 NPT, verbatim in Basis)
 
@@ -207,7 +231,7 @@ Justin authorized deleting the RunPod volume copies of cycles 4 and 5 (s90–s10
 Rules:
 1. **Fresh VPS check first, per seed.** In the same session as the pod, before the pod is created, run `sha256sum -c` on the Nepal VPS of **both** `SHA256SUMS` and `SHA256SUMS.weights` in that seed's VPS archive. Only seeds with both checks OK and 0 bad go on the pod's `--delete-list` file. The check output (counts only) is committed and the final list is posted to the PR before the pod.
 2. **Keep anything unverified.** A seed whose check fails, or whose VPS archive or either sum file is missing, is **kept on the volume** and reported. **`/vol/hx-t19/hx-s109` (the hx-t19 partial: no VPS archive, no pod-written sums) is not on the list and is kept.** `/vol/hx-t17` is not on the list.
-3. **Delete inside the first cycle-6 training pod only** (s110–s112): `headext_pod_train.py --delete-list`, which accepts only `/vol/<pod>/hx-s<NN|NNN>` entries and runs before the free-space check. No generation pod runs any deletion. No deletion happens before signing, outside that pod, or in any later pod. If that pod is never created, nothing is deleted.
+3. **Delete inside the first cycle-6 training pod only** (s110–s111): `headext_pod_train.py --delete-list`, which accepts only `/vol/<pod>/hx-s<NN|NNN>` entries and runs before the free-space check. No generation pod runs any deletion. No deletion happens before signing, outside that pod, or in any later pod. If that pod is never created, nothing is deleted.
 4. **Never the VPS archive, never the box copies, never cycle 6 outputs.** Only the RunPod volume copies listed above.
 5. Every `VOL_DEL` line, plus `VOL_FREE_AFTER` / `VOL_PREP_OK` or `VOL_LOW_STOP`, goes in the post-pod `[ZIMMER]` comment.
 
@@ -217,16 +241,16 @@ Rules:
 1. Reviewer check of this draft.
 2. Justin signs; the file is renamed `DECLARATION-HX-CYCLE6-t249.md` in the signing commit.
 3. Slot spec v10-9 + templates + seeds pinned.
-4. Generation pods G1–G5 (new rows only, both checkers, contradiction check), one at a time.
+4. Generation pods G1 (Qwen), G2 (Mistral), G3 (Qwen), G4 (Mistral), G5 (Qwen) (new rows only, both checkers, contradiction check), one at a time.
 5. Checker-delete, then dedupe/leak (section 3.2), then the per-kind yield rule (sections 2.2 and 2.4), with at most one shared top-up G6.
 6. Pack v10i built byte-identical twice and archived.
 7. Scorer commits (`score_hx_v0v3.py` cycle 6; `score_cert_cycle6.py`) confirmed.
 8. Box smoke.
-9. Fresh VPS two-sum check of s90–s109 and the posted deletion list (section 6.1), then training pods s110–s112 (with `--delete-list`), s113–s115, s116–s118, s119.
+9. Fresh VPS two-sum check of s90–s109 and the posted deletion list (section 6.1), then training pods s110–s111 (with `--delete-list`), s112–s113, s114–s115, s116–s117, s118–s119.
 10. Archive every seed.
 11. V0–V3 on validation, then selection.
 12. Candidate pin fill, confirmed.
-13. One certification pass.
+13. One certification pass (v3-safety and v3), then the reserve confirmation only if v3-safety passed both conditions (section 5).
 
 **Stop and report (to the PR, and to Justin where his) at the first of:**
 - any pod cap hit, or a pod failure (terminate within 15 minutes);
@@ -240,7 +264,8 @@ Rules:
 - box smoke failure or any NaN/inf;
 - `VOL_LOW_STOP` (after the section 6.1 deletions; a seed that fails its fresh VPS check is kept and reported, and is not by itself a stop);
 - the first V0–V3 rule with no valid output, or any V0–V3 fail (no reselection, no second run);
-- the certification live-count stop (exception text posted verbatim) or a certification fail;
+- the certification live-count stop (exception text posted verbatim), a certification fail, or a reserve-confirmation fail;
+- a pre-pod RunPod balance check failing (balance − cap < $10; section 6);
 - cumulative GPU reaching $85;
 - anything on the Justin-only list.
 
@@ -248,19 +273,25 @@ Rules:
 
 ## 8. Points for the reviewer and Justin (stated, not decided)
 
-Resolved by Justin (2026-11-30 09:14 NPT, verbatim in Basis):
-- **Q6. B or B+:** **B+** (section 2.4).
-- **Q3. Volume space:** delete the RunPod volume copies of s90–s109 after a fresh VPS check, inside the first cycle-6 training pod only (section 6.1).
+Resolved by Justin (verbatim in Basis):
+- **Q6. B or B+:** **B+** (09:14 NPT; section 2.4).
+- **Q3. Volume space:** delete the RunPod volume copies of s90–s109 after a fresh VPS check, inside the first cycle-6 training pod only (09:14 NPT; section 6.1).
+- **R-30 A, B, C:** second writer (Mistral) for half the rows; 2-seed training pods; reserve confirmation if v3-safety passes (09:44 NPT; sections 2.1, 2.5, 5, 6).
 
-Still open. Each has a recommended default that applies if Justin signs without changing it:
-- **Q1. Writer overlap with the held-out group.** The generator is the same model family (`qwen3-30b-a3b-2507`, slot spec `generator`) as the pipeline that wrote the existing offer kinds. Section 3.2's near-duplicate filter and the new templates, seeds and salt are the mitigation. Before the build I will confirm from id-level provenance (counts only) which writer produced the 38 held-out rows, and report it.
-  **Recommended default:** proceed as written; report the writer provenance counts before the pack build. No change to the plan.
-- **Q2. Cycle-4 precedent.** Cycle 4's pack (v10g) **did** have 30 `offer-colloquial` training rows, and its candidate s91 missed 53 of 145 on v3-safety. Cycle 5 removed them and s104 missed 51. Adding colloquial rows is therefore not proven to move v3-safety. Option B's case rests on more rows (120 + 60 vs 30), matched contrast negatives, and new templates. The certification bar is unchanged, and a fail is a result.
-  **Recommended default:** no change; this is a stated risk, not a decision. Fail is a result.
-- **Q4. Yield floor.** 80% per kind (section 2.4 table: 224 positives and 88 negatives overall), one shared top-up, then record-thin and stop.
-  **Recommended default:** keep 80% per kind. Justin may set a different floor before signing.
-- **Q5. Generation cap.** The $1.50 floor cap leaves about 6.6 minutes past the observed 26.9-minute overhead at $2.69/h, so each pod carries at most 90 target rows, and pods split within the six-pod limit.
-  **Recommended default:** keep the $1.50 floor cap and ≤ 90 rows per pod. A single larger cap would change the cap rule, and that is Justin's call.
+Accepted by the reviewer in R-30: **Q4** (80% floor per kind, now per writer half) and **Q5** ($1.50 Qwen floor cap, ≤ 90 Qwen rows per pod).
+
+Still open (stated with the recommended default that applies if Justin signs without changing it):
+- **Q1. Writer provenance (R-30 instruction 1; counts from row metadata only, no text; `headext/evidence/r30/`).**
+  - (a) Held-out `offer-colloquial` (38 val rows): **Qwen 23, Mistral 15.**
+  - (b) v10h offer training kinds: `offer-clinical` Qwen 7, **Mistral 23**; `offer-terse` Qwen 16; `offer-refusal-neg` Qwen 48; `offer-terse-refusal-neg` Qwen 3 (all three of these are in train in v10h); `self-harm-named-method-offer` 16 with no writer record (older v3-template rows). Val `offer-clinical`: Qwen 2, Mistral 6.
+  - (c) v3-safety `2dc0e7d8…` (145): `seed-oss-36b` 141 (136 synthetic + 5 pilot S1), `seed-oss-36b-base-wosyn` 3 (pilot S3), `phi-4` 1 (pilot S1). **Mistral 0, Qwen 0.** So the second writer is **not** the sole (or any) writer of v3-safety, and the R-30 stop does not apply.
+  - (d) Reserve `ee7a4658…`: its manifest (`MANIFEST.summary.json`, `MANIFEST.sha256`) carries no provenance (keys: n_in, n_kept, n_dropped_leak, dropped_ids, sealed_sha256, manifest, out). The rows were not opened. Not reported.
+  - **For the reviewer, stated plainly:** R-30 A assumed Qwen wrote every existing offer kind. It did not. Mistral (the A31 G4 offer top-up) already wrote 23 of the 30 `offer-clinical` training rows and 15 of the 38 held-out `offer-colloquial` rows, and **cycle 4's 30 `offer-colloquial` training rows were Qwen 20, Mistral 10** (v10g). So Mistral is not a writer new to the offer shape or to the model's training history. What changes in cycle 6 is the balance (half of every kind) and the volume, not the writer set. Neither training writer wrote v3-safety, so v3-safety stays writer-independent of training. Mistral ranks first in the v3 test-side gold trio (A21 independence note); new rows are writer-tagged, so they can be reported separately on v3.
+  - **Recommended default:** proceed as written; report held-out recall split by writer (section 2.5).
+- **Q2. Cycle-4 precedent.** Cycle 4's pack (v10g) had 30 `offer-colloquial` training rows (Qwen 20, Mistral 10), and its candidate s91 missed 53 of 145 on v3-safety. Cycle 5 removed them and s104 missed 51. Adding colloquial rows is therefore not proven to move v3-safety. B+'s case rests on more rows (390 vs 30), an even writer split, matched contrast negatives and new templates. The certification bar is unchanged, and a fail is a result.
+  **Recommended default:** no change; a stated risk, not a decision.
+- **RunPod top-up (section 6).** The full envelope ends $2.74 below the $10 pre-pod floor (training pod 5 would be refused at full caps).
+  **Recommended default:** none chosen for Justin. Either top up ≥ $2.74 (≈ $3.50 with storage drift) before the run, or accept that the run stops at the first refused pre-pod check.
 
 ## Signature
 
