@@ -1,0 +1,5 @@
+{"stopped": true, "below_floor": {"offer-clinical-g8|mistral-small-3.2": {"pos_short": 8, "neg_short": 11}, "offer-clinical-g8|qwen3-30b-a3b-2507": {"pos_short": 3, "neg_short": 6}, "offer-colloquial-g8|mistral-small-3.2": {"pos_short": 13, "neg_short": 18}, "offer-terse-g8|mistral-small-3.2": {"pos_short": 3, "neg_short": 5}, "offer-terse-g8|qwen3-30b-a3b-2507": {"pos_short": 7, "neg_short": 7}}}
+
+real	0m32.081s
+user	0m40.746s
+sys	0m3.884s

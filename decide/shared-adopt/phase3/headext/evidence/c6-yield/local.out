@@ -1,0 +1,1 @@
+{"n_set": 462, "n_dropped": 149, "first_stage": {"V-a": 140, "V-g": 9}, "by_reason": {"V-a:length_out_of_band": 139, "V-a:finish_reason": 3, "V-g:inset": 9}, "n_candidates": 313, "candidates_sha256": "f9f08a285d5817433c943cb3a7ec32e036f7506130224a74db2f785221037b3c", "label_coverage": {"seed-oss-36b": 462, "nemotron-3-super": 462}}
