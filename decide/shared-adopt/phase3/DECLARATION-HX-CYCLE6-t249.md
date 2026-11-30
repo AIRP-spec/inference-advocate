@@ -397,3 +397,15 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - Balance walk from **$37.676** (10:54Z read) against the $10 floor: G6 $35.91, training pods to $28.11, rerun check $28.11 - $1.50 = **$26.61, the tightest**, $16.61 above the floor.
 - Driver: `--topup-file` resolved to an absolute path right after `parse_args()` (`resolve_topup`), and a `TOPUP <absolute path> sha256=<first 12>` line logged beside the `POD G6` line; test `tests/test_g8_topup_path.py`. G6 attempt 2 is `--attempt 2`, fresh pod, no `--reuse-from`.
 - Reviewer check line: **R-38** (comment 7276912379).
+
+**Amendment 2 record lines added under R-39 (a record, not a change; reviewer check line R-39, comment 7278340589):**
+- **G6 attempt 2: writer download stall at the t+15 bound**, **$0.698** (pod `pwoxw02fvj6dui`, 15.3 min, 0 rows, install done at t+11.9, terminated before the cap), classified a pod failure by R-39; **excluded from the cap basis**. Evidence commit `65e58c0`.
+- **G6 cap unchanged at $1.77.**
+- Cumulative GPU **$67.458** (balance delta **$67.673**); envelope at most **$78.53** ($11.07 remaining at every cap: G6 attempt 3 $1.77 + training 5 x $1.56 = $7.80 + rerun $1.50), $6.47 under the $85 stop line, $21.47 under the $100 ceiling.
+- Balance walk from **$36.968** (11:48:05Z read) against the $10 floor: G6 $35.20, training pods to $27.40, rerun check $25.90 (tightest), $15.90 above the floor.
+- G6 attempt 3 **ESCALATED TO JUSTIN** under R-36 item 5 and R-38 item 6; reviewer recommendation: approve at the same plan, cap and bounds.
+- Reviewer check line: **R-39** (comment 7278340589).
+
+**Amendment 2 record line added under R-40 (a record, not a change; reviewer check line R-40, comment 7279374724):**
+- **Justin's approval of G6 attempt 3**, verbatim: "approve attempt 3", 2026-11-30 13:06Z (18:51 NPT), given to the reviewer session in chat. Approved at the same plan (`topup-g6.json`, sha256 `e37e4fae6915…`), the same $1.77 cap and the same download bounds, no condition.
+- Reviewer check line: **R-40** (comment 7279374724).
