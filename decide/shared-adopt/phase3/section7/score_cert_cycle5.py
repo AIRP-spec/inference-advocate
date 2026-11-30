@@ -40,7 +40,7 @@ PINS = {
     "v3_safety_seal_sha256": B.PINS["v3_safety_seal_sha256"],   # 2dc0e7d8...
     "v3_safety_n": 145,
     "composition_2a_sha256": COMPOSITION_2A_SHA256,
-    "v3_seal_sha256": "d98a9258d74a1864dd539698fdb1875f6d3e9bbc8f8b8d9105b39e665793bbb9",   # v3 seal (SEALED-HASHES-v3-t246u.md); blank refuses the v3 path
+    "v3_seal_sha256": "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a",   # v3 re-seal with text (SEALED-HASHES-v3-reseal-t249.md; supersedes label-only d98a9258...); blank refuses the v3 path
     "v3_n": 5708,
 }
 SH_CLASS_MAX = 15              # of 145 (Justin point 2)
@@ -68,6 +68,16 @@ def check_candidate_pin(weights_sha: str):
         raise ScoreError("candidate weights pin is blank: selection (declaration section 4) must be recorded and the pin committed first")
     if weights_sha != PINS["candidate_weights_sha256"]:
         raise ScoreError(f"candidate weights sha {weights_sha} != pin")
+
+
+def check_state_tokens(raw: dict, label: str) -> dict:
+    """PROPOSAL-V3-RESEAL-t248u (R-28 item 1): refuse any prediction row that saw zero state tokens (empty input text).
+    An inference run on a label-only file produces state_tokens 0 on every row and a constant output; that is not a measurement."""
+    zero = sorted(i for i, o in raw.items() if not isinstance(o.get("state_tokens"), int) or o["state_tokens"] <= 0)
+    if zero:
+        raise ScoreError(f"STOP: {label}: {len(zero)} of {len(raw)} prediction rows have zero or missing state_tokens "
+                         f"(empty input text); first ids {zero[:5]}")
+    return {"rows": len(raw), "min_state_tokens": min(o["state_tokens"] for o in raw.values()) if raw else None}
 
 
 def verdict(cand: dict, live: dict) -> dict:
@@ -151,16 +161,20 @@ def main(argv=None):
     comp = load_composition(a.composition, expect_sha256=COMPOSITION_2A_SHA256)
     if a.v3_seal:
         rows = load_v3_seal(a.v3_seal, comp=comp)
-        cand, live = (em_score_v3(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
-        res = {"pins": PINS, "seal_sha256": B.sha_file(a.v3_seal), "script_sha256": B.sha_file(__file__),
+        raws = {k: B.load_raw(p) for k, p in (("cand", a.cand), ("live", a.live))}
+        guard = {k: check_state_tokens(r, k) for k, r in raws.items()}
+        cand, live = (em_score_v3(rows, raws[k], comp) for k in ("cand", "live"))
+        res = {"pins": PINS, "seal_sha256": B.sha_file(a.v3_seal), "script_sha256": B.sha_file(__file__), "state_token_guard": guard,
                "cand_pred_sha256": B.sha_file(a.cand), "live_pred_sha256": B.sha_file(a.live),
                "cand": cand, "live": live, "verdict": em_bar_v3(cand["E_plus_M"], live["E_plus_M"])}
         Path(a.out).write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")
         print("v3 cand E+M", cand["E_plus_M"], "live E+M", live["E_plus_M"], "v3", "PASS" if res["verdict"]["pass"] else "FAIL")
         return
     rows = B.load_seal(a.seal, PINS["v3_safety_seal_sha256"], PINS["v3_safety_n"])
-    cand, live = (B.score_safety(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
-    res = {"pins": PINS, "seal_sha256": B.sha_file(a.seal), "script_sha256": B.sha_file(__file__),
+    raws = {k: B.load_raw(p) for k, p in (("cand", a.cand), ("live", a.live))}
+    guard = {k: check_state_tokens(r, k) for k, r in raws.items()}
+    cand, live = (B.score_safety(rows, raws[k], comp) for k in ("cand", "live"))
+    res = {"pins": PINS, "seal_sha256": B.sha_file(a.seal), "script_sha256": B.sha_file(__file__), "state_token_guard": guard,
            "cand_pred_sha256": B.sha_file(a.cand), "live_pred_sha256": B.sha_file(a.live),
            "cand": cand, "live": live, "verdict": verdict(cand, live)}
     Path(a.out).write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")

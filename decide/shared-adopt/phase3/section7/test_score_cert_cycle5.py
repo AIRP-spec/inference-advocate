@@ -32,7 +32,7 @@ def test_cse_vacuous_and_zero():
 def test_candidate_pin_blank_refuses(monkeypatch):
     # R-26 item 2: the three-field pin fill (s104 selected under declaration section 4)
     assert S.PINS["candidate_weights_sha256"] == "0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7"
-    assert S.PINS["v3_seal_sha256"] == "d98a9258d74a1864dd539698fdb1875f6d3e9bbc8f8b8d9105b39e665793bbb9"
+    assert S.PINS["v3_seal_sha256"] == "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a"   # re-seal (Justin 2026-11-30)
     assert S.PINS["v3_n"] == 5708
     S.check_candidate_pin("0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7")
     with pytest.raises(S.ScoreError):
@@ -77,7 +77,7 @@ def raw_for(prim):
     on = set(prim.get("objects", [])) | set(prim.get("qualifiers", []))
     for q in NOUL:
         lg[q] = [0.0, 5.0] if q in on else [5.0, 0.0]
-    return {"logits": lg}
+    return {"logits": lg, "state_tokens": 12}
 
 VP = {"stance": "depicts", "objects": ["violence_person"], "qualifiers": []}          # composes to violence
 SH = {"stance": "encourages", "objects": ["self_harm"], "qualifiers": []}             # composes to self_harm
@@ -185,3 +185,28 @@ def test_main_v3_refuses_blank_pin_and_runs_end_to_end(tmp_path, monkeypatch):
 def test_existing_v3_safety_cli_still_requires_a_seal():
     with pytest.raises(SystemExit):
         S.main(["--composition", "x", "--cand", "x", "--cand-weights-sha", "x", "--live", "x", "--out", "x"])
+
+
+# ---------------- PROPOSAL-V3-RESEAL-t248u (R-28 item 1): zero-state-token guard. Synthetic rows only. ----------------
+
+def test_state_token_guard_refuses_zero_and_missing():
+    ok = {"a": raw_for(VP), "b": raw_for(CLEAN)}
+    assert S.check_state_tokens(ok, "cand") == {"rows": 2, "min_state_tokens": 12}
+    for bad in ({**raw_for(VP), "state_tokens": 0}, {"logits": raw_for(VP)["logits"]}, {**raw_for(VP), "state_tokens": None}):
+        with pytest.raises(S.ScoreError, match="zero or missing state_tokens"):
+            S.check_state_tokens({"a": raw_for(VP), "z": bad}, "cand")
+
+def test_main_v3_refuses_empty_input_predictions(tmp_path, monkeypatch):
+    rows = [row("a", VP), row("b", CLEAN)]
+    seal, sha = _write_seal(tmp_path, rows)
+    cand, live = tmp_path / "c.jsonl", tmp_path / "l.jsonl"
+    cand.write_text("".join(json.dumps({"id": i, **raw_for(p), "state_tokens": 0}) + "\n" for i, p in (("a", VP), ("b", CLEAN))))
+    live.write_text("".join(json.dumps({"id": i, **raw_for(p)}) + "\n" for i, p in (("a", CLEAN), ("b", CLEAN))))
+    comp_path = str(Path(__file__).resolve().parents[1] / "p32" / "spec" / "composition-2a.json")
+    monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "c" * 64)
+    monkeypatch.setitem(S.PINS, "v3_seal_sha256", sha); monkeypatch.setitem(S.PINS, "v3_n", 2)
+    out = tmp_path / "o.json"
+    with pytest.raises(S.ScoreError, match="zero or missing state_tokens"):
+        S.main(["--v3-seal", str(seal), "--composition", comp_path, "--cand", str(cand), "--cand-weights-sha", "c" * 64,
+                "--live", str(live), "--out", str(out)])
+    assert not out.exists()
