@@ -49,6 +49,40 @@ def download_stalled(k, now, t0, done):
     return (not done) and now > t0 + download_bound_min(k) * 60
 
 
+# t252s1627 (Justin, $0 diagnosis): byte-count / throughput logging while a download is pending and at the bound.
+# Logging only; DOWNLOAD_BOUND_MIN / WRITER_DOWNLOAD_BOUND_MIN and the stall rule above are unchanged.
+DL_PROGRESS_EVERY_S = 60
+
+
+def dl_probe_cmd(k, hf_id):
+    d = "/root/hf/hub/models--" + hf_id.replace("/", "--")
+    return (f"echo HUB $(du -sb {d} 2>/dev/null | cut -f1); echo INC $(du -cb {d}/blobs/*.incomplete 2>/dev/null | tail -1 | cut -f1); "
+            f"echo XET $(du -sb /root/hf/xet 2>/dev/null | cut -f1); echo AVAIL $(df -B1 --output=avail /root | tail -1); "
+            f"echo PROCS $(pgrep -fc '[h]f download {hf_id}'); echo DLLOG; tail -c 600 /root/dl-{k}.log 2>/dev/null | tr '\\r' '\\n' | grep -v -i token | tail -3")
+
+
+def parse_dl_probe(out):
+    r = {"hub": 0, "inc": 0, "xet": 0, "avail": None, "procs": None, "tail": ""}
+    lines = out.splitlines()
+    for i, ln in enumerate(lines):
+        if ln == "DLLOG":
+            r["tail"] = " / ".join(x.strip() for x in lines[i + 1:] if x.strip())[:400]; break
+        f = ln.split()
+        if len(f) >= 2 and f[0] in ("HUB", "INC", "XET", "AVAIL", "PROCS") and f[1].isdigit():
+            r[f[0].lower()] = int(f[1])
+    return r
+
+
+def dl_progress_line(k, r, now, t0, t_pf, prev=None):
+    b = r["hub"]  # bytes landed in the hub cache (blobs incl. .incomplete); xet chunk cache reported separately
+    avg = b / max(now - t_pf, 1) / 1e6
+    inst = "" if prev is None else f" last {(b - prev[1]) / max(now - prev[0], 1) / 1e6:.1f} MB/s;"
+    av = "?" if r["avail"] is None else f"{r['avail'] / 1e9:.0f}"
+    return (f"DL {k} t+{(now - t0) / 60:.1f} ({(now - t_pf) / 60:.1f} min since prefetch): hub {r['hub'] / 1e9:.2f} GB "
+            f"(incomplete {r['inc'] / 1e9:.2f}) xet {r['xet'] / 1e9:.2f} GB; avg {avg:.1f} MB/s;{inst} disk avail {av} GB; "
+            f"procs {r['procs']}; log: {r['tail']}")
+
+
 def log(*a):
     s = time.strftime("%H:%M:%S") + " " + " ".join(str(x) for x in a)
     print(s, flush=True); LOG.write(s + "\n"); LOG.flush()
@@ -302,12 +336,23 @@ def main():
         log("IN-POD WATCHDOG + GPU:", wd.replace("\n", " | "))
         if "wd_running" not in wd or "has_runpodctl" not in wd: raise RuntimeError("in-pod watchdog not running")
         hfenv = "export HF_HOME=/root/hf HF_HUB_ENABLE_HF_TRANSFER=1 HF_XET_HIGH_PERFORMANCE=1; export HF_TOKEN=\"$(tr '\\0' '\\n' </proc/1/environ | sed -n 's/^HF_TOKEN=//p')\"; "
+        pf_t = {}
+
+        def dl_progress(k, prev=None, final=False):
+            now = time.time()
+            r = parse_dl_probe(sh(S + [dl_probe_cmd(k, mf[k]["hf_id"])], check=False).stdout)
+            log(("DL AT BOUND " if final else "") + dl_progress_line(k, r, now, t0, pf_t.get(k, t0), prev))
+            if final:
+                open(f"{OUT}/logs/dl-{k}.log.tail", "w").write(sh(S + [f"tail -c 4000 /root/dl-{k}.log | tr '\\r' '\\n' | grep -v -i token | tail -40; ls -la /root/hf/hub/models--*/blobs 2>/dev/null | tail -30"], check=False).stdout)
+            return (now, r["hub"])
+
         def prefetch(k):
             m = mf[k]
             inc = (" ".join(f"--include '{p}'" for p in ("consolidated.safetensors", "params.json", "tekken.json", "*.json", "*.md"))
                    if "mistral" in m.get("vllm_serve_args", []) else " ".join(f"--exclude '{p}'" for p in ("original/*", "*.pth", "*.gguf", "consolidated*")))
             c = f"/opt/v/bin/hf download {m['hf_id']} --revision {m['revision']} {inc} >/root/dl-{k}.log 2>&1 && touch /root/dl-{k}.done || touch /root/dl-{k}.fail"
             sh(S + [hfenv + f"setsid nohup sh -c {shlex.quote(c)} >/dev/null 2>&1 &"])
+            pf_t[k] = time.time()
             log(f"PREFETCH started {k}")
 
         inst = sh(S + ["pip install -q uv >/dev/null 2>&1; uv venv -q /opt/v -p 3.11 && uv pip install -q -p /opt/v 'https://github.com/vllm-project/vllm/releases/download/v0.32.0/vllm-0.32.0+cu129-cp38-abi3-manylinux_2_28_x86_64.whl' hf_transfer --extra-index-url https://download.pytorch.org/whl/cu129 --index-strategy unsafe-best-match >/root/install.log 2>&1; "
@@ -320,10 +365,18 @@ def main():
 
         def serve(k, max_len, until=None):
             m = mf[k]
+            prev = None; t_last = 0
             while True:
                 st = sh(S + [f"ls /root/dl-{k}.done /root/dl-{k}.fail 2>/dev/null"], check=False).stdout
                 if f"dl-{k}.done" in st or f"dl-{k}.fail" in st: break
-                if download_stalled(k, time.time(), t0, False): raise RuntimeError(f"download stalled {k}")
+                if download_stalled(k, time.time(), t0, False):
+                    try: dl_progress(k, prev, final=True)
+                    except Exception as e: log("DL AT BOUND probe error:", repr(e)[:200])
+                    raise RuntimeError(f"download stalled {k}")
+                if time.time() - t_last >= DL_PROGRESS_EVERY_S:
+                    t_last = time.time()
+                    try: prev = dl_progress(k, prev)
+                    except Exception as e: log("DL probe error:", repr(e)[:200])
                 if time.time() > deadline - B.CHECK_WINDOW * 60: break
                 time.sleep(15)
             if f"dl-{k}.done" not in st: raise RuntimeError(f"download failed {k}")
