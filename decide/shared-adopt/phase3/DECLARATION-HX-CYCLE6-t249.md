@@ -361,3 +361,12 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - Cumulative GPU **$63.550**; envelope at most **$79.01** ($15.46 remaining at every cap: G4 $1.50 + G5 $2.33 + G6 $2.33 + training 5 x $1.56 = $7.80 + rerun $1.50), $5.99 under the $85 stop line, $20.99 under the $100 ceiling.
 - Balance walk from **$40.96** against the $10 floor: G4 $39.46, G5 $37.13, G6 $34.80, training pods to $27.00, rerun check $27.00 - $1.50 = **$25.50, the tightest**, $15.50 above the floor.
 - Reviewer check line: **R-35** (comment 7272864415).
+
+**Amendment 2 record lines added under R-36 (a record, not a change; reviewer check line R-36, this ruling's comment):**
+- G4 attempt 2 observed **$1.183** (pod `i3xzy872hhqift`, 26.4 min, Seed-OSS contradiction 65 of 99 after a tunnel failure; completed by attempt 3 under R-36). **Mistral cap reset to $1.77** for any later Mistral pod (1.5 x $1.183 = $1.7745, to the cent): above the $1.50 floor and the 33.0 min overhead ($1.48); 39.5 min at $2.69/h. G6 rule unchanged (higher cap of the writers it loads: $2.33 if Qwen, else $1.77). Qwen cap stays $2.33. `headext_g8_budget.py` `CAPS` re-pinned.
+- **G4 attempt 3** (Seed-OSS-only reuse of `out-hx-c6-g4-2`: gen, items and Nemotron files reused, Seed-OSS labels and contradiction run fresh on all 99 rows): cap **$1.50**, from G1 attempt 3 observed $1.001 (1.5 x = $1.50, the floor); at or under the Mistral cap in force.
+- Cumulative GPU **$64.733** (cap-basis figure in R-36, before G5); envelope at most **$80.19** ($15.46 remaining at every cap: G5 $2.33 + G4 attempt 3 $1.50 + G6 $2.33 + training 5 x $1.56 = $7.80 + rerun $1.50), $4.81 under the $85 stop line, $19.81 under the $100 ceiling.
+- Balance walk from **$39.90** against the $10 floor: G5 $37.57, G4 attempt 3 $36.07, G6 $33.74, training pods to $25.94, rerun check $25.94 - $1.50 = **$24.44, the tightest**, $14.44 above the floor.
+- Driver: Nemotron phase guarded on reuse (`REUSE nemotron-3-super labels + contradict from <src>`; `nemotron_may_start` skipped when reused), test in `tests/test_g8_reuse.py`; the mirror case of R-32 item 5, the reviewer's gap.
+- Reviewer check line: **R-36** (this ruling's comment).
+- Observed afterwards (not part of the R-36 basis): G5 actual **$0.959** (pod `st9yfi8yxkhzry`, commit `380626b`); cumulative **$65.692**.

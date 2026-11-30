@@ -16,16 +16,16 @@ def test_qwen_pod_fits_its_cap():
 
 
 def test_mistral_pod_fits_its_cap():
-    assert B.cap_for("G4", [M]) == 1.50   # R-33 item 5: 1.5 x G2 observed $1.002 = $1.503 -> $1.50 (floor)
+    assert B.cap_for("G4", [M]) == 1.77   # R-36 item 5: 1.5 x G4 attempt 2 observed $1.183 = $1.7745 (was 1.50 under R-33)
     assert B.estimate_minutes([M]) == 32
-    assert B.estimate_usd([M], 2.69) <= 1.50
-    assert B.fixed_overhead_usd([M], 2.69) <= 1.50   # 33.0 min stated overhead = $1.48
+    assert B.estimate_usd([M], 2.69) <= 1.77
+    assert B.fixed_overhead_usd([M], 2.69) <= 1.77   # 33.0 min stated overhead = $1.48
     assert B.estimate_usd([M, Q], 2.69) <= 2.33
 
 
 def test_topup_cap_and_both_writers():
     assert B.cap_for("G6", [Q]) == 2.33
-    assert B.cap_for("G6", [M]) == 1.50
+    assert B.cap_for("G6", [M]) == 1.77
     assert B.cap_for("G6", [M, Q]) == 2.33   # higher of the writers it loads
     assert B.fixed_overhead_minutes([M, Q]) == 37.0
     assert B.estimate_minutes([M, Q]) == 37

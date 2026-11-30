@@ -415,7 +415,9 @@ def main():
             label("seed-oss-36b", items, lab["seed-oss-36b"], min(6 * 60, deadline - time.time() - seed_reserve * 60))
             contradict("seed-oss-36b", min(6 * 60, deadline - time.time() - (seed_reserve - 2) * 60))
             stop_serve("seed-oss-36b")
-        if a.stage != "seedcheck":
+        if a.stage != "seedcheck" and "nemotron-3-super" in reuse:
+            log(f"REUSE nemotron-3-super labels + contradict from {a.reuse_from}")
+        elif a.stage != "seedcheck":
             if not B.nemotron_may_start(time.time(), deadline, writers):  # full load time or no start
                 raise RuntimeError(f"not enough time for the Nemotron full load ({B.after_seed(writers)} min needed)")
             BASE[0] = serve("nemotron-3-super", 8192, until=B.nemotron_load_until(deadline))
