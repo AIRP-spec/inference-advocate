@@ -95,6 +95,8 @@ def targets(spec):
     t = defaultdict(lambda: {"pos": 0, "neg": 0})
     for p in spec["g8"]["pods"].values():
         for kid, x in p["kinds"].items():
+            if kid in hs.G8_DROPPED:  # Amendment 1: no target, no floor
+                continue
             t[(kid, p["writer"])]["pos"] += x["singles"] + x["units"]
             t[(kid, p["writer"])]["neg"] += x["units"]
     return dict(t)

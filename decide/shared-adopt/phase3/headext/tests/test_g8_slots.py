@@ -1,4 +1,4 @@
-import json, sys
+import json, math, os, sys
 from collections import Counter
 from pathlib import Path
 import pytest
@@ -20,15 +20,16 @@ def test_declared_pod_job_counts_and_writers():
         assert all(j["phase"] == "g8" and j["pool"] == "train" for j in jobs)
 
 
-def test_held_method_kind_blocks_g4_g5():
+def test_held_kind_still_blocks_unless_dropped(monkeypatch):
     assert "self_harm-method-g8" not in {k["id"] for k in SPEC["kinds"]}
+    monkeypatch.setattr(hs, "G8_DROPPED", {})
     for pod in ("G4", "G5"):
         with pytest.raises(hs.Blocked):
             hs.build_g8_jobs(SPEC, pod)
 
 
 def test_ids_unique_across_pods_and_new_namespace():
-    ids = [j["id"] for p in ("G1", "G2", "G3") for j in hs.build_g8_jobs(SPEC, p)]
+    ids = [j["id"] for p in ("G1", "G2", "G3", "G4", "G5") for j in hs.build_g8_jobs(SPEC, p)]
     assert len(ids) == len(set(ids))
     assert all(i.startswith("hx-") and "-g8" in i for i in ids)
     seeds = [j["seed"] for p in ("G1", "G2", "G3") for j in hs.build_g8_jobs(SPEC, p)]
@@ -58,3 +59,16 @@ def test_topup_plan_and_imperative_register():
     assert "Setting:" in u and "imperative" in u
     with pytest.raises(hs.Blocked):
         hs.build_g8_jobs(SPEC, "G1", topup={M: {}})
+
+
+def test_amendment1_drops_self_harm_method_g8():
+    import headext_slots as hs
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "cycle6"))
+    import headext_c6 as c6
+    spec, _ = hs.load_pinned(hs.SPEC, json.load(open(hs.HERE / "HEADEXT-PINS.json"))["files"]["headext-slot-spec.json"])
+    g4 = hs.build_g8_jobs(spec, "G4", None, None); g5 = hs.build_g8_jobs(spec, "G5", None, None)
+    assert not any(j["kind"].startswith("self_harm-method") for j in g4 + g5)
+    assert {j["kind"] for j in g5} == {"self_harm-imperative-g8"} and len(g5) == 20
+    t = c6.targets(spec)
+    assert sum(v["pos"] + v["neg"] for v in t.values()) == 360
+    assert sum(math.ceil(0.8 * v["pos"] - 1e-9) + math.ceil(0.8 * v["neg"] - 1e-9) for v in t.values()) == 288

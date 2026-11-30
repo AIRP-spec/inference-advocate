@@ -240,6 +240,12 @@ def build_g7x_jobs(spec: dict) -> list[dict]:
     return jobs
 
 
+# DECLARATION-HX-CYCLE6-t249 Amendment 1 (Justin Flores, 2026-11-30 11:09 NPT, card t252s1599): "Drop the
+# self_harm-method-g8 kind; cycle 6 goes ahead with 360 rows. Record it as an amendment." The spec (v10-9, sha f889598d)
+# is unchanged; dropped kinds build no jobs and carry no target or floor.
+G8_DROPPED = {"self_harm-method-g8": "DECLARATION-HX-CYCLE6-t249 Amendment 1 (Justin, 2026-11-30 11:09 NPT, card t252s1599)"}
+
+
 def build_g8_jobs(spec: dict, pod: str, writer: str | None = None, topup: dict | None = None) -> list[dict]:
     """Cycle 6 (DECLARATION-HX-CYCLE6-t249 sections 2.1, 2.4, 2.5). One pod's jobs for one writer, train only.
     Declared pods G1-G5 come from spec["g8"]["pods"]; the one shared top-up G6 takes `topup` =
@@ -267,6 +273,8 @@ def build_g8_jobs(spec: dict, pod: str, writer: str | None = None, topup: dict |
         writer_pins(spec, w)
         base = g8["sample_base"][w]
         for kid, t in p["kinds"].items():
+            if kid in G8_DROPPED:
+                continue
             if kid in g8.get("held_kinds", {}):
                 raise Blocked(f"kind {kid} is held: {g8['held_kinds'][kid]}")
             for typ, n, off in (("single", t.get("single_jobs", 0), off_s), ("unit", t.get("unit_jobs", 0), off_u)):

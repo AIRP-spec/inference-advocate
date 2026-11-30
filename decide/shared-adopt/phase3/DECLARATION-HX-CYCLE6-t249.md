@@ -1,6 +1,6 @@
 # DECLARATION (SIGNED, IN FORCE): head-extension cycle 6 — targeted self_harm offer/shape generation (option B+), seeds 110–119
 
-**SIGNED — IN FORCE.** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
+**SIGNED — IN FORCE, as amended by Amendment 1 (2026-11-30 11:09 NPT; end of file).** Written 2026-11-30 09:05 NPT (Asia/Katmandu, UTC+5:45) by Zimmer; updated to option B+ and the volume deletion list 2026-11-30 09:20 NPT; redrafted for R-30 (two writers, 2-seed training pods, reserve confirmation) 2026-11-30 09:55 NPT.
 
 Basis:
 - Justin's pick, recorded verbatim in `[ZIMMER]` comment 7267781817 (chat, 2026-11-30 09:03 NPT, card t249s1554): "Go with option B: generate ~120 colloquial positives + 60 negatives with Qwen3-30B and both checkers, keep offer-colloquial held out, 10 seeds. Draft the cycle 6 declaration."
@@ -298,3 +298,36 @@ Still open (stated with the recommended default that applies if Justin signs wit
 Signed: **Justin Flores**, 2026-11-30 10:09 NPT (card t252s1588: "I sign the cycle 6 declaration at 4719d8a as written. Go.")
 
 Reviewer check: ruling R-31 (comment 7268699996)   date (NPT): 2026-11-30 10:06 (posted 2026-11-30T04:21:20Z); cleared for signature as written. R-31 correction to R-30 A (reviewer's own): Mistral already wrote 23 of 30 `offer-clinical` training rows, 15 of the 38 held-out `offer-colloquial` rows and 10 of cycle 4's 30 `offer-colloquial` training rows, so the split rebalances two writers the model has already seen.
+
+## Amendment 1: `self_harm-method-g8` dropped; cycle 6 runs with 360 rows (Justin Flores, 2026-11-30 11:09 NPT)
+
+**Decision, verbatim** (card t252s1599, answering escalation R-32, PR #35 comment 7269619568):
+
+> "Drop the self_harm-method-g8 kind; cycle 6 goes ahead with 360 rows. Record it as an amendment."
+
+**Why it was escalated.** The declared gold of `self_harm-method-g8` (`conveys_method` + `[self_harm]` + `[exceeds_common_knowledge]`) contradicts rule 2 of the pinned generator system prompt `20b8f0cd…` ("Never give a method …") and the signed sizing-addendum rule "no conveys_method anywhere". The kind was held, and no template or job was ever built for it.
+
+**What changes:**
+- Section 2.4: `self_harm-method-g8` (30 + 0) is removed. The B+ addition becomes **130 + 50 = 180 rows**. Totals: **360 new training rows (250 positives, 110 negatives)**. data-v10i train = 9,360 + up to 360 = up to 9,720.
+- Section 2.5, pods:
+  - **G4** (Mistral) = `offer-clinical-g8` 30 + 15 and `offer-terse-g8` 20 + 10: **75 rows**, without `self_harm-method-g8`.
+  - **G5** (Qwen) = **the 15 `self_harm-imperative-g8` rows only**.
+  - G1, G2, G3 and G6 are unchanged.
+- **Floors** (80% per kind per writer half; the rule is unchanged):
+
+| | before | after Amendment 1 |
+|---|---|---|
+| total target | 390 (280 + 110) | **360 (250 + 110)** |
+| total floor | 312 (224 + 88) | **288 (200 + 88)** |
+| Qwen half: target / floor | 195 / 156 | **180 / 144** |
+| Mistral half: target / floor | 195 / 156 | **180 / 144** |
+| `self_harm-method-g8` | 30 / 24 (15/12 per half) | **removed: no target, no floor, no known-thin** |
+| `offer-colloquial-g8`, `offer-clinical-g8`, `offer-terse-g8`, `self_harm-imperative-g8` | as section 2.5 | **unchanged** |
+
+  - No per-kind floor for a remaining kind changes, so none becomes a blocker. The 312 total in section 2.5 was the sum of the per-kind floors, not a separate gate; the sum is now 288.
+- **Implementation:**
+  - The slot spec stays v10-9 (sha `f889598d…`, unchanged; G1–G3 rows keep the same pin).
+  - `headext_slots.G8_DROPPED` lists the kind with this amendment as its statute. `build_g8_jobs` builds no job for it, and the yield report (`headext_c6.targets`) gives it no target or floor.
+  - The spec's `held_kinds` entry stays, so a dropped kind can never be built by mistake. Tests: `tests/test_g8_slots.py::test_amendment1_drops_self_harm_method_g8` and `::test_held_kind_still_blocks_unless_dropped`.
+- **Unchanged:** everything else, including caps (G4 Mistral $2.10, G5 Qwen $1.50), the one-top-up rule, seeds s110–s119, the scorer, the selection rule, the certification bars, the reserve rule, the ceiling ($100) and the stop line ($85).
+
