@@ -15,6 +15,7 @@ $0. Times are UTC (Z) from the driver logs and results (NPT = Z + 5:45). 'Termin
 | G5 | `st9yfi8yxkhzry` | 09:28:45 | 38.884 | 09:34:04 (G4 att 3 pre-pod) | 38.771 | -0.113 | 0.959 |
 | G4 attempt 3 | `c48pdqi9lj254r` | 09:45:14 | 38.440 | 10:35:06 (G6 pre-pod) | 38.254 | -0.186 | 0.500 |
 | G6 attempt 1 (failed, no generation) | `51o3o6zf4ujufk` | 10:47:46 | 37.744 | 10:54:19 (fresh read, 5.6 min after terminate 10:48:42) | 37.676 | -0.068 | 0.568 |
+| G6 attempt 2 (failed at writer download stall t+15, no generation; R-38 item 4) | `pwoxw02fvj6dui` | 11:39:44 | 36.968 | 11:48:05 (fresh read, 6.5 min after terminate 11:41:35) | 36.968 | 0.000 | 0.698 |
 
 Sum of differences (next fresh read minus terminate-time read): **-1.230** (negative = balance lower at the next read). Sum of ledger costs in this table: **9.479**; the all-phase ledger cumulative is **$66.760**.
 
@@ -32,3 +33,10 @@ Decomposition of the $9.684: balance drops inside the pods (bal0 minus bal1) sum
 ## Observation (operational; cause not established)
 
 The balance is lower at the next fresh read than at the terminate-time read in every row where a pod had run, consistent with R-37 item 5's reading that the last minutes of a pod post after the driver's read. Magnitude per pod is $0.049 to $0.215 (sum $1.230 over ten pods); the per-pod ledger cost is therefore an understatement by about that much. The method of the ledger is unchanged. Two G6 reads: terminate-time $37.744 (10:47:46Z work end; terminate logged 10:48:42Z), fresh $37.676 at 10:54:19Z, 5.6 minutes later, difference $0.068.
+
+## R-38 item 4 update: G6 attempt 2 row and sums (added after attempt 2)
+
+- Sum of differences (next fresh read minus terminate-time read) over twelve pods: **-1.230** (attempt 2 difference 0.000: the balance did not move between the 11:41:35Z terminate and the 11:48:05Z read).
+- Sum of ledger costs in the table: 9.479 + 0.698 = **$10.177**; all-phase ledger cumulative **$67.458**.
+- Latest fresh read: **$36.968** (11:48:05Z, no pods, spend $0.01/h). Balance-delta for cycle 6: 47.360 - 36.968 = **$10.392**; ledger for the twelve pods $10.177; difference **$+0.215**.
+- Balance-delta cumulative = 67.458 + 0.215 = **$67.673**; $85.00 - 67.673 = **$17.33** below the stop line, not within $2 of $85.

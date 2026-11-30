@@ -1,0 +1,19 @@
+# G6 attempt 2: FAILURE at writer download (stall at t+15), STOP, no attempt 3 without a ruling (R-38 item 2)
+
+Signed and run at pushed head `2ed78610c3040ac8f4a6bb0e2dfa5c8798669ed0` (R-38 item 1: absolute-path fix, TOPUP line, test, record lines, re-pin; 166 headext tests passed). Times Z (NPT = Z + 5:45).
+
+- Command (from `decide/shared-adopt/phase3/`): `python3 headext/cycle6/headext_pod_g8.py --pod G6 --attempt 2 --signed 2ed78610... --topup-file /workspace/wt-p3/decide/shared-adopt/phase3/headext/cycle6/topup-g6.json --cap-usd 1.77` (no `--reuse-from`).
+- `TOPUP /workspace/wt-p3/decide/shared-adopt/phase3/headext/cycle6/topup-g6.json sha256=e37e4fae6915`
+- `POD G6 writers=['mistral-small-3.2', 'qwen3-30b-a3b-2507'] jobs={'mistral-small-3.2': 226, 'qwen3-30b-a3b-2507': 88} rows={'mistral-small-3.2': 452, 'qwen3-30b-a3b-2507': 176}`
+- Pre-pod (11:24:20Z): pods(gql)=0, GraphQL read of balance fresh before launch $37.666; driver precheck balance $37.67, cumulative $66.76, cap $1.77, signed_on_remote=True code_clean=True pins_ok=True other_driver=False; REST pod list unreachable again (SSL EOF), GraphQL authoritative; overhead 37.0 min = $1.659; estimate 37 min = $1.536 at $2.49/h. Pod `pwoxw02fvj6dui` created 11:24:25Z at $2.69/h (cap 39.5 min), podType=RESERVED (on-demand, not spot).
+- Stage times: watchdog + GPU confirmed 11:31:28Z (t+7.1); `INSTALL` done 11:36:20Z (**t+11.9**); `PREFETCH started` for all four models 11:36:21-22Z (t+11.9). Pod set-up took 11.9 min before any download could start (attempt 1: Mistral already serving at t+10.3).
+- **Failure:** `FAILURE: RuntimeError('download stalled mistral-small-3.2')` at 11:39:26Z (t+15.0), the R-35 item 2 writer bound. Download finish bounds: **none finished** (Mistral not complete at t+15; Qwen, Seed-OSS, Nemotron not reached). No `GENERATE` line, 0 jobs sent, 0 rows, no labels, no contradiction files, no checker-delete. Generation never started.
+- Classification proposed: pod failure (slow pod set-up consumed 11.9 of the 15 minutes; the driver's guard worked as designed and stopped before any generation spend). Not a cap hit ($0.698 of $1.77). Plan, caps, pins unchanged.
+- Archive verified before terminate: 1/1 OK on box and Nepal VPS (`/root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6-2`, 11:39:44Z); re-verified on VPS after the final copy: SHA256SUMS 2/2 OK (`logs/hx-c6-g6-2.log.snapshot`, `logs/hx-c6-g6-2.result.json`).
+- Pod terminated 11:41:35Z (15.3 min); `pod_list_after(gql)=[]`. A later GraphQL read (11:48:05Z) shows pods [] and no driver process.
+- Cost **$0.698** (balance 37.666 -> 36.968 terminate-time read). Ledger cumulative **$67.458** (from $66.760). Balance-delta cumulative **$67.673**.
+- Balance reads: terminate-time **$36.968**; fresh read at 11:48:05Z (6.5 min after terminate) **$36.968** (difference 0.000; pods none, spend $0.01/h).
+- Per standing rule: stop, no attempt 3 without a ruling. Not done: `decide` on G6, yield step on G1-G6, pack, VPS two-sum, deletion list, any training pod (R-38 items 3, 5 not reached).
+- Cap-basis note for the reviewer: as with G1/G3/G4/G6 attempt 1, the pod never ran the declared work; excluded from the cap basis on the same rule if ruled a pod failure.
+- Envelope for the reviewer to restate: cumulative $67.458; G6 attempt 3 $1.77 + training $7.80 + rerun $1.50 = $11.07 -> at most $78.53 against $85 ($6.47 under). Balance walk from $36.968: G6 $35.20, training $27.40, rerun check $25.90, $15.90 above the $10 floor. A second G6 failure is where R-38 / R-36 item 5 say the reviewer escalates.
+- Options seen (not decided): (a) rerun G6 attempt 3 same plan with the writer bound unchanged; (b) rerun with a reviewer-set change to the t+15 bound or an early pod-setup stall rule (a rule change, reviewer or Justin); (c) wait/choose another datacenter if the driver supports it (not looked into).
