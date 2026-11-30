@@ -143,3 +143,49 @@ def test_r5_quota_aware_free_space(tmp_path):
     (stub / "du").write_text("#!/bin/sh\nprintf '24G\\t/vol\\n'\n")
     r = subprocess.run(["bash", "-c", tr.vol_prep_script([], 5)], capture_output=True, text=True, env=env)
     assert r.returncode == 0 and "VOL_FREE_AFTER 36" in r.stdout and "VOL_PREP_OK" in r.stdout
+
+
+def test_r27_attach_precheck_aborts_on_pin_mismatch(tmp_path, monkeypatch):
+    """R-25 item 8 / R-27 item 3: --attach runs the pin and clean-tree checks first and aborts on a pin mismatch."""
+    import json, sys, types
+    sys.path.insert(0, str(H))
+    import headext_pod_train as tr
+    f = tmp_path / "pinned.txt"
+    f.write_text("driver bytes\n")
+    pins = tmp_path / "PINS.json"
+    monkeypatch.setattr(tr, "HERE", str(tmp_path))
+    monkeypatch.setattr(tr.A, "PINS", str(pins))
+    monkeypatch.setattr(tr.A, "REPO_WT", str(tmp_path), raising=False)
+    monkeypatch.setattr(tr.A, "REL", "x", raising=False)
+    monkeypatch.setattr(tr.A, "sh", lambda *a, **k: types.SimpleNamespace(returncode=0, stdout="", stderr=""))
+    logged = []
+    monkeypatch.setattr(tr, "log", lambda m, *a, **k: logged.append(m))
+    pins.write_text(json.dumps({"files": {"pinned.txt": tr.A.sha(str(f))}}))
+    tr.precheck_attach("deadbeef")                       # signed on remote, clean tree, pins match: no abort
+    assert any("PRECHECK (attach)" in m and "pins_ok=True" in m for m in logged)
+    pins.write_text(json.dumps({"files": {"pinned.txt": "0" * 64}}))
+    try:
+        tr.precheck_attach("deadbeef")
+    except SystemExit as e:
+        assert "ABORT (attach): pinned file sha mismatch" in str(e) and "pinned.txt" in str(e)
+    else:
+        raise AssertionError("expected abort on pin mismatch")
+    monkeypatch.setattr(tr.A, "sh", lambda *a, **k: types.SimpleNamespace(returncode=1, stdout="", stderr=""))
+    try:
+        tr.precheck_attach("deadbeef")
+    except SystemExit as e:
+        assert "signed commit not on remote or working tree differs" in str(e)
+    else:
+        raise AssertionError("expected abort when the signed commit is not on the remote / tree differs")
+
+
+def test_r27_attach_treats_two_sum_clean_seed_as_pulled_source():
+    """On --attach, a seed whose SHA256SUMS and SHA256SUMS.weights both pass a fresh VPS sha256sum -c is treated as pulled;
+    one sum clean is not enough; the precheck is called right after the ATTACH log line, before any monitor/archive step."""
+    blk = DRV[DRV.index("if a.attach:   # R-25 item 8"):DRV.index("if a.local_pull_test:\n        S =")]
+    assert "sha256sum -c --quiet SHA256SUMS && sha256sum -c --quiet SHA256SUMS.weights && echo ALLOK" in blk
+    assert '"ALLOK" in (r.stdout or "")' in blk
+    assert "pulled.add(R); WDONE[R] = True" in blk and 'res["seeds"][sd] = "done_archived"' in blk
+    assert "normal pull path" in blk
+    att = DRV[DRV.index("if a.attach:\n        st = json.load"):]
+    assert att.index("precheck_attach(st.get(") < att.index("elif a.local_pull_test")

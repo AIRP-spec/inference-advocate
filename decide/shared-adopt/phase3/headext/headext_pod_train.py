@@ -133,6 +133,18 @@ def precheck(signed, pack_sha):
     return b["clientBalance"], cum
 
 
+def precheck_attach(signed):
+    """R-25 item 8 / R-26 item 3 (proposed): on --attach, the pin and clean-tree parts of precheck() only (no pod, balance or headroom
+    checks: the pod already exists). Abort before any monitor/archive step if the driver on disk is not the signed, pinned code."""
+    pins = json.load(open(A.PINS))
+    anc = A.sh(f"cd {A.REPO_WT} && git fetch -q origin plan/phase3-recipe-stability && git merge-base --is-ancestor {signed} origin/plan/phase3-recipe-stability", check=False).returncode == 0
+    clean = A.sh(f"cd {A.REPO_WT} && git diff --quiet {signed} -- {A.REL}", check=False).returncode == 0
+    files_ok = {f: A.sha(os.path.join(HERE, f)) == s for f, s in pins["files"].items()}
+    log(f"PRECHECK (attach): signed_on_remote={anc} code_clean={clean} pins_ok={all(files_ok.values())}")
+    if not anc or not clean: raise SystemExit("ABORT (attach): signed commit not on remote or working tree differs")
+    if not all(files_ok.values()): raise SystemExit(f"ABORT (attach): pinned file sha mismatch {[f for f, v in files_ok.items() if not v]}")
+
+
 def csh(cmd, check=True, timeout=600, final=False, **kw):
     """R-16: bounded replacement for A.sh on the main thread. Total time incl. retries <= deadline - PULL_MARGIN_S (final=True: the
     post-failure archive path, 300 s per call). Without a guard (--local-pull-test) falls back to a per-call timeout only."""
@@ -211,6 +223,7 @@ def main():
     if a.attach:
         st = json.load(open(f"{ROOT}/state.json")); pid, rate, t0, deadline, bal0 = st["pod"], st["rate"], st["t0"], st["deadline"], st["bal0"]
         log(f"ATTACH {pid} rate=${rate}/h deadline={time.strftime('%H:%M:%S', time.localtime(deadline))}")
+        precheck_attach(st.get("signed") or a.signed)
     elif a.local_pull_test:
         VD = f"{A.VPSDIR}/train-{NAME}"; bal0 = 0; pid = "local"; rate = 0; t0 = time.time(); deadline = t0 + 3600
     else:
@@ -288,6 +301,15 @@ def main():
             elif STOPW[0]: return
             else: time.sleep(5)
     STOPW = [False]; wt = threading.Thread(target=weights_pusher, daemon=True); wt.start()
+    if a.attach:   # R-25 item 8: a seed whose SHA256SUMS and SHA256SUMS.weights both pass a fresh VPS sha256sum -c is already pulled
+        for sd in seeds:
+            R = f"hx-s{sd}"
+            r = cvps(f"cd {VD}/{R} 2>/dev/null && sha256sum -c --quiet SHA256SUMS && sha256sum -c --quiet SHA256SUMS.weights && echo ALLOK", check=False, timeout=900)
+            if "ALLOK" in (r.stdout or ""):
+                pulled.add(R); WDONE[R] = True; res["seeds"][sd] = "done_archived"
+                log(f"ATTACH PRIOR {R}: VPS SHA256SUMS + SHA256SUMS.weights sha256sum -c OK -> treated as pulled")
+            else:
+                log(f"ATTACH PRIOR {R}: not both sums clean on VPS -> normal pull path")
 
     if a.local_pull_test:
         S = ["bash", "-c"]
