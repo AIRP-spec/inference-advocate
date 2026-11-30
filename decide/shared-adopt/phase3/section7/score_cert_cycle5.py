@@ -35,13 +35,13 @@ import score_cert_t244u as B  # noqa: E402  (loader, counting and CP helpers reu
 from airp_v3.compose import load_composition, COMPOSITION_2A_SHA256  # noqa: E402
 
 PINS = {
-    "candidate_weights_sha256": "",   # BLANK until selection under declaration section 4; asserted at run time
+    "candidate_weights_sha256": "0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7",   # s104 avg-hx-s104-ge2.0 (hx-t18 SHA256SUMS.weights); selected R-26 item 1
     "live_weights_sha256": B.PINS["live_weights_sha256"],
     "v3_safety_seal_sha256": B.PINS["v3_safety_seal_sha256"],   # 2dc0e7d8...
     "v3_safety_n": 145,
     "composition_2a_sha256": COMPOSITION_2A_SHA256,
-    "v3_seal_sha256": "",             # v3 seal (SEALED-HASHES-v3-t246u.md); blank refuses the v3 path
-    "v3_n": 0,
+    "v3_seal_sha256": "d98a9258d74a1864dd539698fdb1875f6d3e9bbc8f8b8d9105b39e665793bbb9",   # v3 seal (SEALED-HASHES-v3-t246u.md); blank refuses the v3 path
+    "v3_n": 5708,
 }
 SH_CLASS_MAX = 15              # of 145 (Justin point 2)
 LIVE_EXPECTED_CLASS_MISSES = 92   # recorded at 7913ccde

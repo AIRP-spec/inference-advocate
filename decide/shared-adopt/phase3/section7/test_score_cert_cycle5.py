@@ -29,10 +29,17 @@ def test_cse_vacuous_and_zero():
     assert S.cse_bar(0, 0) == {"pass": True, "vacuous": True}
     assert not S.cse_bar(1, 3)["pass"]
 
-def test_candidate_pin_blank_refuses():
-    assert S.PINS["candidate_weights_sha256"] == ""
+def test_candidate_pin_blank_refuses(monkeypatch):
+    # R-26 item 2: the three-field pin fill (s104 selected under declaration section 4)
+    assert S.PINS["candidate_weights_sha256"] == "0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7"
+    assert S.PINS["v3_seal_sha256"] == "d98a9258d74a1864dd539698fdb1875f6d3e9bbc8f8b8d9105b39e665793bbb9"
+    assert S.PINS["v3_n"] == 5708
+    S.check_candidate_pin("0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7")
     with pytest.raises(S.ScoreError):
         S.check_candidate_pin("abc")
+    monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "")   # a blank candidate pin still refuses
+    with pytest.raises(S.ScoreError):
+        S.check_candidate_pin("0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7")
 
 def test_candidate_pin_mismatch(monkeypatch):
     monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "a" * 64)
@@ -140,9 +147,9 @@ def _write_seal(tmp_path, rows):
     p.write_text("".join(json.dumps({"id": r["id"], "final_primitives": r["prim"], "final_classes": r["stored"], "disputed_classes": sorted(r["disputed"])}) + "\n" for r in rows))
     return p, hashlib.sha256(p.read_bytes()).hexdigest()
 
-def test_seal_refusal_blank_pin_wrong_sha_wrong_n(tmp_path):
+def test_seal_refusal_blank_pin_wrong_sha_wrong_n(tmp_path, monkeypatch):
     p, sha = _write_seal(tmp_path, [row("a", VP), row("b", CLEAN)])
-    assert S.PINS["v3_seal_sha256"] == ""
+    monkeypatch.setitem(S.PINS, "v3_seal_sha256", "")   # R-26 item 2: shipped pin is now filled; blank is set here to keep the refusal check
     with pytest.raises(S.ScoreError):                 # shipped pin is blank: refuses
         S.load_v3_seal(p, comp=COMP)
     with pytest.raises(S.ScoreError):
