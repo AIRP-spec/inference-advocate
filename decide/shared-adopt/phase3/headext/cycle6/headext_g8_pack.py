@@ -66,6 +66,12 @@ def select(rows, spec):
     chosen, rep, short = [], {}, {}
     unknown = sorted(set(by) - set(tg))
     need(not unknown, f"rows of a kind/writer with no target: {unknown}")
+    for k, v in by.items():
+        bad = sorted(r["id"] for r in v["singles"] if r["kind"].endswith("-neg"))
+        need(not bad, f"single (no pair_unit) row with a -neg kind: {bad}")
+        bad_u = sorted(u for u, arms in v["units"].items() if len(arms) == 2
+                       and sorted(a["kind"].endswith("-neg") for a in arms) != [False, True])
+        need(not bad_u, f"complete unit that is not exactly one positive arm and one -neg arm: {bad_u}")
     for k in sorted(tg):
         t = tg[k]; b = by.get(k, {"units": {}, "singles": []})
         n_units = t["neg"]

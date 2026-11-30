@@ -54,3 +54,20 @@ def test_below_floor_units():
 def test_no_dropped_kind_target():
     import headext_c6 as C
     assert not any(k.startswith("self_harm-method") for k, _ in C.targets(SPEC))
+
+
+def test_refuses_single_neg_row():
+    import pytest
+    rows = g1_rows(n_units=30, n_single=30, lone=0) + [row("stray", "offer-colloquial-g8-neg", 999)]
+    with pytest.raises(SystemExit, match="single .*-neg"):
+        P.select(rows, SPEC)
+
+
+def test_refuses_complete_unit_not_one_positive_one_neg():
+    import pytest
+    for kinds in (("offer-colloquial-g8", "offer-colloquial-g8"), ("offer-colloquial-g8-neg", "offer-colloquial-g8-neg")):
+        rows = g1_rows(n_units=30, n_single=30, lone=0)
+        rows = [r for r in rows if r.get("pair_unit") != "u000"]
+        rows += [row("x0", kinds[0], 100, unit="u000", arm="A"), row("x1", kinds[1], 100, unit="u000", arm="B")]
+        with pytest.raises(SystemExit, match="exactly one positive arm"):
+            P.select(rows, SPEC)
