@@ -69,3 +69,7 @@ Tests: `tests/test_g8_download_progress.py` (5 tests); the whole suite passes. R
 3. **Amendment: pre-stage the Mistral weights on a RunPod network volume** in the pod's datacenter. The volume is created once and filled by a cheap CPU pod or the GPU pod's first good run. Storage for ~48 GB is about $0.07/GB-month, ~$3.4/month, or cents for a day, plus a one-off fill at pod rate. This removes the HF leg, but it pins the datacenter and so may limit GPU supply.
 4. **Amendment: in-pod early probe.** Time a 1 GB range of consolidated.safetensors right after the pod starts. Below a threshold such as 100 MB/s, terminate at once and retry on a new host. The cost of a bad host drops from ~$0.7 to ~$0.2.
 5. **Not recommended:** fetching the HF-format shards instead (a recipe/load-format change), or a box/VPS mirror (the VPS is limited to ~22 MB/s, and the box has no public serving path).
+
+## Addendum (R-43 item 3, 2026-12-01)
+
+Option 1 above gives the cap as "higher of $3.53 / $1.50". That is the superseded Amendment 2 line. **The G6 cap in force is $1.77** (the higher of Mistral $1.77 and Qwen $1.50; R-36/R-37, carried unchanged through R-43).

@@ -409,3 +409,19 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 **Amendment 2 record line added under R-40 (a record, not a change; reviewer check line R-40, comment 7279374724):**
 - **Justin's approval of G6 attempt 3**, verbatim: "approve attempt 3", 2026-11-30 13:06Z (18:51 NPT), given to the reviewer session in chat. Approved at the same plan (`topup-g6.json`, sha256 `e37e4fae6915…`), the same $1.77 cap and the same download bounds, no condition.
 - Reviewer check line: **R-40** (comment 7279374724).
+
+**Amendment 2 record lines added under R-42 (a record, not a change; reviewer check line R-42, comment 7281289502):**
+- **G6 attempt 3: writer download stall at the t+15 bound on a normal host**, **$0.706** (pod `ug582gw90stxw5`, 15.5 min, 0 rows, install done at t+4.5, Mistral download not complete 10.7 min after prefetch start, terminated before the cap), classified a pod failure by R-42; **excluded from the cap basis**. Evidence commit `5b4549a`.
+- **G6 cap unchanged at $1.77.**
+- Cumulative GPU **$68.164** (balance delta **$68.399**); envelope at most **$79.23** with attempt 4 ($11.07 remaining at every cap: G6 attempt 4 $1.77 + training 5 x $1.56 = $7.80 + rerun $1.50) or **$77.46** without it; both under the $85 stop line and the $100 ceiling.
+- Balance walk from **$36.242** (13:32:22Z read) against the $10 floor: tightest check **$25.17** with attempt 4, **$26.94** without.
+- G6 attempt 4 **ESCALATED TO JUSTIN** under R-39 item 5 and R-40 instruction 2; reviewer recommendation: approve at the same plan, cap and bounds, and go known-thin if it fails.
+- Reviewer check line: **R-42** (comment 7281289502).
+
+**Amendment 2 record lines added under R-43 (a record, not a change; reviewer check line R-43, comment 7284562566):**
+- **Justin's instruction, card t252s1627**, verbatim: "Diagnose the Mistral download stall for $0 first (download-speed tests from the box and Nepal VPS, add byte-count logging at the bound), then report back before any pod." 2026-11-30 21:03 NPT (15:18Z).
+- **Diagnosis commit `8267181`**, finding: RunPod host-side network variance. The box pulled the identical 48.02 GB `consolidated.safetensors` at ~870 MB/s with the driver's env. The Nepal VPS reached 22 MB/s, which is its own uplink. Of the five measured Mistral hosts, three were fast and two slow. The repository, token, xet and CDN are ruled out.
+- **Driver logging addition** at `8267181`: `DL <k>` lines every 60 s while a download is pending, and `DL AT BOUND` + `logs/dl-<k>.log.tail` at the stall bound. Pins: driver `d633766075b0…`, test `tests/test_g8_download_progress.py` `51ff3141b136…`. **Bounds unchanged.**
+- **G6 cap restated at $1.77** (the higher of Mistral $1.77 and Qwen $1.50). The "$3.53 / $1.50" figure in option 1 of `DIAGNOSIS-MISTRAL-DOWNLOAD-t252s1627.md` is the superseded Amendment 2 line; it is corrected there by an addendum.
+- **Justin's answer to R-43, card t253u**, verbatim: "approve G6 attempt 4, known-thin if it fails", 2026-12-01 01:01 NPT (2026-11-30 19:16Z), given in chat. Read as R-43 instruction 4(a): same plan (`topup-g6.json`), $1.77 cap, same bounds, no amendment. On any failure: no attempt 5, known-thin under section 2.2.
+- Reviewer check line: **R-43** (comment 7284562566).
