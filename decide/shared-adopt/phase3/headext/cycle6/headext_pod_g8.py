@@ -35,6 +35,18 @@ LEDGER = "/root/primitives-evaluator/v3-collect-20261101/SPEND-LEDGER.tsv"
 SPENT_BEFORE_LEDGER = 4.75
 KEY = "/home/box/.ssh/runpod_airp"
 PINS = os.path.join(HERE, "HEADEXT-PINS.json")
+# R-35 item 2: a model whose download .done marker is absent this many minutes after pod create is a pod failure
+# (observed clean cycle-6 pods: writer done by t+8.7, Seed-OSS by t+13, Nemotron by t+18).
+DOWNLOAD_BOUND_MIN = {"seed-oss-36b": 20, "nemotron-3-super": 25}
+WRITER_DOWNLOAD_BOUND_MIN = 15
+
+
+def download_bound_min(k):
+    return DOWNLOAD_BOUND_MIN.get(k, WRITER_DOWNLOAD_BOUND_MIN)
+
+
+def download_stalled(k, now, t0, done):
+    return (not done) and now > t0 + download_bound_min(k) * 60
 
 
 def log(*a):
@@ -304,6 +316,7 @@ def main():
             while True:
                 st = sh(S + [f"ls /root/dl-{k}.done /root/dl-{k}.fail 2>/dev/null"], check=False).stdout
                 if f"dl-{k}.done" in st or f"dl-{k}.fail" in st: break
+                if download_stalled(k, time.time(), t0, False): raise RuntimeError(f"download stalled {k}")
                 if time.time() > deadline - B.CHECK_WINDOW * 60: break
                 time.sleep(15)
             if f"dl-{k}.done" not in st: raise RuntimeError(f"download failed {k}")
