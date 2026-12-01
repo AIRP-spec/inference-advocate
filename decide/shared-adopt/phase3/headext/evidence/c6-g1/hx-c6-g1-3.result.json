@@ -1,0 +1,39 @@
+{
+ "pod": "13ilamcqggi57e",
+ "results": {
+  "items": {
+   "n_rows": 117,
+   "n_empty": 0,
+   "n_items": 117,
+   "items_sha256": "e74ca13da0555562ef8a2488dcc6fab1e9c6a9b024e7167af4247ec0557ecbec"
+  },
+  "label-nemotron-3-super-items-gen.jsonl": "complete",
+  "contradict-nemotron-3-super": {
+   "checker": "nemotron-3-super",
+   "prompt": "v4",
+   "n_rows": 117,
+   "n_todo": 117,
+   "n_written": 117,
+   "n_invalid": 0,
+   "n_error": 0,
+   "stop_reason": "complete",
+   "elapsed_seconds": 6.6,
+   "n_true": 28
+  },
+  "checker_delete_rc": 0,
+  "archive_pre_terminate": [
+   10,
+   10
+  ]
+ },
+ "cost": 1.001121781414085,
+ "bal0": 45.9752417032,
+ "bal1": 45.0059090199,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 59.63899999999998,
+ "minutes": 22.32985386053721,
+ "signed": "d95cb592fa96a30490937eadb776b11d0379f59a",
+ "t0": 1796016004.0781322,
+ "t1": 1796017343.8693638
+}

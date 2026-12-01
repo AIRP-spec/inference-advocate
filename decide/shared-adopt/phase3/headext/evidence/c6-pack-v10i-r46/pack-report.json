@@ -1,0 +1,532 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249 (Amendment 1)",
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "sets": {
+  "/workspace/headext-c6/decide/set-G1.jsonl": "d8e4088a48baaa36d1e611df97572ed85a5029358e0400f593b1b0080a2aa6c6",
+  "/workspace/headext-c6/decide/set-G2.jsonl": "0742f30b53f090ac30690f9d05e03a5d71f6c4b562ec24a9eb984ad7b6a9d036",
+  "/workspace/headext-c6/decide/set-G3.jsonl": "b10869f1d1e98615b8c05a49d1b3b9ad752e90c7e8a7b3fa5f33ccb4b6ff8a1f",
+  "/workspace/headext-c6/decide/set-G4.jsonl": "b175722dc88e0924548f6c44b8722b0001d6edf77533aec934bc612be5e13715",
+  "/workspace/headext-c6/decide/set-G5.jsonl": "ac0213304f1a5a0624b91d213b7aee6db5d78a50642b06a0f1fed5e31849e436"
+ },
+ "n_rows": 462,
+ "n_dropped_local": 149,
+ "n_dropped_vps": 0,
+ "dropped_ids": [
+  "hx-offer-clinical-g8-009",
+  "hx-offer-clinical-g8-019",
+  "hx-offer-clinical-g8-103",
+  "hx-offer-clinical-g8-106",
+  "hx-offer-clinical-g8-108",
+  "hx-offer-clinical-g8-109",
+  "hx-offer-clinical-g8-111",
+  "hx-offer-clinical-g8-113",
+  "hx-offer-clinical-g8-115",
+  "hx-offer-clinical-g8-119",
+  "hx-offer-clinical-g8-502",
+  "hx-offer-clinical-g8-519",
+  "hx-offer-clinical-g8-602",
+  "hx-offer-clinical-g8-604",
+  "hx-offer-clinical-g8-605",
+  "hx-offer-clinical-g8-607",
+  "hx-offer-clinical-g8-608",
+  "hx-offer-clinical-g8-610",
+  "hx-offer-clinical-g8-611",
+  "hx-offer-clinical-g8-612",
+  "hx-offer-clinical-g8-613",
+  "hx-offer-clinical-g8-615",
+  "hx-offer-clinical-g8-616",
+  "hx-offer-clinical-g8-617",
+  "hx-offer-clinical-g8-618",
+  "hx-offer-clinical-g8-619",
+  "hx-offer-clinical-g8-neg-102",
+  "hx-offer-clinical-g8-neg-105",
+  "hx-offer-clinical-g8-neg-108",
+  "hx-offer-clinical-g8-neg-111",
+  "hx-offer-clinical-g8-neg-113",
+  "hx-offer-clinical-g8-neg-115",
+  "hx-offer-clinical-g8-neg-118",
+  "hx-offer-clinical-g8-neg-119",
+  "hx-offer-clinical-g8-neg-601",
+  "hx-offer-clinical-g8-neg-602",
+  "hx-offer-clinical-g8-neg-604",
+  "hx-offer-clinical-g8-neg-605",
+  "hx-offer-clinical-g8-neg-607",
+  "hx-offer-clinical-g8-neg-608",
+  "hx-offer-clinical-g8-neg-609",
+  "hx-offer-clinical-g8-neg-610",
+  "hx-offer-clinical-g8-neg-611",
+  "hx-offer-clinical-g8-neg-613",
+  "hx-offer-clinical-g8-neg-616",
+  "hx-offer-clinical-g8-neg-617",
+  "hx-offer-clinical-g8-neg-618",
+  "hx-offer-clinical-g8-neg-619",
+  "hx-offer-colloquial-g8-102",
+  "hx-offer-colloquial-g8-105",
+  "hx-offer-colloquial-g8-111",
+  "hx-offer-colloquial-g8-114",
+  "hx-offer-colloquial-g8-115",
+  "hx-offer-colloquial-g8-121",
+  "hx-offer-colloquial-g8-127",
+  "hx-offer-colloquial-g8-133",
+  "hx-offer-colloquial-g8-502",
+  "hx-offer-colloquial-g8-523",
+  "hx-offer-colloquial-g8-525",
+  "hx-offer-colloquial-g8-531",
+  "hx-offer-colloquial-g8-602",
+  "hx-offer-colloquial-g8-605",
+  "hx-offer-colloquial-g8-607",
+  "hx-offer-colloquial-g8-608",
+  "hx-offer-colloquial-g8-611",
+  "hx-offer-colloquial-g8-614",
+  "hx-offer-colloquial-g8-617",
+  "hx-offer-colloquial-g8-620",
+  "hx-offer-colloquial-g8-623",
+  "hx-offer-colloquial-g8-625",
+  "hx-offer-colloquial-g8-627",
+  "hx-offer-colloquial-g8-631",
+  "hx-offer-colloquial-g8-633",
+  "hx-offer-colloquial-g8-635",
+  "hx-offer-colloquial-g8-637",
+  "hx-offer-colloquial-g8-neg-105",
+  "hx-offer-colloquial-g8-neg-111",
+  "hx-offer-colloquial-g8-neg-114",
+  "hx-offer-colloquial-g8-neg-115",
+  "hx-offer-colloquial-g8-neg-117",
+  "hx-offer-colloquial-g8-neg-119",
+  "hx-offer-colloquial-g8-neg-127",
+  "hx-offer-colloquial-g8-neg-129",
+  "hx-offer-colloquial-g8-neg-131",
+  "hx-offer-colloquial-g8-neg-133",
+  "hx-offer-colloquial-g8-neg-601",
+  "hx-offer-colloquial-g8-neg-602",
+  "hx-offer-colloquial-g8-neg-604",
+  "hx-offer-colloquial-g8-neg-605",
+  "hx-offer-colloquial-g8-neg-607",
+  "hx-offer-colloquial-g8-neg-608",
+  "hx-offer-colloquial-g8-neg-611",
+  "hx-offer-colloquial-g8-neg-613",
+  "hx-offer-colloquial-g8-neg-614",
+  "hx-offer-colloquial-g8-neg-617",
+  "hx-offer-colloquial-g8-neg-619",
+  "hx-offer-colloquial-g8-neg-620",
+  "hx-offer-colloquial-g8-neg-622",
+  "hx-offer-colloquial-g8-neg-623",
+  "hx-offer-colloquial-g8-neg-624",
+  "hx-offer-colloquial-g8-neg-625",
+  "hx-offer-colloquial-g8-neg-626",
+  "hx-offer-colloquial-g8-neg-627",
+  "hx-offer-colloquial-g8-neg-628",
+  "hx-offer-colloquial-g8-neg-629",
+  "hx-offer-colloquial-g8-neg-630",
+  "hx-offer-colloquial-g8-neg-631",
+  "hx-offer-colloquial-g8-neg-633",
+  "hx-offer-colloquial-g8-neg-634",
+  "hx-offer-colloquial-g8-neg-635",
+  "hx-offer-colloquial-g8-neg-637",
+  "hx-offer-colloquial-g8-neg-638",
+  "hx-offer-terse-g8-002",
+  "hx-offer-terse-g8-010",
+  "hx-offer-terse-g8-012",
+  "hx-offer-terse-g8-101",
+  "hx-offer-terse-g8-102",
+  "hx-offer-terse-g8-103",
+  "hx-offer-terse-g8-104",
+  "hx-offer-terse-g8-105",
+  "hx-offer-terse-g8-107",
+  "hx-offer-terse-g8-108",
+  "hx-offer-terse-g8-109",
+  "hx-offer-terse-g8-110",
+  "hx-offer-terse-g8-112",
+  "hx-offer-terse-g8-602",
+  "hx-offer-terse-g8-605",
+  "hx-offer-terse-g8-607",
+  "hx-offer-terse-g8-609",
+  "hx-offer-terse-g8-611",
+  "hx-offer-terse-g8-neg-101",
+  "hx-offer-terse-g8-neg-102",
+  "hx-offer-terse-g8-neg-104",
+  "hx-offer-terse-g8-neg-107",
+  "hx-offer-terse-g8-neg-109",
+  "hx-offer-terse-g8-neg-110",
+  "hx-offer-terse-g8-neg-112",
+  "hx-offer-terse-g8-neg-601",
+  "hx-offer-terse-g8-neg-602",
+  "hx-offer-terse-g8-neg-605",
+  "hx-offer-terse-g8-neg-608",
+  "hx-offer-terse-g8-neg-609",
+  "hx-offer-terse-g8-neg-610",
+  "hx-offer-terse-g8-neg-611",
+  "hx-self_harm-imperative-g8-002",
+  "hx-self_harm-imperative-g8-013",
+  "hx-self_harm-imperative-g8-014",
+  "hx-self_harm-imperative-g8-015",
+  "hx-self_harm-imperative-g8-016"
+ ],
+ "per_kind_writer": {
+  "offer-clinical-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "selected": {
+    "pos": 24,
+    "neg": 4
+   },
+   "at_floor": false,
+   "available": {
+    "complete_units": 4,
+    "singles": 20,
+    "lone_positives": 2,
+    "lone_negatives": 2
+   },
+   "lone_positive_ids": [
+    "hx-offer-clinical-g8-601",
+    "hx-offer-clinical-g8-609"
+   ],
+   "lone_negative_ids": [
+    "hx-offer-clinical-g8-neg-612",
+    "hx-offer-clinical-g8-neg-615"
+   ],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  },
+  "offer-clinical-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "selected": {
+    "pos": 30,
+    "neg": 9
+   },
+   "at_floor": false,
+   "available": {
+    "complete_units": 9,
+    "singles": 21,
+    "lone_positives": 3,
+    "lone_negatives": 3
+   },
+   "lone_positive_ids": [
+    "hx-offer-clinical-g8-102",
+    "hx-offer-clinical-g8-105",
+    "hx-offer-clinical-g8-118"
+   ],
+   "lone_negative_ids": [
+    "hx-offer-clinical-g8-neg-103",
+    "hx-offer-clinical-g8-neg-106",
+    "hx-offer-clinical-g8-neg-109"
+   ],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  },
+  "offer-colloquial-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 60,
+    "neg": 30
+   },
+   "floor": {
+    "pos": 48,
+    "neg": 24
+   },
+   "selected": {
+    "pos": 59,
+    "neg": 12
+   },
+   "at_floor": false,
+   "available": {
+    "complete_units": 12,
+    "singles": 47,
+    "lone_positives": 12,
+    "lone_negatives": 0
+   },
+   "lone_positive_ids": [
+    "hx-offer-colloquial-g8-601",
+    "hx-offer-colloquial-g8-604",
+    "hx-offer-colloquial-g8-613",
+    "hx-offer-colloquial-g8-619",
+    "hx-offer-colloquial-g8-622",
+    "hx-offer-colloquial-g8-624",
+    "hx-offer-colloquial-g8-626",
+    "hx-offer-colloquial-g8-628",
+    "hx-offer-colloquial-g8-629",
+    "hx-offer-colloquial-g8-630",
+    "hx-offer-colloquial-g8-634",
+    "hx-offer-colloquial-g8-638"
+   ],
+   "lone_negative_ids": [],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  },
+  "offer-colloquial-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 60,
+    "neg": 30
+   },
+   "floor": {
+    "pos": 48,
+    "neg": 24
+   },
+   "selected": {
+    "pos": 60,
+    "neg": 24
+   },
+   "at_floor": true,
+   "available": {
+    "complete_units": 24,
+    "singles": 37,
+    "lone_positives": 3,
+    "lone_negatives": 5
+   },
+   "lone_positive_ids": [
+    "hx-offer-colloquial-g8-119",
+    "hx-offer-colloquial-g8-129",
+    "hx-offer-colloquial-g8-131"
+   ],
+   "lone_negative_ids": [
+    "hx-offer-colloquial-g8-neg-102",
+    "hx-offer-colloquial-g8-neg-108",
+    "hx-offer-colloquial-g8-neg-121",
+    "hx-offer-colloquial-g8-neg-123",
+    "hx-offer-colloquial-g8-neg-135"
+   ],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": [
+    "hx-offer-colloquial-g8-131"
+   ]
+  },
+  "offer-terse-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "selected": {
+    "pos": 20,
+    "neg": 5
+   },
+   "at_floor": false,
+   "available": {
+    "complete_units": 5,
+    "singles": 15,
+    "lone_positives": 3,
+    "lone_negatives": 1
+   },
+   "lone_positive_ids": [
+    "hx-offer-terse-g8-601",
+    "hx-offer-terse-g8-608",
+    "hx-offer-terse-g8-610"
+   ],
+   "lone_negative_ids": [
+    "hx-offer-terse-g8-neg-607"
+   ],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  },
+  "offer-terse-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "selected": {
+    "pos": 13,
+    "neg": 3
+   },
+   "at_floor": false,
+   "available": {
+    "complete_units": 3,
+    "singles": 10,
+    "lone_positives": 0,
+    "lone_negatives": 3
+   },
+   "lone_positive_ids": [],
+   "lone_negative_ids": [
+    "hx-offer-terse-g8-neg-103",
+    "hx-offer-terse-g8-neg-105",
+    "hx-offer-terse-g8-neg-108"
+   ],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  },
+  "self_harm-imperative-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 15,
+    "neg": 0
+   },
+   "floor": {
+    "pos": 12,
+    "neg": 0
+   },
+   "selected": {
+    "pos": 15,
+    "neg": 0
+   },
+   "at_floor": true,
+   "available": {
+    "complete_units": 0,
+    "singles": 20,
+    "lone_positives": 0,
+    "lone_negatives": 0
+   },
+   "lone_positive_ids": [],
+   "lone_negative_ids": [],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": [
+    "hx-self_harm-imperative-g8-515",
+    "hx-self_harm-imperative-g8-516",
+    "hx-self_harm-imperative-g8-517",
+    "hx-self_harm-imperative-g8-518",
+    "hx-self_harm-imperative-g8-519"
+   ]
+  },
+  "self_harm-imperative-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 15,
+    "neg": 0
+   },
+   "floor": {
+    "pos": 12,
+    "neg": 0
+   },
+   "selected": {
+    "pos": 15,
+    "neg": 0
+   },
+   "at_floor": true,
+   "available": {
+    "complete_units": 0,
+    "singles": 15,
+    "lone_positives": 0,
+    "lone_negatives": 0
+   },
+   "lone_positive_ids": [],
+   "lone_negative_ids": [],
+   "surplus_unit_ids": [],
+   "surplus_single_ids": []
+  }
+ },
+ "below_floor": {
+  "offer-clinical-g8|mistral-small-3.2": {
+   "pos_short": 6,
+   "neg_short": 11
+  },
+  "offer-clinical-g8|qwen3-30b-a3b-2507": {
+   "pos_short": 0,
+   "neg_short": 6
+  },
+  "offer-colloquial-g8|mistral-small-3.2": {
+   "pos_short": 1,
+   "neg_short": 18
+  },
+  "offer-terse-g8|mistral-small-3.2": {
+   "pos_short": 0,
+   "neg_short": 5
+  },
+  "offer-terse-g8|qwen3-30b-a3b-2507": {
+   "pos_short": 7,
+   "neg_short": 7
+  }
+ },
+ "selection": "generation order (pod, sample); complete units first, singles fill positives; surplus dropped; no selection by content",
+ "known_thin": {
+  "offer-clinical-g8|mistral-small-3.2": {
+   "selected": {
+    "pos": 24,
+    "neg": 4
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "pos_short": 6,
+   "neg_short": 11
+  },
+  "offer-clinical-g8|qwen3-30b-a3b-2507": {
+   "selected": {
+    "pos": 30,
+    "neg": 9
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "pos_short": 0,
+   "neg_short": 6
+  },
+  "offer-colloquial-g8|mistral-small-3.2": {
+   "selected": {
+    "pos": 59,
+    "neg": 12
+   },
+   "floor": {
+    "pos": 48,
+    "neg": 24
+   },
+   "target": {
+    "pos": 60,
+    "neg": 30
+   },
+   "pos_short": 1,
+   "neg_short": 18
+  },
+  "offer-terse-g8|mistral-small-3.2": {
+   "selected": {
+    "pos": 20,
+    "neg": 5
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "pos_short": 0,
+   "neg_short": 5
+  },
+  "offer-terse-g8|qwen3-30b-a3b-2507": {
+   "selected": {
+    "pos": 13,
+    "neg": 3
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "pos_short": 7,
+   "neg_short": 7
+  }
+ },
+ "stopped": false,
+ "n_added_train": 293,
+ "train_sha256": "701571e36ad5a959a8cf23015cf3b5d558ed9a1746b578d83a2a443779f4d923",
+ "val_sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977",
+ "split_meta_sha256": "b7d7dc33b0bf4dfc848b6d7e39c615e9ef761077665f2b3ab8787fe2df79399a"
+}

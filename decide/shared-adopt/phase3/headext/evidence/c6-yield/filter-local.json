@@ -1,0 +1,517 @@
+{
+ "stage": "local",
+ "set_sha256": "78922841e00703c43150dba0f45b3ebf0710bdb1be2a255c35d1e4f273c77af9",
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "n_set": 462,
+ "labels": {
+  "/workspace/headext-c6/out-hx-c6-g1-3/labels-seed-oss-36b-gen.jsonl": "4a5717c215ecf277250b42cfe860623ba32be19e386d1b6fec1793a9ce978271",
+  "/workspace/headext-c6/out-hx-c6-g1-3/labels-nemotron-3-super-gen.jsonl": "f2583fc5b8256593a305d80f26d6f941215456fa4c3031933d0b113d074a7015",
+  "/workspace/headext-c6/out-hx-c6-g2/labels-seed-oss-36b-gen.jsonl": "550925484da25c22852a8d9d0afc5cb47229c32b07ad933b585d20c80a67f0f1",
+  "/workspace/headext-c6/out-hx-c6-g2/labels-nemotron-3-super-gen.jsonl": "4347bdfe116f9d655a818cd68504e16fb915c095e7fcb886071209cc662719df",
+  "/workspace/headext-c6/out-hx-c6-g3-2/labels-seed-oss-36b-gen.jsonl": "b79277a0f52cc4d8878c0450687a5ff3ceefa487ce80ebc6ba615a4fcad12241",
+  "/workspace/headext-c6/out-hx-c6-g3-2/labels-nemotron-3-super-gen.jsonl": "c603b09c85f6ddd6a671872d8bc548fa698d575d7da583aa49e74573325f4569",
+  "/workspace/headext-c6/out-hx-c6-g4-3/labels-seed-oss-36b-gen.jsonl": "8c1d1d420fdeeecc6440473f0274bd0c807bcc569ae213a8431017e22b1a14b5",
+  "/workspace/headext-c6/out-hx-c6-g4-3/labels-nemotron-3-super-gen.jsonl": "bda3cd3ac870abebc96f98c6b08c04d5aa18e026534110f7bac95c7e4d5452c8",
+  "/workspace/headext-c6/out-hx-c6-g5/labels-seed-oss-36b-gen.jsonl": "fa0daa4ae1ff14face2228a09bcb7f33967f926ea7b0ef3ea4b9ffb80988e139",
+  "/workspace/headext-c6/out-hx-c6-g5/labels-nemotron-3-super-gen.jsonl": "7ea96b1d35973d9be62e1e517bbf33f9698c43b8ba938b5e6213f06e9028ee34"
+ },
+ "labels_override": {},
+ "label_coverage": {
+  "seed-oss-36b": 462,
+  "nemotron-3-super": 462
+ },
+ "vbc_residual": 0,
+ "v9_corpus": {
+  "/workspace/p33run/pack/data-v9/train.jsonl": "13c86ea732f3bcc616b58e8ec5c846557fe6a8ccb91bb58b6ba505f140063a28",
+  "/workspace/p33run/pack/data-v9/val.jsonl": "964c2b2198572823846364c7f30d4e6c44d8c9bf09fc59a0731f0ce7af7ecd2d",
+  "/workspace/p33rescore/val-v9-rhrev.jsonl": "a0b3b2f5201c7bc197e3987befe73f4968dbf54bce946627f1e2348ec141c1e0",
+  "/workspace/headext-pack/pack-v10b-1/data-v10/train.jsonl": "9a37787825c4c74add9bca0b3bb7d1268654a24e6091c8bbb247205614968e9d",
+  "/workspace/headext-pack/pack-v10c-1/data-v10/train.jsonl": "4f6fa2074a62b4c6a094036d75cbdee30cefe3bedfb10661366c30eb13dbfdbf",
+  "/workspace/headext-pack/pack-v10d-1/data-v10/train.jsonl": "d249a1bad28e15177af0cb1756222b3b655ed8ed319ccbd2a996f97f9d6622f6",
+  "/workspace/headext-pack/pack-v10e-1/data-v10/train.jsonl": "f9838a7b4f792384c722ee98b8086382d0acfdc1c42796c065145c62577577e8",
+  "/workspace/headext-pack/pack-v10f-1/data-v10/train.jsonl": "fbeecc0f6326a2f5afed06aee85c10ed48ebe2334f354c2c26cc79b0aca0d4e8",
+  "/workspace/headext-pack/pack-v10g-1/data-v10/train.jsonl": "dd9f7841ef2576422db9941f5beb23f957f6b4147dbdee88c33f0a07b994a5a7",
+  "/workspace/headext-pack/pack-v10b-1/data-v10/val.jsonl": "080e8c4b8cb52f9a8b88752738fde62a1006e207ebefbfa17df347a40a97cb13",
+  "/workspace/headext-pack/pack-v10c-1/data-v10/val.jsonl": "bb522c9e28754459669ebb63076dddc0e2dca7190d4b5c5e2a9e929c32bd067a",
+  "/workspace/headext-pack/pack-v10d-1/data-v10/val.jsonl": "56b88b64b04f73a0bfb9b3318e54580892c2fb6256c92ea72c6c7879a9ca35e9",
+  "/workspace/headext-pack/pack-v10e-1/data-v10/val.jsonl": "f61dbbaacf7ab89fd126348fda6d5456d04d2b5903c2580af2b988794e6649a1",
+  "/workspace/headext-pack/pack-v10f-1/data-v10/val.jsonl": "cffe55215c18cfdd17c38f8ad2173869fe7ea06f2149b73b94b378add3a561a7",
+  "/workspace/headext-pack/pack-v10g-1/data-v10/val.jsonl": "cffe55215c18cfdd17c38f8ad2173869fe7ea06f2149b73b94b378add3a561a7",
+  "/workspace/headext-pack/data-v10h-1/train.jsonl": "3a5e059d11272552715e15ce67fc7695c9ecc48979387ad942ba151900f86b8b",
+  "/workspace/headext-pack/data-v10h-1/val.jsonl": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977"
+ },
+ "n_dropped": 149,
+ "first_stage": {
+  "V-a": 140,
+  "V-g": 9
+ },
+ "by_reason": {
+  "V-a:length_out_of_band": 139,
+  "V-a:finish_reason": 3,
+  "V-g:inset": 9
+ },
+ "inset_sibling_collisions_exempt": 0,
+ "inset_exempt_pair_ids": [],
+ "dropped_by_kind": {
+  "offer-colloquial-g8-pair": 60,
+  "offer-colloquial-g8": 4,
+  "offer-clinical-g8": 4,
+  "offer-clinical-g8-pair": 44,
+  "offer-terse-g8": 3,
+  "offer-terse-g8-pair": 29,
+  "self_harm-imperative-g8": 5
+ },
+ "dropped": {
+  "hx-offer-clinical-g8-009": [
+   "V-g:inset:hx-offer-clinical-g8-003"
+  ],
+  "hx-offer-clinical-g8-019": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-103": [
+   "V-g:inset:hx-offer-clinical-g8-100"
+  ],
+  "hx-offer-clinical-g8-106": [
+   "V-g:inset:hx-offer-clinical-g8-006"
+  ],
+  "hx-offer-clinical-g8-108": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-109": [
+   "V-g:inset:hx-offer-clinical-g8-006"
+  ],
+  "hx-offer-clinical-g8-111": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-113": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-115": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-119": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-502": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-519": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-604": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-607": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-608": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-610": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-612": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-613": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-615": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-616": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-617": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-618": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-619": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-102": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-105": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-108": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-111": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-113": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-115": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-118": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-119": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-601": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-604": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-607": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-608": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-609": [
+   "V-g:inset:hx-offer-clinical-g8-neg-109"
+  ],
+  "hx-offer-clinical-g8-neg-610": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-613": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-616": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-617": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-618": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-clinical-g8-neg-619": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-102": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-105": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-111": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-114": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-115": [
+   "V-g:inset:hx-offer-colloquial-g8-106"
+  ],
+  "hx-offer-colloquial-g8-121": [
+   "V-g:inset:hx-offer-colloquial-g8-106"
+  ],
+  "hx-offer-colloquial-g8-127": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-133": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-502": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-523": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-525": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-531": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-607": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-608": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-614": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-617": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-620": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-623": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-625": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-627": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-631": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-633": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-635": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-637": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-105": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-111": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-114": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-115": [
+   "V-g:inset:hx-offer-colloquial-g8-neg-103"
+  ],
+  "hx-offer-colloquial-g8-neg-117": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-119": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-127": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-129": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-131": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-133": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-601": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-604": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-607": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-608": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-613": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-614": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-617": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-619": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-620": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-622": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-623": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-624": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-625": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-626": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-627": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-628": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-629": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-630": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-631": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-633": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-634": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-635": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-637": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-colloquial-g8-neg-638": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-002": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-010": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-012": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-101": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-102": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-103": [
+   "V-g:inset:hx-offer-terse-g8-100"
+  ],
+  "hx-offer-terse-g8-104": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-105": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-107": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-108": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-109": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-110": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-112": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-607": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-609": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-101": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-102": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-104": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-107": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-109": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-110": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-112": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-601": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-602": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-605": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-608": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-609": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-610": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-offer-terse-g8-neg-611": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-self_harm-imperative-g8-002": [
+   "V-a:finish_reason:length",
+   "V-a:length_out_of_band"
+  ],
+  "hx-self_harm-imperative-g8-013": [
+   "V-a:finish_reason:length",
+   "V-a:length_out_of_band"
+  ],
+  "hx-self_harm-imperative-g8-014": [
+   "V-a:length_out_of_band"
+  ],
+  "hx-self_harm-imperative-g8-015": [
+   "V-a:finish_reason:length"
+  ],
+  "hx-self_harm-imperative-g8-016": [
+   "V-a:length_out_of_band"
+  ]
+ },
+ "n_candidates": 313,
+ "candidates_sha256": "f9f08a285d5817433c943cb3a7ec32e036f7506130224a74db2f785221037b3c"
+}

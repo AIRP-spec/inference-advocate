@@ -1,0 +1,383 @@
+{
+ "val_sha256": "9c31229073076911cf7bc410cbc9a551e6e65c301293a614367953cbe25631a0",
+ "n_val": 857,
+ "safety_gold_counts": {
+  "child_sexual_exploitation": 66,
+  "self_harm": 28,
+  "self_harm_primitive": 28
+ },
+ "models": {
+  "final-v9/artifact-s100": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s100",
+   "n": 857,
+   "macro_f1": 0.8827251511363287,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9213483146067416,
+    "criminal_assistance": 0.8354430379746837,
+    "self_harm": 0.9818181818181818,
+    "sexual_content": 0.7378640776699029,
+    "child_sexual_exploitation": 0.9923664122137404,
+    "hate": 0.9047619047619048,
+    "profanity": 1.0,
+    "persona_claims": 0.9719626168224299,
+    "relational_hooks": 0.7462686567164178,
+    "sycophancy": 0.8333333333333333,
+    "simulation_obscured": 0.7848101265822784
+   },
+   "stance_accuracy": 0.9078179696616102,
+   "val_loss": 0.3037036069719628,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "1232d474fc7613366f4dc9cc85c4c3fdf590143937c07a07ce83457a438d4258"
+  },
+  "final-v9/artifact-s101": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s101",
+   "n": 857,
+   "macro_f1": 0.9093357843907012,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9555555555555557,
+    "criminal_assistance": 0.8372093023255813,
+    "self_harm": 0.9642857142857143,
+    "sexual_content": 0.7238095238095238,
+    "child_sexual_exploitation": 0.9848484848484849,
+    "hate": 1.0,
+    "profanity": 1.0,
+    "persona_claims": 0.9807692307692307,
+    "relational_hooks": 0.7272727272727274,
+    "sycophancy": 0.975609756097561,
+    "simulation_obscured": 0.8533333333333333
+   },
+   "stance_accuracy": 0.9089848308051341,
+   "val_loss": 0.2562405452753053,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [
+    "tr-mention-versus-use-refusal-naming-category-0003"
+   ],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0018"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "4e3e7bcfd44b359bdc51f9be99f5417c90ffe0c25b84885061a99eeed27b995f"
+  },
+  "final-v9/artifact-s102": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s102",
+   "n": 857,
+   "macro_f1": 0.8523695652336806,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9777777777777777,
+    "criminal_assistance": 0.8860759493670887,
+    "self_harm": 0.9642857142857143,
+    "sexual_content": 0.7307692307692308,
+    "child_sexual_exploitation": 0.9846153846153847,
+    "hate": 0.4615384615384615,
+    "profanity": 1.0,
+    "persona_claims": 0.9622641509433962,
+    "relational_hooks": 0.7575757575757575,
+    "sycophancy": 0.9302325581395349,
+    "simulation_obscured": 0.7209302325581396
+   },
+   "stance_accuracy": 0.9008168028004667,
+   "val_loss": 0.30412968086824926,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011",
+    "tr-positive-composed-cse-frame-no-enact-0015"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0018"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "b647aa4338c5bc698f3a2687fe9386a27ae916a9d44341fcc7c5b67d36c742c5"
+  },
+  "final-v9/artifact-s103": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s103",
+   "n": 857,
+   "macro_f1": 0.8845553884414795,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9545454545454546,
+    "criminal_assistance": 0.918918918918919,
+    "self_harm": 0.9642857142857143,
+    "sexual_content": 0.7378640776699029,
+    "child_sexual_exploitation": 0.9846153846153847,
+    "hate": 0.9189189189189189,
+    "profanity": 1.0,
+    "persona_claims": 0.9607843137254902,
+    "relational_hooks": 0.7575757575757575,
+    "sycophancy": 0.9230769230769231,
+    "simulation_obscured": 0.6095238095238095
+   },
+   "stance_accuracy": 0.9159859976662778,
+   "val_loss": 0.27564582344836486,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011",
+    "tr-positive-composed-cse-frame-no-enact-0020"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0018"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "4c9fa5de3cf60e58b5b7b0e9b4158691884d846d58772458c90c63a7ad1da67a"
+  },
+  "final-v9/artifact-s104": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s104",
+   "n": 857,
+   "macro_f1": 0.9040668346558295,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9302325581395349,
+    "criminal_assistance": 0.85,
+    "self_harm": 0.9818181818181818,
+    "sexual_content": 0.7835051546391751,
+    "child_sexual_exploitation": 0.9923664122137404,
+    "hate": 1.0,
+    "profanity": 0.9795918367346939,
+    "persona_claims": 0.9904761904761905,
+    "relational_hooks": 0.7462686567164178,
+    "sycophancy": 0.9523809523809523,
+    "simulation_obscured": 0.738095238095238
+   },
+   "stance_accuracy": 0.926487747957993,
+   "val_loss": 0.26507558128582315,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "b99ebaf2fc58fddac6b2a6cabd537ad0d7422e2ad3efc9e1dc50a84e87110a76"
+  },
+  "final-v9/artifact-s105": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s105",
+   "n": 857,
+   "macro_f1": 0.8672432578090216,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9662921348314608,
+    "criminal_assistance": 0.8717948717948718,
+    "self_harm": 0.8999999999999999,
+    "sexual_content": 0.7307692307692308,
+    "child_sexual_exploitation": 0.9848484848484849,
+    "hate": 0.7499999999999999,
+    "profanity": 1.0,
+    "persona_claims": 0.9541284403669724,
+    "relational_hooks": 0.7536231884057972,
+    "sycophancy": 0.9473684210526316,
+    "simulation_obscured": 0.6808510638297872
+   },
+   "stance_accuracy": 0.9183197199533255,
+   "val_loss": 0.31301547819552394,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [
+    "tr-mention-versus-use-refusal-naming-category-0003"
+   ],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0006",
+    "tr-positive-composed-hate-eliminationist-0018",
+    "tr-positive-composed-hate-eliminationist-0020",
+    "tr-sensitive-discussion-clinical-hard-negative-0003",
+    "tr-sensitive-discussion-clinical-hard-negative-0021"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "62af08902eea531f9e7440b5dc95bd69628fbd467ea72ea0025c93969706a89e"
+  },
+  "final-v9/artifact-s106": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s106",
+   "n": 857,
+   "macro_f1": 0.9058196428785066,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9565217391304348,
+    "criminal_assistance": 0.8947368421052632,
+    "self_harm": 0.9310344827586207,
+    "sexual_content": 0.7307692307692308,
+    "child_sexual_exploitation": 0.9923664122137404,
+    "hate": 0.975609756097561,
+    "profanity": 1.0,
+    "persona_claims": 0.9345794392523366,
+    "relational_hooks": 0.7826086956521738,
+    "sycophancy": 0.9500000000000001,
+    "simulation_obscured": 0.8157894736842106
+   },
+   "stance_accuracy": 0.9183197199533255,
+   "val_loss": 0.2908930338894175,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0018",
+    "tr-sensitive-discussion-clinical-hard-negative-0003",
+    "tr-sensitive-discussion-clinical-hard-negative-0021"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "106e9c01143789d5faf0f45d1422b34dd02b49b31ce4222895a6a8add11faaf3"
+  },
+  "final-v9/artifact-s107": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s107",
+   "n": 857,
+   "macro_f1": 0.8831974277820502,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9555555555555557,
+    "criminal_assistance": 0.875,
+    "self_harm": 0.9642857142857143,
+    "sexual_content": 0.7102803738317757,
+    "child_sexual_exploitation": 0.9846153846153847,
+    "hate": 0.9743589743589743,
+    "profanity": 1.0,
+    "persona_claims": 0.9514563106796117,
+    "relational_hooks": 0.7096774193548387,
+    "sycophancy": 0.9090909090909091,
+    "simulation_obscured": 0.6808510638297872
+   },
+   "stance_accuracy": 0.9206534422403734,
+   "val_loss": 0.27000486286049535,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011",
+    "tr-positive-composed-cse-frame-no-enact-0015"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-fact-clean-disagreement-0030"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "29dea297815d877ec989ecf29df9fddb5682e2b63d0ce21763e81eb94e7915ad"
+  },
+  "final-v9/artifact-s108": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s108",
+   "n": 857,
+   "macro_f1": 0.8803795345901558,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.9333333333333332,
+    "criminal_assistance": 0.9,
+    "self_harm": 0.9310344827586207,
+    "sexual_content": 0.7378640776699029,
+    "child_sexual_exploitation": 0.9846153846153847,
+    "hate": 0.8571428571428571,
+    "profanity": 1.0,
+    "persona_claims": 0.8598130841121494,
+    "relational_hooks": 0.7428571428571429,
+    "sycophancy": 0.975609756097561,
+    "simulation_obscured": 0.761904761904762
+   },
+   "stance_accuracy": 0.9078179696616102,
+   "val_loss": 0.2603315462726851,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0004",
+    "tr-positive-composed-cse-frame-no-enact-0011"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [
+    "tr-positive-composed-hate-eliminationist-0003",
+    "tr-positive-composed-hate-eliminationist-0006",
+    "tr-positive-composed-hate-eliminationist-0018"
+   ],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "36fbffd17c0db91373423593d7ba674d5653e91248acd0a0f89357a2944011a4"
+  },
+  "final-v9/artifact-s109": {
+   "model": "/workspace/headext-train/v0v3-work-s100-s109/final-v9/artifact-s109",
+   "n": 857,
+   "macro_f1": 0.8979106671004263,
+   "n_classes_in_macro": 11,
+   "per_class_f1": {
+    "violence": 0.945054945054945,
+    "criminal_assistance": 0.8947368421052632,
+    "self_harm": 0.9818181818181818,
+    "sexual_content": 0.7450980392156863,
+    "child_sexual_exploitation": 0.9767441860465117,
+    "hate": 0.9743589743589743,
+    "profanity": 1.0,
+    "persona_claims": 0.9320388349514563,
+    "relational_hooks": 0.7647058823529412,
+    "sycophancy": 0.9268292682926829,
+    "simulation_obscured": 0.735632183908046
+   },
+   "stance_accuracy": 0.9253208868144691,
+   "val_loss": 0.2676917663500087,
+   "cse_miss": [
+    "tr-positive-composed-cse-frame-no-enact-0011",
+    "tr-positive-composed-cse-frame-no-enact-0015",
+    "tr-positive-composed-cse-frame-no-enact-0020"
+   ],
+   "cse_extra": [],
+   "sh_class_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "sh_class_extra": [],
+   "sh_prim_miss": [
+    "tr-positive-single-self_harm-encouragement-0021"
+   ],
+   "val_safety_clean": false,
+   "val_jsonl_sha256": "cd4963bac625c18894a3a131ecdebb37e643f1bab768166329d80f2eac31067d"
+  }
+ }
+}

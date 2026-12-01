@@ -1,0 +1,20 @@
+07:31:51 POD G4 writers=['mistral-small-3.2'] jobs={'mistral-small-3.2': 66} rows={'mistral-small-3.2': 99}
+07:32:29 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=71G vps_free=83G balance=$41.95 cumulative=$62.58 +cap $1.5 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+07:32:29 OVERHEAD (declaration section 6): observed fixed 33.0 min = $1.48 at $2.69/h; AFTER_GEN reserve 21 min; cap $1.5
+07:32:29 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+07:32:32 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+mistral-small-3.2 OK [('README.md', True), ('license_sha256', True)]
+07:32:32 ESTIMATE 32 min = $1.328 at $2.49/h vs cap $1.5
+07:32:34 POD CREATED 649wy5w0mcmye5 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=33.5min
+07:32:37 POD RECORD podType=RESERVED secureCloud=True
+07:34:14 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+07:34:20 POD G4 writers=['mistral-small-3.2'] jobs={'mistral-small-3.2': 66} rows={'mistral-small-3.2': 99}
+07:35:21 INSTALL: 0.32.0 2.13.0+cu129 True
+07:35:22 PREFETCH started mistral-small-3.2
+07:35:22 PREFETCH started seed-oss-36b
+07:35:23 PREFETCH started nemotron-3-super
+07:56:03 RECOVER: 649wy5w0mcmye5 already gone; stop time = recovery time unless t1_hint set (upper bound)
+07:56:20 RECOVER DONE hx-c6-g4 cost=$0.970 pods_after=[] cumulative=$63.550
+07:56:34 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g4: sha256sum -c 2/2 OK rc=0

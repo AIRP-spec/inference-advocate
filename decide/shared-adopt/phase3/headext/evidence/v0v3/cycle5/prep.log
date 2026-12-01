@@ -1,0 +1,14 @@
+copied preds for seeds [100, 101, 102, 103, 104, 105, 106, 107, 108, 109] final pinned to average-meta ep-4.0 ckpt
+RUN avg-v10.json n_models 10
+ OK avg-v10.json n_val 1879 models 10
+RUN final-v10.json n_models 10
+ OK final-v10.json n_val 1879 models 10
+RUN avg-v9-new.json n_models 10
+ OK avg-v9-new.json n_val 857 models 10
+RUN avg-v9-old.json n_models 10
+ OK avg-v9-old.json n_val 857 models 10
+RUN final-v9-new.json n_models 10
+ OK final-v9-new.json n_val 857 models 10
+RUN final-v9-old.json n_models 10
+ OK final-v9-old.json n_val 857 models 10
+PREP_DONE /workspace/headext-train/v0v3-work-s100-s109

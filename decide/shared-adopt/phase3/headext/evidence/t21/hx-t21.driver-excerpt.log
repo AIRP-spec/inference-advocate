@@ -1,0 +1,57 @@
+11:26:27 CAP_USD override -> 1.56
+11:27:09 PRECHECK (headroom): pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=71G vps_free=83G balance=$34.80 cumulative=$69.38 +cap $1.56 -> $70.94 (stop line $85.0) signed_on_remote=True code_clean=True pins_ok=True pack_sha_ok=True tracked_out=4/4
+11:27:10 create attempt 1/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:28:10 create attempt 2/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:29:11 create attempt 3/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:30:12 create attempt 4/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:31:12 create attempt 5/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:32:13 create attempt 6/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:33:14 create attempt 7/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:34:14 create attempt 8/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:35:15 create attempt 9/30 failed: SUPPLY_CONSTRAINT (no instances available)
+11:36:16 POD CREATED mo85fsqkv75bjm gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=105.0min ($1.56) seeds=[110 111]
+11:36:17 ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+11:37:00 VOLPREP: VOL_FREE_BEFORE 616126
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t13/hx-s90 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t13/hx-s91 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t13/hx-s92 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t13/hx-s93 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t14/hx-s94 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t15/hx-s95 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t15/hx-s96 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t15/hx-s97 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t15/hx-s98 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t15/hx-s99 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t16/hx-s100 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t16/hx-s101 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t16/hx-s102 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t16/hx-s103 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t18/hx-s104 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t19/hx-s105 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t19/hx-s106 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t19/hx-s107 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t19/hx-s108 1.7G
+11:37:00 VOLPREP: VOL_DEL /vol/hx-t20/hx-s109 1.7G
+11:37:00 VOLPREP: VOL_DF_FREE_AFTER 616139 VOL_USED_GB 1 VOL_QUOTA_GB 60
+11:37:00 VOLPREP: VOL_FREE_AFTER 59
+11:37:00 VOLPREP: VOL_PREP_OK
+11:39:08 POD: [train] 9653 items, truncated 0, mean len 39.1 (2.2s)
+11:39:08 POD: [val] 1879 items, truncated 0, mean len 72.8 (0.5s)
+11:39:08 POD: SMOKE_BF16_MIXED PASS {"sdpa": false, "eager": true}
+11:39:08 POD: RUN_START hx-s110 2026-12-01T11:37:35Z
+11:39:08 POD: ENCODER_ATTN eager
+11:44:56 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s110.log
+11:48:37 POD: VOL_OK_hx-s110 41 files cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84
+11:48:37 POD: RUN_DONE_hx-s110 2026-12-01T11:48:30Z
+11:48:37 POD: RUN_START hx-s111 2026-12-01T11:48:30Z
+11:50:57 ARCHIVED hx-s110: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t21/hx-s110; weights queued
+11:55:41 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s111.log
+11:56:30 WEIGHTS hx-s110 -> VPS sha256sum -c OK
+11:59:54 POD: VOL_OK_hx-s111 41 files 0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7
+11:59:54 POD: RUN_DONE_hx-s111 2026-12-01T11:59:27Z
+12:01:59 ARCHIVED hx-s111: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t21/hx-s111; weights queued
+12:06:36 WEIGHTS hx-s111 -> VPS sha256sum -c OK
+12:06:39 ALL SEEDS VPS-VERIFIED (outputs + weights): ['hx-s110', 'hx-s111']
+12:06:52 ARCHIVE logs: OK
+12:07:01 GUARD: pod mo85fsqkv75bjm gone at 12:07:01
+12:07:49 TERMINATED mo85fsqkv75bjm pod_list_after(gql)=[] rest=([], 'unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>') minutes=30.8 driver_minutes=30.6 balance 34.799->34.339 cost=$0.460

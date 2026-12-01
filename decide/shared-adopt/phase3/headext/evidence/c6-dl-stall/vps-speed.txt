@@ -1,0 +1,4 @@
+vps-mistral-1x bytes 1500000000 secs 71.4 MB/s 21.0 codes       1 206  host us.aws.cdn.hf.co
+vps-mistral-8x bytes 1600000000 secs 69.8 MB/s 22.9 codes       8 206  host us.aws.cdn.hf.co
+vps-qwen-1x bytes 1500000000 secs 73.7 MB/s 20.4 codes       1 206  host us.aws.cdn.hf.co
+vps-qwen-8x bytes 1600000000 secs 71.1 MB/s 22.5 codes       8 206  host us.aws.cdn.hf.co

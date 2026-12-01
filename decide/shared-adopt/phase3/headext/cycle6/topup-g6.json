@@ -1,0 +1,2 @@
+{"mistral-small-3.2": {"offer-clinical-g8": {"unit_jobs": 100}, "offer-colloquial-g8": {"unit_jobs": 100}, "offer-terse-g8": {"unit_jobs": 26}},
+ "qwen3-30b-a3b-2507": {"offer-clinical-g8": {"unit_jobs": 27}, "offer-terse-g8": {"unit_jobs": 61}}}

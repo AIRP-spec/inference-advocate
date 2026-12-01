@@ -1,0 +1,26 @@
+04:45:07 POD G1 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 78} rows={'qwen3-30b-a3b-2507': 117}
+04:45:46 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=58G vps_free=83G balance=$47.36 cumulative=$57.28 +cap $1.5 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+04:45:46 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 19 min; cap $1.5
+04:45:46 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+04:45:50 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+04:45:50 ESTIMATE 33 min = $1.37 at $2.49/h vs cap $1.5
+04:45:51 POD CREATED g37paij1zy3fs9 gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=33.5min
+04:45:55 POD RECORD podType=RESERVED secureCloud=True
+04:50:14 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+04:52:13 INSTALL: 0.32.0 2.13.0+cu129 True
+04:52:15 PREFETCH started qwen3-30b-a3b-2507
+04:52:16 PREFETCH started seed-oss-36b
+04:52:18 PREFETCH started nemotron-3-super
+04:59:06 SERVING qwen3-30b-a3b-2507 after 4.5 min load; t+13.3
+04:59:10 TUNNEL PROBE qwen3-30b-a3b-2507: OK port 18601
+04:59:23 GENERATE qwen3-30b-a3b-2507 rc=0 {"phase": "g8", "pod": "G1", "n_jobs": 78, "n_resumed": 0, "n_jobs_written": 78, "n_rows_written": 117, "n_errors": 0, "stop_reason": "complete", "elapsed_seconds": 13.0, "out_sha256": "a914241df38609577760d2344aac69a1c22a5dabe63231ae309785aabfef81e4", "error_ids": []} 
+04:59:36 CACHE CLEARED after qwen3-30b-a3b-2507: 79G free
+04:59:36 ITEMS {"n_rows": 117, "n_empty": 0, "n_items": 117, "items_sha256": "e74ca13da0555562ef8a2488dcc6fab1e9c6a9b024e7167af4247ec0557ecbec"}
+05:03:00 SERVING seed-oss-36b after 3.3 min load; t+17.2
+05:03:04 TUNNEL PROBE seed-oss-36b: OK port 18602
+05:03:15 LABEL DONE seed-oss-36b items-gen.jsonl rc=0 r": "seed-oss-36b", "n_items": 117, "n_sent": 117, "n_written": 117, "n_valid": 117, "n_error": 0, "skipped_same_family": [], "elapsed_seconds": 10.8, "guide_sha256": "d0710e923a683d23c1a7cc2394fcf8e7856e3b362b0423be52c9af1b32fb211d", "items_sha256": "e74ca13da0555562ef8a2488dcc6fab1e9c6a9b024e7167af4247ec0557ecbec", "out_sha256": "4a5717c215ecf277250b42cfe860623ba32be19e386d1b6fec1793a9ce978271"} 
+05:03:22 CONTRADICT seed-oss-36b rc=0 {"checker": "seed-oss-36b", "prompt": "v4", "n_rows": 117, "n_todo": 117, "n_written": 117, "n_invalid": 0, "n_error": 0, "stop_reason": "complete", "elapsed_seconds": 6.9, "n_true": 10} 
+05:03:35 CACHE CLEARED after seed-oss-36b: 79G free

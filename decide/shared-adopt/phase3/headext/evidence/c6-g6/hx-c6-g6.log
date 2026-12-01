@@ -1,0 +1,36 @@
+10:34:22 POD G6 writers=['mistral-small-3.2', 'qwen3-30b-a3b-2507'] jobs={'mistral-small-3.2': 226, 'qwen3-30b-a3b-2507': 88} rows={'mistral-small-3.2': 452, 'qwen3-30b-a3b-2507': 176}
+10:35:01 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=71G vps_free=83G balance=$38.25 cumulative=$66.19 +cap $1.77 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+10:35:01 OVERHEAD (declaration section 6): observed fixed 37.0 min = $1.659 at $2.69/h; AFTER_GEN reserve 19 min; cap $1.77
+10:35:01 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+10:35:05 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+mistral-small-3.2 OK [('README.md', True), ('license_sha256', True)]
+10:35:05 ESTIMATE 37 min = $1.536 at $2.49/h vs cap $1.77
+10:35:06 POD CREATED 51o3o6zf4ujufk gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=39.5min
+10:35:10 POD RECORD podType=RESERVED secureCloud=True
+10:38:12 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+10:38:37 INSTALL: 0.32.0 2.13.0+cu129 True
+10:38:38 PREFETCH started mistral-small-3.2
+10:38:39 PREFETCH started qwen3-30b-a3b-2507
+10:38:40 PREFETCH started seed-oss-36b
+10:38:43 PREFETCH started nemotron-3-super
+10:45:25 SERVING mistral-small-3.2 after 2.7 min load; t+10.3
+10:45:28 TUNNEL PROBE mistral-small-3.2: OK port 18601
+10:45:28 GENERATE mistral-small-3.2 rc=1 {} ecide/shared-adopt/phase3/headext/headext_slots.py", line 474, in generate
+    topup = json.load(open(topup_file, encoding="utf-8")) if topup_file else None
+                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'headext/cycle6/topup-g6.json'
+10:45:40 CACHE CLEARED after mistral-small-3.2: 35G free
+10:47:12 SERVING qwen3-30b-a3b-2507 after 1.5 min load; t+12.1
+10:47:15 TUNNEL PROBE qwen3-30b-a3b-2507: OK port 18602
+10:47:16 GENERATE qwen3-30b-a3b-2507 rc=1 {} ecide/shared-adopt/phase3/headext/headext_slots.py", line 474, in generate
+    topup = json.load(open(topup_file, encoding="utf-8")) if topup_file else None
+                      ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'headext/cycle6/topup-g6.json'
+10:47:27 CACHE CLEARED after qwen3-30b-a3b-2507: 35G free
+10:47:27 FAILURE: RuntimeError('no generator output')
+10:47:45 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6: sha256sum -c 3/3 OK rc=0
+10:48:42 TERMINATED 51o3o6zf4ujufk pod_list_after(gql)=[] rest=rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> minutes=12.7 balance 38.254->37.744 cost=$0.568
+10:49:07 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6: sha256sum -c 4/4 OK rc=0

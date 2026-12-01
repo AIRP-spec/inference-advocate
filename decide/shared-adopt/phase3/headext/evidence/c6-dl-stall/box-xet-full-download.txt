@@ -1,0 +1,10 @@
+t+10s bytes 6907593899 avail_G  115G
+t+20s bytes 16289295379 avail_G  107G
+t+30s bytes 25458029217 avail_G   98G
+t+40s bytes 34869651815 avail_G   89G
+t+50s bytes 43856154892 avail_G   81G
+t+60s bytes 48023604807 avail_G   77G
+end t+60s bytes 48023604807
+48022797323	/tmp/hfdiag/hub
+807484	/tmp/hfdiag/xet
+cleaned

@@ -1,0 +1,24 @@
+{
+ "pod": "51o3o6zf4ujufk",
+ "results": {
+  "generate": {
+   "mistral-small-3.2": {},
+   "qwen3-30b-a3b-2507": {}
+  },
+  "failure": "RuntimeError('no generator output')",
+  "archive_pre_terminate": [
+   3,
+   3
+  ]
+ },
+ "cost": 0.5678382118675444,
+ "bal0": 38.2539999584,
+ "bal1": 37.7436856473,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 66.75999999999999,
+ "minutes": 12.665536324183146,
+ "signed": "f1c2d0350d5700258fb4dc91bf4b2c276fbb4a6b",
+ "t0": 1796034906.3768094,
+ "t1": 1796035666.3089888
+}

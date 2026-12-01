@@ -1,0 +1,4 @@
+cmp k3 vs k4, all clean: train.jsonl val.jsonl split-meta-v10i.json PACK.sha256 train-pack-v10i.tgz pack-report.json filter-local.json vg-vps.json SHA256SUMS
+cmp k3 val.jsonl vs data-v10h-1/val.jsonl: clean
+diff -r k3 k4: differs only in make-pack.out (log line carries the output path)
+VPS: /root/primitives-evaluator/headext-cycle6-20261130/pack-v10i-r46 (new, empty before), sha256sum -c 6/6 OK; pack-v10i untouched
