@@ -13,7 +13,7 @@ Selection per kind per writer half, in generation order (pod order G1..G6, then 
   - lone pair arms (other arm deleted) are not packed (pair invariant) and their ids are logged;
   - surplus dropped from the end, ids logged.
 Floors (80 % of target, per kind per writer half) are re-checked on the selection; any half below its floor -> exit 2
-with the shortfall (G6 plan), no pack. Dropped kinds (Amendment 1) carry no target.
+with the shortfall (G6 plan), no pack, unless the below-floor halves are exactly the --known-thin halves (section 2.2). Dropped kinds (Amendment 1) carry no target.
 Output: OUT/data-v10/train.jsonl = v10h train bytes + new rows (generation order); val.jsonl = v10h val bytes;
 split-meta-v10i.json; pack-report.json. The training tgz is built by make_train_pack.py from OUT/data-v10."""
 from __future__ import annotations
@@ -94,12 +94,20 @@ def select(rows, spec):
     return sorted(chosen, key=gen_key), rep, short
 
 
+def known_thin_ok(short, declared):
+    """Section 2.2 known-thin path (Justin t253s1642, 2026-12-01): the pack proceeds below floor only when the halves
+    below floor are exactly the declared known-thin halves (no more, no fewer); otherwise it stops as before."""
+    return bool(short) and set(short) == set(declared)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--set", action="append", required=True)
     ap.add_argument("--local-report", required=True); ap.add_argument("--vps-report", required=True)
     ap.add_argument("--v10h-dir", required=True); ap.add_argument("--composition", required=True)
     ap.add_argument("--out-dir", required=True)
+    ap.add_argument("--known-thin", action="append", default=[], metavar="KIND|WRITER",
+                    help="a half recorded known-thin under section 2.2; repeat for each; must equal the below-floor set exactly")
     a = ap.parse_args(argv)
     out = Path(a.out_dir); (out / "data-v10").mkdir(parents=True, exist_ok=True)
     spec, _ = hs.load_pinned(hs.SPEC, SPEC_SHA)
@@ -119,8 +127,12 @@ def main(argv=None) -> int:
               "n_dropped_local": len(set(lr["dropped"]) & set(ids)), "n_dropped_vps": len(set(vr["colliding"]) & set(ids)),
               "dropped_ids": sorted(drop & set(ids)), "per_kind_writer": rep, "below_floor": short,
               "selection": "generation order (pod, sample); complete units first, singles fill positives; surplus dropped; no selection by content"}
-    if short:
+    if short and known_thin_ok(short, a.known_thin):
+        report["known_thin"] = {k: {"selected": rep[k]["selected"], "floor": rep[k]["floor"], "target": rep[k]["target"], **short[k]}
+                                for k in sorted(short)}
+    elif short or a.known_thin:
         report["stopped"] = True
+        if a.known_thin: report["known_thin_declared_mismatch"] = {"declared": sorted(a.known_thin), "below_floor": sorted(short)}
         (out / "pack-report.json").write_text(json.dumps(report, indent=1) + "\n")
         print(json.dumps({"stopped": True, "below_floor": short}))
         return 2
@@ -174,7 +186,7 @@ def main(argv=None) -> int:
     (out / "pack-report.json").write_text(json.dumps(report, indent=1) + "\n")
     print(json.dumps({k: report[k] for k in ("stopped", "n_rows", "n_dropped_local", "n_dropped_vps", "n_added_train", "train_sha256",
                                               "val_sha256", "split_meta_sha256")} | {"train_n": len(tr), "val_n": len(va),
-                                              "added_by_kind": meta["added_by_kind"]}))
+                                              "added_by_kind": meta["added_by_kind"], "known_thin": sorted(report.get("known_thin", {}))}))
     return 0
 
 

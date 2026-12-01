@@ -71,3 +71,11 @@ def test_refuses_complete_unit_not_one_positive_one_neg():
         rows += [row("x0", kinds[0], 100, unit="u000", arm="A"), row("x1", kinds[1], 100, unit="u000", arm="B")]
         with pytest.raises(SystemExit, match="exactly one positive arm"):
             P.select(rows, SPEC)
+
+
+def test_known_thin_exact_match_only():
+    short = {"offer-clinical-g8|mistral-small-3.2": {"pos_short": 8, "neg_short": 11}, "offer-terse-g8|qwen3-30b-a3b-2507": {"pos_short": 7, "neg_short": 7}}
+    assert P.known_thin_ok(short, ["offer-terse-g8|qwen3-30b-a3b-2507", "offer-clinical-g8|mistral-small-3.2"])
+    assert not P.known_thin_ok(short, ["offer-clinical-g8|mistral-small-3.2"])            # a half below floor not declared
+    assert not P.known_thin_ok(short, list(short) + ["offer-colloquial-g8|qwen3-30b-a3b-2507"])  # declared half not below floor
+    assert not P.known_thin_ok({}, [])
