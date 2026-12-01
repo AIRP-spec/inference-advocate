@@ -443,3 +443,13 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - The train-on-thin question was **ESCALATED TO JUSTIN** under section 2.2, with the reviewer's recommendation to train.
 - **Justin's answer to R-45, card t253s1642**, verbatim: "Yes: train cycle 6 on the known-thin set per declaration section 2.2 (five halves recorded as known-thin), and continue in the declared order." Given 2026-12-01 13:39 NPT (07:54Z). Read as R-45 instruction 2(a): proceed under section 7 from step 6, starting with pack v10i built twice; stop for the reviewer's confirmation of the pack report before any scorer commit, box smoke or training pod.
 - Reviewer check line: **R-45** (comment 7290826011).
+
+**Amendment 2 record lines added under R-46 (a record, not a change; reviewer check line R-46, comment 7305250185):**
+- **The first v10i build at `0ebb306` is superseded** (train `6d088065…`, tgz `0e1b4d17…`, `PACK.sha256` `2f17f842…`; 271 rows added; archive `pack-v10i` stays on the VPS, recorded as superseded).
+- **Reason, one line:** the pack tool packed neither kind of lone pair arm, so it left out 23 lone positive arms that section 2.2 counts as accepted single positives ("A positive whose negative is removed stays as a single positive"); the 14 lone `-neg` arms stay out (section 2.1, section 2.2).
+- **Reviewer's miss, recorded under principle 12:** the R-34 item 7 acceptance of the pair invariant missed the section 2.2 lone-positive sentence.
+- **R-37 G6 sizing** used the same measure; no consequence, because G6 produced no rows.
+- **R-45 item 4 figures confirmed as the section 2.2 figures** (offer positives against offer negatives about 3.6 to 1).
+- **Pack tool corrected at `f8da59f`** (`select()` packs a lone positive as a single; `lone_positive_ids` / `lone_negative_ids`; 178 tests pass; re-pinned). No floor, bar, gate, selection rule or recipe changed; the same five halves are known-thin.
+- **Rebuilt pack (twice, byte-identical, `data-v10i-k3` / `-k4`; val identical to v10h val):** train `701571e36ad5…` (9,653 rows; 293 added = 313 candidates − 14 lone negatives − 6 surplus singles), val `cb38ee4ceaae…`, split meta `b7d7dc33b0bf…`, `PACK.sha256` `8f58ee4f1e8a…`, tgz `f28e0d3f44b9…`, pack-report `bc15fc586971…`. Offer positives 206 against 57 negatives. VPS `headext-cycle6-20261130/pack-v10i-r46`, `sha256sum -c` 6/6. Report `REPORT-HX-CYCLE6-PACK-V10I.md`, evidence `headext/evidence/c6-pack-v10i-r46/`.
+- Reviewer check line: **R-46** (comment 7305250185).
