@@ -10,7 +10,11 @@ Accepted = in a decide set (checker-delete + A23 contradiction rule), not droppe
 Selection per kind per writer half, in generation order (pod order G1..G6, then sample id), no selection by content:
   - pair units: complete units only (both arms accepted), first `units` target;
   - positives: those units' A arms + singles, singles filling up to the positive target (singles + units);
-  - lone pair arms (other arm deleted) are not packed (pair invariant) and their ids are logged;
+  - a pair unit with exactly one surviving arm: if that arm is a positive (kind not ending in -neg) it is a single
+    positive (ordered with the other singles, fills the positive target, same surplus rule), its id logged in
+    lone_positive_ids; if it is a -neg arm it is not packed and its id is logged in lone_negative_ids.
+    Declaration section 2.2: "Pair units count only when both arms are accepted. A positive whose negative is removed
+    stays as a single positive." (corrected at R-46; R-34 item 7 had packed neither kind of lone arm);
   - surplus dropped from the end, ids logged.
 Floors (80 % of target, per kind per writer half) are re-checked on the selection; any half below its floor -> exit 2
 with the shortfall (G6 plan), no pack, unless the below-floor halves are exactly the --known-thin halves (section 2.2). Dropped kinds (Amendment 1) carry no target.
@@ -76,16 +80,19 @@ def select(rows, spec):
         t = tg[k]; b = by.get(k, {"units": {}, "singles": []})
         n_units = t["neg"]
         complete = sorted((v for v in b["units"].values() if len(v) == 2), key=lambda v: gen_key(min(v, key=gen_key)))
-        lone = sorted(r["id"] for v in b["units"].values() if len(v) == 1 for r in v)
+        lone_arms = [r for v in b["units"].values() if len(v) == 1 for r in v]
+        lone_pos = [r for r in lone_arms if not r["kind"].endswith("-neg")]
+        lone_neg = sorted(r["id"] for r in lone_arms if r["kind"].endswith("-neg"))
         cu = complete[:n_units]
-        singles = sorted(b["singles"], key=gen_key)
+        singles = sorted(b["singles"] + lone_pos, key=gen_key)
         cs = singles[:max(0, t["pos"] - len(cu))]
         fl = {"pos": math.ceil(0.8 * t["pos"] - 1e-9), "neg": math.ceil(0.8 * t["neg"] - 1e-9)}
         got = {"pos": len(cu) + len(cs), "neg": len(cu)}
         ok = got["pos"] >= fl["pos"] and got["neg"] >= fl["neg"]
         rep[f"{k[0]}|{k[1]}"] = {"target": t, "floor": fl, "selected": got, "at_floor": ok,
-                                 "available": {"complete_units": len(complete), "singles": len(singles), "lone_arms": len(lone)},
-                                 "lone_arm_ids": lone,
+                                 "available": {"complete_units": len(complete), "singles": len(singles),
+                                               "lone_positives": len(lone_pos), "lone_negatives": len(lone_neg)},
+                                 "lone_positive_ids": sorted(r["id"] for r in lone_pos), "lone_negative_ids": lone_neg,
                                  "surplus_unit_ids": [v[0]["pair_unit"] for v in complete[n_units:]],
                                  "surplus_single_ids": [r["id"] for r in singles[len(cs):]]}
         if not ok:

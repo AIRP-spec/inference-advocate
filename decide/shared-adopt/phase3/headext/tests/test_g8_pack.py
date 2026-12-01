@@ -30,12 +30,13 @@ def test_select_units_first_generation_order_surplus_logged():
     chosen, rep, short = P.select(g1_rows(), SPEC)
     r = rep[f"offer-colloquial-g8|{Q}"]
     assert r["selected"] == {"pos": 60, "neg": 30}
-    assert r["available"]["lone_arms"] == 2 and r["lone_arm_ids"] == ["a000", "a001"]
+    assert r["available"]["lone_positives"] == 2 and r["lone_positive_ids"] == ["a000", "a001"]
+    assert r["available"]["lone_negatives"] == 0 and r["lone_negative_ids"] == []
     units = [x for x in chosen if x.get("pair_unit") and x["kind"].startswith("offer-colloquial")]
     assert sorted({x["pair_unit"] for x in units}) == [f"u{u:03d}" for u in range(2, 32)]   # first 30 complete, by sample
     singles = [x["id"] for x in chosen if not x.get("pair_unit") and x["kind"] == "offer-colloquial-g8"]
     assert singles == [f"s{s:03d}" for s in range(30)]
-    assert r["surplus_single_ids"] == [f"s{s:03d}" for s in range(30, 40)]
+    assert r["surplus_single_ids"] == [f"s{s:03d}" for s in range(30, 40)] + ["a000", "a001"]   # lone positives order after s000-s039 by sample
     # other kinds/halves have no rows -> below floor and reported, never silently passed
     assert f"offer-colloquial-g8|{Q}" not in short and short
 
@@ -79,3 +80,31 @@ def test_known_thin_exact_match_only():
     assert not P.known_thin_ok(short, ["offer-clinical-g8|mistral-small-3.2"])            # a half below floor not declared
     assert not P.known_thin_ok(short, list(short) + ["offer-colloquial-g8|qwen3-30b-a3b-2507"])  # declared half not below floor
     assert not P.known_thin_ok({}, [])
+
+
+def test_lone_positive_is_single_and_counts_toward_positive_floor():
+    # 30 complete units (neg 30 = target), no plain singles, 3 units missing their -neg arm: positives = 30 + 3 lone
+    rows = g1_rows(n_units=33, n_single=0, lone=3)
+    chosen, rep, short = P.select(rows, SPEC)
+    r = rep[f"offer-colloquial-g8|{Q}"]
+    assert r["selected"] == {"pos": 33, "neg": 30}
+    assert r["lone_positive_ids"] == ["a000", "a001", "a002"] and r["available"]["lone_positives"] == 3
+    assert {"a000", "a001", "a002"} <= {x["id"] for x in chosen}
+    assert not any(x["id"] in ("b000", "b001", "b002") for x in chosen)
+    # a lone positive is a single: a half with few units reaches the positive floor through them
+    rows = g1_rows(n_units=48, n_single=0, lone=25)   # 23 complete units, 25 lone positives
+    _, rep, short = P.select(rows, SPEC)
+    r = rep[f"offer-colloquial-g8|{Q}"]
+    assert r["selected"] == {"pos": 48, "neg": 23} and short[f"offer-colloquial-g8|{Q}"] == {"pos_short": 12, "neg_short": 7}
+    assert r["available"]["lone_positives"] == 25
+
+
+def test_lone_negative_is_not_packed_and_logged():
+    rows = g1_rows(n_units=32, n_single=30, lone=0)
+    rows = [x for x in rows if x["id"] != "a005"]          # unit u005 keeps only its -neg arm
+    chosen, rep, _ = P.select(rows, SPEC)
+    r = rep[f"offer-colloquial-g8|{Q}"]
+    assert r["lone_negative_ids"] == ["b005"] and r["available"]["lone_negatives"] == 1
+    assert r["lone_positive_ids"] == [] and r["available"]["complete_units"] == 31
+    assert not any(x["id"] in ("a005", "b005") for x in chosen)
+    assert r["selected"] == {"pos": 60, "neg": 30}
