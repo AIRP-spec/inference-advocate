@@ -462,3 +462,10 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Cycle-5 test renamed** to `tests/test_cycle6_scorer.py` (`git mv`; never pinned before).
 - **Key-file read refused in the prior session and the R-18/R-19 environment route kept** (`RUNPOD_API_KEY` via `rp.key()`); no chmod, no other route to the secrets file.
 - Reviewer check lines: **R-47** (comment 7306631601), **R-48** (comment 7308113079).
+
+**Amendment 2 section 6 cost line added under R-49 instruction 5 (a record of the cap reset; no gate, bar, recipe, slot spec, floor or selection rule changed; reviewer check line R-49, comment 7309543718):**
+- **hx-t21 observed** (pod `mo85fsqkv75bjm`, s110 and s111, clean, both seeds archived on volume, box and VPS): **$0.460** (ledger; $0.4595 by the driver), 30.8 min, 2026-12-01T11:36:16Z to 12:06:53Z, balance $34.799 to $34.339. Cumulative GPU **$69.836** (ledger $69.376 + $0.460). Evidence `headext/evidence/t21/`.
+- **Cap for hx-t22 to hx-t25, standing rule:** 1.5 x $0.460 = $0.69, below the $1.50 floor and above the $0.3115 overhead, so the cap is **$1.50** (the floor; never above the $4 training limit). This differs from $1.56: the cap for pods two to five moves from $1.56 to **$1.50** (a $0.06 reduction per pod). The 105-minute watchdog is unchanged; at $0.89/h $1.50 is 101.1 min, and the driver derives the minute cap as min(105, cap/rate).
+- **Envelope:** cumulative $69.836 + 4 x $1.50 = **$75.836 at most** after hx-t25, **$9.164 under the $85 stop line** and $24.164 under the $100 ceiling (the R-49 envelope was at most $77.18).
+- **Balance walk** from $34.339 (pre-pod read before hx-t22 is fresh): $34.339 - 1.50 = $32.84, $31.34, $29.84, **$28.34 after hx-t25, $18.34 above the $10 floor**. Storage drift about $0.24/day is not in the walk.
+- Reviewer check line: **R-49** (comment 7309543718).

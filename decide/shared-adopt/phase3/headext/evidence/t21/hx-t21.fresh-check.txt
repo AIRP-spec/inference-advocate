@@ -1,0 +1,10 @@
+# Fresh sha256sum -c after hx-t21 terminate. Counts only.
+# VPS session UTC_START 2026-12-01T12:08:33Z
+2026-12-01T12:08:46Z vps hx-t21 hx-s110 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0 path=/root/primitives-evaluator/headext-20261102/train-hx-t21/hx-s110
+2026-12-01T12:08:50Z vps hx-t21 hx-s111 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0 path=/root/primitives-evaluator/headext-20261102/train-hx-t21/hx-s111
+# VPS session UTC_END 2026-12-01T12:08:50Z
+# Box session UTC_START 2026-12-01T12:08:50Z
+2026-12-01T12:08:52Z box out hx-s110 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0
+2026-12-01T12:08:54Z box out hx-s111 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0
+# Box session UTC_END 2026-12-01T12:08:54Z
+driver_sha256_after_terminate 1015984051a66bfe1166640a38f60ddcfbccf508c78a141376fc4184d8855de5
