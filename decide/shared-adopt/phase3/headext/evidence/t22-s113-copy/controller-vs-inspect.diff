@@ -1,0 +1,189 @@
+--- /workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/t22-s113-inspect/inspect_s113.py	2026-12-16 17:38:07.517181212 +0000
++++ copy_s113.py	2026-12-16 18:29:10.630152766 +0000
+@@ -1,6 +1,8 @@
+-"""R-51 instruction 2: one s113 inspection pod (non-training), cap $1.50. Read-only on /vol.
+-Create path, A32 on-demand check, box watchdog and in-pod wd.sh exactly as the pinned training driver
+-(headext_pod_train.py, pin 1015984051a6...) does them. Steps (a)-(g) only."""
++"""R-52 instruction 2: one s113 copy pod hx-t22-s113-copy (non-training), cap $1.50. Read-only on /vol.
++Derived from the R-51 inspection controller inspect_s113.py: name-set comparison corrected (seed id
++normalised to sNNN on both sides) and the copy steps (c)-(e) of R-52 instruction 2 in place of the
++inspection's (c)-(f). Create path, A32 on-demand check, box watchdog and in-pod wd.sh exactly as the
++pinned training driver (headext_pod_train.py, pin 551c18fa0e85...) does them. Pod steps (a)-(g) only."""
+ import json, os, shlex, subprocess, sys, time, traceback
+ sys.path.insert(0, "/workspace/wt-p3/decide/shared-adopt/phase3/headext")
+ import headext_pod_train as T   # pinned driver: constants, create assertions, helpers
+@@ -8,14 +10,14 @@
+ import pod_guard as PG
+ import rp
+ 
+-NAME = "hx-t22-s113-inspect"
+-ROOT = "/workspace/hx-s113-inspect"
++NAME = "hx-t22-s113-copy"
++ROOT = "/workspace/hx-t22-s113-copy"
+ OUT = "/workspace/headext-train/hx-t22/out"
+ D113 = f"{OUT}/hx-s113"
+ CAP_USD = 1.50
+ VOLID = "jq8pseh4f0"
+-SIGNED = "43877e67e7732a982b02fa870a2a914e160922a0"
+-LOGF = open(f"{ROOT}/inspect.log", "a")
++SIGNED = open("/workspace/hx-t22-s113-copy/SIGNED").read().strip()
++LOGF = open(f"{ROOT}/copy.log", "a")
+ RES = {"steps": {}, "b": {}}
+ 
+ def log(*a):
+@@ -23,7 +25,7 @@
+     print(s, flush=True); LOGF.write(s + "\n"); LOGF.flush()
+ 
+ def save():
+-    json.dump(RES, open(f"{ROOT}/inspect-result.json", "w"), indent=1, default=str)
++    json.dump(RES, open(f"{ROOT}/copy-result.json", "w"), indent=1, default=str)
+ 
+ def pods():
+     return A.gq("query { myself { pods { id name } } }")["myself"]["pods"]
+@@ -108,6 +110,10 @@
+     a = psh(S, "date -u +%FT%TZ; ls -la /vol /vol/hx-t22; df -h /vol; echo '--- recursive'; find /vol/hx-t22 -printf '%y %s %TY-%Tm-%TdT%TH:%TM:%S %TZ %p\\n' | sort -k5", timeout=300)
+     open(f"{ROOT}/a-listing.txt", "w").write(a.stdout + a.stderr)
+     log("(a) listing saved, rc", a.returncode, len(a.stdout.splitlines()), "lines")
++    a_rec = [l for l in open(f"{ROOT}/a-listing.txt").read().split("--- recursive\n")[-1].splitlines()]
++    a_insp = [l for l in open("/workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/t22-s113-inspect/a-listing.txt").read().split("--- recursive\n")[-1].splitlines()]
++    RES["a_listing_entries"] = len(a_rec); RES["a_listing_identical_to_inspection_a_listing"] = (a_rec == a_insp)
++    log("(a) recursive entries", len(a_rec), "; identical to inspection a-listing.txt:", RES["a_listing_identical_to_inspection_a_listing"])
+     RES["steps"]["a"] = a.returncode
+ 
+     # (b)
+@@ -135,8 +141,10 @@
+         r = psh(S, "cd /vol/hx-t22/hx-s113 && find . -type f ! -name MANIFEST.sha256 | sort"); names = [x for x in r.stdout.splitlines() if x]
+         open(f"{ROOT}/s113-names.txt", "w").write("\n".join(names) + "\n")
+         ref = [x for x in open(f"{ROOT}/s112-41-names.txt").read().splitlines() if x]
+-        b["name_count"] = len(names); b["names_equal_s112_41"] = (names == ref)
+-        b["names_only_s113"] = sorted(set(names) - set(ref)); b["names_only_s112"] = sorted(set(ref) - set(names))
++        norm = lambda xs: sorted(x.replace("s113", "sNNN").replace("s112", "sNNN") for x in xs)
++        b["names_equal_s112_41_literal"] = (names == ref)   # inspection's literal comparison (differs by seed id alone)
++        b["name_count"] = len(names); b["names_equal_s112_41"] = (norm(names) == norm(ref))   # R-52: seed id normalised on both sides
++        b["names_only_s113_normalised"] = sorted(set(norm(names)) - set(norm(ref))); b["names_only_s112_normalised"] = sorted(set(norm(ref)) - set(norm(names)))
+         r = psh(S, "cd /vol/hx-t22/hx-s113 && find . -type f | wc -l; du -sb /vol/hx-t22/hx-s113"); b["files_total_and_bytes"] = r.stdout.strip()
+         crit = {
+             "manifest_present_and_passing": b["manifest_present"] == "PRESENT" and "MANIFEST_PASS" in b["manifest_check"],
+@@ -156,63 +164,62 @@
+     RES["b"]["all"] = allb
+     save()
+ 
+-    # (c)
+-    c = psh(S, "ls -la /vol/hx-t22/hx-s112; cd /vol/hx-t22/hx-s112 && test -f MANIFEST.sha256 && wc -l < MANIFEST.sha256 && sha256sum MANIFEST.sha256 && (sha256sum -c --quiet MANIFEST.sha256 && echo S112_MANIFEST_PASS || echo S112_MANIFEST_FAIL); (sha256sum -c --quiet out/hx-s112.sha256 && cd keep && sha256sum -c --quiet hx-s112-final.sha256 && echo S112_SHA_FILES_PASS || echo S112_SHA_FILES_FAIL)", timeout=600)
+-    open(f"{ROOT}/c-s112-crosscheck.txt", "w").write(c.stdout + c.stderr)
+-    log("(c)", " | ".join(l for l in (c.stdout + c.stderr).splitlines() if "PASS" in l or "FAIL" in l or len(l.split()) == 2 or l.strip().isdigit()))
+-    RES["steps"]["c"] = c.stdout
+-
+-    # (d)
+-    d = psh(S, "find /vol/hx-t22 -type f \\( -name '*.log' -o -name 'pipe.log' -o -name 'wd.log' -o -name '*.out' \\) ! -path '*/logs/train-*' ! -path '*/logs/infer*' ! -path '*/logs/avg-*' -printf '%s %TY-%Tm-%TdT%TH:%TM:%S %p\\n'; echo '--- all files directly under /vol and /vol/hx-t22'; find /vol /vol/hx-t22 -maxdepth 1 -type f -printf '%s %p\\n'")
+-    open(f"{ROOT}/d-logsearch.txt", "w").write(d.stdout + d.stderr)
+-    log("(d) log search:", (d.stdout + d.stderr).replace("\n", " | "))
+-    logs = [l.split(" ", 3)[3] for l in d.stdout.splitlines() if l and not l.startswith("---") and len(l.split(" ", 3)) == 4 and l.split(" ", 3)[3].startswith("/vol/")]
+-    # logs directly under /vol or /vol/hx-t22
+-    top = psh(S, "find /vol /vol/hx-t22 -maxdepth 1 -type f -printf '%p\\n'").stdout.split()
+-    logs = sorted(set(logs) | set(top))
+-    RES["steps"]["d_found"] = logs
+-    if logs:
+-        os.makedirs(f"{ROOT}/podlogs", exist_ok=True)
+-        rel = " ".join(shlex.quote(p[len("/vol/"):]) for p in logs)
+-        r = subprocess.run(" ".join(shlex.quote(x) for x in S) + f" 'cd /vol && tar cf - {rel}' | tar xf - -C {ROOT}/podlogs", shell=True, capture_output=True, text=True, timeout=300)
+-        log("(d) copied pod-side logs to box rc", r.returncode, os.listdir(f"{ROOT}/podlogs"))
+-    else:
+-        log("(d) no pod-side pipe.log / wd.log / other log under /vol/hx-t22: none")
+-
+-    # (e)
++    # (c) tar of the 41 files of /vol/hx-t22/hx-s113 excluding MANIFEST.sha256 -> box; MANIFEST.sha256 -> evidence dir
++    copied = False
+     if allb:
+         os.makedirs(OUT, exist_ok=True)
+         if os.path.exists(D113): raise RuntimeError(f"{D113} already exists; not overwriting")
+-        r = subprocess.run(" ".join(shlex.quote(x) for x in S) + f" 'tar cf - -C /vol/hx-t22 hx-s113' | tar xf - -C {OUT}", shell=True, capture_output=True, text=True, timeout=2400)
+-        log("(e) tar hx-s113 -> box rc", r.returncode, r.stderr[-300:])
++        os.makedirs(D113)
++        r = subprocess.run(" ".join(shlex.quote(x) for x in S) + f" 'cd /vol/hx-t22/hx-s113 && tar cf - --exclude=./MANIFEST.sha256 --exclude=MANIFEST.sha256 .' | tar xf - -C {D113}", shell=True, capture_output=True, text=True, timeout=2400)
++        log("(c) tar 41 files of hx-s113 (excluding MANIFEST.sha256) -> box", D113, "rc", r.returncode, r.stderr[-300:])
+         if r.returncode: raise RuntimeError("tar to box failed")
++        m = subprocess.run(S + ["cat /vol/hx-t22/hx-s113/MANIFEST.sha256"], capture_output=True, timeout=120)
++        if m.returncode: raise RuntimeError("MANIFEST.sha256 read failed")
++        open(f"{ROOT}/MANIFEST-hx-s113.sha256", "wb").write(m.stdout)
++        nfiles = sum(len(fs) for _, _, fs in os.walk(D113))
++        log("(c) MANIFEST-hx-s113.sha256 saved to evidence dir:", len(m.stdout.decode().splitlines()), "lines, sha", A.sha(f"{ROOT}/MANIFEST-hx-s113.sha256"),
++            "; box seed dir files:", nfiles, "; MANIFEST.sha256 in seed dir:", os.path.exists(f"{D113}/MANIFEST.sha256"))
++        RES["steps"]["c"] = {"tar_rc": r.returncode, "box_files": nfiles, "manifest_in_seed_dir": os.path.exists(f"{D113}/MANIFEST.sha256")}
++        copied = True
++
++        # (d) box checks
+         v = {}
+-        for label, cmd in (("MANIFEST", f"cd {D113} && sha256sum -c --quiet MANIFEST.sha256 && echo OK"),
+-                           ("out_sha", f"cd {D113} && sha256sum -c --quiet out/hx-s113.sha256 && echo OK"),
++        rr = subprocess.run(f"cd {D113} && sha256sum -c {ROOT}/MANIFEST-hx-s113.sha256", shell=True, capture_output=True, text=True)
++        open(f"{ROOT}/d-box-manifest-check.txt", "w").write(rr.stdout + rr.stderr)
++        ok = sum(1 for l in rr.stdout.splitlines() if l.endswith(": OK")); bad = len([l for l in rr.stdout.splitlines() if l.strip()]) - ok
++        v["MANIFEST"] = (rr.returncode == 0 and ok == 41 and bad == 0, ok, bad)
++        log(f"(d) box manifest check: {ok} of 41 OK, {bad} not OK, rc {rr.returncode}")
++        for label, cmd in (("out_sha", f"cd {D113} && sha256sum -c --quiet out/hx-s113.sha256 && echo OK"),
+                            ("keep_sha", f"cd {D113}/keep && sha256sum -c --quiet hx-s113-final.sha256 && echo OK")):
+-            rr = subprocess.run(cmd, shell=True, capture_output=True, text=True); v[label] = ("OK" in rr.stdout, rr.returncode, rr.stderr[-300:])
+-        log("(e) box sha256sum -c:", v); RES["steps"]["e_verify"] = v
+-        if not all(x[0] for x in v.values()): raise RuntimeError("box sha256sum -c failed for s113")
++            rr = subprocess.run(cmd, shell=True, capture_output=True, text=True); v[label] = ("OK" in rr.stdout and rr.returncode == 0, rr.returncode, rr.stderr[-300:])
++            log(f"(d) box sha256sum -c --quiet {label}:", v[label])
++        RES["steps"]["d_verify"] = v
++        if not all(x[0] for x in v.values()): raise RuntimeError("STOP: box sha256sum -c failed for s113; box copy kept where it is; nothing more copied")
++
++        # (e) SHA256SUMS and SHA256SUMS.weights by the driver's own rule
+         files = sorted(os.path.relpath(os.path.join(dp, f), D113) for dp, _, fs in os.walk(D113) for f in fs if not f.startswith("SHA256SUMS"))
+         small = [f for f in files if not f.startswith("keep/")]; big = [f for f in files if f.startswith("keep/")]
+         open(f"{D113}/SHA256SUMS", "w").write("".join(f"{A.sha(f'{D113}/{f}')}  {f}\n" for f in small))
+         open(f"{D113}/SHA256SUMS.weights", "w").write("".join(f"{A.sha(f'{D113}/{f}')}  {f}\n" for f in big))
+-        log(f"(e) SHA256SUMS written as the driver writes them: {len(small)} small, {len(big)} weights, {len(files)} files total")
+-        RES["steps"]["e_sums"] = [len(small), len(big), len(files)]
++        EV22 = "/workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/t22"
++        normp = lambda ps: sorted(x.replace("s113", "sNNN").replace("s112", "sNNN") for x in ps)
++        ref_small = [l.split("  ", 1)[1] for l in open(f"{EV22}/SHA256SUMS.hx-s112").read().splitlines() if l]
++        ref_big = [l.split("  ", 1)[1] for l in open(f"{EV22}/SHA256SUMS.weights.hx-s112").read().splitlines() if l]
++        e_small_eq = normp(small) == normp(ref_small); e_big_eq = normp(big) == normp(ref_big)
++        log(f"(e) SHA256SUMS written by the driver's rule: {len(small)} lines (expect 27), SHA256SUMS.weights: {len(big)} lines (expect 14); "
++            f"name sets equal to committed s112 after seed-id normalisation: SHA256SUMS {e_small_eq}, SHA256SUMS.weights {e_big_eq}")
++        RES["steps"]["e_sums"] = {"small": len(small), "weights": len(big), "files": len(files), "small_names_eq_s112_normalised": e_small_eq, "weights_names_eq_s112_normalised": e_big_eq}
+     else:
+-        log("(e) skipped: not every (b) criterion holds; nothing copied")
+-    RES["steps"]["e_copied"] = allb
++        log("(c)-(e) skipped: a (b) criterion is false (STOP); nothing copied")
++    RES["steps"]["copied"] = copied
++    save()
+ 
+-    # (f)
+-    r = subprocess.run(S + ["cat /root/wd.log; echo '--- wd.sh'; cat /root/wd.sh; echo '--- ls /root'; ls -la /root; echo '--- /root/hx'; ls -la /root/hx 2>&1"], capture_output=True, text=True, timeout=120)
+-    open(f"{ROOT}/f-inpod-wd.log", "w").write(r.stdout + r.stderr)
+-    log("(f) in-pod wd.log copied:", repr(r.stdout[:400]))
+-    # listing after the steps, to show nothing under /vol changed (compare with (a))
++    # (f) recursive listing of /vol/hx-t22 again, identical to (a)
+     a2 = psh(S, "find /vol/hx-t22 -printf '%y %s %TY-%Tm-%TdT%TH:%TM:%S %TZ %p\\n' | sort -k5", timeout=300)
+     open(f"{ROOT}/a2-listing-after.txt", "w").write(a2.stdout)
+     before = [l for l in open(f"{ROOT}/a-listing.txt").read().split("--- recursive\n")[-1].splitlines()]
+     RES["listing_unchanged_after_steps"] = (before == a2.stdout.splitlines())
+-    log("listing under /vol/hx-t22 unchanged after steps:", RES["listing_unchanged_after_steps"])
++    log("(f) listing under /vol/hx-t22 unchanged after steps:", RES["listing_unchanged_after_steps"], f"({len(before)} vs {len(a2.stdout.splitlines())} entries)")
+     save()
+ except SystemExit as e:
+     log("EXIT:", e); RES["error"] = str(e)
+@@ -244,10 +251,10 @@
+         cost = max(rate * minutes / 60, delta)
+         RES.update({"bal1": bal1, "t1": t1, "minutes": minutes, "balance_delta": delta, "cost": cost})
+         log(f"COST: minutes={minutes:.1f} rate x minutes=${rate * minutes / 60:.3f} balance {bal0}->{bal1} delta=${delta:.3f} cost=${cost:.3f} (cap ${CAP_USD})")
+-        complete = bool(RES.get("steps", {}).get("e_copied")) and all(x[0] for x in (RES.get("steps", {}).get("e_verify") or {}).values()) if RES.get("steps", {}).get("e_verify") else False
++        complete = bool(RES.get("steps", {}).get("copied")) and all(x[0] for x in (RES.get("steps", {}).get("d_verify") or {}).values()) if RES.get("steps", {}).get("d_verify") else False
+         row = "\t".join(str(x) for x in [NAME, pid, RES.get("gpu"), rate, t_created_wall, time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t1)),
+                         f"{bal0:.3f}", f"{bal1:.3f}" if bal1 is not None else "", f"{cost:.3f}",
+-                        f"headext s113 inspection pod (R-51 instruction 2; read-only on vol {VOLID}); s113_copied:{complete}; error:{RES.get('error') is not None}"])
++                        f"headext s113 copy pod (R-52 instruction 2; read-only on vol {VOLID}); s113_copied_box_verified:{complete}; error:{RES.get('error') is not None}"])
+         open(f"{ROOT}/ledger-row.tsv", "w").write(row + "\n")
+         try:
+             A.vps(f"echo {shlex.quote(row)} >> {A.LEDGER}")
+@@ -257,4 +264,4 @@
+             log("LEDGER append failed:", repr(e)[:200])
+     RES["finished"] = time.time()
+     save()
+-    log("INSPECT DONE")
++    log("COPY POD DONE")
