@@ -494,3 +494,14 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Balance walk** from $28.732: $27.23, $25.73, $24.23, $22.73.
 - **The R-50 instruction 3 diff base is now `17c7f7b`.**
 - Reviewer check line: **R-52** (comment 7781303468).
+
+**Amendment 2 record lines added under R-53 (a record, not a change; reviewer check line R-53, comment 7782931534):**
+- **s113 copy pod `pab7urodalsuf6` clean,** 2.8 min, $0.042, no write under `/vol`.
+- **s113 archived clean on volume, box and VPS;** box sums equal to the volume manifest hash for hash (41 of 41).
+- **Copy-pod kind cap note:** $1.50 by the floor; no further pod of that kind planned.
+- **hx-t23 launched at `ab5099f`** under R-52 instruction 3, cap $1.50.
+- **Cumulative GPU $79.130 recorded** (about $71.50 by balance).
+- **Envelope at caps:** $80.630, $82.130, $83.630 after hx-t23 to hx-t25.
+- **Balance walk** from $28.679: $27.18, $25.68, $24.18.
+- **VPS free-space check before hx-t24** and the 15 G stop line for the rest of the sequence.
+- Reviewer check line: **R-53** (comment 7782931534).
