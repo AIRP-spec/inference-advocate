@@ -469,3 +469,16 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Envelope:** cumulative $69.836 + 4 x $1.50 = **$75.836 at most** after hx-t25, **$9.164 under the $85 stop line** and $24.164 under the $100 ceiling (the R-49 envelope was at most $77.18).
 - **Balance walk** from $34.339 (pre-pod read before hx-t22 is fresh): $34.339 - 1.50 = $32.84, $31.34, $29.84, **$28.34 after hx-t25, $18.34 above the $10 floor**. Storage drift about $0.24/day is not in the walk.
 - Reviewer check line: **R-49** (comment 7309543718).
+
+**Amendment 2 record lines added under R-51 (a record, not a change; reviewer check line R-51, comment 7779771397):**
+- **hx-t22 pod failure** (pod `2tq1wdmn483qo6`; s112 archived clean; s113 incomplete, state unknown; in-pod watchdog inferred to have ended the pod at the 13:52:08Z deadline; box-side observers silent 13:09Z to 22:33Z, box pause inferred, unexplained).
+- **Cost:** recorded $9.234, billed $1.606 by balance delta; correction beside the row (`headext/evidence/t22/COST-CORRECTION-HX-T22.md`); the recorded basis governs the $85 line until Justin restates.
+- **hx-t22 excluded from the cap basis** as a failed pod; **cap for hx-t23 to hx-t25 $1.50, unchanged**.
+- **Cumulative GPU $79.070 recorded** ($71.442 by balance).
+- **Envelope on the recorded basis:** $79.07 + $1.50 + 3 x $1.50 = **$85.07 at caps**, $86.57 with a rerun; decided pod by pod by the per-create check.
+- **Balance walk** from $28.761: inspection $27.26, then $25.76, $24.26, $22.76 (rerun $21.26), all above the $10 floor.
+- **R-50 instruction 2 done at `b04a3c6`, no stop.**
+- **Item 9, unposted failure:** the hx-t22 failure went unposted from 2026-12-01 to 2026-12-16, against R-50 instruction 6; no PR #35 comment and no commit was made between R-50 (7311031917, 2026-12-01T12:22:09Z) and the STOP (7778697095, 2026-12-16T16:53:33Z); why no session posted it: unexplained.
+- **Item 9, missed weekly reports:** the weekly reports due 2026-12-07 and 2026-12-14 were not written; why: unexplained.
+- **Item 9, box replacement:** the box was replaced between Dec 1 and Dec 16 (file mtimes 2026-12-13 22:43Z, uptime from 2026-12-16 06:43Z) and the box copies of s109 to s112 were lost with it (restored from the VPS at `b04a3c6`, `sha256sum -c` OK); why the box was replaced: unexplained.
+- Reviewer check line: **R-51** (comment 7779771397).
