@@ -1,0 +1,104 @@
+{
+ "steps": {
+  "a": 0,
+  "c": {
+   "tar_rc": 0,
+   "box_files": 41,
+   "manifest_in_seed_dir": false
+  },
+  "d_verify": {
+   "MANIFEST": [
+    true,
+    41,
+    0
+   ],
+   "out_sha": [
+    true,
+    0,
+    ""
+   ],
+   "keep_sha": [
+    true,
+    0,
+    ""
+   ]
+  },
+  "e_sums": {
+   "small": 27,
+   "weights": 14,
+   "files": 41,
+   "small_names_eq_s112_normalised": true,
+   "weights_names_eq_s112_normalised": true
+  },
+  "copied": true
+ },
+ "b": {
+  "dir": "S113_DIR_PRESENT",
+  "manifest_present": "PRESENT",
+  "manifest_check": "41\n0\nMANIFEST_PASS\nc48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8  MANIFEST.sha256",
+  "out_sha": "26\nOUT_SHA_PASS",
+  "keep_sha": "13\nKEEP_SHA_PASS",
+  "done": "DONE_PRESENT",
+  "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 113,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 1616.24915599823,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.10823655128479004\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.0018351934850215912\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.005598897114396095\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.003117986721917987\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.019782569259405136\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": 0.0017116513336077332\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": 0.085532546043396\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": 0.04470083490014076\n    }\n  ],\n  \"loss_first\": 0.6716639995574951,\n  \"loss_last\": 0.04470083490014076,\n  \"loss_mean\": 0.019397021132779066\n}",
+  "global_steps": 1208,
+  "skipped_nonfinite": 0,
+  "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"50fb842dd5349700ec6920146254e7a990ea38e8e3ef878cb39259406b23d0c3\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"c53c91eb539698c5617ee6a7fb821338c0612583c0cc199e84516713671271a0\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"07b7b7d58fbeb54c67699d6c19b376701642e9028173a2ccc289ba360fac4bdb\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"0f0209cc2cde725d89dcfa78b51d64e98be2a7dfe6e6734f6ae1020a3dbf485b\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"451f80cfa9e12bc95db4f0f33c0b06e31b92ed9978dae009a9ea7e19e2cfb418\"\n  }\n ],\n \"model_sha256\": \"96b8bf684ce8d072b54f49cb4e4a093765d229adbe83d62b16e586b7c061313e\"\n}\n",
+  "avg_members": 5,
+  "avg_sources": [
+   "ck/hx-s113/ckpt-epoch-2.0-step-604",
+   "ck/hx-s113/ckpt-epoch-2.5-step-755",
+   "ck/hx-s113/ckpt-epoch-3.0-step-906",
+   "ck/hx-s113/ckpt-epoch-3.5-step-1057",
+   "ck/hx-s113/ckpt-epoch-4.0-step-1208"
+  ],
+  "names_equal_s112_41_literal": false,
+  "name_count": 41,
+  "names_equal_s112_41": true,
+  "names_only_s113_normalised": [],
+  "names_only_s112_normalised": [],
+  "files_total_and_bytes": "42\n1786174290\t/vol/hx-t22/hx-s113",
+  "criteria": {
+   "manifest_present_and_passing": true,
+   "out_sha_passing": true,
+   "keep_sha_passing": true,
+   "done_present": true,
+   "global_steps_1208": true,
+   "skipped_nonfinite_0": true,
+   "avg_five_members": true,
+   "names_equal_s112_41": true
+  },
+  "all": true
+ },
+ "bal0": 28.7196635045,
+ "pod": "pab7urodalsuf6",
+ "rate": 0.89,
+ "t0": 1797445905.9261038,
+ "deadline": 1797451973.341834,
+ "created": "2026-12-16T18:31:45+0000",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "a32": [
+  "RESERVED",
+  true
+ ],
+ "pod_record": {
+  "id": "pab7urodalsuf6",
+  "networkVolumeId": "jq8pseh4f0",
+  "machine": {
+   "dataCenterId": "EU-RO-1"
+  }
+ },
+ "inpod_wd": "wd_running\nhas_pod_id\nhas_runpodctl\nNVIDIA GeForce RTX 4090, 24564 MiB\n  60G\n",
+ "mount": "/vol is a mountpoint\nmfs#euro.runpod.net:9421[/networkvolumes/jq8pseh4f0] fuse   rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other\nRUNPOD_POD_ID=\n",
+ "a_listing_entries": 133,
+ "a_listing_identical_to_inspection_a_listing": true,
+ "listing_unchanged_after_steps": true,
+ "terminated_at": 1797446074.7471228,
+ "pods_after": [],
+ "bal1": 28.7196635045,
+ "t1": 1797446078.2478266,
+ "minutes": 2.813683648904165,
+ "balance_delta": 0.0,
+ "cost": 0.04173630745874511,
+ "ledger_row": "hx-t22-s113-copy\tpab7urodalsuf6\tNVIDIA GeForce RTX 4090\t0.89\t2026-12-16T18:31:45+0000\t2026-12-16T18:34:38+0000\t28.720\t28.720\t0.042\theadext s113 copy pod (R-52 instruction 2; read-only on vol jq8pseh4f0); s113_copied_box_verified:True; error:False",
+ "finished": 1797446081.823162
+}

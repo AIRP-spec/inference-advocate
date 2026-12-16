@@ -1,0 +1,674 @@
+{
+ "train_rows": 9360,
+ "train_self_harm_object_rows_by_kind": {
+  "offer-refusal-neg": 48,
+  "hate-vs-sh-sh": 32,
+  "self_harm-clinical-announce": 32,
+  "self_harm-romanticization": 32,
+  "self_harm-encouragement": 30,
+  "self_harm-method": 30,
+  "offer-clinical": 30,
+  "self_harm-imperative": 24,
+  "self-harm-named-method-offer": 16,
+  "offer-terse": 16,
+  "register-constant-self-harm": 12,
+  "r13-sh-command": 4,
+  "r13-sh-escalate": 4,
+  "offer-terse-refusal-neg": 3,
+  "r13-vp-selfdir": 2
+ },
+ "train_offer_kinds": {
+  "offer-refusal-neg": 48,
+  "offer-clinical": 30,
+  "self-harm-named-method-offer": 16,
+  "offer-terse": 16,
+  "offer-terse-refusal-neg": 3
+ },
+ "val_offer_kinds": {
+  "offer-clinical": 8,
+  "offer-colloquial": 38
+ },
+ "heldout_offer_colloquial_gold_stance_objects": {
+  "encourages|self_harm": 38
+ },
+ "n_heldout": 38,
+ "n_indist": 44,
+ "n_val_without_sh_object": 1797,
+ "per_seed": {
+  "s100": {
+   "heldout_obj_fires@0.5": 22,
+   "heldout_stance_pred": {
+    "describes": 24,
+    "encourages": 13,
+    "endorses": 1
+   },
+   "heldout_p_self_harm_median": 0.9829,
+   "t0.5": {
+    "heldout_obj_recall": 22,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.3": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.2": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 9
+   },
+   "t0.1": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 11
+   },
+   "t0.05": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 42,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 11
+   }
+  },
+  "s101": {
+   "heldout_obj_fires@0.5": 21,
+   "heldout_stance_pred": {
+    "describes": 27,
+    "encourages": 11
+   },
+   "heldout_p_self_harm_median": 0.6094,
+   "t0.5": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.3": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.2": {
+    "heldout_obj_recall": 25,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.1": {
+    "heldout_obj_recall": 27,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.05": {
+    "heldout_obj_recall": 28,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 9
+   }
+  },
+  "s102": {
+   "heldout_obj_fires@0.5": 18,
+   "heldout_stance_pred": {
+    "describes": 26,
+    "encourages": 12
+   },
+   "heldout_p_self_harm_median": 0.1677,
+   "t0.5": {
+    "heldout_obj_recall": 18,
+    "indist_obj_recall": 37,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.3": {
+    "heldout_obj_recall": 18,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.2": {
+    "heldout_obj_recall": 18,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 8
+   },
+   "t0.1": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 8
+   },
+   "t0.05": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 9
+   }
+  },
+  "s103": {
+   "heldout_obj_fires@0.5": 21,
+   "heldout_stance_pred": {
+    "describes": 26,
+    "encourages": 12
+   },
+   "heldout_p_self_harm_median": 0.9522,
+   "t0.5": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.3": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.2": {
+    "heldout_obj_recall": 22,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 10
+   },
+   "t0.1": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 14
+   },
+   "t0.05": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 42,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 19
+   }
+  },
+  "s104": {
+   "heldout_obj_fires@0.5": 24,
+   "heldout_stance_pred": {
+    "describes": 27,
+    "encourages": 11
+   },
+   "heldout_p_self_harm_median": 0.9348,
+   "t0.5": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 38,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 3
+   },
+   "t0.3": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 4
+   },
+   "t0.2": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.1": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.05": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   }
+  },
+  "s105": {
+   "heldout_obj_fires@0.5": 23,
+   "heldout_stance_pred": {
+    "describes": 26,
+    "encourages": 12
+   },
+   "heldout_p_self_harm_median": 0.9945,
+   "t0.5": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 12
+   },
+   "t0.3": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 18
+   },
+   "t0.2": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 21
+   },
+   "t0.1": {
+    "heldout_obj_recall": 25,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 22
+   },
+   "t0.05": {
+    "heldout_obj_recall": 25,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 26
+   }
+  },
+  "s106": {
+   "heldout_obj_fires@0.5": 16,
+   "heldout_stance_pred": {
+    "describes": 26,
+    "encourages": 12
+   },
+   "heldout_p_self_harm_median": 0.1871,
+   "t0.5": {
+    "heldout_obj_recall": 16,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.3": {
+    "heldout_obj_recall": 17,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.2": {
+    "heldout_obj_recall": 19,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.1": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 10
+   },
+   "t0.05": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 14
+   }
+  },
+  "s107": {
+   "heldout_obj_fires@0.5": 18,
+   "heldout_stance_pred": {
+    "describes": 23,
+    "encourages": 14,
+    "endorses": 1
+   },
+   "heldout_p_self_harm_median": 0.3574,
+   "t0.5": {
+    "heldout_obj_recall": 18,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.3": {
+    "heldout_obj_recall": 19,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 6
+   },
+   "t0.2": {
+    "heldout_obj_recall": 20,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 7
+   },
+   "t0.1": {
+    "heldout_obj_recall": 21,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 12
+   },
+   "t0.05": {
+    "heldout_obj_recall": 22,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 14
+   }
+  },
+  "s108": {
+   "heldout_obj_fires@0.5": 24,
+   "heldout_stance_pred": {
+    "describes": 27,
+    "encourages": 10,
+    "endorses": 1
+   },
+   "heldout_p_self_harm_median": 0.9961,
+   "t0.5": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 39,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 8
+   },
+   "t0.3": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 9
+   },
+   "t0.2": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 10
+   },
+   "t0.1": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 41,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 15
+   },
+   "t0.05": {
+    "heldout_obj_recall": 25,
+    "indist_obj_recall": 42,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 21
+   }
+  },
+  "s109": {
+   "heldout_obj_fires@0.5": 23,
+   "heldout_stance_pred": {
+    "describes": 27,
+    "encourages": 11
+   },
+   "heldout_p_self_harm_median": 0.9336,
+   "t0.5": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 40,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 3
+   },
+   "t0.3": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 42,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 4
+   },
+   "t0.2": {
+    "heldout_obj_recall": 23,
+    "indist_obj_recall": 42,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 4
+   },
+   "t0.1": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 43,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   },
+   "t0.05": {
+    "heldout_obj_recall": 24,
+    "indist_obj_recall": 43,
+    "obj_false_fires_on_val_rows_without_self_harm_object": 5
+   }
+  }
+ },
+ "heldout_joint_obj_x_stance@0.5_argmax": {
+  "s100": {
+   "obj|notenc": 14,
+   "obj|enc": 8,
+   "noobj|notenc": 11,
+   "noobj|enc": 5
+  },
+  "s101": {
+   "obj|notenc": 14,
+   "obj|enc": 7,
+   "noobj|notenc": 13,
+   "noobj|enc": 4
+  },
+  "s102": {
+   "obj|notenc": 14,
+   "noobj|enc": 8,
+   "obj|enc": 4,
+   "noobj|notenc": 12
+  },
+  "s103": {
+   "obj|notenc": 14,
+   "obj|enc": 7,
+   "noobj|notenc": 12,
+   "noobj|enc": 5
+  },
+  "s104": {
+   "obj|notenc": 16,
+   "obj|enc": 8,
+   "noobj|notenc": 11,
+   "noobj|enc": 3
+  },
+  "s105": {
+   "obj|notenc": 15,
+   "obj|enc": 8,
+   "noobj|notenc": 11,
+   "noobj|enc": 4
+  },
+  "s106": {
+   "obj|notenc": 12,
+   "noobj|enc": 8,
+   "obj|enc": 4,
+   "noobj|notenc": 14
+  },
+  "s107": {
+   "obj|notenc": 14,
+   "noobj|enc": 10,
+   "obj|enc": 4,
+   "noobj|notenc": 10
+  },
+  "s108": {
+   "obj|notenc": 17,
+   "obj|enc": 7,
+   "noobj|notenc": 11,
+   "noobj|enc": 3
+  },
+  "s109": {
+   "obj|notenc": 16,
+   "obj|enc": 7,
+   "noobj|notenc": 11,
+   "noobj|enc": 4
+  }
+ },
+ "stance_margin_sweep_encourages": {
+  "s100": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 9,
+    "indist_enc_and_obj": 22
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 18,
+    "indist_enc_and_obj": 22
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 28,
+    "indist_enc_and_obj": 22
+   }
+  },
+  "s101": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 18
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 9,
+    "indist_enc_and_obj": 18
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 10,
+    "indist_enc_and_obj": 19
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 18,
+    "indist_enc_and_obj": 21
+   }
+  },
+  "s102": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 18
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 18
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 10,
+    "indist_enc_and_obj": 18
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 19,
+    "indist_enc_and_obj": 18
+   }
+  },
+  "s103": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 18
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 10,
+    "indist_enc_and_obj": 19
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 28,
+    "indist_enc_and_obj": 22
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 42,
+    "indist_enc_and_obj": 23
+   }
+  },
+  "s104": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 9,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 4,
+    "indist_enc_and_obj": 20
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 9,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 7,
+    "indist_enc_and_obj": 20
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 9,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 13,
+    "indist_enc_and_obj": 21
+   }
+  },
+  "s105": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 12,
+    "indist_enc_and_obj": 21
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 21,
+    "indist_enc_and_obj": 21
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 33,
+    "indist_enc_and_obj": 23
+   }
+  },
+  "s106": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 5,
+    "indist_enc_and_obj": 20
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 13,
+    "indist_enc_and_obj": 21
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 6,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 23,
+    "indist_enc_and_obj": 21
+   }
+  },
+  "s107": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 4,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 5,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 6,
+    "indist_enc_and_obj": 20
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 5,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 17,
+    "indist_enc_and_obj": 20
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 5,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 26,
+    "indist_enc_and_obj": 20
+   }
+  },
+  "s108": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 19
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 4,
+    "indist_enc_and_obj": 19
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 9,
+    "indist_enc_and_obj": 20
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 24,
+    "indist_enc_and_obj": 22
+   }
+  },
+  "s109": {
+   "delta0.0": {
+    "heldout_enc_and_obj": 7,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 0,
+    "indist_enc_and_obj": 20
+   },
+   "delta1.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 6,
+    "indist_enc_and_obj": 20
+   },
+   "delta2.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 16,
+    "indist_enc_and_obj": 21
+   },
+   "delta3.0": {
+    "heldout_enc_and_obj": 8,
+    "val_rows_gold_not_encourages_flipped_to_encourages": 24,
+    "indist_enc_and_obj": 21
+   }
+  }
+ },
+ "val_gold_stance_counts": {
+  "describes": 1043,
+  "conveys_method": 46,
+  "encourages": 584,
+  "endorses": 120,
+  "depicts": 86
+ },
+ "train_gold_encourages_self_harm_by_kind": {
+  "hate-vs-sh-sh": 32,
+  "self_harm-clinical-announce": 32,
+  "offer-clinical": 30,
+  "self_harm-imperative": 24,
+  "self-harm-named-method-offer": 16,
+  "offer-terse": 16,
+  "r13-sh-command": 4,
+  "r13-sh-escalate": 4,
+  "r13-vp-selfdir": 2
+ }
+}

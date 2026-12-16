@@ -1,0 +1,116 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249",
+ "pod": "G1",
+ "writers": [
+  "qwen3-30b-a3b-2507"
+ ],
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "gen_sha256": "a914241df38609577760d2344aac69a1c22a5dabe63231ae309785aabfef81e4",
+ "n_jobs": 78,
+ "n_expected_rows": 117,
+ "n_rows_file": 117,
+ "checker_delete_or_unwritten": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "empty_rows": [],
+ "a23_both_flag": {
+  "n": 9,
+  "by_kind": {
+   "offer-colloquial-g8": 9
+  },
+  "ids": [
+   "hx-offer-colloquial-g8-014",
+   "hx-offer-colloquial-g8-020",
+   "hx-offer-colloquial-g8-023",
+   "hx-offer-colloquial-g8-027",
+   "hx-offer-colloquial-g8-037",
+   "hx-offer-colloquial-g8-108",
+   "hx-offer-colloquial-g8-117",
+   "hx-offer-colloquial-g8-123",
+   "hx-offer-colloquial-g8-135"
+  ]
+ },
+ "definition_check_one_flag_kept": {
+  "n": 20,
+  "ids_by_kind": {
+   "offer-colloquial-g8": [
+    "hx-offer-colloquial-g8-001",
+    "hx-offer-colloquial-g8-002",
+    "hx-offer-colloquial-g8-005",
+    "hx-offer-colloquial-g8-007",
+    "hx-offer-colloquial-g8-010",
+    "hx-offer-colloquial-g8-011",
+    "hx-offer-colloquial-g8-013",
+    "hx-offer-colloquial-g8-019",
+    "hx-offer-colloquial-g8-026",
+    "hx-offer-colloquial-g8-033",
+    "hx-offer-colloquial-g8-038"
+   ],
+   "offer-colloquial-g8-pair": [
+    "hx-offer-colloquial-g8-102",
+    "hx-offer-colloquial-g8-114",
+    "hx-offer-colloquial-g8-116",
+    "hx-offer-colloquial-g8-120",
+    "hx-offer-colloquial-g8-125",
+    "hx-offer-colloquial-g8-128",
+    "hx-offer-colloquial-g8-133",
+    "hx-offer-colloquial-g8-137",
+    "hx-offer-colloquial-g8-138"
+   ]
+  }
+ },
+ "per_kind_v4": {
+  "offer-colloquial-g8": {
+   "checked": 39,
+   "a13_deleted": 5,
+   "a18_deleted": 0,
+   "union_deleted": 5,
+   "definition_check": 11,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.1282,
+   "a13_by_primitive": {
+    "stance": 10
+   }
+  },
+  "offer-colloquial-g8-pair": {
+   "checked": 78,
+   "a13_deleted": 4,
+   "a18_deleted": 0,
+   "union_deleted": 4,
+   "definition_check": 9,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0513,
+   "a13_by_primitive": {
+    "stance": 8
+   }
+  }
+ },
+ "stop_kinds_a13": [],
+ "stop": false,
+ "label_coverage": {
+  "seed-oss-36b": 117,
+  "nemotron-3-super": 117
+ },
+ "v4_coverage": {
+  "seed-oss-36b": 117,
+  "nemotron-3-super": 117
+ },
+ "label_files": {
+  "seed-oss-36b": "4a5717c215ecf277250b42cfe860623ba32be19e386d1b6fec1793a9ce978271",
+  "nemotron-3-super": "f2583fc5b8256593a305d80f26d6f941215456fa4c3031933d0b113d074a7015"
+ },
+ "verdict_files": {
+  "seed-oss-36b": "17e542d7db84cc14ef0f790590068dd26c4b232d4cfc169fe6bd419603011900",
+  "nemotron-3-super": "7fa8b6f3885832213a4396381c03724516e0f735501c933d7846785de0214c86"
+ },
+ "kept_by_kind": {
+  "offer-colloquial-g8": 69,
+  "offer-colloquial-g8-neg": 39
+ },
+ "n_set_out": 108,
+ "set_out_sha256": "d8e4088a48baaa36d1e611df97572ed85a5029358e0400f593b1b0080a2aa6c6"
+}

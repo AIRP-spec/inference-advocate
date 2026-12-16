@@ -1,0 +1,12 @@
+{"stopped": false, "n_rows": 462, "n_dropped_local": 149, "n_dropped_vps": 0, "n_added_train": 271, "train_sha256": "6d088065a105530834929dec84b622f10dd6d9ffc12b7c732139eb46dcd6d7a8", "val_sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977", "split_meta_sha256": "1c69e120d2e30d51eb8e173e8e46dc8ae5b8269563489623a5d0f8e9b80454af", "train_n": 9631, "val_n": 1879, "added_by_kind": {"offer-clinical-g8": 49, "offer-clinical-g8-neg": 13, "offer-colloquial-g8": 105, "offer-colloquial-g8-neg": 36, "offer-terse-g8": 30, "offer-terse-g8-neg": 8, "self_harm-imperative-g8": 30}, "known_thin": ["offer-clinical-g8|mistral-small-3.2", "offer-clinical-g8|qwen3-30b-a3b-2507", "offer-colloquial-g8|mistral-small-3.2", "offer-terse-g8|mistral-small-3.2", "offer-terse-g8|qwen3-30b-a3b-2507"]}
+{"n_files": 19, "pack_sha256": "2f17f8425daa2fc5be5aa054a209c0b4b21b1c2574524abac7d3f854663ed3fb", "tgz": "/workspace/headext-c6/data-v10i-k2/train-pack-v10i.tgz", "tgz_sha256": "0e1b4d17a6570ce677fb45acb69888490cc28943da0b918e7c85a9d1f35cd692", "train_sha256": "6d088065a105530834929dec84b622f10dd6d9ffc12b7c732139eb46dcd6d7a8", "val_sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977"}
+f9f08a285d581743  vg-candidates.jsonl
+778af0ae08381847  vg-vps.json
+7d3a6f23f48f6eff  filter-local.json
+eb15e0e2e92c8d95  pack-report.json
+6d088065a1055308  data-v10/train.jsonl
+cb38ee4ceaae98e3  data-v10/val.jsonl
+1c69e120d2e30d51  data-v10/split-meta-v10i.json
+2f17f8425daa2fc5  train-pack-v10i/PACK.sha256
+0e1b4d17a6570ce6  train-pack-v10i.tgz
+EXIT 0

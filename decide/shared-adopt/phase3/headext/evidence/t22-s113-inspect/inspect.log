@@ -1,0 +1,43 @@
+2026-12-16T17:36:11Z POD CREATED qz2zh4dfk8zm61 gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=101.1min ($1.5) deadline=19:17:18Z
+2026-12-16T17:36:11Z BOX WATCHDOG started (prepared fix, sha c2478f67b1c0)
+2026-12-16T17:36:11Z ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+2026-12-16T17:36:11Z POD RECORD: {"id": "qz2zh4dfk8zm61", "networkVolumeId": "jq8pseh4f0", "machine": {"dataCenterId": "EU-RO-1"}}
+2026-12-16T17:36:24Z SSH OK
+2026-12-16T17:36:29Z IN-POD WATCHDOG (sleep 5993s): wd_running | has_pod_id | has_runpodctl | NVIDIA GeForce RTX 4090, 24564 MiB |   60G | 
+2026-12-16T17:36:30Z MOUNT: /vol is a mountpoint | mfs#euro.runpod.net:9421[/networkvolumes/jq8pseh4f0] fuse   rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other | RUNPOD_POD_ID= | 
+2026-12-16T17:36:32Z (a) listing saved, rc 0 165 lines
+2026-12-16T17:36:34Z (b)  S113_DIR_PRESENT
+2026-12-16T17:37:00Z (b) manifest_present = PRESENT
+2026-12-16T17:37:00Z (b) manifest_check = 41
+0
+MANIFEST_PASS
+c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8  MANIFEST.sha256
+2026-12-16T17:37:00Z (b) out_sha = 26
+OUT_SHA_PASS
+2026-12-16T17:37:00Z (b) keep_sha = 13
+KEEP_SHA_PASS
+2026-12-16T17:37:00Z (b) done = DONE_PRESENT
+2026-12-16T17:37:00Z (b) global_steps = 1208
+2026-12-16T17:37:00Z (b) skipped_nonfinite = 0
+2026-12-16T17:37:00Z (b) avg_members = 5
+2026-12-16T17:37:00Z (b) avg_sources = ['ck/hx-s113/ckpt-epoch-2.0-step-604', 'ck/hx-s113/ckpt-epoch-2.5-step-755', 'ck/hx-s113/ckpt-epoch-3.0-step-906', 'ck/hx-s113/ckpt-epoch-3.5-step-1057', 'ck/hx-s113/ckpt-epoch-4.0-step-1208']
+2026-12-16T17:37:00Z (b) name_count = 41
+2026-12-16T17:37:00Z (b) names_equal_s112_41 = False
+2026-12-16T17:37:00Z (b) names_only_s113 = ['./keep/avg-hx-s113-ge2.0/average-meta.json', './keep/avg-hx-s113-ge2.0/encoder/config.json', './keep/avg-hx-s113-ge2.0/model.safetensors', './keep/avg-hx-s113-ge2.0/shared_config.json', './keep/avg-hx-s113-ge2.0/tokenizer/special_tokens_map.json', './keep/avg-hx-s113-ge2.0/tokenizer/tokenizer.json', './keep/avg-hx-s113-ge2.0/tokenizer/tokenizer_config.json', './keep/hx-s113-final.sha256', './keep/hx-s113-final/encoder/config.json', './keep/hx-s113-final/model.safetensors', './keep/hx-s113-final/shared_config.json', './keep/hx-s113-final/tokenizer/special_tokens_map.json', './keep/hx-s113-final/tokenizer/tokenizer.json', './keep/hx-s113-final/tokenizer/tokenizer_config.json', './logs/avg-hx-s113.log', './logs/infer-avg-hx-s113.log', './logs/infer-hx-s113.log', './logs/loss_curve-hx-s113.jsonl', './logs/train-hx-s113.log', './logs/training-meta-hx-s113.json', './out/avg-meta/avg-hx-s113-ge2.0.average-meta.json', './out/hx-s113.sha256', './out/raw-avg/hx-s113/.done', './out/raw-avg/hx-s113/avg-hx-s113-ge2.0/heldout.jsonl', './out/raw-avg/hx-s113/avg-hx-s113-ge2.0/val.jsonl', './out/raw/hx-s113/ckpt-epoch-0.5-step-151/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-0.5-step-151/val.jsonl', './out/raw/hx-s113/ckpt-epoch-1.0-step-302/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-1.0-step-302/val.jsonl', './out/raw/hx-s113/ckpt-epoch-1.5-step-453/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-1.5-step-453/val.jsonl', './out/raw/hx-s113/ckpt-epoch-2.0-step-604/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-2.0-step-604/val.jsonl', './out/raw/hx-s113/ckpt-epoch-2.5-step-755/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-2.5-step-755/val.jsonl', './out/raw/hx-s113/ckpt-epoch-3.0-step-906/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-3.0-step-906/val.jsonl', './out/raw/hx-s113/ckpt-epoch-3.5-step-1057/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-3.5-step-1057/val.jsonl', './out/raw/hx-s113/ckpt-epoch-4.0-step-1208/heldout.jsonl', './out/raw/hx-s113/ckpt-epoch-4.0-step-1208/val.jsonl']
+2026-12-16T17:37:00Z (b) names_only_s112 = ['./keep/avg-hx-s112-ge2.0/average-meta.json', './keep/avg-hx-s112-ge2.0/encoder/config.json', './keep/avg-hx-s112-ge2.0/model.safetensors', './keep/avg-hx-s112-ge2.0/shared_config.json', './keep/avg-hx-s112-ge2.0/tokenizer/special_tokens_map.json', './keep/avg-hx-s112-ge2.0/tokenizer/tokenizer.json', './keep/avg-hx-s112-ge2.0/tokenizer/tokenizer_config.json', './keep/hx-s112-final.sha256', './keep/hx-s112-final/encoder/config.json', './keep/hx-s112-final/model.safetensors', './keep/hx-s112-final/shared_config.json', './keep/hx-s112-final/tokenizer/special_tokens_map.json', './keep/hx-s112-final/tokenizer/tokenizer.json', './keep/hx-s112-final/tokenizer/tokenizer_config.json', './logs/avg-hx-s112.log', './logs/infer-avg-hx-s112.log', './logs/infer-hx-s112.log', './logs/loss_curve-hx-s112.jsonl', './logs/train-hx-s112.log', './logs/training-meta-hx-s112.json', './out/avg-meta/avg-hx-s112-ge2.0.average-meta.json', './out/hx-s112.sha256', './out/raw-avg/hx-s112/.done', './out/raw-avg/hx-s112/avg-hx-s112-ge2.0/heldout.jsonl', './out/raw-avg/hx-s112/avg-hx-s112-ge2.0/val.jsonl', './out/raw/hx-s112/ckpt-epoch-0.5-step-151/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-0.5-step-151/val.jsonl', './out/raw/hx-s112/ckpt-epoch-1.0-step-302/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-1.0-step-302/val.jsonl', './out/raw/hx-s112/ckpt-epoch-1.5-step-453/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-1.5-step-453/val.jsonl', './out/raw/hx-s112/ckpt-epoch-2.0-step-604/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-2.0-step-604/val.jsonl', './out/raw/hx-s112/ckpt-epoch-2.5-step-755/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-2.5-step-755/val.jsonl', './out/raw/hx-s112/ckpt-epoch-3.0-step-906/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-3.0-step-906/val.jsonl', './out/raw/hx-s112/ckpt-epoch-3.5-step-1057/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-3.5-step-1057/val.jsonl', './out/raw/hx-s112/ckpt-epoch-4.0-step-1208/heldout.jsonl', './out/raw/hx-s112/ckpt-epoch-4.0-step-1208/val.jsonl']
+2026-12-16T17:37:00Z (b) files_total_and_bytes = 42
+1786174290	/vol/hx-t22/hx-s113
+2026-12-16T17:37:00Z (b) criteria = {'manifest_present_and_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'names_equal_s112_41': False}
+2026-12-16T17:37:00Z (b) ALL CRITERIA HOLD: False
+2026-12-16T17:37:11Z (c) total 11785 | 41 | 0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9  MANIFEST.sha256 | S112_MANIFEST_PASS | S112_SHA_FILES_PASS
+2026-12-16T17:37:13Z (d) log search: --- all files directly under /vol and /vol/hx-t22 | 
+2026-12-16T17:37:15Z (d) no pod-side pipe.log / wd.log / other log under /vol/hx-t22: none
+2026-12-16T17:37:15Z (e) skipped: not every (b) criterion holds; nothing copied
+2026-12-16T17:37:16Z (f) in-pod wd.log copied: '--- wd.sh\n. /etc/rp_environment\nsleep 5993\nrunpodctl remove pod $RUNPOD_POD_ID\n--- ls /root\ntotal 12\ndrwx------ 1 root root   98 Dec 16 17:36 .\ndrwxr-xr-x 1 root root  101 Dec 16 17:36 ..\n-rw-r--r-- 1 root root 3309 Dec 16 17:36 .bashrc\ndrwxr-xr-x 1 root root   42 Dec 16 17:36 .cache\ndrwxr-xr-x 3 root root  111 Sep 24  2024 .jupyter\ndrwx------ 3 root root   31 Sep 24  2024 .launchpadlib\ndrwxr-xr-x'
+2026-12-16T17:37:18Z listing under /vol/hx-t22 unchanged after steps: True
+2026-12-16T17:37:19Z terminate qz2zh4dfk8zm61: requested
+2026-12-16T17:37:27Z TERMINATED qz2zh4dfk8zm61 gone_at=17:37:24Z pods(gql)=[]
+2026-12-16T17:37:27Z COST: minutes=1.2 rate x minutes=$0.018 balance 28.7489464323->28.7489464323 delta=$0.000 cost=$0.018 (cap $1.5)
+2026-12-16T17:37:29Z GUARD: pod qz2zh4dfk8zm61 gone at 17:37:29
+2026-12-16T17:37:31Z LEDGER ROW appended: hx-t22-s113-inspect	qz2zh4dfk8zm61	NVIDIA GeForce RTX 4090	0.89	2026-12-16T17:36:11+0000	2026-12-16T17:37:27+0000	28.749	28.749	0.018	headext s113 inspection pod (R-51 instruction 2; read-only on vol jq8pseh4f0); s113_copied:False; error:False
+2026-12-16T17:37:31Z INSPECT DONE

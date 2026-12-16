@@ -1,0 +1,18 @@
+04:40:05 POD G1 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 78} rows={'qwen3-30b-a3b-2507': 117}
+04:40:43 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=58G vps_free=83G balance=$47.36 cumulative=$57.28 +cap $1.5 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+04:40:43 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 20 min; cap $1.5
+04:40:43 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+04:40:47 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+04:40:47 ESTIMATE 35 min = $1.453 at $2.49/h vs cap $1.5
+04:42:14 POD G1 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 78} rows={'qwen3-30b-a3b-2507': 117}
+04:42:53 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=58G vps_free=83G balance=$47.36 cumulative=$57.28 +cap $1.5 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+04:42:53 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 20 min; cap $1.5
+04:42:53 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+04:42:57 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+04:42:57 ESTIMATE 35 min = $1.453 at $2.49/h vs cap $1.5

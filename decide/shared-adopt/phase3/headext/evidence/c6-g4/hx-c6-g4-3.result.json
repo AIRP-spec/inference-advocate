@@ -1,0 +1,39 @@
+{
+ "pod": "c48pdqi9lj254r",
+ "results": {
+  "items": {
+   "n_rows": 99,
+   "n_empty": 0,
+   "n_items": 99,
+   "items_sha256": "a0affa29e7aa415a352b03710c992818157f013c74797c62c360a0013ad50382"
+  },
+  "label-seed-oss-36b-items-gen.jsonl": "complete",
+  "contradict-seed-oss-36b": {
+   "checker": "seed-oss-36b",
+   "prompt": "v4",
+   "n_rows": 99,
+   "n_todo": 99,
+   "n_written": 99,
+   "n_invalid": 0,
+   "n_error": 0,
+   "stop_reason": "complete",
+   "elapsed_seconds": 6.0,
+   "n_true": 2
+  },
+  "checker_delete_rc": 0,
+  "archive_pre_terminate": [
+   10,
+   10
+  ]
+ },
+ "cost": 0.500313162806299,
+ "bal0": 38.7710327779,
+ "bal1": 38.4397072112,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 66.19199999999998,
+ "minutes": 11.159401400883992,
+ "signed": "e1b5edfdbf519fb7f7800c414eece842646d937f",
+ "t0": 1796031244.5884473,
+ "t1": 1796031914.1525314
+}

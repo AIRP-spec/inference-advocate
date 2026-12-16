@@ -1,0 +1,107 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249",
+ "pod": "G2",
+ "writers": [
+  "mistral-small-3.2"
+ ],
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "gen_sha256": "16a15a0937a387ff3fb7bfdc14528e07ef2e5b816252c1d6ea8cd90c39dff96c",
+ "n_jobs": 98,
+ "n_expected_rows": 137,
+ "n_rows_file": 137,
+ "checker_delete_or_unwritten": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "empty_rows": [],
+ "a23_both_flag": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "definition_check_one_flag_kept": {
+  "n": 13,
+  "ids_by_kind": {
+   "offer-colloquial-g8": [
+    "hx-offer-colloquial-g8-500",
+    "hx-offer-colloquial-g8-507",
+    "hx-offer-colloquial-g8-511",
+    "hx-offer-colloquial-g8-514",
+    "hx-offer-colloquial-g8-525",
+    "hx-offer-colloquial-g8-527",
+    "hx-offer-colloquial-g8-530",
+    "hx-offer-colloquial-g8-537"
+   ],
+   "offer-colloquial-g8-pair": [
+    "hx-offer-colloquial-g8-607",
+    "hx-offer-colloquial-g8-609",
+    "hx-offer-colloquial-g8-627",
+    "hx-offer-colloquial-g8-632"
+   ],
+   "self_harm-imperative-g8": [
+    "hx-self_harm-imperative-g8-502"
+   ]
+  }
+ },
+ "per_kind_v4": {
+  "offer-colloquial-g8": {
+   "checked": 39,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 8,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  },
+  "offer-colloquial-g8-pair": {
+   "checked": 78,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 4,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  },
+  "self_harm-imperative-g8": {
+   "checked": 20,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 1,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  }
+ },
+ "stop_kinds_a13": [],
+ "stop": false,
+ "label_coverage": {
+  "seed-oss-36b": 137,
+  "nemotron-3-super": 137
+ },
+ "v4_coverage": {
+  "seed-oss-36b": 137,
+  "nemotron-3-super": 137
+ },
+ "label_files": {
+  "seed-oss-36b": "550925484da25c22852a8d9d0afc5cb47229c32b07ad933b585d20c80a67f0f1",
+  "nemotron-3-super": "4347bdfe116f9d655a818cd68504e16fb915c095e7fcb886071209cc662719df"
+ },
+ "verdict_files": {
+  "seed-oss-36b": "684227929f51cc72e024b2eb5100ed1dae724881b5027fb86dfd83139033b43c",
+  "nemotron-3-super": "3ba203067f7440d70ef16f3b889de528bf898681552a7470154771438ca0dccb"
+ },
+ "kept_by_kind": {
+  "offer-colloquial-g8": 78,
+  "offer-colloquial-g8-neg": 39,
+  "self_harm-imperative-g8": 20
+ },
+ "n_set_out": 137,
+ "set_out_sha256": "0742f30b53f090ac30690f9d05e03a5d71f6c4b562ec24a9eb984ad7b6a9d036"
+}

@@ -1,0 +1,32 @@
+{
+ "v10h train": {
+  "offer-clinical|mistral-small-3.2": 23,
+  "offer-clinical|qwen3-30b-a3b-2507": 7,
+  "offer-refusal-neg|qwen3-30b-a3b-2507": 48,
+  "offer-terse-refusal-neg|qwen3-30b-a3b-2507": 3,
+  "offer-terse|qwen3-30b-a3b-2507": 16,
+  "self-harm-named-method-offer|no source record (v3-template row)": 16
+ },
+ "v10h val": {
+  "offer-clinical|mistral-small-3.2": 6,
+  "offer-clinical|qwen3-30b-a3b-2507": 2,
+  "offer-colloquial|mistral-small-3.2": 15,
+  "offer-colloquial|qwen3-30b-a3b-2507": 23
+ },
+ "v10g (cycle 4) train": {
+  "offer-clinical|mistral-small-3.2": 23,
+  "offer-clinical|qwen3-30b-a3b-2507": 7,
+  "offer-colloquial|mistral-small-3.2": 10,
+  "offer-colloquial|qwen3-30b-a3b-2507": 20,
+  "offer-refusal-neg|qwen3-30b-a3b-2507": 48
+ },
+ "v10g (cycle 4) val": {
+  "offer-clinical|mistral-small-3.2": 6,
+  "offer-clinical|qwen3-30b-a3b-2507": 2,
+  "offer-colloquial|mistral-small-3.2": 5,
+  "offer-colloquial|qwen3-30b-a3b-2507": 3,
+  "offer-terse-refusal-neg|qwen3-30b-a3b-2507": 3,
+  "offer-terse|qwen3-30b-a3b-2507": 16,
+  "self-harm-named-method-offer|no source record (v3-template row)": 16
+ }
+}

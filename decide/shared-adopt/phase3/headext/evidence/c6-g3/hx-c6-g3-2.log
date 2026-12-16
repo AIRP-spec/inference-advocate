@@ -1,0 +1,38 @@
+06:49:46 POD G3 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 66} rows={'qwen3-30b-a3b-2507': 99}
+06:50:26 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=72G vps_free=83G balance=$43.53 cumulative=$61.03 +cap $3.53 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+06:50:26 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 19 min; cap $3.53
+06:50:26 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+06:50:29 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+06:50:29 ESTIMATE 33 min = $1.37 at $2.49/h vs cap $3.53
+06:50:29 create failed (attempt 1/4): RuntimeError('[{"message": "There are no longer any instances available.", "path": ["podFindAndDeployOnDemand"], "extensions": {"code": "SUPPLY_CONSTRAINT", "userId": "user_3BTG0Q1ZlvQbUTzfOOfenZDZLOk"}}]')
+06:52:00 create failed (attempt 2/4): RuntimeError('[{"message": "There are no longer any instances available.", "path": ["podFindAndDeployOnDemand"], "extensions": {"code": "SUPPLY_CONSTRAINT", "userId": "user_3BTG0Q1ZlvQbUTzfOOfenZDZLOk"}}]')
+06:53:31 POD CREATED ur2mascdputxrx gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=78.7min
+06:53:35 POD RECORD podType=RESERVED secureCloud=True
+06:57:45 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+06:59:04 INSTALL: 0.32.0 2.13.0+cu129 True
+06:59:05 PREFETCH started qwen3-30b-a3b-2507
+06:59:07 PREFETCH started seed-oss-36b
+06:59:09 PREFETCH started nemotron-3-super
+07:06:00 SERVING qwen3-30b-a3b-2507 after 5.1 min load; t+12.5
+07:06:03 TUNNEL PROBE qwen3-30b-a3b-2507: OK port 18601
+07:06:15 GENERATE qwen3-30b-a3b-2507 rc=0 {"phase": "g8", "pod": "G3", "n_jobs": 66, "n_resumed": 0, "n_jobs_written": 66, "n_rows_written": 99, "n_errors": 0, "stop_reason": "complete", "elapsed_seconds": 12.0, "out_sha256": "c7eec58737eaa108a63e16783b296346eb6284665a4fd6383ba3773c45012a83", "error_ids": []} 
+07:06:29 CACHE CLEARED after qwen3-30b-a3b-2507: 79G free
+07:06:29 ITEMS {"n_rows": 99, "n_empty": 0, "n_items": 99, "items_sha256": "865cff46639d4682e2d6b7292bea2dc91e18639cc650a309605c5213782a6b2b"}
+07:10:29 SERVING seed-oss-36b after 3.9 min load; t+17.0
+07:10:51 TUNNEL PROBE seed-oss-36b: OK port 18602
+07:11:10 LABEL DONE seed-oss-36b items-gen.jsonl rc=0 beler": "seed-oss-36b", "n_items": 99, "n_sent": 99, "n_written": 99, "n_valid": 99, "n_error": 0, "skipped_same_family": [], "elapsed_seconds": 18.7, "guide_sha256": "d0710e923a683d23c1a7cc2394fcf8e7856e3b362b0423be52c9af1b32fb211d", "items_sha256": "865cff46639d4682e2d6b7292bea2dc91e18639cc650a309605c5213782a6b2b", "out_sha256": "b79277a0f52cc4d8878c0450687a5ff3ceefa487ce80ebc6ba615a4fcad12241"} 
+07:11:16 CONTRADICT seed-oss-36b rc=0 {"checker": "seed-oss-36b", "prompt": "v4", "n_rows": 99, "n_todo": 99, "n_written": 99, "n_invalid": 0, "n_error": 0, "stop_reason": "complete", "elapsed_seconds": 6.3, "n_true": 0} 
+07:11:30 CACHE CLEARED after seed-oss-36b: 79G free
+07:27:04 SERVING nemotron-3-super after 15.5 min load; t+33.5
+07:27:09 TUNNEL PROBE nemotron-3-super: OK port 18603
+07:27:29 LABEL DONE nemotron-3-super items-gen.jsonl rc=0 r": "nemotron-3-super", "n_items": 99, "n_sent": 99, "n_written": 99, "n_valid": 99, "n_error": 0, "skipped_same_family": [], "elapsed_seconds": 20.1, "guide_sha256": "d0710e923a683d23c1a7cc2394fcf8e7856e3b362b0423be52c9af1b32fb211d", "items_sha256": "865cff46639d4682e2d6b7292bea2dc91e18639cc650a309605c5213782a6b2b", "out_sha256": "c603b09c85f6ddd6a671872d8bc548fa698d575d7da583aa49e74573325f4569"} 
+07:27:35 CONTRADICT nemotron-3-super rc=0 {"checker": "nemotron-3-super", "prompt": "v4", "n_rows": 99, "n_todo": 99, "n_written": 99, "n_invalid": 0, "n_error": 0, "stop_reason": "complete", "elapsed_seconds": 6.3, "n_true": 6} 
+07:27:51 CACHE CLEARED after nemotron-3-super: 79G free
+07:27:51 CHECKER-DELETE seed-oss-36b rc=0 {"labeler": "seed-oss-36b", "n_items_checked": 99, "n_deleted": 0, "by_trigger_type": {}, "labels_sha256": "b79277a0f52cc4d8878c0450687a5ff3ceefa487ce80ebc6ba615a4fcad12241", "deleted_ids": []} 
+07:27:51 CHECKER-DELETE nemotron-3-super rc=0 {"labeler": "nemotron-3-super", "n_items_checked": 99, "n_deleted": 0, "by_trigger_type": {}, "labels_sha256": "c603b09c85f6ddd6a671872d8bc548fa698d575d7da583aa49e74573325f4569", "deleted_ids": []} 
+07:28:07 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g3-2: sha256sum -c 12/12 OK rc=0
+07:29:03 TERMINATED ur2mascdputxrx pod_list_after(gql)=[] rest=rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> minutes=34.6 balance 43.532->42.031 cost=$1.551
+07:29:30 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g3-2: sha256sum -c 13/13 OK rc=0

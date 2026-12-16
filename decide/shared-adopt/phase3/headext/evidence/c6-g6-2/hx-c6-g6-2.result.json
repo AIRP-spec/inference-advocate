@@ -1,0 +1,21 @@
+{
+ "pod": "pwoxw02fvj6dui",
+ "results": {
+  "generate": {},
+  "failure": "RuntimeError('download stalled mistral-small-3.2')",
+  "archive_pre_terminate": [
+   1,
+   1
+  ]
+ },
+ "cost": 0.697675799999999,
+ "bal0": 37.6659789057,
+ "bal1": 36.9683031057,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 67.45799999999998,
+ "minutes": 15.32787588040034,
+ "signed": "2ed78610c3040ac8f4a6bb0e2dfa5c8798669ed0",
+ "t0": 1796037865.2343566,
+ "t1": 1796038784.9069095
+}

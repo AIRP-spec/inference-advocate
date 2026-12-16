@@ -1,0 +1,19 @@
+06:28:32 POD G3 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 66} rows={'qwen3-30b-a3b-2507': 99}
+06:29:11 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=72G vps_free=83G balance=$43.93 cumulative=$60.64 +cap $1.5 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=False pins_ok=False other_driver=False
+06:29:11 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 19 min; cap $1.5
+06:29:11 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+06:29:49 POD G3 writers=['qwen3-30b-a3b-2507'] jobs={'qwen3-30b-a3b-2507': 66} rows={'qwen3-30b-a3b-2507': 99}
+06:30:28 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=72G vps_free=83G balance=$43.93 cumulative=$60.64 +cap $3.53 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+06:30:28 OVERHEAD (declaration section 6): observed fixed 26.9 min = $1.206 at $2.69/h; AFTER_GEN reserve 19 min; cap $3.53
+06:30:28 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+06:30:31 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+06:30:31 ESTIMATE 33 min = $1.37 at $2.49/h vs cap $3.53
+06:30:32 POD CREATED sd5mrdidr8eq7g gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=78.7min
+06:30:36 POD RECORD podType=RESERVED secureCloud=True
+06:38:52 FAILURE: RuntimeError('no ssh port after 8 min')
+06:39:11 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g3: sha256sum -c 1/1 OK rc=0
+06:40:08 TERMINATED sd5mrdidr8eq7g pod_list_after(gql)=[] rest=rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> minutes=8.7 balance 43.927->43.665 cost=$0.388
+06:40:35 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g3: sha256sum -c 2/2 OK rc=0
