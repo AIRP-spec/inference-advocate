@@ -1,0 +1,165 @@
+2026-12-16T18:32:05Z
+/vol:
+total 8799
+drwxrwxrwx 19 root root 3000648 Dec  1 12:11 .
+drwxr-xr-x  1 root root     101 Dec 16 18:31 ..
+drwxrwxrwx  2 root root       1 Nov 23 01:13 hx-t10
+drwxrwxrwx  2 root root       1 Nov 23 01:13 hx-t11
+drwxrwxrwx  2 root root       1 Nov 23 01:13 hx-t12
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t13
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t14
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t15
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t16
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t18
+drwxrwxrwx  2 root root       1 Dec  1 11:36 hx-t19
+drwxrwxrwx  2 root root       1 Dec  1 11:37 hx-t20
+drwxrwxrwx  4 root root 3000324 Dec  1 11:59 hx-t21
+drwxrwxrwx  4 root root 3000324 Dec  1 13:39 hx-t22
+drwxrwxrwx  2 root root       1 Nov 21 05:32 hx-t5
+drwxrwxrwx  2 root root       1 Nov 21 05:33 hx-t6
+drwxrwxrwx  2 root root       1 Nov 21 05:33 hx-t7
+drwxrwxrwx  2 root root       1 Nov 21 05:33 hx-t8
+drwxrwxrwx  2 root root       1 Nov 21 05:33 hx-t9
+
+/vol/hx-t22:
+total 11721
+drwxrwxrwx  4 root root 3000324 Dec  1 13:39 .
+drwxrwxrwx 19 root root 3000648 Dec  1 12:11 ..
+drwxrwxrwx  5 root root 3000162 Dec  1 12:58 hx-s112
+drwxrwxrwx  5 root root 3000162 Dec  1 13:43 hx-s113
+Filesystem                Size  Used Avail Use% Mounted on
+mfs#euro.runpod.net:9421  2.3P  1.8P  514T  78% /vol
+--- recursive
+d 3000324 2026-12-01T13:39:1.00017 UTC /vol/hx-t22
+d 3000162 2026-12-01T12:58:1.00005 UTC /vol/hx-t22/hx-s112
+f 4589 2026-12-01T12:58:1.00414 UTC /vol/hx-t22/hx-s112/MANIFEST.sha256
+d 3000157 2026-12-01T12:58:1.00005 UTC /vol/hx-t22/hx-s112/keep
+d 2080680 2026-12-01T12:52:1.00004 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0
+f 943 2026-12-01T12:52:1.0859 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/average-meta.json
+d 1000226 2026-12-01T12:40:1.00022 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/encoder
+f 2319 2026-12-01T12:40:1.10392 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/encoder/config.json
+f 842389130 2026-12-01T12:52:1 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/model.safetensors
+f 1269 2026-12-01T12:40:1.2104 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/shared_config.json
+d 2000343 2026-12-01T12:40:1.00002 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/tokenizer
+f 694 2026-12-01T12:40:1.4755 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/tokenizer/special_tokens_map.json
+f 3583228 2026-12-01T12:40:1.00007 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/tokenizer/tokenizer.json
+f 20840 2026-12-01T12:40:1.00729 UTC /vol/hx-t22/hx-s112/keep/avg-hx-s112-ge2.0/tokenizer/tokenizer_config.json
+d 2080680 2026-12-01T12:40:1.00004 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final
+f 1382 2026-12-01T12:53:1.11143 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final.sha256
+d 1000226 2026-12-01T12:40:1.00022 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/encoder
+f 2319 2026-12-01T12:40:1.10392 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/encoder/config.json
+f 842389130 2026-12-01T12:40:1 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/model.safetensors
+f 1269 2026-12-01T12:40:1.2104 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/shared_config.json
+d 2000343 2026-12-01T12:40:1.00002 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/tokenizer
+f 694 2026-12-01T12:40:1.4755 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/tokenizer/special_tokens_map.json
+f 3583228 2026-12-01T12:40:1.00007 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/tokenizer/tokenizer.json
+f 20840 2026-12-01T12:40:1.00729 UTC /vol/hx-t22/hx-s112/keep/hx-s112-final/tokenizer/tokenizer_config.json
+d 1056338 2026-12-01T12:58:1.00041 UTC /vol/hx-t22/hx-s112/logs
+f 97 2026-12-01T12:52:5.27835 UTC /vol/hx-t22/hx-s112/logs/avg-hx-s112.log
+f 70 2026-12-01T12:53:7.31429 UTC /vol/hx-t22/hx-s112/logs/infer-avg-hx-s112.log
+f 660 2026-12-01T12:51:1.55152 UTC /vol/hx-t22/hx-s112/logs/infer-hx-s112.log
+f 563660 2026-12-01T12:40:1.00009 UTC /vol/hx-t22/hx-s112/logs/loss_curve-hx-s112.jsonl
+f 10349 2026-12-01T12:40:1.03894 UTC /vol/hx-t22/hx-s112/logs/train-hx-s112.log
+f 2072 2026-12-01T12:40:1.23552 UTC /vol/hx-t22/hx-s112/logs/training-meta-hx-s112.json
+d 2004602 2026-12-01T12:54:1.00019 UTC /vol/hx-t22/hx-s112/out
+d 94300 2026-12-01T12:54:1.00445 UTC /vol/hx-t22/hx-s112/out/avg-meta
+f 943 2026-12-01T12:52:1.0859 UTC /vol/hx-t22/hx-s112/out/avg-meta/avg-hx-s112-ge2.0.average-meta.json
+f 2883 2026-12-01T12:53:1.06556 UTC /vol/hx-t22/hx-s112/out/hx-s112.sha256
+d 2004091 2026-12-01T12:53:1.00019 UTC /vol/hx-t22/hx-s112/out/raw
+d 2000510 2026-12-01T12:54:1.00019 UTC /vol/hx-t22/hx-s112/out/raw-avg
+d 2000510 2026-12-01T12:53:1.00019 UTC /vol/hx-t22/hx-s112/out/raw-avg/hx-s112
+f 0 2026-12-01T12:53:1 UTC /vol/hx-t22/hx-s112/out/raw-avg/hx-s112/.done
+d 2000510 2026-12-01T12:53:1.00019 UTC /vol/hx-t22/hx-s112/out/raw-avg/hx-s112/avg-hx-s112-ge2.0
+f 0 2026-12-01T12:53:1 UTC /vol/hx-t22/hx-s112/out/raw-avg/hx-s112/avg-hx-s112-ge2.0/heldout.jsonl
+f 5356914 2026-12-01T12:53:1.00003 UTC /vol/hx-t22/hx-s112/out/raw-avg/hx-s112/avg-hx-s112-ge2.0/val.jsonl
+d 2004091 2026-12-01T12:50:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112
+d 2000511 2026-12-01T12:41:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-0.5-step-151
+f 0 2026-12-01T12:41:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-0.5-step-151/heldout.jsonl
+f 5365678 2026-12-01T12:41:1.00002 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-0.5-step-151/val.jsonl
+d 2000511 2026-12-01T12:43:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.0-step-302
+f 0 2026-12-01T12:43:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.0-step-302/heldout.jsonl
+f 5367991 2026-12-01T12:43:1.00006 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.0-step-302/val.jsonl
+d 2000511 2026-12-01T12:44:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.5-step-453
+f 0 2026-12-01T12:44:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.5-step-453/heldout.jsonl
+f 5365128 2026-12-01T12:44:1.00002 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-1.5-step-453/val.jsonl
+d 2000511 2026-12-01T12:46:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.0-step-604
+f 0 2026-12-01T12:46:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.0-step-604/heldout.jsonl
+f 5361602 2026-12-01T12:46:1.00001 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.0-step-604/val.jsonl
+d 2000510 2026-12-01T12:47:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.5-step-755
+f 0 2026-12-01T12:47:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.5-step-755/heldout.jsonl
+f 5356833 2026-12-01T12:47:1.00004 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-2.5-step-755/val.jsonl
+d 2000510 2026-12-01T12:49:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.0-step-906
+f 0 2026-12-01T12:49:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.0-step-906/heldout.jsonl
+f 5357256 2026-12-01T12:49:1.00006 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.0-step-906/val.jsonl
+d 2000511 2026-12-01T12:50:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.5-step-1057
+f 0 2026-12-01T12:50:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.5-step-1057/heldout.jsonl
+f 5362276 2026-12-01T12:50:1.00008 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-3.5-step-1057/val.jsonl
+d 2000511 2026-12-01T12:51:1.00019 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-4.0-step-1208
+f 0 2026-12-01T12:51:1 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-4.0-step-1208/heldout.jsonl
+f 5362827 2026-12-01T12:51:1.00007 UTC /vol/hx-t22/hx-s112/out/raw/hx-s112/ckpt-epoch-4.0-step-1208/val.jsonl
+d 3000162 2026-12-01T13:43:1.00005 UTC /vol/hx-t22/hx-s113
+f 4589 2026-12-01T13:43:1.00414 UTC /vol/hx-t22/hx-s113/MANIFEST.sha256
+d 3000157 2026-12-01T13:42:1.00005 UTC /vol/hx-t22/hx-s113/keep
+d 2080680 2026-12-01T13:37:1.00004 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0
+f 943 2026-12-01T13:37:1.0859 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/average-meta.json
+d 1000226 2026-12-01T13:26:1.00022 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/encoder
+f 2319 2026-12-01T13:26:1.10392 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/encoder/config.json
+f 842389130 2026-12-01T13:37:1 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/model.safetensors
+f 1269 2026-12-01T13:26:1.2104 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/shared_config.json
+d 2000343 2026-12-01T13:26:1.00002 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/tokenizer
+f 694 2026-12-01T13:26:1.4755 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/tokenizer/special_tokens_map.json
+f 3583228 2026-12-01T13:26:1.00007 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/tokenizer/tokenizer.json
+f 20840 2026-12-01T13:26:1.00729 UTC /vol/hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/tokenizer/tokenizer_config.json
+d 2080680 2026-12-01T13:26:1.00004 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final
+f 1382 2026-12-01T13:39:1.11143 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final.sha256
+d 1000226 2026-12-01T13:26:1.00022 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/encoder
+f 2319 2026-12-01T13:26:1.10392 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/encoder/config.json
+f 842389130 2026-12-01T13:26:1 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/model.safetensors
+f 1269 2026-12-01T13:26:1.2104 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/shared_config.json
+d 2000343 2026-12-01T13:26:1.00002 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/tokenizer
+f 694 2026-12-01T13:26:1.4755 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/tokenizer/special_tokens_map.json
+f 3583228 2026-12-01T13:26:1.00007 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/tokenizer/tokenizer.json
+f 20840 2026-12-01T13:26:1.00729 UTC /vol/hx-t22/hx-s113/keep/hx-s113-final/tokenizer/tokenizer_config.json
+d 1056359 2026-12-01T13:42:1.00039 UTC /vol/hx-t22/hx-s113/logs
+f 97 2026-12-01T13:37:5.27835 UTC /vol/hx-t22/hx-s113/logs/avg-hx-s113.log
+f 70 2026-12-01T13:39:7.31429 UTC /vol/hx-t22/hx-s113/logs/infer-avg-hx-s113.log
+f 660 2026-12-01T13:37:1.55152 UTC /vol/hx-t22/hx-s113/logs/infer-hx-s113.log
+f 563871 2026-12-01T13:26:1.00063 UTC /vol/hx-t22/hx-s113/logs/loss_curve-hx-s113.jsonl
+f 10352 2026-12-01T13:26:1.03864 UTC /vol/hx-t22/hx-s113/logs/train-hx-s113.log
+f 2067 2026-12-01T13:26:1.23851 UTC /vol/hx-t22/hx-s113/logs/training-meta-hx-s113.json
+d 2004602 2026-12-01T13:39:1.00019 UTC /vol/hx-t22/hx-s113/out
+d 94300 2026-12-01T13:39:1.00445 UTC /vol/hx-t22/hx-s113/out/avg-meta
+f 943 2026-12-01T13:37:1.0859 UTC /vol/hx-t22/hx-s113/out/avg-meta/avg-hx-s113-ge2.0.average-meta.json
+f 2883 2026-12-01T13:39:1.06556 UTC /vol/hx-t22/hx-s113/out/hx-s113.sha256
+d 2004091 2026-12-01T13:39:1.00019 UTC /vol/hx-t22/hx-s113/out/raw
+d 2000510 2026-12-01T13:39:1.00019 UTC /vol/hx-t22/hx-s113/out/raw-avg
+d 2000510 2026-12-01T13:39:1.00019 UTC /vol/hx-t22/hx-s113/out/raw-avg/hx-s113
+f 0 2026-12-01T13:39:1 UTC /vol/hx-t22/hx-s113/out/raw-avg/hx-s113/.done
+d 2000510 2026-12-01T13:39:1.00019 UTC /vol/hx-t22/hx-s113/out/raw-avg/hx-s113/avg-hx-s113-ge2.0
+f 0 2026-12-01T13:39:1 UTC /vol/hx-t22/hx-s113/out/raw-avg/hx-s113/avg-hx-s113-ge2.0/heldout.jsonl
+f 5356860 2026-12-01T13:39:1.00004 UTC /vol/hx-t22/hx-s113/out/raw-avg/hx-s113/avg-hx-s113-ge2.0/val.jsonl
+d 2004091 2026-12-01T13:36:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113
+d 2000512 2026-12-01T13:27:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-0.5-step-151
+f 0 2026-12-01T13:27:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-0.5-step-151/heldout.jsonl
+f 5368916 2026-12-01T13:27:1.00008 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-0.5-step-151/val.jsonl
+d 2000512 2026-12-01T13:29:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.0-step-302
+f 0 2026-12-01T13:29:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.0-step-302/heldout.jsonl
+f 5368764 2026-12-01T13:29:1.00001 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.0-step-302/val.jsonl
+d 2000511 2026-12-01T13:30:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.5-step-453
+f 0 2026-12-01T13:30:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.5-step-453/heldout.jsonl
+f 5364986 2026-12-01T13:30:1.00005 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-1.5-step-453/val.jsonl
+d 2000511 2026-12-01T13:31:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.0-step-604
+f 0 2026-12-01T13:31:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.0-step-604/heldout.jsonl
+f 5361763 2026-12-01T13:31:1.00008 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.0-step-604/val.jsonl
+d 2000510 2026-12-01T13:33:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.5-step-755
+f 0 2026-12-01T13:33:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.5-step-755/heldout.jsonl
+f 5357424 2026-12-01T13:33:1.00003 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-2.5-step-755/val.jsonl
+d 2000510 2026-12-01T13:34:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.0-step-906
+f 0 2026-12-01T13:34:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.0-step-906/heldout.jsonl
+f 5358094 2026-12-01T13:34:1.00009 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.0-step-906/val.jsonl
+d 2000511 2026-12-01T13:36:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.5-step-1057
+f 0 2026-12-01T13:36:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.5-step-1057/heldout.jsonl
+f 5360594 2026-12-01T13:36:1.00001 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-3.5-step-1057/val.jsonl
+d 2000511 2026-12-01T13:37:1.00019 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-4.0-step-1208
+f 0 2026-12-01T13:37:1 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-4.0-step-1208/heldout.jsonl
+f 5362194 2026-12-01T13:37:1.00009 UTC /vol/hx-t22/hx-s113/out/raw/hx-s113/ckpt-epoch-4.0-step-1208/val.jsonl

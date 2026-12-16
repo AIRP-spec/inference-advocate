@@ -1,0 +1,14 @@
+3ac6ba14e36370daae66d9b12f1347bda84b6ee95b32be47e77562fd7678613c  keep/avg-hx-s113-ge2.0/average-meta.json
+68b52d4dce30088a1e859073cda7385f10de045cd40600b106db40c76a3e991c  keep/avg-hx-s113-ge2.0/encoder/config.json
+96b8bf684ce8d072b54f49cb4e4a093765d229adbe83d62b16e586b7c061313e  keep/avg-hx-s113-ge2.0/model.safetensors
+161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431  keep/avg-hx-s113-ge2.0/shared_config.json
+ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049  keep/avg-hx-s113-ge2.0/tokenizer/special_tokens_map.json
+6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30  keep/avg-hx-s113-ge2.0/tokenizer/tokenizer.json
+2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560  keep/avg-hx-s113-ge2.0/tokenizer/tokenizer_config.json
+23b06da723bc625319c416870ab533974cfed27402e1b4fe59735ac85dc07fc0  keep/hx-s113-final.sha256
+68b52d4dce30088a1e859073cda7385f10de045cd40600b106db40c76a3e991c  keep/hx-s113-final/encoder/config.json
+451f80cfa9e12bc95db4f0f33c0b06e31b92ed9978dae009a9ea7e19e2cfb418  keep/hx-s113-final/model.safetensors
+161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431  keep/hx-s113-final/shared_config.json
+ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049  keep/hx-s113-final/tokenizer/special_tokens_map.json
+6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30  keep/hx-s113-final/tokenizer/tokenizer.json
+2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560  keep/hx-s113-final/tokenizer/tokenizer_config.json

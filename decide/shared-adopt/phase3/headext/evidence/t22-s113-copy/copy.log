@@ -1,0 +1,47 @@
+2026-12-16T18:30:44Z create attempt 1/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+2026-12-16T18:31:45Z POD CREATED pab7urodalsuf6 gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=101.1min ($1.5) deadline=20:12:53Z
+2026-12-16T18:31:45Z BOX WATCHDOG started (prepared fix, sha c2478f67b1c0)
+2026-12-16T18:31:46Z ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+2026-12-16T18:31:46Z POD RECORD: {"id": "pab7urodalsuf6", "networkVolumeId": "jq8pseh4f0", "machine": {"dataCenterId": "EU-RO-1"}}
+2026-12-16T18:31:59Z SSH OK
+2026-12-16T18:32:03Z IN-POD WATCHDOG (sleep 5993s): wd_running | has_pod_id | has_runpodctl | NVIDIA GeForce RTX 4090, 24564 MiB |   60G | 
+2026-12-16T18:32:05Z MOUNT: /vol is a mountpoint | mfs#euro.runpod.net:9421[/networkvolumes/jq8pseh4f0] fuse   rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other | RUNPOD_POD_ID= | 
+2026-12-16T18:32:07Z (a) listing saved, rc 0 165 lines
+2026-12-16T18:32:07Z (a) recursive entries 133 ; identical to inspection a-listing.txt: True
+2026-12-16T18:32:08Z (b)  S113_DIR_PRESENT
+2026-12-16T18:32:36Z (b) manifest_present = PRESENT
+2026-12-16T18:32:36Z (b) manifest_check = 41
+0
+MANIFEST_PASS
+c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8  MANIFEST.sha256
+2026-12-16T18:32:36Z (b) out_sha = 26
+OUT_SHA_PASS
+2026-12-16T18:32:36Z (b) keep_sha = 13
+KEEP_SHA_PASS
+2026-12-16T18:32:36Z (b) done = DONE_PRESENT
+2026-12-16T18:32:36Z (b) global_steps = 1208
+2026-12-16T18:32:36Z (b) skipped_nonfinite = 0
+2026-12-16T18:32:36Z (b) avg_members = 5
+2026-12-16T18:32:36Z (b) avg_sources = ['ck/hx-s113/ckpt-epoch-2.0-step-604', 'ck/hx-s113/ckpt-epoch-2.5-step-755', 'ck/hx-s113/ckpt-epoch-3.0-step-906', 'ck/hx-s113/ckpt-epoch-3.5-step-1057', 'ck/hx-s113/ckpt-epoch-4.0-step-1208']
+2026-12-16T18:32:36Z (b) names_equal_s112_41_literal = False
+2026-12-16T18:32:36Z (b) name_count = 41
+2026-12-16T18:32:36Z (b) names_equal_s112_41 = True
+2026-12-16T18:32:36Z (b) names_only_s113_normalised = []
+2026-12-16T18:32:36Z (b) names_only_s112_normalised = []
+2026-12-16T18:32:36Z (b) files_total_and_bytes = 42
+1786174290	/vol/hx-t22/hx-s113
+2026-12-16T18:32:36Z (b) criteria = {'manifest_present_and_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'names_equal_s112_41': True}
+2026-12-16T18:32:36Z (b) ALL CRITERIA HOLD: True
+2026-12-16T18:34:19Z (c) tar 41 files of hx-s113 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t22/out/hx-s113 rc 0 
+2026-12-16T18:34:21Z (c) MANIFEST-hx-s113.sha256 saved to evidence dir: 41 lines, sha c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-16T18:34:22Z (d) box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-16T18:34:22Z (d) box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-16T18:34:24Z (d) box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-16T18:34:27Z (e) SHA256SUMS written by the driver's rule: 27 lines (expect 27), SHA256SUMS.weights: 14 lines (expect 14); name sets equal to committed s112 after seed-id normalisation: SHA256SUMS True, SHA256SUMS.weights True
+2026-12-16T18:34:28Z (f) listing under /vol/hx-t22 unchanged after steps: True (133 vs 133 entries)
+2026-12-16T18:34:29Z terminate pab7urodalsuf6: requested
+2026-12-16T18:34:37Z TERMINATED pab7urodalsuf6 gone_at=18:34:34Z pods(gql)=[]
+2026-12-16T18:34:38Z COST: minutes=2.8 rate x minutes=$0.042 balance 28.7196635045->28.7196635045 delta=$0.000 cost=$0.042 (cap $1.5)
+2026-12-16T18:34:38Z GUARD: pod pab7urodalsuf6 gone at 18:34:38
+2026-12-16T18:34:41Z LEDGER ROW appended: hx-t22-s113-copy	pab7urodalsuf6	NVIDIA GeForce RTX 4090	0.89	2026-12-16T18:31:45+0000	2026-12-16T18:34:38+0000	28.720	28.720	0.042	headext s113 copy pod (R-52 instruction 2; read-only on vol jq8pseh4f0); s113_copied_box_verified:True; error:False
+2026-12-16T18:34:41Z COPY POD DONE
