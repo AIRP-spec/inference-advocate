@@ -482,3 +482,15 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Item 9, missed weekly reports:** the weekly reports due 2026-12-07 and 2026-12-14 were not written; why: unexplained.
 - **Item 9, box replacement:** the box was replaced between Dec 1 and Dec 16 (file mtimes 2026-12-13 22:43Z, uptime from 2026-12-16 06:43Z) and the box copies of s109 to s112 were lost with it (restored from the VPS at `b04a3c6`, `sha256sum -c` OK); why the box was replaced: unexplained.
 - Reviewer check line: **R-51** (comment 7779771397).
+
+**Amendment 2 record lines added under R-52 (a record, not a change; reviewer check line R-52, comment 7781303468):**
+- **s113 inspection pod `qz2zh4dfk8zm61` clean,** 1.2 min, $0.018, no write under `/vol`.
+- **s113 complete on the volume** under every R-51 instruction 2(b) criterion; the name-set criterion met with the seed id normalised; the controller's literal comparison recorded as Zimmer's miss.
+- **s113 accepted as the declared s113** under R-51 item 6; no rerun.
+- **One copy pod authorized at $1.50** (floor; 1.5 x $0.018).
+- **Driver fix commit `17c7f7b` confirmed** (driver pin `551c18fa0e85…`, test `2585833667…`, 165 pins).
+- **Cumulative GPU $79.088 recorded** ($71.46 by balance).
+- **Envelope at caps:** $80.588 after the copy pod, $85.088 after hx-t25; decided pod by pod by the per-create check.
+- **Balance walk** from $28.732: $27.23, $25.73, $24.23, $22.73.
+- **The R-50 instruction 3 diff base is now `17c7f7b`.**
+- Reviewer check line: **R-52** (comment 7781303468).
