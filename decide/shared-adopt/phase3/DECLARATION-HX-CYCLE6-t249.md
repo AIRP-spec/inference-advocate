@@ -505,3 +505,22 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Balance walk** from $28.679: $27.18, $25.68, $24.18.
 - **VPS free-space check before hx-t24** and the 15 G stop line for the rest of the sequence.
 - Reviewer check line: **R-53** (comment 7782931534).
+
+**Amendment 2 record lines added under R-54 (a record, not a change; reviewer check line R-54, comment 7784633211):**
+- **hx-t23 `rfosdxpa8uxsuw` clean,** 40.5 min, $0.605 against $1.50, s114 and s115 archived clean on volume, box and VPS, no `VOL_DEL`, no `COST BASIS` line, no stop condition.
+- **Cap for hx-t24 and hx-t25 $1.50 unchanged** (1.5 x $0.605 = $0.91, floor binds).
+- **Box pause 307 s at 19:10:05Z during hx-t23,** pod unaffected, first sighting under the R-51 watchdog; cause per instruction 2: unexplained (no journal or syslog on box; box boot 2026-12-26 09:46Z).
+- **VPS drop placed with CI runner workloads,** available 34G to 42G, at or over 15 G; 15 G stop line stands.
+- **VPS at 93 % recorded for Justin,** non-blocking (subsequently 51 % / 243G available on 2026-12-27 after Justin-approved Tier 3 housekeeping on 2026-12-23).
+- **hx-t24 launched at `7e73553`** under R-53 instruction 4, cap $1.50.
+- **Cumulative GPU $79.735 recorded** (about $72.1 by balance).
+- **Envelope at caps:** $81.235, $82.735 after hx-t24 and hx-t25.
+- **Balance walk** from $28.0625: $26.56, $25.06.
+- Reviewer check line: **R-54** (comment 7784633211).
+
+**Amendment 2 section 6 cost line added under R-54 instruction 1 (a record of the cap reset; no gate, bar, recipe, slot spec, floor or selection rule changed; reviewer check line R-54, comment 7784633211):**
+- **hx-t24 observed** (pod `av4tsahrxpcte8`, s116 and s117, clean, both seeds archived on volume, box and VPS before terminate): **$1.326** (ledger; $1.3260 by the driver), 88.7 min, 2026-12-16T19:49:22Z to 21:17:50Z, balance $28.062 to $26.737. Cumulative GPU **$81.061** (ledger $79.735 + $1.326). Evidence `headext/evidence/t24/`.
+- **Cap for hx-t25, standing rule:** 1.5 x $1.326 = $1.989 -> **$1.99** (to the cent; above the $0.3115 overhead, above the $1.50 floor, below the $4 training limit). This differs from $1.50: the cap for hx-t25 moves from $1.50 to **$1.99** (a $0.49 increase). The 105-minute watchdog is unchanged; at $0.89/h $1.99 is 134.2 min, and the driver derives the minute cap as min(105, cap/rate) = 105.0 min.
+- **Envelope:** cumulative $81.061 + $1.99 = **$83.051 at most** after hx-t25, **$1.949 under the $85 stop line** and $16.949 under the $100 ceiling.
+- **Balance walk** from fresh $23.463 (2026-12-27T17:18Z; storage drift since hx-t24 end): $23.463 - $1.99 = **$21.47 after hx-t25, $11.47 above the $10 floor**.
+- Reviewer check line: **R-54** (comment 7784633211).
