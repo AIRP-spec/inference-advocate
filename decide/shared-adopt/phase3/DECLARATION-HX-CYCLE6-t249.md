@@ -524,3 +524,21 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Envelope:** cumulative $81.061 + $1.99 = **$83.051 at most** after hx-t25, **$1.949 under the $85 stop line** and $16.949 under the $100 ceiling.
 - **Balance walk** from fresh $23.463 (2026-12-27T17:18Z; storage drift since hx-t24 end): $23.463 - $1.99 = **$21.47 after hx-t25, $11.47 above the $10 floor**.
 - Reviewer check line: **R-54** (comment 7784633211).
+
+**Amendment 2 record lines added under R-55 (a record, not a change; reviewer check line R-55, comment 8127413149):**
+- **hx-t24 `av4tsahrxpcte8` clean,** 88.7 min, $1.326 against $1.50, s116 and s117 archived clean on volume, box and VPS before terminate, five box pauses, no stop condition.
+- **hx-t25 `wajrsxfr7fvdc7` clean,** 28.4 min, $0.421 against $1.99, s118 and s119 archived clean on volume, box and VPS, no stop condition.
+- **All ten seeds trained.**
+- **Cumulative GPU $81.482 recorded** (about $73.85 by balance).
+- **Box replaced Dec 18 to 26;** `hx-t21/out/` to `hx-t24/out/` lost on the box.
+- **VPS `keep/hx-s109-final` to `keep/hx-s117-final` deleted 2026-12-23 under Justin's housekeeping;** VPS archives of s110 to s117 at 35 of 41 files, `SHA256SUMS` 27/27, `.weights` 8 OK 6 missing.
+- **V0 stop:** scorer `b1dc2a1f…` unchanged and not re-pinned; option 1 refused under principle 1; restore from the volume authorized; one copy pod at $1.50 (copy-pod kind, floor).
+- **Envelope:** $81.482 + $1.50 = **$82.982**, under $85.
+- **Balance walk:** R-55 reads $23.065 to $21.57; fresh balance at this record $23.026, $23.026 - $1.50 = $21.53, over $10.
+- **Item 9, R-54 pickup delay:** R-54 (posted 2026-12-16T20:25Z) was not picked up and hx-t24's termination at 21:18Z went unposted until 2026-12-27T17:22Z, eleven days, against R-54 instruction 7.
+- **Item 9, weekly report:** the weekly report due 2026-12-21 was written 2026-12-27.
+- **Item 9, box replacement:** the box was replaced a second time; why: unexplained.
+- **Item 9, box pauses:** the box pauses recur (307 s on hx-t23, five of 122 to 372 s on hx-t24, none on hx-t25 after the replacement), pods unaffected each time.
+- **Item 9, hx-t23 pause cause:** unexplained, the box having no journal before 2026-12-21.
+- **Item 9, commit `7e86c6a` message defect:** the message carries a pasted shell transcript after its first clause; it stays as it is (no history rewrite; the evidence in the commit is unaffected).
+- Reviewer check line: **R-55** (comment 8127413149).
