@@ -1,0 +1,82 @@
+{
+ "avg-s110": {
+  "path": "/workspace/headext-train/hx-t21/out/hx-s110/out/raw-avg/hx-s110/avg-hx-s110-ge2.0/val.jsonl",
+  "sha256": "8abee8a88d7a748a060164cb50776ed4090406edc095c2fb29aedf6d6f4ca98b"
+ },
+ "final-s110": {
+  "path": "/workspace/headext-train/hx-t21/out/hx-s110/out/raw/hx-s110/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "9525710df14c9af48ae6d757fcc227dbb7d44b145a422054f50fc649ad576ded"
+ },
+ "avg-s111": {
+  "path": "/workspace/headext-train/hx-t21/out/hx-s111/out/raw-avg/hx-s111/avg-hx-s111-ge2.0/val.jsonl",
+  "sha256": "48e493267d534b5a26af93bbc19bb5b00fdf197cbb8435e0eb3bd46da74f2d91"
+ },
+ "final-s111": {
+  "path": "/workspace/headext-train/hx-t21/out/hx-s111/out/raw/hx-s111/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "bb488196b026e1cd6803380f273a69e73d9af3ef73779187a855046aabc39227"
+ },
+ "avg-s112": {
+  "path": "/workspace/headext-train/hx-t22/out/hx-s112/out/raw-avg/hx-s112/avg-hx-s112-ge2.0/val.jsonl",
+  "sha256": "5c79ab8d84befa9640cfb4d77b2a68caeb0537f5c491208df006b3a64ded2c9b"
+ },
+ "final-s112": {
+  "path": "/workspace/headext-train/hx-t22/out/hx-s112/out/raw/hx-s112/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "1a3c666dffd2f6be98f357c64da5ccc209488e7d6028613e55720b289c544d8f"
+ },
+ "avg-s113": {
+  "path": "/workspace/headext-train/hx-t22/out/hx-s113/out/raw-avg/hx-s113/avg-hx-s113-ge2.0/val.jsonl",
+  "sha256": "e18469bd664b4a031e8d293257f7d1db7fad9788a1d1aff9173bf8b225e36eae"
+ },
+ "final-s113": {
+  "path": "/workspace/headext-train/hx-t22/out/hx-s113/out/raw/hx-s113/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "0a036bab3ff6ca18d6aa3adbc11c49bbb50df91fe1c4ee7bf85fcdd1913ba641"
+ },
+ "avg-s114": {
+  "path": "/workspace/headext-train/hx-t23/out/hx-s114/out/raw-avg/hx-s114/avg-hx-s114-ge2.0/val.jsonl",
+  "sha256": "76e334181b04243bf8f4da9941f941c777f8e99a20381c5ef8a29f8c9e8dc530"
+ },
+ "final-s114": {
+  "path": "/workspace/headext-train/hx-t23/out/hx-s114/out/raw/hx-s114/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "776605117474243430f147e073b8e8285044cece701813c71ba477d38cc6f244"
+ },
+ "avg-s115": {
+  "path": "/workspace/headext-train/hx-t23/out/hx-s115/out/raw-avg/hx-s115/avg-hx-s115-ge2.0/val.jsonl",
+  "sha256": "3ec89bfa2884cd7527c6552f67f09b49ad4f0857199c790694000767a08e9430"
+ },
+ "final-s115": {
+  "path": "/workspace/headext-train/hx-t23/out/hx-s115/out/raw/hx-s115/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "a90377b12f30530a1c19ef37d05f4ddc06b53bc513482435d58e7ddde08cac2c"
+ },
+ "avg-s116": {
+  "path": "/workspace/headext-train/hx-t24/out/hx-s116/out/raw-avg/hx-s116/avg-hx-s116-ge2.0/val.jsonl",
+  "sha256": "30c74136b376704466ffc34b885b5960c76b6afefee319d7a72bc9ce060ba188"
+ },
+ "final-s116": {
+  "path": "/workspace/headext-train/hx-t24/out/hx-s116/out/raw/hx-s116/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "128cdf154a49223cad59013b822c5cdb375d2f7ee63bd211cb57d8ce6ca22e79"
+ },
+ "avg-s117": {
+  "path": "/workspace/headext-train/hx-t24/out/hx-s117/out/raw-avg/hx-s117/avg-hx-s117-ge2.0/val.jsonl",
+  "sha256": "9a97523dc90aab3941907dc43e48cc5e6ae99797c3e12d9b08a8999d870d7cc2"
+ },
+ "final-s117": {
+  "path": "/workspace/headext-train/hx-t24/out/hx-s117/out/raw/hx-s117/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "0e4987a38924a3e4a26621e1e3ccc8fb94ab7e279ffcd511d71cffdff9363868"
+ },
+ "avg-s118": {
+  "path": "/workspace/headext-train/hx-t25/out/hx-s118/out/raw-avg/hx-s118/avg-hx-s118-ge2.0/val.jsonl",
+  "sha256": "bb077611d64bb9879372adec1a857e8357270fe57cc517add68b8f5f92c043e5"
+ },
+ "final-s118": {
+  "path": "/workspace/headext-train/hx-t25/out/hx-s118/out/raw/hx-s118/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "6ce7124a1240ce38ca9869e4862ad04220ed14503f5b6297741575b557351049"
+ },
+ "avg-s119": {
+  "path": "/workspace/headext-train/hx-t25/out/hx-s119/out/raw-avg/hx-s119/avg-hx-s119-ge2.0/val.jsonl",
+  "sha256": "77ce273ab15a85496bedf62466f4e9e76ca10b3fafcbcc750782bd5597d49081"
+ },
+ "final-s119": {
+  "path": "/workspace/headext-train/hx-t25/out/hx-s119/out/raw/hx-s119/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "sha256": "17b7f5e844b902387394197ce1aeaa1af759e1c91720115b17348b1753a44fde"
+ }
+}
