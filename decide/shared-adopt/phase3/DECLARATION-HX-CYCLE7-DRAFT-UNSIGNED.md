@@ -126,4 +126,4 @@ Cap rule (standing): **cap = 1.5 × the last observed cost of that pod kind, nev
 
 Signed: ______________________ (Justin Flores)   date/time (NPT): ______________________
 
-Reviewer check: ruling ______ (comment ______)   date (NPT): ______________________
+Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
