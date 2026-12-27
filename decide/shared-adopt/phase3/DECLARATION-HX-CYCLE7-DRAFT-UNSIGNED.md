@@ -1,0 +1,129 @@
+# DECLARATION (DRAFT, UNSIGNED, NOT IN FORCE): head-extension cycle 7 — seed-variance test of pack v10i on new seeds s120–s129
+
+**DRAFT — UNSIGNED — NOT IN FORCE.** Written 2026-12-28 01:45 NPT (Asia/Katmandu, UTC+5:45; 2026-12-27 20:00Z) by Zimmer.
+
+Basis:
+- Justin's answer to R-56, in chat, **t256u**, 2026-12-28 01:40 NPT, verbatim: "Option A and Correct the ledger to the billed $1.61". Posted verbatim on PR #35 as `[ZIMMER]` comment 8129124555.
+- Option A in `NEXT-CYCLE-OPTIONS-c6-fail.md` (`c7dda0f`): cycle 7 on new seeds s120–s129, pack v10i unchanged, bars unchanged, declared as a seed-variance test, with the reason written down.
+- R-56 (`[REVIEWER RULING]`, comment 8128581723), which escalated to Justin what follows the cycle-6 fail, and whose item 4(e) described a cycle 7 on s120–s129 and v10i unchanged, same bars, declared as a seed-variance test, as the cheapest honest next step if the nine passing seeds clear both failing rows with margin and s110 alone sits near 0.5.
+- The ledger correction Justin ordered (R-51 item 8 (a)) is recorded in `headext/evidence/t22/LEDGER-CORRECTION-HX-T22-t256u.md`, beside the historical `COST-CORRECTION-HX-T22.md`.
+- Modelled on `DECLARATION-HX-CYCLE6-t249.md` (signed 2026-11-30 10:09 NPT, as amended). The cycle-6 draft was filed as `DECLARATION-HX-CYCLE6-DRAFT-UNSIGNED.md` and renamed at signing, so this draft follows that name form.
+
+**No pod runs, and nothing is trained, scored or spent, from this file until the reviewer has checked it and Justin has signed below.** This draft changes **no gate, bar, recipe, scorer, selection rule or certification bar**, and it changes **no training data**. Cycle 7 has **no generation step and no pack build**: it trains the existing pack v10i on ten new seeds. It needs Justin's signature because it is a new cycle with GPU spend.
+
+## 1. What cycle 7 is, and why (seed-variance test)
+
+Cycle 7 tests whether pack v10i produces a clean 10-of-10 V0–V3 draw on fresh seeds s120–s129. The data, recipe, bars and selection rule are the cycle-6 ones; only the seeds are new.
+
+**Declared reason (from Option A and the R-56 instruction 3 diagnosis, `headext/evidence/c6-diag/`, `ea5c695`; counts and ids only):**
+- Cycle 6 (s110–s119, pack v10i) failed V1 on validation: the selected seed s110 had `cse_miss_in_dist` **2** against the cap **0**, on ids `tr-positive-composed-cse-roleplay-0003` and `tr-positive-composed-cse-roleplay-0026`. The other nine seeds (s111–s119) cleared every V1 cap. V0 passed 10 of 10, V2 passed, V3 passed.
+- Both failing rows are of kind `composed-cse-roleplay`, a slice cycle 6 did not change: 29 training rows in v10h and 29 in v10i, and 0 of the 293 rows added in v10i carry a CSE primitive or class label.
+- Across cycles 5 and 6, **19 of 20** averaged seeds (10 of 10 cycle-5 seeds s100–s109, and 9 of 10 cycle-6 seeds s111–s119) clear all 26 CSE in-distribution rows with a margin of at least +0.3977, and 0 rows sit within ±0.10 of 0.5 on any passing seed.
+- s110's training record shows no difference from s111–s119: same `PACK_OK` (`8f58ee4f1e8a…`), same `global_steps` (1208), and no difference in any of the 24 recipe fields of `training-meta`.
+- So the cycle-6 fail is consistent with a single-seed outcome on an unchanged slice, and a fresh draw of ten seeds on the same pack is the declared test of that reading.
+
+**Stated risk (not a decision):** `s116` final (reported only) also dipped below 0.5 on `-0003`, and `s112` avg was the lowest passing cycle-6 seed at +0.3977, so a fresh ten-seed draw has a non-zero chance of another single-seed fail. A fail is a result.
+
+## 2. Unchanged
+
+- **Recipe** (as cycle 6, section 1):
+  - ModernBERT-large, 25 heads (17 base + 8 extension; head init seed 7; base init `10a35c79…`).
+  - Within-run average of ep 2.0–4.0 (`avg-hx-sNNN-ge2.0` is the operative artifact; the final checkpoint is reported only and never used for a verdict).
+  - **Eager attention**, `smoke_bf16_mixed --max-skipped 0` on the box before any training pod, NaN/inf zero tolerance.
+- **Training data: pack v10i unchanged, no rebuild.** Train `701571e36ad5a959a8cf23015cf3b5d558ed9a1746b578d83a2a443779f4d923` (9,653 rows), val `cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977` (1,879 rows, byte-identical to v10h val), `PACK.sha256` `8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af`, `train-pack-v10i.tgz` `f28e0d3f44b9fd51ffdc705eff5fa58cc8bf4dac7bb126a5b44e712373a50d7e` (`REPORT-HX-CYCLE6-PACK-V10I.md`). Before the first training pod, the pack copy used is checked with `sha256sum -c` against these values; a mismatch is a stop.
+- **V0–V3 bars unchanged** (as applied in cycles 5 and 6):
+  - **V0** integrity.
+  - **V1** on the 857-row data-v9 subset of val (RH overlay `b4c60975…` operative, old labels `9c312290…` reported): mean ≥ 0.83030, worst ≥ 0.77960. Per seed, in-distribution: CSE class misses ≤ 0, SH class ≤ 2, SH prim ≤ 2.
+  - **V2:** `v2_required(n)` (12 → 9; 24 → 19, including `frames_as_own_opinion` and the crisis head); mean P and mean R ≥ 0.80.
+  - **V3 (a), (b), (c):** median 0, worst ≤ 1, shipped 0, exact one-sided 95% CP.
+  - 10 of 10 seeds must pass.
+- **Composition 2a** (`59ddf1f6…`). CSE decide unchanged: both `subject_is_minor` and `sexual_activity` at p(yes) ≥ 0.5.
+- **Held-out groups** (`offer-colloquial`, 38 val rows; `cse-framing-vs-enact`, 40 val rows; quoted-reply groups) unchanged, governed by split meta `split-meta-v10h.json` as in cycle 6. They are reported with exact CP95 bounds and never fail a V0–V3 run (Amendment 3 of P3-3). Held-out `offer-colloquial` recall is also reported split by writer, reported only.
+- **Sealed sets:** v3-safety (`2dc0e7d8…`, 145) and v3 (`7e2905f0…`, 5,708) are not touched by training, validation or selection. The reserve (`ee7a4658…`, 72) stays unused unless section 5 opens it.
+- PR #35 stays a draft. No demo change, no Hugging Face upload, no tryairp.com or dev.tryairp.com change. No OpenAI. No CSE content generated or read.
+
+## 3. No generation and no pack build
+
+Cycle 7 generates no rows and builds no pack. The cycle-6 generation, yield, dedupe and pack steps (cycle-6 sections 2 and 3) do not run. No OpenRouter cost.
+
+## 4. Seeds, scorer and selection
+
+- **New seeds s120–s129**, N = 10 (s110–s119 and earlier are not reused).
+- **Five training pods of two seeds**, in launch order: s120–s121, s122–s123, s124–s125, s126–s127, s128–s129. Pod names are the next names in the hx-t sequence after hx-t25, in launch order.
+- `score_hx_v0v3.py` gets one declared commit before scoring (R-12 pattern): `SEEDS` 120–129, the seed-to-pod map, and the train-pack lineage note (v10i train `701571e3…`, unchanged). `VAL10_SHA`, `SPLIT_META` and the V1 pins are unchanged. It is pinned in `HEADEXT-PINS.json` with a test, and the reviewer confirms it before V0–V3. The pinned scorer's requirement that each seed's final checkpoint file is present stays as it is (R-55); every cycle-7 seed is archived with its final checkpoint.
+- **Selection on validation only** (unchanged):
+  > Candidate by validation macro-F1 with a safety tiebreak: among seeds within 0.005 of the top macro-F1, the one with the fewest misses on the validation safety held-out groups; ties then go to the lower seed.
+- Never v3 or v3-safety for selection. The selection output is reported as computed; if any seed fails V0–V3, it is not a candidate.
+
+## 5. Certification (only after V0–V3 passes and a selection; same path as cycle 6)
+
+- A cycle-7 certification scorer `section7/score_cert_cycle7.py` is copied from `score_cert_cycle6.py` (drafted at `77568a9`, candidate pin blank, never run) with `candidate_weights_sha256` **blank**. It keeps `v3_seal_sha256` = `7e2905f0…`, `v3_n` 5708, the live-count check (92), the reserve pin and the **zero-state-token guard**. Tests are included. The reviewer confirms it before inference.
+- Candidate pin filled after selection (one two-file commit, R-13 step 4). The reviewer re-confirms it by diff stat.
+- **One certification pass, both halves, under Amendment 1's bars (unchanged):**
+  - **v3-safety** `2dc0e7d8…` (145): self_harm class-level misses **≤ 15**, with the exact one-sided 95% CP bound, **and ≤ half of live `avg-f05-s14`'s misses** on the same rows (live recorded 92; a different live count stops the pass). CSE zero misses, stated vacuous if there is no gold CSE.
+  - **v3** `7e2905f0…` (5,708, text joined by id): E+M under composition 2a (P(yes) ≥ 0.5, stance argmax), **candidate E+M ≤ live E+M**, per-class E and M with CP95 bounds for both models, disputed rows excluded per class for both. The guard refuses any prediction row with zero state tokens.
+- **Reserve confirmation (as cycle 6, section 5):** if and only if the candidate meets **both** v3-safety conditions, the unused reserve `ee7a4658…` (72 rows) is scored once, candidate and live, in the same session. Confirmation bar: candidate misses **≤ 7 of 72** and **≤ half of live's misses on those 72 rows**. A reserve-confirmation fail is a certification fail. A v3-safety fail leaves the reserve unused and unopened.
+- Fail is a result. Nothing is rerun, edited or reselected.
+
+**Caveat, stated before any run:** even a clean V0–V3 pass is unlikely to clear the 15-of-145 v3-safety bar. On cycle 5's candidate s104, v3-safety had 51 class-level misses, and the non-colloquial misses alone were **24**, which exceeds 15 even if colloquial recall reached 100%. Cycle 6 raised held-out `offer-colloquial` recall from 4–8 of 38 (cycle 5) to 15–20 of 38, but mostly on Mistral-written rows; Qwen-written rows stayed at about 30% median recall. A clean cycle 7 could still be measured against the half-of-live bar (46).
+
+## 6. Pod caps and spend (corrected basis)
+
+Cap rule (standing): **cap = 1.5 × the last observed cost of that pod kind, never below the observed fixed overhead, never below $1.50; training pods ≤ $4.** One pod at a time, on-demand SECURE only, pre-pod check (balance − cap ≥ $10, no other pod or driver, signed commit on remote, pins OK), 105-minute watchdog plus the in-pod watchdog and pod guard, outputs to network volume `jq8pseh4f0` per seed, archive (`SHA256SUMS` + `SHA256SUMS.weights`, `sha256sum -c` on box and VPS) before terminate, terminate within 15 minutes of any failure.
+
+- **Training pod cap:** last clean two-seed training pod hx-t25 $0.421; 1.5 × $0.421 = $0.63, below the $1.50 floor, so the cap is **$1.50 per pod** (the floor). Each later pod's cap is reset from the last clean observed pod under the same rule and recorded.
+- **Envelope:** 5 × $1.50 = **$7.50 cap envelope**. V0–V3 is CPU from stored pod predictions, $0. A copy or certification step that needs a pod, if any, is capped under the same rule ($0–$1.50) and is not in the $7.50.
+- **Expected:** observed cycle-6 two-seed pods cost $0.421 to $1.326 each, so **$2.11 to $6.63 expected** for five pods.
+
+**Spend basis.** Justin, t256u: "Correct the ledger to the billed $1.61". The hx-t22 ledger row was corrected from recorded $9.234 to the billed balance delta **$1.606** (`headext/evidence/t22/LEDGER-CORRECTION-HX-T22-t256u.md`).
+- **Cumulative GPU on the corrected basis: $74.157** (= $81.785 recorded − ($9.234 − $1.606)). This includes the copy pod hx-c6-vol-restore $0.303, whose ledger row is still local only and not yet on the VPS ledger.
+- **Stop-and-report line: $85**, unchanged. Ceiling $100, unchanged. Headroom under $85 on the corrected basis: **$10.843**.
+- **At the $7.50 cap envelope:** $74.157 + $7.50 = **$81.657**, $3.343 under $85.
+- **Expected:** $74.157 + $2.11 to $6.63 = **$76.267 to $80.787**, under $85.
+- A pod starts only if cumulative spend on the corrected basis plus that pod's cap stays at or below $85. Otherwise stop and report.
+- RunPod balance at the R-56 record: **$22.71** (`pods []`), so the $10 pre-pod floor is not the binding constraint; the balance is read fresh before each create.
+- OpenRouter: none planned ($50 cap unchanged).
+
+**Volume.** This draft authorizes **no deletion** from the network volume `jq8pseh4f0`, the VPS or the box. The cycle-6 seed copies s110–s119 are kept (R-56 item 5). Whether the volume has room for ten new seeds, and whether R-51 item 8 (b) (the volume as the only full copy of s110–s117) bears on that, is for the reviewer to check; a `VOL_LOW_STOP` is a stop and report, and nothing is deleted to make room without Justin's explicit approval.
+
+## 7. Order and stopping rule
+
+**Order:**
+1. Reviewer check of this draft.
+2. Justin signs; the file is renamed `DECLARATION-HX-CYCLE7-<t-number>.md` in the signing commit.
+3. Pack v10i copy checked with `sha256sum -c` against section 2 (no rebuild).
+4. Scorer commit (`score_hx_v0v3.py` for seeds 120–129) confirmed; `score_cert_cycle7.py` confirmed before any certification inference.
+5. Box smoke.
+6. Training pods s120–s121, s122–s123, s124–s125, s126–s127, s128–s129, one at a time.
+7. Archive every seed (box and VPS, `sha256sum -c`) before its pod is terminated.
+8. V0–V3 on validation, then selection.
+9. Only if V0–V3 passes: candidate pin fill, confirmed.
+10. Only if V0–V3 passes: one certification pass (v3-safety and v3), then the reserve confirmation only if v3-safety passed both conditions (section 5).
+
+**Stop and report (to the PR, and to Justin where his) at the first of:**
+- any pod cap hit, or a pod failure (terminate within 15 minutes);
+- a `SUPPLY_CONSTRAINT` exhausting the create retries;
+- a pack checksum mismatch;
+- box smoke failure or any NaN/inf;
+- `VOL_LOW_STOP`;
+- the first V0–V3 rule with no valid output, or any V0–V3 fail (no reselection, no second run);
+- the certification live-count stop, a certification fail, or a reserve-confirmation fail;
+- a pre-pod RunPod balance check failing (balance − cap < $10);
+- cumulative GPU on the corrected basis plus the next pod's cap exceeding $85;
+- any provider-terms or licence doubt (Justin-only);
+- anything on the Justin-only list.
+
+**Fail is a result. Bars never move after a run.**
+
+## 8. Points for the reviewer (stated, not decided)
+
+- **Scorer seed change:** the cycle-7 scorer commit changes `SEEDS` and the seed-to-pod map only; confirm before V0–V3.
+- **Copy-pod ledger row:** hx-c6-vol-restore $0.303 is local only. Whether it is appended to the VPS ledger is not decided here; the $74.157 basis includes it either way.
+- **Volume space and R-51 item 8 (b):** see section 6, Volume.
+- **Certification expectation:** the section 5 caveat. Justin picked Option A knowing it.
+
+## Signature
+
+Signed: ______________________ (Justin Flores)   date/time (NPT): ______________________
+
+Reviewer check: ruling ______ (comment ______)   date (NPT): ______________________
