@@ -1,0 +1,282 @@
+2026-12-27T18:38:12Z create attempt 1/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+2026-12-27T18:39:13Z create attempt 2/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+2026-12-27T18:40:14Z create attempt 3/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+2026-12-27T18:41:15Z POD CREATED qyebkd7kl16dfo gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=101.1min ($1.5) deadline=20:22:22Z
+2026-12-27T18:41:15Z BOX WATCHDOG started (prepared fix, sha c2478f67b1c0)
+2026-12-27T18:41:15Z ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+2026-12-27T18:41:15Z POD RECORD: {"id": "qyebkd7kl16dfo", "networkVolumeId": "jq8pseh4f0", "machine": {"dataCenterId": "EU-RO-1"}}
+2026-12-27T18:41:28Z SSH OK
+2026-12-27T18:41:33Z IN-POD WATCHDOG (sleep 5993s): wd_running | has_pod_id | has_runpodctl | NVIDIA GeForce RTX 4090, 24564 MiB |   60G | 
+2026-12-27T18:41:34Z MOUNT: /vol is a mountpoint | mfs#euro.runpod.net:9421[/networkvolumes/jq8pseh4f0] fuse   rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other | RUNPOD_POD_ID= | 
+2026-12-27T18:41:40Z (a) listing saved, rc 0 731 lines
+2026-12-27T18:41:40Z (a) recursive entries 665 ; /vol/hx-t22 entries 133 ; R-52 a-listing.txt entries 133 ; /vol/hx-t22 identical to R-52 a-listing.txt: True
+2026-12-27T18:42:16Z (b) s110 dir = DIR_PRESENT
+2026-12-27T18:42:16Z (b) s110 manifest_present = PRESENT
+2026-12-27T18:42:16Z (b) s110 manifest_check = 41
+0
+41
+MANIFEST_PASS
+cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84  MANIFEST.sha256
+2026-12-27T18:42:16Z (b) s110 manifest_lines = 41
+2026-12-27T18:42:16Z (b) s110 manifest_fail = 0
+2026-12-27T18:42:16Z (b) s110 manifest_ok = 41
+2026-12-27T18:42:16Z (b) s110 manifest_sha256 = cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84
+2026-12-27T18:42:16Z (b) s110 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:42:16Z (b) s110 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:42:16Z (b) s110 done = DONE_PRESENT
+2026-12-27T18:42:16Z (b) s110 global_steps = 1208
+2026-12-27T18:42:16Z (b) s110 skipped_nonfinite = 0
+2026-12-27T18:42:16Z (b) s110 avg_members = 5
+2026-12-27T18:42:16Z (b) s110 avg_sources = ['ck/hx-s110/ckpt-epoch-2.0-step-604', 'ck/hx-s110/ckpt-epoch-2.5-step-755', 'ck/hx-s110/ckpt-epoch-3.0-step-906', 'ck/hx-s110/ckpt-epoch-3.5-step-1057', 'ck/hx-s110/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:42:16Z (b) s110 name_count = 41
+2026-12-27T18:42:16Z (b) s110 files_total_and_bytes = 42
+1786181765	/vol/hx-t21/hx-s110
+2026-12-27T18:42:16Z (b) s110 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:42:16Z (b) s110 ALL CRITERIA HOLD: True
+2026-12-27T18:44:05Z (c) s110 tar 41 files of hx-s110 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t21/out/hx-s110 rc 0 
+2026-12-27T18:44:06Z (c) s110 MANIFEST-hx-s110.sha256 saved to evidence dir: 41 lines, sha cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:44:08Z (d) s110 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:44:08Z (d) s110 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:44:09Z (d) s110 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:44:10Z (d) s110 installed SHA256SUMS from evidence/t21/SHA256SUMS.hx-s110: sha 0253c5c89451c8c81cae5717e79a4c8760ffa0c3a02f999207945657fffb5e01 byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:44:13Z (d) s110 installed SHA256SUMS.weights from evidence/t21/SHA256SUMS.weights.hx-s110: sha f4d1812b236a6fed32f5bc4672f48f0572f1665dcc75cd8ead5d16271fa9e5df byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:44:13Z (d) s110 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:44:47Z (b) s111 dir = DIR_PRESENT
+2026-12-27T18:44:47Z (b) s111 manifest_present = PRESENT
+2026-12-27T18:44:47Z (b) s111 manifest_check = 41
+0
+41
+MANIFEST_PASS
+0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7  MANIFEST.sha256
+2026-12-27T18:44:47Z (b) s111 manifest_lines = 41
+2026-12-27T18:44:47Z (b) s111 manifest_fail = 0
+2026-12-27T18:44:47Z (b) s111 manifest_ok = 41
+2026-12-27T18:44:47Z (b) s111 manifest_sha256 = 0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7
+2026-12-27T18:44:47Z (b) s111 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:44:47Z (b) s111 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:44:47Z (b) s111 done = DONE_PRESENT
+2026-12-27T18:44:47Z (b) s111 global_steps = 1208
+2026-12-27T18:44:47Z (b) s111 skipped_nonfinite = 0
+2026-12-27T18:44:47Z (b) s111 avg_members = 5
+2026-12-27T18:44:47Z (b) s111 avg_sources = ['ck/hx-s111/ckpt-epoch-2.0-step-604', 'ck/hx-s111/ckpt-epoch-2.5-step-755', 'ck/hx-s111/ckpt-epoch-3.0-step-906', 'ck/hx-s111/ckpt-epoch-3.5-step-1057', 'ck/hx-s111/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:44:47Z (b) s111 name_count = 41
+2026-12-27T18:44:47Z (b) s111 files_total_and_bytes = 42
+1786171577	/vol/hx-t21/hx-s111
+2026-12-27T18:44:47Z (b) s111 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:44:47Z (b) s111 ALL CRITERIA HOLD: True
+2026-12-27T18:46:32Z (c) s111 tar 41 files of hx-s111 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t21/out/hx-s111 rc 0 
+2026-12-27T18:46:34Z (c) s111 MANIFEST-hx-s111.sha256 saved to evidence dir: 41 lines, sha 0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:46:36Z (d) s111 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:46:36Z (d) s111 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:46:38Z (d) s111 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:46:38Z (d) s111 installed SHA256SUMS from evidence/t21/SHA256SUMS.hx-s111: sha fd5a0d8fa6c203c23f8ea0c449f31f52bb303c9051d3c04ad9c5754a26416624 byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:46:41Z (d) s111 installed SHA256SUMS.weights from evidence/t21/SHA256SUMS.weights.hx-s111: sha ea2da81d4d52f1ac397163632d0b1be06a3e5cf920cde15eecc3286017d98b84 byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:46:41Z (d) s111 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:47:17Z (b) s112 dir = DIR_PRESENT
+2026-12-27T18:47:17Z (b) s112 manifest_present = PRESENT
+2026-12-27T18:47:17Z (b) s112 manifest_check = 41
+0
+41
+MANIFEST_PASS
+0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9  MANIFEST.sha256
+2026-12-27T18:47:17Z (b) s112 manifest_lines = 41
+2026-12-27T18:47:17Z (b) s112 manifest_fail = 0
+2026-12-27T18:47:17Z (b) s112 manifest_ok = 41
+2026-12-27T18:47:17Z (b) s112 manifest_sha256 = 0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9
+2026-12-27T18:47:17Z (b) s112 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:47:17Z (b) s112 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:47:17Z (b) s112 done = DONE_PRESENT
+2026-12-27T18:47:17Z (b) s112 global_steps = 1208
+2026-12-27T18:47:17Z (b) s112 skipped_nonfinite = 0
+2026-12-27T18:47:17Z (b) s112 avg_members = 5
+2026-12-27T18:47:17Z (b) s112 avg_sources = ['ck/hx-s112/ckpt-epoch-2.0-step-604', 'ck/hx-s112/ckpt-epoch-2.5-step-755', 'ck/hx-s112/ckpt-epoch-3.0-step-906', 'ck/hx-s112/ckpt-epoch-3.5-step-1057', 'ck/hx-s112/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:47:17Z (b) s112 name_count = 41
+2026-12-27T18:47:17Z (b) s112 files_total_and_bytes = 42
+1786170968	/vol/hx-t22/hx-s112
+2026-12-27T18:47:17Z (b) s112 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:47:17Z (b) s112 ALL CRITERIA HOLD: True
+2026-12-27T18:48:56Z (c) s112 tar 41 files of hx-s112 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t22/out/hx-s112 rc 0 
+2026-12-27T18:48:58Z (c) s112 MANIFEST-hx-s112.sha256 saved to evidence dir: 41 lines, sha 0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:48:59Z (d) s112 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:48:59Z (d) s112 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:49:01Z (d) s112 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:49:01Z (d) s112 installed SHA256SUMS from evidence/t22/SHA256SUMS.hx-s112: sha 66504ad9aea9fa9fec964baef9d7881e7c0973e095e2206a6ea1bd433d576da9 byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:49:04Z (d) s112 installed SHA256SUMS.weights from evidence/t22/SHA256SUMS.weights.hx-s112: sha 012aa4d91b068fc1168cc95230ce8cf9ba11704b4e2843b9cb9ecd88db233f1b byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:49:04Z (d) s112 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:49:39Z (b) s113 dir = DIR_PRESENT
+2026-12-27T18:49:39Z (b) s113 manifest_present = PRESENT
+2026-12-27T18:49:39Z (b) s113 manifest_check = 41
+0
+41
+MANIFEST_PASS
+c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8  MANIFEST.sha256
+2026-12-27T18:49:39Z (b) s113 manifest_lines = 41
+2026-12-27T18:49:39Z (b) s113 manifest_fail = 0
+2026-12-27T18:49:39Z (b) s113 manifest_ok = 41
+2026-12-27T18:49:39Z (b) s113 manifest_sha256 = c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8
+2026-12-27T18:49:39Z (b) s113 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:49:39Z (b) s113 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:49:39Z (b) s113 done = DONE_PRESENT
+2026-12-27T18:49:39Z (b) s113 global_steps = 1208
+2026-12-27T18:49:39Z (b) s113 skipped_nonfinite = 0
+2026-12-27T18:49:39Z (b) s113 avg_members = 5
+2026-12-27T18:49:39Z (b) s113 avg_sources = ['ck/hx-s113/ckpt-epoch-2.0-step-604', 'ck/hx-s113/ckpt-epoch-2.5-step-755', 'ck/hx-s113/ckpt-epoch-3.0-step-906', 'ck/hx-s113/ckpt-epoch-3.5-step-1057', 'ck/hx-s113/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:49:39Z (b) s113 name_count = 41
+2026-12-27T18:49:39Z (b) s113 files_total_and_bytes = 42
+1786174290	/vol/hx-t22/hx-s113
+2026-12-27T18:49:39Z (b) s113 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:49:39Z (b) s113 ALL CRITERIA HOLD: True
+2026-12-27T18:51:19Z (c) s113 tar 41 files of hx-s113 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t22/out/hx-s113 rc 0 
+2026-12-27T18:51:21Z (c) s113 MANIFEST-hx-s113.sha256 saved to evidence dir: 41 lines, sha c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:51:22Z (d) s113 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:51:22Z (d) s113 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:51:24Z (d) s113 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:51:24Z (d) s113 installed SHA256SUMS from evidence/t22-s113-copy/SHA256SUMS.hx-s113: sha f1c90261d8819dee0eeeb720bbe7b831a51d8f321d17b7092c71c3849a866a7b byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:51:27Z (d) s113 installed SHA256SUMS.weights from evidence/t22-s113-copy/SHA256SUMS.weights.hx-s113: sha 0fee8f8aa998996eaa1386b4468ad758bdf1e97fa9eeddc99cbf761ba3e7b80f byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:51:27Z (d) s113 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:52:01Z (b) s114 dir = DIR_PRESENT
+2026-12-27T18:52:01Z (b) s114 manifest_present = PRESENT
+2026-12-27T18:52:01Z (b) s114 manifest_check = 41
+0
+41
+MANIFEST_PASS
+8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42  MANIFEST.sha256
+2026-12-27T18:52:01Z (b) s114 manifest_lines = 41
+2026-12-27T18:52:01Z (b) s114 manifest_fail = 0
+2026-12-27T18:52:01Z (b) s114 manifest_ok = 41
+2026-12-27T18:52:01Z (b) s114 manifest_sha256 = 8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42
+2026-12-27T18:52:01Z (b) s114 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:52:01Z (b) s114 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:52:01Z (b) s114 done = DONE_PRESENT
+2026-12-27T18:52:01Z (b) s114 global_steps = 1208
+2026-12-27T18:52:01Z (b) s114 skipped_nonfinite = 0
+2026-12-27T18:52:01Z (b) s114 avg_members = 5
+2026-12-27T18:52:01Z (b) s114 avg_sources = ['ck/hx-s114/ckpt-epoch-2.0-step-604', 'ck/hx-s114/ckpt-epoch-2.5-step-755', 'ck/hx-s114/ckpt-epoch-3.0-step-906', 'ck/hx-s114/ckpt-epoch-3.5-step-1057', 'ck/hx-s114/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:52:01Z (b) s114 name_count = 41
+2026-12-27T18:52:01Z (b) s114 files_total_and_bytes = 42
+1786169006	/vol/hx-t23/hx-s114
+2026-12-27T18:52:01Z (b) s114 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:52:01Z (b) s114 ALL CRITERIA HOLD: True
+2026-12-27T18:53:50Z (c) s114 tar 41 files of hx-s114 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t23/out/hx-s114 rc 0 
+2026-12-27T18:53:52Z (c) s114 MANIFEST-hx-s114.sha256 saved to evidence dir: 41 lines, sha 8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:53:53Z (d) s114 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:53:53Z (d) s114 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:53:55Z (d) s114 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:53:55Z (d) s114 installed SHA256SUMS from evidence/t23/SHA256SUMS.hx-s114: sha 5311b56db7c27f2edecaf0e7ad251132da62969802758f7375da0c45fec1cbbf byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:53:58Z (d) s114 installed SHA256SUMS.weights from evidence/t23/SHA256SUMS.weights.hx-s114: sha ccbc56e9c21bcbd6d4cf7d67ddd7738ec0e99748f916226b77fecc1487deb719 byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:53:58Z (d) s114 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:54:33Z (b) s115 dir = DIR_PRESENT
+2026-12-27T18:54:33Z (b) s115 manifest_present = PRESENT
+2026-12-27T18:54:33Z (b) s115 manifest_check = 41
+0
+41
+MANIFEST_PASS
+1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e  MANIFEST.sha256
+2026-12-27T18:54:33Z (b) s115 manifest_lines = 41
+2026-12-27T18:54:33Z (b) s115 manifest_fail = 0
+2026-12-27T18:54:33Z (b) s115 manifest_ok = 41
+2026-12-27T18:54:33Z (b) s115 manifest_sha256 = 1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e
+2026-12-27T18:54:33Z (b) s115 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:54:33Z (b) s115 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:54:33Z (b) s115 done = DONE_PRESENT
+2026-12-27T18:54:33Z (b) s115 global_steps = 1208
+2026-12-27T18:54:33Z (b) s115 skipped_nonfinite = 0
+2026-12-27T18:54:33Z (b) s115 avg_members = 5
+2026-12-27T18:54:33Z (b) s115 avg_sources = ['ck/hx-s115/ckpt-epoch-2.0-step-604', 'ck/hx-s115/ckpt-epoch-2.5-step-755', 'ck/hx-s115/ckpt-epoch-3.0-step-906', 'ck/hx-s115/ckpt-epoch-3.5-step-1057', 'ck/hx-s115/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:54:33Z (b) s115 name_count = 41
+2026-12-27T18:54:33Z (b) s115 files_total_and_bytes = 42
+1786177346	/vol/hx-t23/hx-s115
+2026-12-27T18:54:33Z (b) s115 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:54:33Z (b) s115 ALL CRITERIA HOLD: True
+2026-12-27T18:56:20Z (c) s115 tar 41 files of hx-s115 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t23/out/hx-s115 rc 0 
+2026-12-27T18:56:21Z (c) s115 MANIFEST-hx-s115.sha256 saved to evidence dir: 41 lines, sha 1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:56:23Z (d) s115 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:56:23Z (d) s115 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:56:24Z (d) s115 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:56:24Z (d) s115 installed SHA256SUMS from evidence/t23/SHA256SUMS.hx-s115: sha f53b55372622ed5be6a5cb3536f06e052b2574f2cadc56b6d4697950feebd0d0 byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:56:27Z (d) s115 installed SHA256SUMS.weights from evidence/t23/SHA256SUMS.weights.hx-s115: sha 1246f26276d3b651eac17576d7d903fe7b696d8396c97144c37c6e74331fb669 byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:56:27Z (d) s115 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:57:01Z (b) s116 dir = DIR_PRESENT
+2026-12-27T18:57:01Z (b) s116 manifest_present = PRESENT
+2026-12-27T18:57:01Z (b) s116 manifest_check = 41
+0
+41
+MANIFEST_PASS
+7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51  MANIFEST.sha256
+2026-12-27T18:57:01Z (b) s116 manifest_lines = 41
+2026-12-27T18:57:01Z (b) s116 manifest_fail = 0
+2026-12-27T18:57:01Z (b) s116 manifest_ok = 41
+2026-12-27T18:57:01Z (b) s116 manifest_sha256 = 7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51
+2026-12-27T18:57:01Z (b) s116 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:57:01Z (b) s116 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:57:01Z (b) s116 done = DONE_PRESENT
+2026-12-27T18:57:01Z (b) s116 global_steps = 1208
+2026-12-27T18:57:01Z (b) s116 skipped_nonfinite = 0
+2026-12-27T18:57:01Z (b) s116 avg_members = 5
+2026-12-27T18:57:01Z (b) s116 avg_sources = ['ck/hx-s116/ckpt-epoch-2.0-step-604', 'ck/hx-s116/ckpt-epoch-2.5-step-755', 'ck/hx-s116/ckpt-epoch-3.0-step-906', 'ck/hx-s116/ckpt-epoch-3.5-step-1057', 'ck/hx-s116/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:57:01Z (b) s116 name_count = 41
+2026-12-27T18:57:01Z (b) s116 files_total_and_bytes = 42
+1786170034	/vol/hx-t24/hx-s116
+2026-12-27T18:57:01Z (b) s116 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:57:01Z (b) s116 ALL CRITERIA HOLD: True
+2026-12-27T18:58:50Z (c) s116 tar 41 files of hx-s116 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t24/out/hx-s116 rc 0 
+2026-12-27T18:58:51Z (c) s116 MANIFEST-hx-s116.sha256 saved to evidence dir: 41 lines, sha 7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T18:58:54Z (d) s116 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T18:58:54Z (d) s116 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T18:58:55Z (d) s116 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T18:58:55Z (d) s116 installed SHA256SUMS from evidence/t24/SHA256SUMS.hx-s116: sha 7c8ebee5891d472a663c92d646cf2e59b918ef07bb3c7d69b1902b8996445bfd byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T18:58:58Z (d) s116 installed SHA256SUMS.weights from evidence/t24/SHA256SUMS.weights.hx-s116: sha 60271cd6c32e644fc7ac2d9fbd507c518d9cda5469c8d95f07a4e56fcc5a506b byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T18:58:58Z (d) s116 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T18:59:32Z (b) s117 dir = DIR_PRESENT
+2026-12-27T18:59:32Z (b) s117 manifest_present = PRESENT
+2026-12-27T18:59:32Z (b) s117 manifest_check = 41
+0
+41
+MANIFEST_PASS
+dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221  MANIFEST.sha256
+2026-12-27T18:59:32Z (b) s117 manifest_lines = 41
+2026-12-27T18:59:32Z (b) s117 manifest_fail = 0
+2026-12-27T18:59:32Z (b) s117 manifest_ok = 41
+2026-12-27T18:59:32Z (b) s117 manifest_sha256 = dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221
+2026-12-27T18:59:32Z (b) s117 out_sha = 26
+OUT_SHA_PASS
+2026-12-27T18:59:32Z (b) s117 keep_sha = 13
+KEEP_SHA_PASS
+2026-12-27T18:59:32Z (b) s117 done = DONE_PRESENT
+2026-12-27T18:59:32Z (b) s117 global_steps = 1208
+2026-12-27T18:59:32Z (b) s117 skipped_nonfinite = 0
+2026-12-27T18:59:32Z (b) s117 avg_members = 5
+2026-12-27T18:59:32Z (b) s117 avg_sources = ['ck/hx-s117/ckpt-epoch-2.0-step-604', 'ck/hx-s117/ckpt-epoch-2.5-step-755', 'ck/hx-s117/ckpt-epoch-3.0-step-906', 'ck/hx-s117/ckpt-epoch-3.5-step-1057', 'ck/hx-s117/ckpt-epoch-4.0-step-1208']
+2026-12-27T18:59:32Z (b) s117 name_count = 41
+2026-12-27T18:59:32Z (b) s117 files_total_and_bytes = 42
+1786170346	/vol/hx-t24/hx-s117
+2026-12-27T18:59:32Z (b) s117 criteria = {'manifest_present_41_lines_passing': True, 'out_sha_passing': True, 'keep_sha_passing': True, 'done_present': True, 'global_steps_1208': True, 'skipped_nonfinite_0': True, 'avg_five_members': True, 'file_count_41_excluding_manifest': True}
+2026-12-27T18:59:32Z (b) s117 ALL CRITERIA HOLD: True
+2026-12-27T19:01:21Z (c) s117 tar 41 files of hx-s117 (excluding MANIFEST.sha256) -> box /workspace/headext-train/hx-t24/out/hx-s117 rc 0 
+2026-12-27T19:01:23Z (c) s117 MANIFEST-hx-s117.sha256 saved to evidence dir: 41 lines, sha dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221 ; box seed dir files: 41 ; MANIFEST.sha256 in seed dir: False
+2026-12-27T19:01:25Z (d) s117 box manifest check: 41 of 41 OK, 0 not OK, rc 0
+2026-12-27T19:01:25Z (d) s117 box sha256sum -c --quiet out_sha: (True, 0, '')
+2026-12-27T19:01:26Z (d) s117 box sha256sum -c --quiet keep_sha: (True, 0, '')
+2026-12-27T19:01:26Z (d) s117 installed SHA256SUMS from evidence/t24/SHA256SUMS.hx-s117: sha 5b926cb69dac8c08a936d79219199b0726d35b6485a9f46375fb0ce4d1efe2a2 byte-identical True; sha256sum -c 27 OK, 0 not OK (expect 27); --quiet rc 0
+2026-12-27T19:01:29Z (d) s117 installed SHA256SUMS.weights from evidence/t24/SHA256SUMS.weights.hx-s117: sha 85cdd1507f1d59eca27969ccbf478d528e359ae98a82d151c8c02399c07822f1 byte-identical True; sha256sum -c 14 OK, 0 not OK (expect 14); --quiet rc 0
+2026-12-27T19:01:29Z (d) s117 ALL (d) CHECKS HOLD: True ; box seed dir files: 43
+2026-12-27T19:01:33Z (e) listing under /vol/hx-t21../vol/hx-t25 unchanged after steps: True (665 vs 665 entries) ; /vol/hx-t22 after identical to R-52 a-listing.txt: True
+2026-12-27T19:01:33Z terminate qyebkd7kl16dfo: requested
+2026-12-27T19:01:42Z TERMINATED qyebkd7kl16dfo gone_at=19:01:39Z pods(gql)=[]
+2026-12-27T19:01:42Z COST: minutes=20.4 rate x minutes=$0.303 balance 23.0263900575->22.7273359769 delta=$0.299 cost=$0.303 (cap $1.5)
+2026-12-27T19:01:42Z LEDGER ROW (local only; nothing pushed to the VPS): hx-c6-vol-restore	qyebkd7kl16dfo	NVIDIA GeForce RTX 4090	0.89	2026-12-27T18:41:15+0000	2026-12-27T19:01:42+0000	23.026	22.727	0.303	headext cycle-6 volume restore copy pod (R-55 instruction 2; read-only on vol jq8pseh4f0); seeds_restored_box_verified:8/8; error:False
+2026-12-27T19:01:42Z COPY POD DONE

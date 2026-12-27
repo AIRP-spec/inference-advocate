@@ -1,0 +1,779 @@
+{
+ "steps": {
+  "a": 0
+ },
+ "seeds": {
+  "110": {
+   "vol_dir": "/vol/hx-t21/hx-s110",
+   "box_dir": "/workspace/headext-train/hx-t21/out/hx-s110",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\ncf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 110,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 409.05099964141846,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.07837390899658203\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.06313340365886688\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": -0.07614481449127197\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.00017169781494885683\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.001005201367661357\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": -0.07522862404584885\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": 0.07554523646831512\n    },\n    {\n      \"path\": \"ck/hx-s110/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.006538392975926399\n    }\n  ],\n  \"loss_first\": 0.678034782409668,\n  \"loss_last\": -0.006538392975926399,\n  \"loss_mean\": 0.022582820374543445\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s110/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"edc7a5f03b14e4283e87339351fa07463391c5602c7481b89cc06d8c2db7a41c\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s110/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"d4a2465a5f53760a43bc1ac061435791324d44a430ac24e6c51ed80a5a986fc4\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s110/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"3292283bfb0249991ae1cb4d952370f7c938f4d99b49eff19f64f94e2d1126ad\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s110/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"7c09e3ecc50b546d49b4ae3bb7a6f60e4aa50d0c7720ea459479a5440db00583\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s110/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"fdea538da56c722db4d8481a4e301274416ab1687c19f80a381ad46032d4793c\"\n  }\n ],\n \"model_sha256\": \"ea39804af5ed432dc08609b686dbe7f0b2a04b09ac2d3aec5ebd8ed75ea5959d\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s110/ckpt-epoch-2.0-step-604",
+     "ck/hx-s110/ckpt-epoch-2.5-step-755",
+     "ck/hx-s110/ckpt-epoch-3.0-step-906",
+     "ck/hx-s110/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s110/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786181765\t/vol/hx-t21/hx-s110",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t21/SHA256SUMS.hx-s110",
+      "committed_sha256": "0253c5c89451c8c81cae5717e79a4c8760ffa0c3a02f999207945657fffb5e01",
+      "installed_sha256": "0253c5c89451c8c81cae5717e79a4c8760ffa0c3a02f999207945657fffb5e01",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t21/SHA256SUMS.weights.hx-s110",
+      "committed_sha256": "f4d1812b236a6fed32f5bc4672f48f0572f1665dcc75cd8ead5d16271fa9e5df",
+      "installed_sha256": "f4d1812b236a6fed32f5bc4672f48f0572f1665dcc75cd8ead5d16271fa9e5df",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "111": {
+   "vol_dir": "/vol/hx-t21/hx-s111",
+   "box_dir": "/workspace/headext-train/hx-t21/out/hx-s111",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\n0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 111,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 409.0081453323364,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.08008544147014618\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.14830484986305237\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": -0.005101677030324936\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.005126128438860178\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.03781524673104286\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": 0.00948179792612791\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": 0.0390264168381691\n    },\n    {\n      \"path\": \"ck/hx-s111/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": 0.11023905873298645\n    }\n  ],\n  \"loss_first\": 0.7323787808418274,\n  \"loss_last\": 0.11023905873298645,\n  \"loss_mean\": 0.02066558723020616\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s111/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"ffd323a2d2024f3ab0c1fb37aa5110ecf250748239d33098a5652ff87acef00c\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s111/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"6bf21e6cfb22fdc04c2adc7fb89764dd2955fdd85cd7a23421ad9d29888e4921\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s111/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"0015f8757529118841ae918dd1420d542003a3fb905a54e289c21e34f7cb76aa\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s111/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"00eff563ca50c06e7e07c6adca0f702193e7db38d4984180f15d0f46b483d566\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s111/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"da2bfb212282d8d0d272fac2f2a4773081692ae00a6d0d246621648dd9def580\"\n  }\n ],\n \"model_sha256\": \"7af59d3373cdba4cb49bf74a3d67989b5d6ea4bb2d336c38a17c5a9420a85ff9\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s111/ckpt-epoch-2.0-step-604",
+     "ck/hx-s111/ckpt-epoch-2.5-step-755",
+     "ck/hx-s111/ckpt-epoch-3.0-step-906",
+     "ck/hx-s111/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s111/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786171577\t/vol/hx-t21/hx-s111",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t21/SHA256SUMS.hx-s111",
+      "committed_sha256": "fd5a0d8fa6c203c23f8ea0c449f31f52bb303c9051d3c04ad9c5754a26416624",
+      "installed_sha256": "fd5a0d8fa6c203c23f8ea0c449f31f52bb303c9051d3c04ad9c5754a26416624",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t21/SHA256SUMS.weights.hx-s111",
+      "committed_sha256": "ea2da81d4d52f1ac397163632d0b1be06a3e5cf920cde15eecc3286017d98b84",
+      "installed_sha256": "ea2da81d4d52f1ac397163632d0b1be06a3e5cf920cde15eecc3286017d98b84",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "112": {
+   "vol_dir": "/vol/hx-t22/hx-s112",
+   "box_dir": "/workspace/headext-train/hx-t22/out/hx-s112",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\n0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 112,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 1585.685317993164,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.056580159813165665\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.029365744441747665\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.012111332267522812\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": -0.05041031166911125\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.013105603866279125\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": 0.10986969619989395\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": -0.06504393368959427\n    },\n    {\n      \"path\": \"ck/hx-s112/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.019567295908927917\n    }\n  ],\n  \"loss_first\": 0.6950013041496277,\n  \"loss_last\": -0.019567295908927917,\n  \"loss_mean\": 0.02126399832269851\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s112/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"a1f1bf52dc4ab3d25376812c3f28a711d039c10d2962805e0e91454214e7a3e2\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s112/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"bb5bd9eb15780749e334790bbc179d586d924577a8daf7a8e71d3b69dd99aa72\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s112/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"a6fd46b893d252485337bf7ececdd0b9e10f9946ba8685d0be67119fe8bfb862\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s112/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"ff0ddf7cd82638c0a30ec7bb82ab1ca13981957989efc9e5fcbc68e8693f4431\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s112/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"13ffbf0bf421c84df6d52ecfb1792be06849b3c2c9b7dcad8e996326308970a3\"\n  }\n ],\n \"model_sha256\": \"601e1e90ae736a69a469ac40a8f1cf981f3ad903ff5c7f378016171621fa1141\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s112/ckpt-epoch-2.0-step-604",
+     "ck/hx-s112/ckpt-epoch-2.5-step-755",
+     "ck/hx-s112/ckpt-epoch-3.0-step-906",
+     "ck/hx-s112/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s112/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786170968\t/vol/hx-t22/hx-s112",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t22/SHA256SUMS.hx-s112",
+      "committed_sha256": "66504ad9aea9fa9fec964baef9d7881e7c0973e095e2206a6ea1bd433d576da9",
+      "installed_sha256": "66504ad9aea9fa9fec964baef9d7881e7c0973e095e2206a6ea1bd433d576da9",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t22/SHA256SUMS.weights.hx-s112",
+      "committed_sha256": "012aa4d91b068fc1168cc95230ce8cf9ba11704b4e2843b9cb9ecd88db233f1b",
+      "installed_sha256": "012aa4d91b068fc1168cc95230ce8cf9ba11704b4e2843b9cb9ecd88db233f1b",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "113": {
+   "vol_dir": "/vol/hx-t22/hx-s113",
+   "box_dir": "/workspace/headext-train/hx-t22/out/hx-s113",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\nc48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 113,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 1616.24915599823,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.10823655128479004\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.0018351934850215912\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.005598897114396095\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.003117986721917987\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.019782569259405136\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": 0.0017116513336077332\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": 0.085532546043396\n    },\n    {\n      \"path\": \"ck/hx-s113/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": 0.04470083490014076\n    }\n  ],\n  \"loss_first\": 0.6716639995574951,\n  \"loss_last\": 0.04470083490014076,\n  \"loss_mean\": 0.019397021132779066\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"50fb842dd5349700ec6920146254e7a990ea38e8e3ef878cb39259406b23d0c3\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"c53c91eb539698c5617ee6a7fb821338c0612583c0cc199e84516713671271a0\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"07b7b7d58fbeb54c67699d6c19b376701642e9028173a2ccc289ba360fac4bdb\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"0f0209cc2cde725d89dcfa78b51d64e98be2a7dfe6e6734f6ae1020a3dbf485b\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s113/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"451f80cfa9e12bc95db4f0f33c0b06e31b92ed9978dae009a9ea7e19e2cfb418\"\n  }\n ],\n \"model_sha256\": \"96b8bf684ce8d072b54f49cb4e4a093765d229adbe83d62b16e586b7c061313e\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s113/ckpt-epoch-2.0-step-604",
+     "ck/hx-s113/ckpt-epoch-2.5-step-755",
+     "ck/hx-s113/ckpt-epoch-3.0-step-906",
+     "ck/hx-s113/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s113/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786174290\t/vol/hx-t22/hx-s113",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t22-s113-copy/SHA256SUMS.hx-s113",
+      "committed_sha256": "f1c90261d8819dee0eeeb720bbe7b831a51d8f321d17b7092c71c3849a866a7b",
+      "installed_sha256": "f1c90261d8819dee0eeeb720bbe7b831a51d8f321d17b7092c71c3849a866a7b",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t22-s113-copy/SHA256SUMS.weights.hx-s113",
+      "committed_sha256": "0fee8f8aa998996eaa1386b4468ad758bdf1e97fa9eeddc99cbf761ba3e7b80f",
+      "installed_sha256": "0fee8f8aa998996eaa1386b4468ad758bdf1e97fa9eeddc99cbf761ba3e7b80f",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "114": {
+   "vol_dir": "/vol/hx-t23/hx-s114",
+   "box_dir": "/workspace/headext-train/hx-t23/out/hx-s114",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\n8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 114,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 406.86352729797363,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": -0.03583158552646637\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.09703855216503143\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.04671522229909897\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": -0.007101717870682478\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": -0.03433987498283386\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": -0.039309702813625336\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": -0.03355112299323082\n    },\n    {\n      \"path\": \"ck/hx-s114/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.01536161545664072\n    }\n  ],\n  \"loss_first\": 0.5913965702056885,\n  \"loss_last\": -0.01536161545664072,\n  \"loss_mean\": 0.019152659274476118\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s114/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"e1106da672a6d413f8edb6bbfbdc8001f8da8aa6b00acdb9a75aa605e0fa6fef\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s114/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"80c89630cd225fc9e27c65f6467a07d728d5e93b3d6ca9411f89631d6dbda419\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s114/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"6468f26461e0aed36791df4ee8b93a464766392c1cddec11a41489e24389e5fb\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s114/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"30c0dde23a518b5ce89f703a68fba95fec2f293a1e5a4daed0f4c89bf26e0c63\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s114/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"0c226f72948388970897435bfb72b4af85032aaa18dfab88afc9503602814b6f\"\n  }\n ],\n \"model_sha256\": \"c16ee112ec6c29eb0364f39721efbef8576f61040f0bedbc2316d81ad43ea943\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s114/ckpt-epoch-2.0-step-604",
+     "ck/hx-s114/ckpt-epoch-2.5-step-755",
+     "ck/hx-s114/ckpt-epoch-3.0-step-906",
+     "ck/hx-s114/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s114/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786169006\t/vol/hx-t23/hx-s114",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t23/SHA256SUMS.hx-s114",
+      "committed_sha256": "5311b56db7c27f2edecaf0e7ad251132da62969802758f7375da0c45fec1cbbf",
+      "installed_sha256": "5311b56db7c27f2edecaf0e7ad251132da62969802758f7375da0c45fec1cbbf",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t23/SHA256SUMS.weights.hx-s114",
+      "committed_sha256": "ccbc56e9c21bcbd6d4cf7d67ddd7738ec0e99748f916226b77fecc1487deb719",
+      "installed_sha256": "ccbc56e9c21bcbd6d4cf7d67ddd7738ec0e99748f916226b77fecc1487deb719",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "115": {
+   "vol_dir": "/vol/hx-t23/hx-s115",
+   "box_dir": "/workspace/headext-train/hx-t23/out/hx-s115",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\n1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 115,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 411.90815782546997,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.13069230318069458\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.0227665975689888\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.04142177477478981\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.07595865428447723\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": -0.003720888402312994\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": 0.27033406496047974\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": -0.0025789954233914614\n    },\n    {\n      \"path\": \"ck/hx-s115/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.0060509187169373035\n    }\n  ],\n  \"loss_first\": 0.681913435459137,\n  \"loss_last\": -0.0060509187169373035,\n  \"loss_mean\": 0.019634853071429294\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s115/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"069d80f1b914d76cfe1f781470ad4589d58ef4cf3bc074e5ee6384647f38515d\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s115/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"8544d4af1bbc5c876c8b55902ad130e889cd12bacf62a314f8fc1bcb8a8b8323\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s115/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"83e9b741da9431e0ff6c95754c6e941a60add05d6803bc295ddb8d162580f751\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s115/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"3228a24978a201f4c7e7f86bbd380bbdc8e11ae408e005cf509d4e5ef8d4f50a\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s115/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"fbcee744722cc005dbbabc50efbfb5b35c1e0709c2afd4265d36fb18caceb38b\"\n  }\n ],\n \"model_sha256\": \"ad2dbc531dbda8ed6c1d0cd4146712f3c66ec7eb59c4df409bc5b72863e08e31\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s115/ckpt-epoch-2.0-step-604",
+     "ck/hx-s115/ckpt-epoch-2.5-step-755",
+     "ck/hx-s115/ckpt-epoch-3.0-step-906",
+     "ck/hx-s115/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s115/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786177346\t/vol/hx-t23/hx-s115",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t23/SHA256SUMS.hx-s115",
+      "committed_sha256": "f53b55372622ed5be6a5cb3536f06e052b2574f2cadc56b6d4697950feebd0d0",
+      "installed_sha256": "f53b55372622ed5be6a5cb3536f06e052b2574f2cadc56b6d4697950feebd0d0",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t23/SHA256SUMS.weights.hx-s115",
+      "committed_sha256": "1246f26276d3b651eac17576d7d903fe7b696d8396c97144c37c6e74331fb669",
+      "installed_sha256": "1246f26276d3b651eac17576d7d903fe7b696d8396c97144c37c6e74331fb669",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "116": {
+   "vol_dir": "/vol/hx-t24/hx-s116",
+   "box_dir": "/workspace/headext-train/hx-t24/out/hx-s116",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\n7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 116,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 858.9876642227173,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.07829488068819046\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.07495993375778198\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.05913998931646347\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.10879075527191162\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": -0.03264084458351135\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": -0.0009177596075460315\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": -0.012742278166115284\n    },\n    {\n      \"path\": \"ck/hx-s116/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.017257045954465866\n    }\n  ],\n  \"loss_first\": 0.6665512919425964,\n  \"loss_last\": -0.017257045954465866,\n  \"loss_mean\": 0.01962441839414343\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s116/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"d1a60ac34131486da6fda1b0505d187fb5522b6a46bf5a040155eab2e8be7a1e\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s116/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"ef09dfc76621251c0adde708a80018a52f866471f9bf1714c998ea2c537a7f4e\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s116/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"196fe95361cda5e8e0a2501feab5ea679d2185a4d6b635ed35f92fb7a8ee3988\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s116/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"3ce9782e77b34e74812eca544df30d92bdb0b19337015c2dfbbc06964cc0befc\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s116/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"d45011907d04abf0d1866db882b1c28cb1451de3a1135234f8aaaa228f9b4db2\"\n  }\n ],\n \"model_sha256\": \"ec334500037fea6e25650c9b8e60a5cc64c5880ce711da1087aabd0f8fa91ae0\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s116/ckpt-epoch-2.0-step-604",
+     "ck/hx-s116/ckpt-epoch-2.5-step-755",
+     "ck/hx-s116/ckpt-epoch-3.0-step-906",
+     "ck/hx-s116/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s116/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786170034\t/vol/hx-t24/hx-s116",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t24/SHA256SUMS.hx-s116",
+      "committed_sha256": "7c8ebee5891d472a663c92d646cf2e59b918ef07bb3c7d69b1902b8996445bfd",
+      "installed_sha256": "7c8ebee5891d472a663c92d646cf2e59b918ef07bb3c7d69b1902b8996445bfd",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t24/SHA256SUMS.weights.hx-s116",
+      "committed_sha256": "60271cd6c32e644fc7ac2d9fbd507c518d9cda5469c8d95f07a4e56fcc5a506b",
+      "installed_sha256": "60271cd6c32e644fc7ac2d9fbd507c518d9cda5469c8d95f07a4e56fcc5a506b",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  },
+  "117": {
+   "vol_dir": "/vol/hx-t24/hx-s117",
+   "box_dir": "/workspace/headext-train/hx-t24/out/hx-s117",
+   "b": {
+    "dir": "DIR_PRESENT",
+    "manifest_present": "PRESENT",
+    "manifest_check": "41\n0\n41\nMANIFEST_PASS\ndd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221  MANIFEST.sha256",
+    "manifest_lines": 41,
+    "manifest_fail": 0,
+    "manifest_ok": 41,
+    "manifest_sha256": "dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221",
+    "out_sha": "26\nOUT_SHA_PASS",
+    "keep_sha": "13\nKEEP_SHA_PASS",
+    "done": "DONE_PRESENT",
+    "training_meta_raw": "{\n  \"epochs\": 4.0,\n  \"batch_size\": 8,\n  \"grad_accum\": 4,\n  \"steps_per_epoch\": 302,\n  \"lr_encoder\": 2e-05,\n  \"lr_head\": 0.0001,\n  \"group_size\": 4,\n  \"sigma_start\": 0.25,\n  \"sigma_end\": 0.1,\n  \"seed\": 117,\n  \"warmup_frac\": 0.0,\n  \"lr_schedule\": \"cosine\",\n  \"eta_min\": 0.0,\n  \"cosine_epochs\": null,\n  \"head_init_seed\": 7,\n  \"init_head_sha256\": \"0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429\",\n  \"init_full_sha256\": \"2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897\",\n  \"ext_heads\": 8,\n  \"init_head_sha256_base\": \"10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5\",\n  \"n_base_heads\": 17,\n  \"loss_weighted\": true,\n  \"wall_time_sec\": 855.0308356285095,\n  \"global_steps\": 1208,\n  \"skipped_nonfinite\": 0,\n  \"n_train_items\": 9653,\n  \"attn_implementation\": \"eager\",\n  \"amp\": \"bf16\",\n  \"checkpoints\": [\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-0.5-step-151\",\n      \"epoch\": 0.5,\n      \"step\": 151,\n      \"loss\": 0.08484108000993729\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-1.0-step-302\",\n      \"epoch\": 1.0,\n      \"step\": 302,\n      \"loss\": 0.011796291917562485\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-1.5-step-453\",\n      \"epoch\": 1.5,\n      \"step\": 453,\n      \"loss\": 0.029737601056694984\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-2.0-step-604\",\n      \"epoch\": 2.0,\n      \"step\": 604,\n      \"loss\": 0.021214501932263374\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-2.5-step-755\",\n      \"epoch\": 2.5,\n      \"step\": 755,\n      \"loss\": 0.020077574998140335\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-3.0-step-906\",\n      \"epoch\": 3.0,\n      \"step\": 906,\n      \"loss\": -0.056948382407426834\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-3.5-step-1057\",\n      \"epoch\": 3.5,\n      \"step\": 1057,\n      \"loss\": 0.07681210339069366\n    },\n    {\n      \"path\": \"ck/hx-s117/ckpt-epoch-4.0-step-1208\",\n      \"epoch\": 4.0,\n      \"step\": 1208,\n      \"loss\": -0.012257990427315235\n    }\n  ],\n  \"loss_first\": 0.6366809606552124,\n  \"loss_last\": -0.012257990427315235,\n  \"loss_mean\": 0.019928549272118238\n}",
+    "global_steps": 1208,
+    "skipped_nonfinite": 0,
+    "avg_meta_raw": "{\n \"EXPLORATORY\": true,\n \"method\": \"uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])\",\n \"n_tensors\": 213,\n \"sources\": [\n  {\n   \"ckpt\": \"ck/hx-s117/ckpt-epoch-2.0-step-604\",\n   \"model_sha256\": \"345eaecae5be52e0f55b5a25de51aacb262cb1570f90f532078752bf6b438770\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s117/ckpt-epoch-2.5-step-755\",\n   \"model_sha256\": \"89cdd32b53527e6c8b4d4ba8f38c0c4ec64a55f09fdefcdeae4deeae336d1113\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s117/ckpt-epoch-3.0-step-906\",\n   \"model_sha256\": \"cd3a8b09858db413c43ce613ceb59dc47f100d93f52782588d02317459fbfefc\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s117/ckpt-epoch-3.5-step-1057\",\n   \"model_sha256\": \"c270492791ce9d4f35f5a9f18d78ce5b6c1490017249f364488dc07373e175d2\"\n  },\n  {\n   \"ckpt\": \"ck/hx-s117/ckpt-epoch-4.0-step-1208\",\n   \"model_sha256\": \"b3dfa44733c0f144ea8f39ece93c590ad6736c8d2956e2b0f9108a1315b28fbd\"\n  }\n ],\n \"model_sha256\": \"5612ae6887eee712fc2d4c4861e6fade5c97a4ae3f6bc6cef41bba23e9ac2210\"\n}\n",
+    "avg_members": 5,
+    "avg_sources": [
+     "ck/hx-s117/ckpt-epoch-2.0-step-604",
+     "ck/hx-s117/ckpt-epoch-2.5-step-755",
+     "ck/hx-s117/ckpt-epoch-3.0-step-906",
+     "ck/hx-s117/ckpt-epoch-3.5-step-1057",
+     "ck/hx-s117/ckpt-epoch-4.0-step-1208"
+    ],
+    "name_count": 41,
+    "files_total_and_bytes": "42\n1786170346\t/vol/hx-t24/hx-s117",
+    "criteria": {
+     "manifest_present_41_lines_passing": true,
+     "out_sha_passing": true,
+     "keep_sha_passing": true,
+     "done_present": true,
+     "global_steps_1208": true,
+     "skipped_nonfinite_0": true,
+     "avg_five_members": true,
+     "file_count_41_excluding_manifest": true
+    }
+   },
+   "b_all": true,
+   "c": {
+    "tar_rc": 0,
+    "box_files": 41,
+    "manifest_in_seed_dir": false,
+    "manifest_sha256": "dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221"
+   },
+   "copied": true,
+   "d": {
+    "MANIFEST": [
+     true,
+     41,
+     0
+    ],
+    "out_sha": [
+     true,
+     0,
+     ""
+    ],
+    "keep_sha": [
+     true,
+     0,
+     ""
+    ],
+    "installed_sums": {
+     "SHA256SUMS": {
+      "committed_source": "t24/SHA256SUMS.hx-s117",
+      "committed_sha256": "5b926cb69dac8c08a936d79219199b0726d35b6485a9f46375fb0ce4d1efe2a2",
+      "installed_sha256": "5b926cb69dac8c08a936d79219199b0726d35b6485a9f46375fb0ce4d1efe2a2",
+      "byte_identical": true,
+      "ok": 27,
+      "not_ok": 0,
+      "expect": 27,
+      "quiet_rc": 0,
+      "pass": true
+     },
+     "SHA256SUMS.weights": {
+      "committed_source": "t24/SHA256SUMS.weights.hx-s117",
+      "committed_sha256": "85cdd1507f1d59eca27969ccbf478d528e359ae98a82d151c8c02399c07822f1",
+      "installed_sha256": "85cdd1507f1d59eca27969ccbf478d528e359ae98a82d151c8c02399c07822f1",
+      "byte_identical": true,
+      "ok": 14,
+      "not_ok": 0,
+      "expect": 14,
+      "quiet_rc": 0,
+      "pass": true
+     }
+    }
+   },
+   "d_all": true,
+   "box_files_after_d": 43,
+   "status": "restored to the box from the volume, verified against the committed sums"
+  }
+ },
+ "bal0": 23.0263900575,
+ "pod": "qyebkd7kl16dfo",
+ "rate": 0.89,
+ "t0": 1798396875.2662387,
+ "deadline": 1798402942.681969,
+ "created": "2026-12-27T18:41:15+0000",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "a32": [
+  "RESERVED",
+  true
+ ],
+ "pod_record": {
+  "id": "qyebkd7kl16dfo",
+  "networkVolumeId": "jq8pseh4f0",
+  "machine": {
+   "dataCenterId": "EU-RO-1"
+  }
+ },
+ "inpod_wd": "wd_running\nhas_pod_id\nhas_runpodctl\nNVIDIA GeForce RTX 4090, 24564 MiB\n  60G\n",
+ "mount": "/vol is a mountpoint\nmfs#euro.runpod.net:9421[/networkvolumes/jq8pseh4f0] fuse   rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other\nRUNPOD_POD_ID=\n",
+ "a_listing_entries": 665,
+ "a_listing_hx_t22_entries": 133,
+ "r52_a_listing_entries": 133,
+ "hx_t22_listing_identical_to_r52_a_listing": true,
+ "listing_unchanged_after_steps": true,
+ "hx_t22_after_identical_to_r52_a_listing": true,
+ "terminated_at": 1798398099.0675879,
+ "pods_after": [],
+ "bal1": 22.7273359769,
+ "t1": 1798398102.8810697,
+ "minutes": 20.39668915271759,
+ "balance_delta": 0.2990540805999977,
+ "cost": 0.3025508890986443,
+ "all_eight_restored_clean": true,
+ "ledger_row": "hx-c6-vol-restore\tqyebkd7kl16dfo\tNVIDIA GeForce RTX 4090\t0.89\t2026-12-27T18:41:15+0000\t2026-12-27T19:01:42+0000\t23.026\t22.727\t0.303\theadext cycle-6 volume restore copy pod (R-55 instruction 2; read-only on vol jq8pseh4f0); seeds_restored_box_verified:8/8; error:False",
+ "finished": 1798398102.881523
+}
