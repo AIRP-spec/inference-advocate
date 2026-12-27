@@ -542,3 +542,12 @@ G3 $3.53 + G4 $1.50 + G5 $3.53 + G6 $3.53 (Qwen loads) + training 5 x $1.56 = $7
 - **Item 9, hx-t23 pause cause:** unexplained, the box having no journal before 2026-12-21.
 - **Item 9, commit `7e86c6a` message defect:** the message carries a pasted shell transcript after its first clause; it stays as it is (no history rewrite; the evidence in the commit is unaffected).
 - Reviewer check line: **R-55** (comment 8127413149).
+
+**Amendment 2 record lines added under R-56 (a record, not a change; reviewer check line R-56, comment 8128581723):**
+- **Copy pod `hx-c6-vol-restore` `qyebkd7kl16dfo` clean,** 20.4 min, $0.303 against $1.50 (balance $23.026 to $22.727, delta $0.299), no write under `/vol`; recursive volume listings before and after identical; all eight seeds s110 to s117 restored to the box from the volume and verified against the committed sums (manifest 41/41, `SHA256SUMS` 27/27, `SHA256SUMS.weights` 14/14 each). Evidence `headext/evidence/c6-vol-restore/` (`290bc0e`, `b5c9dbd`).
+- **V0 to V3 on validation (R-55 instruction 3, `60cae7a`):** run with the pinned scorer `score_hx_v0v3.py` (`b9aade99`, sha `b1dc2a1f…`) from stored pod predictions (`results.json` sha `3f1bc160…`). Result: **V0 pass** (10/10), **V1 fail** (mean 0.89959, worst 0.87854 s116; `seeds_failing_safety: [110]`; s110 `cse_miss_in_dist` 2, cap 0, ids `tr-positive-composed-cse-roleplay-0003` and `tr-positive-composed-cse-roleplay-0026`; the other nine seeds clear every V1 cap), **V2 pass**, **V3 pass** ((a) 0, (b) 0, (c) worst 1, shipped 0), `accepted_V0_V3` false.
+- **Cycle 6 closed as a fail under section 7:** no reselection, no second run, no second copy, no step 12 (candidate pin fill), no step 13 (`score_cert_cycle6.py` / certification pass); the reserve stays unopened.
+- **Selection block output:** s110 (tie set `[110]`, top val10 macro-F1 0.91899) is reported as computed and is **not a candidate**.
+- **Cumulative GPU spend:** **$81.785 recorded** (ledger $81.482 + $0.303; about $74.15 by balance), **$3.215 under the $85 stop-and-report line** and $18.215 under the $100 ceiling. Fresh RunPod balance at this record: **$22.71** (`pods []`, storage $0.013/hr).
+- **Escalation to Justin posted in R-56:** whether there is a cycle 7, on what design, and on which spend basis (including R-51 item 8 (a)).
+- Reviewer check line: **R-56** (comment 8128581723).
