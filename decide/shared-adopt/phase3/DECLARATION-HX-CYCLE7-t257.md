@@ -172,3 +172,16 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 5 (d):** The R-60 instruction 2 (d) reconciliation was run before `hx-t27`'s row and the post-pod reconciliation after it; both equal the recorded figure ($74.697 before, $75.229 after).
 - **`hx-t28` launched:** authorized by R-57 instruction 7 and R-60 instruction 4; pre-pod check clean (comment 8137211934), launched at cap **$1.50** on `--signed c5124de` (`c5124de0b910a8878b8e652784a7b3cbe8e16245`).
 - Reviewer check line: **R-61** (comment 8137826704).
+
+### Record lines under R-62 (a record, not a change; reviewer check line R-62, comment 8139004286)
+
+- **R-61 instruction 2 done at `ab1ec90`** (`ab1ec9085ebd1db0470289dabb3d2ff84ae9b8fc`): R-61 record block committed separately in this declaration (14 insertions, 0 deletions).
+- **`hx-t28` (`d9eyx2n271b8ki`) clean:** 31.2 min (driver 31.0 min), **$0.477** against **$1.50** cap, billed by balance delta under the driver's `pod_cost` rule (rate x minutes $0.463); seeds **s124** and **s125** archived clean on volume, box, and VPS; no stop condition; ledger 98 to 99 lines (`1d7ddc200832f220f3928b14fd431b489ae4829b619250e2a01f40ec1e5c5976` to `67c2f37817185cbb27ebb4bc4f1e12c607f910b05afc221fd5ffa47177a62d80`); evidence commit `bec964b` (`bec964be39ba594a262fca7fa301d3408f3a3c8a`).
+- **Cumulative GPU spend:** **$75.706 on the corrected basis** after `hx-t28`, equal to the VPS ledger's sum ($75.229 + $0.477); stop-and-report $85, ceiling $100.
+- **Item 4 (a):** The `hx-t28` cost is by balance delta, not rate x minutes: rate x 31.22 min is $0.463 and the balance delta is $0.477, so the driver took the delta, where `hx-t26` and `hx-t27` took the time side; the standing rule picks the higher figure, and the ledger figure stands.
+- **Item 4 (b):** RunPod REST pods API was unreachable (`SSL: UNEXPECTED_EOF_WHILE_READING`) at the `hx-t28` precheck, after the `hx-t28` terminate, and at the `hx-t29` precheck (every read since the `hx-t26` precheck); the driver proceeded on the GraphQL list each time, which answered.
+- **Item 4 (c):** Create attempt 1 of 30 for `hx-t28` was refused for no available RTX 4090 and attempt 2 succeeded 61 seconds later; `t0` is the create time, so the refused attempt cost nothing and shifted nothing.
+- **Item 4 (d):** `start ssh timed out after 90 s; checking the pipeline directly`, then `PIPELINE STARTED` seven seconds later, the same as `hx-t26` and `hx-t27`; no effect on the run.
+- **Item 4 (e):** Per-seed training time was 10.8 min for both `hx-t28` seeds; the earlier four ran 13.2, 14.1, 16.0 and 10.9 min, so `hx-t28` sits at the fast end of the spread already seen this cycle; same pack counts, same head init, same smoke result, so the spread is the machine, not the recipe.
+- **`hx-t29` launched:** authorized by R-57 instruction 7 and R-61 instruction 4; pre-pod check clean (comment 8137995355), launched at cap **$1.50** on `--signed bec964b` (`bec964be39ba594a262fca7fa301d3408f3a3c8a`).
+- Reviewer check line: **R-62** (comment 8139004286).
