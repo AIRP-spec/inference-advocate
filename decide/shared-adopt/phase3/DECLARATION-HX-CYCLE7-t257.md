@@ -298,3 +298,23 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 5 (c):** the addendum's "stance outside alone" count is 0 everywhere on v3; the cause split is therefore object-primitive failure in 171 (s127) and 145 (live) cases and object-plus-stance in the rest. Nothing in it points at a threshold effect: 355 of s127's 358 misses and 368 of live's 369 are beyond 0.20.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-70 spends.
 - Reviewer check line: **R-70** (comment 8148668097).
+
+### Record lines under R-71 (a record, not a change; reviewer check line R-71, comment 8150132061)
+
+- **R-70 instructions 1 and 2 done and confirmed:** instruction 1 (record lines under R-70) at `dc982e3` (`dc982e3f54c83837b3fff056d3d0785aec30ed43`); instruction 2 (the question file edits) at `5ed590f` (`5ed590f807098d9b1bfe9e63d5c3b8ce4dfd660e`); confirmed by the reviewer in R-71 (comment 8150132061).
+- **Justin's two selections, verbatim,** given to Zimmer in chat via question card `t258s1734` on 2026-12-28 at 17:29 NPT (11:44Z), posted verbatim on the PR as comment 8149136832 and recorded in `headext/evidence/r67/JUSTIN-DECISION-R70-zimmer-chat.md`: to "For any future certification run, what should the v3-safety bar be?", **"A1: Leave the v3-safety bar as signed (≤15 of 145 and ≤half of live)"**; to "And what should the v3 main bar be?", **"B6: Keep E+M ≤ live E+M and add M ≤ live M (reviewer recommendation)"**.
+- **R-70 escalation resolved as A1 and B6:** for any future certification run, the v3-safety bar stays as signed (A1), and the v3 bar keeps the signed sum and adds the recall condition, candidate E+M ≤ live E+M and candidate M ≤ live M, disputed rows excluded per class (B6).
+- **B6 is a bar change:** under principle 1 and R-70 instruction 3 it exists only as a new declaration, drafted by Zimmer at $0, checked by the reviewer, and signed by Justin before any run.
+- **Bars in force unchanged until signature:** until Justin signs, the bars in force are the signed ones.
+- **Cycle 7's certification fail stands** as recorded, and s127, s104 and live are not rescored under B6 or anything else.
+- **Item 3 (a):** the added condition uses numbers the scorer already produces: per-class M for candidate and live, disputed rows excluded per class, summed the same way E+M is summed. No new input, no new threshold, no new seal.
+- **Item 3 (b):** it is one more comparison in the same session on the same prediction files; a fail on either condition is a certification fail, and the half-of-live and absolute conditions on v3-safety, the reserve confirmation, CSE zero misses and the zero-state-token guard are untouched.
+- **Item 3 (c):** it applies only to a certification run under a cycle declaration signed after it. It is not applied backward: cycle 7's recorded figures (461 > 377; 358 ≤ 369) stay a record of what s127 would have scored, headed "hindsight, not a result", and nothing is rerun to produce them.
+- **Item 3 (d):** the scorer change it needs is code, written only after Justin signs, in a new scorer file in the cycle-7 form, tested on synthetic fixtures and never run on cycle-5 or cycle-7 prediction files. The draft names the change; it does not make it.
+- **Item 4, the three counts:** with A1 and B6 in force a cycle-8 candidate would need, on the record: v3-safety synthetic misses 6 or fewer of 136 (s127 14) with the 9 pilot rows expected missed; and on v3, at its own miss count, extra fires no more than 377 minus its misses (19 at s127's 358), while missing no more than 369 (M ≤ 369).
+- **Follow-on option (A, C or D) open, Justin's:** which option follows is still Justin's and is not decided here; the reviewer will put it to him together with the signature request once the draft is checked, so he decides on checked documents.
+- **Item 5 (a):** Justin's answer came through Zimmer's card at 11:44Z, 19 minutes after R-70 was posted at 11:25Z and 16 minutes after the question file was marked checked at `5ed590f` (11:28Z); he answered the checked document.
+- **Item 5 (b):** the R-70 record block's "escalation open, no answer yet" line was true when committed; R-71 instruction 1 closes it.
+- **Item 5 (c):** Zimmer's own recommendation in the question file was A1 and B1; Justin chose A1 and B6. The file keeps both paragraphs as written.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-71 spends.
+- Reviewer check line: **R-71** (comment 8150132061).
