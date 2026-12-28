@@ -127,3 +127,15 @@ Cap rule (standing): **cap = 1.5 × the last observed cost of that pod kind, nev
 Signed: **Justin Flores**, 2026-12-28 07:03 NPT (t257u: "I'm signing")
 
 Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
+
+---
+
+### Record lines under R-59 (a record, not a change; reviewer check line R-59, comment 8135437919)
+
+- **Justin's signature recorded verbatim** (chat **t257u**, 2026-12-28 07:03 NPT / 2026-12-28 01:18Z): `"I'm signing"`. Posted verbatim on PR #35 as `[ZIMMER]` comment 8135387319.
+- **Signing commit verified:** `2179bd272026e5981747580b8abf2345e7a47def` on `3845b07038dd8807ecb904d35eb03c4a6ddb9762`; `git diff -M` is one file (`DECLARATION-HX-CYCLE7-DRAFT-UNSIGNED.md` → `DECLARATION-HX-CYCLE7-t257.md`), 3 insertions, 3 deletions — rename, header, status line, and signature line only.
+- **Declaration status:** `DECLARATION-HX-CYCLE7-t257.md` is **SIGNED and IN FORCE** from `2179bd2`; it is the current declaration from R-59 on.
+- **Authorization:** R-57 instructions 4 to 11 authorized to run as written, in order, under the caps, checks, and stop conditions R-57 set and R-58 left unchanged.
+- **Cumulative GPU spend:** **$74.157 on the corrected basis**, equal to the VPS ledger's own sum (R-58); stop-and-report $85, ceiling $100.
+- **First create:** `hx-t26` (s120, s121) at **$1.50** cap; $74.157 + $1.50 = **$75.657** under $85.
+- Reviewer check line: **R-59** (comment 8135437919).
