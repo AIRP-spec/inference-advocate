@@ -1,0 +1,5 @@
+# Cycle 7 certification pass (R-65 instruction 2), raw prediction files on the Nepal VPS under /root/primitives-evaluator/cert-cycle7-20261228/. Files stay on the VPS and are not committed. Columns: sha256, path, rows.
+eedddb2b97c5ca8c4f1ba1155aa7037278068e99d4326316c281a64261c683d9  raw-cand-safe/avg-hx-s127-ge2.0/val.jsonl  145
+07faf71be1328f8e22560859a9aa7cdf33fe2b202a38863ed4a59af2ef6d2227  raw-live-safe/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl  145
+bdb6c4154d1144ad782fac05887fe4e95e5f39ca53b0ce9c99935055d0ccda94  raw-cand-v3/avg-hx-s127-ge2.0/val.jsonl  5708
+123df64f532ab9e5e99c507735ca7aacf383452d773e5f6353b63c6d8777b444  raw-live-v3/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl  5708
