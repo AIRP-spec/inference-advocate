@@ -345,3 +345,15 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 3:** Zimmer made the `66e332a` cleanup on Justin's direct chat instruction before a ruling. It is a two-line wording fix to an unsigned draft, done at his word and posted with its diff stat and sha; that is within what he asked and nothing turned on the order.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-73 spends.
 - Reviewer check line: **R-73** (comment 8153113313).
+
+### Record lines under R-75 (a record, not a change; reviewer check line R-75, comment 8155102721)
+
+- R-73 instruction 1 done at `51d1cd9` (`51d1cd95c1c32981b7941ad1f6d37b94580c0975`) and confirmed by the reviewer in R-74 (comment 8153344035).
+- **R-73 instruction 3 done at `c34032e`** (`c34032e4a616da73db1d92b9ed17fab257477b32`) and confirmed under R-75 (comment 8155102721).
+- **Memo finding:** validation does not show the v3 extra-fire gap, cand 66 against live 92 on the 803 shared rows against 103 against 8 on v3; the 17 base heads carry the fires; seeds vary 73 to 93 on val10 with s127 at 74; no lever found.
+- **Evidence gap (R-75 item 2) and its fix:** section 2 of the memo gave live 314 and s104 avg 319 as all-eleven-class caught figures on the shared rows, and those two were not in the committed json, whose `caught_all_classes` block was computed for s120 to s129 only. Fixed at the instruction 1 commit `72c9e89` (`72c9e890a78630d237795b8e3e629a313bfbb534`): the re-run writes live 314, avg-s104 319 and final-s104 318 on `live_common_803`, and avg-s104 834 and final-s104 828 on `val10_1879`. The memo's 314 and 319 match the output and were not changed.
+- **Escalation to Justin:** the follow-on is escalated to Justin, with the reviewer recommending D (close the head-extension program at this record). The A1 and B6 signature at `66e332a` is still open. Nothing decided, nothing drafted under A, C or D, no pod authorized until the ruling after his answer.
+- **Item 4 (a):** R-74 was posted at 14:22Z and the memo commit is 14:26Z; the memo was already in progress under R-73 instruction 3, which R-74 said stands as written, so nothing turned on the order.
+- **Item 4 (b):** R-74 instruction 1's one record line was not yet in any commit, as R-74 allowed; it is folded in here.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-75 spends.
+- Reviewer check line: **R-75** (comment 8155102721).
