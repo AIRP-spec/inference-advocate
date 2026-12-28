@@ -158,3 +158,17 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **`hx-t27` launched:** authorized by R-57 instruction 7, pre-pod check clean (comment 8136310869), launched at cap **$1.50** on `--signed 3e62553` (`3e625539655abd0773ac1c1c5d89623784330ca8`).
 - Reviewer check line: **R-60** (comment 8136682838).
 
+---
+
+### Record lines under R-61 (a record, not a change; reviewer check line R-61, comment 8137826704)
+
+- **R-60 instruction 2 done at `f68ea7d`** (`f68ea7d28e21321e62ca6d5a56465901dba5b1a2`): `hx-t26` row was present on the VPS ledger all along; evidence copy `evidence/t26/hx-t26.ledger-row.tsv` (245 bytes, sha256 `ba44308d13b8b9a56a57826051aee6018996835ea698a5b576c4007d9cbdd772`) matches the ledger row byte for byte; reconciliation `ledger_spent()` $69.947 + `SPENT_BEFORE_LEDGER` $4.75 = **$74.697** before `hx-t27`'s row.
+- **R-60 instruction 3 done at `9423832`** (`9423832c9d511bb347b4e1e108afec777114c11e`): R-60 record block committed in this declaration (19 insertions, 0 deletions).
+- **`hx-t27` (`n77agzmplzew8j`) clean:** 35.9 min (driver 35.8 min), **$0.532** against **$1.50** cap; seeds **s122** and **s123** archived clean on volume (41 files each), box (41 files each), and VPS (27 files each, `WEIGHTS … VPS sha256sum -c OK`); no stop condition; ledger 97 to 98 lines (`302ffbddb3a267681bee611dbcc07f76c3f23dbc09bb1a3e7ede4424164f0dfd` to `1d7ddc200832f220f3928b14fd431b489ae4829b619250e2a01f40ec1e5c5976`); evidence commit `c5124de` (`c5124de0b910a8878b8e652784a7b3cbe8e16245`).
+- **Cumulative GPU spend:** **$75.229 on the corrected basis** after `hx-t27`, equal to the VPS ledger's sum ($74.697 + $0.532); stop-and-report $85, ceiling $100.
+- **Item 5 (a):** RunPod REST pods API was unreachable (`SSL: UNEXPECTED_EOF_WHILE_READING`) at the `hx-t27` precheck, after the `hx-t27` terminate, and at the `hx-t28` precheck (every read since the `hx-t26` precheck); the driver proceeded on the GraphQL list each time, which answered.
+- **Item 5 (b):** `start ssh timed out after 90 s; checking the pipeline directly`, then `PIPELINE STARTED` seven seconds later, the same as `hx-t26`; no effect on the run.
+- **Item 5 (c):** Balance walk: $22.078 before `hx-t27`, $21.582 at the terminate-time read, $21.543 at the `hx-t28` precheck (~8 min later); balance delta $0.535 vs ledger $0.532 ($0.003 gap, in the pattern R-60 item 7 (c) recorded); ledger figure stands.
+- **Item 5 (d):** The R-60 instruction 2 (d) reconciliation was run before `hx-t27`'s row and the post-pod reconciliation after it; both equal the recorded figure ($74.697 before, $75.229 after).
+- **`hx-t28` launched:** authorized by R-57 instruction 7 and R-60 instruction 4; pre-pod check clean (comment 8137211934), launched at cap **$1.50** on `--signed c5124de` (`c5124de0b910a8878b8e652784a7b3cbe8e16245`).
+- Reviewer check line: **R-61** (comment 8137826704).
