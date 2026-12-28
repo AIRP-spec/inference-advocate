@@ -1,0 +1,33 @@
+{
+ "pod": "n77agzmplzew8j",
+ "rate": 0.89,
+ "cost": 0.5322468724634912,
+ "bal0": 22.0783684214,
+ "bal1": 21.581706413,
+ "pod_list_after": [],
+ "rest_pods_after": [
+  [],
+  "unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+ ],
+ "cumulative": 75.22899999999998,
+ "minutes": 35.88181162675222,
+ "driver_minutes": 35.75555448532104,
+ "pod_gone_at": 1798425837.4702253,
+ "signed": "3e625539655abd0773ac1c1c5d89623784330ca8",
+ "t0": 1798423684.5615277,
+ "t1": 1798425829.8947968,
+ "seeds": {
+  "122": "done_archived",
+  "123": "done_archived"
+ },
+ "vol_prep": [
+  "VOL_FREE_BEFORE 609587",
+  "VOL_DF_FREE_AFTER 609587 VOL_USED_GB 20 VOL_QUOTA_GB 60",
+  "VOL_FREE_AFTER 40",
+  "VOL_PREP_OK"
+ ],
+ "weights_vps_verified": {
+  "hx-s122": true,
+  "hx-s123": true
+ }
+}
