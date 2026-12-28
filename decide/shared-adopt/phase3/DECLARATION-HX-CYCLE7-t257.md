@@ -357,3 +357,12 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 4 (b):** R-74 instruction 1's one record line was not yet in any commit, as R-74 allowed; it is folded in here.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-75 spends.
 - Reviewer check line: **R-75** (comment 8155102721).
+
+### Record lines under R-77 (a record, not a change; reviewer check line R-77, comment 8157830972)
+
+- R-75 instructions 1 and 2 done at `72c9e89` (`72c9e890a78630d237795b8e3e629a313bfbb534`) and `4a67938` (`4a67938cd755f8d404930afa03047484e56eb983`) and confirmed by the reviewer in R-76 (comment 8156716777).
+- **Justin's two answers, verbatim:** given to the reviewer session on 2026-12-28 at about 22:45 NPT (17:00Z): **"Option D: close at this record (Recommended)"** and **"Sign it (Recommended)"**. Confirmed in Zimmer's chat on 2026-12-29 at 05:05 NPT (2026-12-28 23:20Z), question card `t258s1749`, under R-78 (comment 8158390479): "Confirmed: sign DECLARATION-CERT-BARS-A1B6-DRAFT-UNSIGNED.md at commit 66e332a (sha256 a293b9c6d3641c678c5e16c11b89ca8a24f1a4c5239c75a188d5479018685988), and close the head-extension program at this record (Option D)."
+- **Signing commit:** `15c5acda1f84902eb902abdce0d7372c6bc84a4a`; signed file `decide/shared-adopt/phase3/DECLARATION-CERT-BARS-A1B6-signed-R77-t258s1749.md`, sha256 `6f38df7dcd04e8dab801086f1a1c799e76de11e273755e2045f889d764738282`.
+- **The head-extension program is closed under Option D at this record;** closing record: `decide/shared-adopt/phase3/CLOSING-RECORD-headext.md`.
+- **Cumulative GPU spend: $76.979 on the corrected basis, final** (stop-and-report $95, ceiling $100).
+- Reviewer check line: **R-77** (comment 8157830972).

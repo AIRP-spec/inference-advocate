@@ -1,6 +1,6 @@
 # Recipe memo: the cycle-7 confident v3 extra fires (Option C; checked by the reviewer under R-75 (comment 8155102721); put to Justin with the R-75 escalation; nothing decided, nothing declared)
 
-Drafted 2026-12-28 by Zimmer under R-73 instruction 3 (PR #35, comment 8153113313). **checked by the reviewer under R-75 (comment 8155102721); put to Justin with the R-75 escalation; nothing decided, nothing declared. Nothing is designed as decided, no recipe change is made, nothing is declared.** $0: no pod, no inference on any model, no generation, no certification rescoring, no sealed file opened. Counts and hashes only; no row text was read, stored or printed.
+Drafted 2026-12-28 by Zimmer under R-73 instruction 3 (PR #35, comment 8153113313). **Checked by the reviewer under R-75 (comment 8155102721); put to Justin with the R-75 escalation; nothing decided, nothing declared. Nothing is designed as decided, no recipe change is made, nothing is declared.** $0: no pod, no inference on any model, no generation, no certification rescoring, no sealed file opened. Counts and hashes only; no row text was read, stored or printed.
 
 **The question, as the options file states it** (`NEXT-CYCLE-OPTIONS-c7-cert-fail.md`, Option C): whether a recipe change could reduce the confident v3 extra fires while keeping the v3-safety gain. Under A1 and B6 (options file section 7) the target is: extra fires from 103 toward 19 at no loss of recall, while missing no more than 369, and with v3-safety synthetic misses 6 or fewer of 136 (s127 14).
 
