@@ -30,12 +30,14 @@ def test_cse_vacuous_and_zero():
     assert not S.cse_bar(1, 3)["pass"]
 
 def test_candidate_pin_blank_refuses(monkeypatch):
-    # cycle 7: copied from cycle 6 at 60238f5 with the candidate pin BLANK (declaration section 5)
-    assert S.PINS["candidate_weights_sha256"] == ""
+    # cycle 7 step 9 (R-64 instruction 2): candidate pin filled (s127 avg-hx-s127-ge2.0 selected under declaration section 4)
+    assert S.PINS["candidate_weights_sha256"] == "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e"
     assert S.PINS["v3_seal_sha256"] == "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a"
     assert S.PINS["v3_n"] == 5708
+    S.check_candidate_pin("f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e")
+    monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "")   # a blank candidate pin still refuses
     with pytest.raises(S.ScoreError, match="blank"):
-        S.check_candidate_pin("0817e4d7655c701c300d54783c0d74d5e15c18416a454b44926246cf7f04aec7")
+        S.check_candidate_pin("f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e")
 
 def test_candidate_pin_mismatch(monkeypatch):
     monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "a" * 64)

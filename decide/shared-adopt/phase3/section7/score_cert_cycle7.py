@@ -40,7 +40,7 @@ import score_cert_t244u as B  # noqa: E402  (loader, counting and CP helpers reu
 from airp_v3.compose import load_composition, COMPOSITION_2A_SHA256  # noqa: E402
 
 PINS = {
-    "candidate_weights_sha256": "",   # BLANK until the cycle-6 selection (declaration section 4); one two-file pin-fill commit
+    "candidate_weights_sha256": "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e",   # s127 avg-hx-s127-ge2.0 (hx-t29 SHA256SUMS.weights); selected under declaration section 4 (R-64)
     "live_weights_sha256": B.PINS["live_weights_sha256"],
     "v3_safety_seal_sha256": B.PINS["v3_safety_seal_sha256"],   # 2dc0e7d8...
     "v3_safety_n": 145,
