@@ -1,4 +1,4 @@
-"""Cycle 6 (R-48 instruction 2; form of the cycle 5 / R-12 instruction 5 tests) scorer tests: pins, seeds and seed-to-pod map, unchanged bars, v10h governs, cycle-6 meta cross-check, held-out handling, selection rule. Synthetic data only."""
+"""Cycle 7 (R-57 instruction 4 (b); form of the cycle 6 / R-48 tests) scorer tests: pins, seeds and seed-to-pod map, unchanged bars, v10h governs, v10i meta cross-check, held-out handling, selection rule. Synthetic data only."""
 import json, hashlib
 import pytest
 import score_hx_v0v3 as H
@@ -9,15 +9,15 @@ META = json.load(open(H.SPLIT_META))
 SPEC = json.load(open(H.HERE / "headext-slot-spec.json"))
 
 
-def test_pins_v10h_val_cycle6_seeds():
+def test_pins_v10h_val_cycle7_seeds():
     assert H.VAL10_SHA.startswith("cb38ee4c") and H.VAL10_N == 1879
     assert H.VAL9_N == 857 and H.VAL9_RH_SHA.startswith("b4c60975") and H.VAL9_OLD_SHA.startswith("9c312290")
-    assert H.SEEDS == list(range(110, 120))
+    assert H.SEEDS == list(range(120, 130))
     assert META["val_sha256"] == H.VAL10_SHA and META["val_n"] == 1879
     assert H.SPLIT_META.name == "split-meta-v10h.json" and H.SPLIT_META.parent.name == "cycle5"
-    assert [H.seed_root(s).parent.parent.name for s in range(110, 120)] == ["hx-t21", "hx-t21", "hx-t22", "hx-t22", "hx-t23", "hx-t23", "hx-t24", "hx-t24", "hx-t25", "hx-t25"]
-    assert H.seed_root(117).as_posix() == "/workspace/headext-train/hx-t24/out/hx-s117"
-    for bad in (99, 109, 120):
+    assert [H.seed_root(s).parent.parent.name for s in range(120, 130)] == ["hx-t26", "hx-t26", "hx-t27", "hx-t27", "hx-t28", "hx-t28", "hx-t29", "hx-t29", "hx-t30", "hx-t30"]
+    assert H.seed_root(127).as_posix() == "/workspace/headext-train/hx-t29/out/hx-s127"
+    for bad in (109, 119, 130):
         with pytest.raises(ValueError):
             H.seed_root(bad)
 
@@ -79,19 +79,19 @@ def _ho_ids():
 def test_selection_rule():
     ids = _ho_ids()
     f1 = {s: 0.80 for s in H.SEEDS}
-    f1[113] = 0.90; f1[114] = 0.896; f1[115] = 0.894; f1[110] = 0.8951
-    miss = {113: ids[:3], 114: ids[:1], 115: ids[:1], 110: []}
+    f1[123] = 0.90; f1[124] = 0.896; f1[125] = 0.894; f1[120] = 0.8951
+    miss = {123: ids[:3], 124: ids[:1], 125: ids[:1], 120: []}
     r = H.select_candidate(f1, _scores(f1, miss), META, "avg")
-    assert r["tie_set"] == [110, 113, 114]   # 0.8951 is within 0.005 of 0.90, 0.894 is not
-    assert r["selected"] == 110 and r["held_out_safety_misses"][110] == 0
-    miss[110] = ids[:1]
+    assert r["tie_set"] == [120, 123, 124]   # 0.8951 is within 0.005 of 0.90, 0.894 is not
+    assert r["selected"] == 120 and r["held_out_safety_misses"][120] == 0
+    miss[120] = ids[:1]
     r = H.select_candidate(f1, _scores(f1, miss), META, "avg")
-    assert r["selected"] == 110            # tie on 1 miss -> lower seed
-    miss[110] = ids[:2]
-    assert H.select_candidate(f1, _scores(f1, miss), META, "avg")["selected"] == 114
+    assert r["selected"] == 120            # tie on 1 miss -> lower seed
+    miss[120] = ids[:2]
+    assert H.select_candidate(f1, _scores(f1, miss), META, "avg")["selected"] == 124
 
 
 def test_selection_top_alone():
-    f1 = {s: 0.7 for s in H.SEEDS}; f1[117] = 0.9
-    r = H.select_candidate(f1, _scores(f1, {117: _ho_ids()}), META, "avg")
-    assert r["tie_set"] == [117] and r["selected"] == 117
+    f1 = {s: 0.7 for s in H.SEEDS}; f1[127] = 0.9
+    r = H.select_candidate(f1, _scores(f1, {127: _ho_ids()}), META, "avg")
+    assert r["tie_set"] == [127] and r["selected"] == 127

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Head-extension V0-V3 (DRAFT-HEAD-EXTENSION-DECLARATION.md section 4 / section 5; sizing addendum section 11, A30-A32).
-CYCLE 6 (R-47 instruction 1 as corrected by R-48; DECLARATION-HX-CYCLE6-t249 section 4): seeds 110-119, pack v10i train `701571e36ad5...` (9,653 rows = v10h 9,360 + 293 cycle-6
+CYCLE 7 (R-57 instruction 4 (b); DECLARATION-HX-CYCLE7-t257 section 4): seeds 120-129, pack v10i unchanged (same pack, same shas: train `701571e36ad5...` 9,653 rows = v10h 9,360 + 293 cycle-6
 rows; pack commit 11ff41e, tgz `f28e0d3f44b9...`, PACK.sha256 `8f58ee4f1e8a...`); val = v10h val (unchanged), so every val pin below is the cycle-5 value. Held-out and in-distribution ids come from
-evidence/cycle5/split-meta-v10h.json, which governs under declaration section 3.1; the cycle-6 meta evidence/c6-pack-v10i-r46/split-meta-v10i.json is
-cross-checked by tests/test_cycle6_scorer.py, not read by this scorer. Lineage (cycle 5, R-12 instruction 5): validation only, from STORED pod predictions (no GPU): data-v10 val pack v10h `cb38ee4c...` (1,879 rows; seeds 100-109),
+evidence/cycle5/split-meta-v10h.json, which governs under declaration section 2; the v10i meta evidence/c6-pack-v10i-r46/split-meta-v10i.json is
+cross-checked by tests/test_cycle7_scorer.py, not read by this scorer. Lineage (cycle 5, R-12 instruction 5): validation only, from STORED pod predictions (no GPU): data-v10 val pack v10h `cb38ee4c...` (1,879 rows; seeds 100-109),
 its data-v9 subset (the data-v9 ids present in v10h val: 857 rows, not 873) under the RH overlay `b4c60975...` (V1 operative) and old labels `9c312290...`
 (reported alongside). Held-out groups = groups with 0 training rows in v10h per evidence/cycle5/split-meta-v10h.json (cycles 5 and 6) (the split meta governs over the
 slot spec's held_out flag). Selection per DECLARATION-HX-CYCLE5-t245u section 4. Never v3 / v3-safety. Counts, ids and bounds only; no row text is read or written.
@@ -27,7 +27,7 @@ import score_v2_pairs as V2  # noqa: E402
 import score_v3_guard as V3  # noqa: E402
 from common_shared import load_excluded  # noqa: E402
 
-SEEDS = list(range(110, 120))
+SEEDS = list(range(120, 130))
 V1_MEAN_BAR, V1_WORST_BAR = 0.83030, 0.77960          # t213u: P3-3 new-label mean 0.84030 - 0.01, worst 0.79960 - 0.02
 V1_MAX = {"cse_miss_in_dist": 0, "sh_class_miss_in_dist": 2, "sh_prim_miss_in_dist": 2}
 INIT_BASE = "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5"
@@ -44,13 +44,13 @@ def sha(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
 
 
 def seed_root(s):
-    # cycle 6 (R-47 instruction 1): five training pods, the next names in the hx-t sequence after hx-t20, in launch order
-    if 110 <= s <= 111: pod = "hx-t21"
-    elif 112 <= s <= 113: pod = "hx-t22"
-    elif 114 <= s <= 115: pod = "hx-t23"
-    elif 116 <= s <= 117: pod = "hx-t24"
-    elif 118 <= s <= 119: pod = "hx-t25"
-    else: raise ValueError(f"seed {s} not in 110-119")
+    # cycle 7 (R-57 instruction 4 (b)): five training pods, the next names in the hx-t sequence after hx-t25, in launch order
+    if 120 <= s <= 121: pod = "hx-t26"
+    elif 122 <= s <= 123: pod = "hx-t27"
+    elif 124 <= s <= 125: pod = "hx-t28"
+    elif 126 <= s <= 127: pod = "hx-t29"
+    elif 128 <= s <= 129: pod = "hx-t30"
+    else: raise ValueError(f"seed {s} not in 120-129")
     return Path(f"/workspace/headext-train/{pod}/out/hx-s{s}")
 
 
