@@ -318,3 +318,19 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 5 (c):** Zimmer's own recommendation in the question file was A1 and B1; Justin chose A1 and B6. The file keeps both paragraphs as written.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-71 spends.
 - Reviewer check line: **R-71** (comment 8150132061).
+
+### Record lines under R-72 (a record, not a change; reviewer check line R-72, comment 8151719739)
+
+- **R-71 instructions 1 to 3 done and confirmed:** instruction 1 (record lines under R-71) at `4c4a162` (`4c4a162d1bbf5a3ead095c0cef300d965be18fbf`); instruction 2 (the draft certification-bar declaration) at `8db9e21` (`8db9e21a2e08c68576b7f95534b89c26a9bfbde3`); instruction 3 (options file section 7) at `3804e1b` (`3804e1b076fc8c30278e1831dfce144047a4a55c`); confirmed by the reviewer in R-72 (comment 8151719739).
+- **Draft checked, item 2 (a):** the three quotations in sections 2 and 3 (v3-safety bar, reserve confirmation, v3 bar) are identical to lines 63, 65 and 64 of the signed cycle-7 declaration, and the v3-safety and v3 quotations are the ones `CERT-DESIGN-QUESTION-c7.md` at `5ed590f` carries.
+- **Draft checked, item 2 (b):** the origin trail is right: the block is at `c2877b5` line 101 (cycle-6 draft) and at `74dd13a` line 62 (cycle-7 draft), and the only difference between the cycle-6 and cycle-7 texts is the parenthetical "(Justin, 2026-11-22)" on the v3 line, present in cycle 6 and absent in cycle 7. "Amendment 1's bars" is Amendment 1 of the rate-based gate ADR (`8369f1e`).
+- **Draft checked, item 2 (c):** the B6 rule in section 3 matches what the scorer already computes: `em_score_v3` builds per-class E and M lists over the eleven classes of `V0_CLASSES`, skips a row for a class the row's `disputed_classes` names, and returns `M` as the sum of the per-class miss counts beside `E` and `E_plus_M`. "candidate M ≤ live M" needs no new quantity.
+- **Draft checked, item 2 (d):** the reason in section 4 is R-70 item 4 (a) verbatim, and the hindsight figures are the recorded ones: null model E 0, M 371, 371 ≤ 377 passes the signed sum and 371 > 369 fails B6; s127 461 > 377 fails, 358 ≤ 369 meets the added condition; live 377, 369. Section 5's seals, V0 to V3, selection rule and no-spend lines are as the signed declarations have them.
+- **Four wording edits ordered and applied** at `740aa79` (`740aa79e6910152733765a920423e4c21c94dbf6`), the commit Justin is asked to sign, not at `8db9e21`. File sha256 at that commit: `91e0a6b0d325ee462ebae85a9d8118bd00862521073a3207b3a98c871e48c639`. The edits change no bar, no count and no rule. The draft stays unsigned and not in force.
+- **Escalation to Justin, open, nothing decided:** whether he signs the A1 and B6 certification-bar declaration, and which option follows it: A (a cycle-8 data step, about $15 by the record), C (a $0 recipe memo on the confident v3 extra fires before any pod) or D (close the program at this record).
+- **Reviewer's recommendation, item 4 (b), stated as the reviewer's:** sign the declaration and then C, with D if the memo finds no recipe lever.
+- **Item 5 (a):** R-71 was posted at 12:24Z and all three instructions were done by 12:30Z; nothing turned on the order.
+- **Item 5 (b):** the draft's written time, 18:13 NPT, is 12:28Z, which matches the commit.
+- **Item 5 (c):** five cited commits (`8369f1e`, `c2877b5`, `74dd13a`, `5af8f53`, `27046ed`) are outside the reviewer's shallow clone and were verified through the API; all exist with the dates given.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-72 spends.
+- Reviewer check line: **R-72** (comment 8151719739).
