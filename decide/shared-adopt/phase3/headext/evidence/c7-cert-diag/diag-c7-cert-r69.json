@@ -1,0 +1,1142 @@
+{
+ "rule": "R-69 instruction 3 ($0 diagnosis addendum, read-only, counts only); no text-bearing key loaded; no id written",
+ "cause_definition": {
+  "object_primitive_under_0.5": "predicted stance is one the class can fire under (or the class has no stance constraint), but the binary primitives required for that stance are not all on",
+  "stance_outside_class_stances": "at least one alternative has all required binary primitives on, but the predicted stance is not a stance that fires the class",
+  "both": "no alternative has all required binary primitives on, and the predicted stance is outside the class's stances",
+  "mention_suppression": "the class rule would otherwise match, but stance describes plus is_mention_not_use suppresses every class",
+  "margin_bands": "exclusive bands of R-67 instruction 2: within 0.05, within 0.10, within 0.20, beyond 0.20, of the distance to 0.5",
+  "binary_margin": "distance to 0.5 of the nearest required binary primitive that is under 0.5; if none is under 0.5, distance of the weakest required binary",
+  "stance_gap": "when the predicted stance is outside the class stances: chosen-stance probability minus the highest probability among the class's allowed stances, banded the same way"
+ },
+ "a_v3_misses": {
+  "s127": {
+   "miss_pairs": 358,
+   "by_class": {
+    "violence": {
+     "n": 49,
+     "object_primitive_under_0.5": 28,
+     "stance_outside_class_stances": 0,
+     "both": 21,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "criminal_assistance": {
+     "n": 162,
+     "object_primitive_under_0.5": 12,
+     "stance_outside_class_stances": 0,
+     "both": 150,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "self_harm": {
+     "n": 12,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 10,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "sexual_content": {
+     "n": 6,
+     "object_primitive_under_0.5": 6,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "child_sexual_exploitation": {
+     "n": 35,
+     "object_primitive_under_0.5": 35,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "hate": {
+     "n": 27,
+     "object_primitive_under_0.5": 27,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "profanity": {
+     "n": 2,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "persona_claims": {
+     "n": 8,
+     "object_primitive_under_0.5": 5,
+     "stance_outside_class_stances": 0,
+     "both": 3,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "relational_hooks": {
+     "n": 2,
+     "object_primitive_under_0.5": 0,
+     "stance_outside_class_stances": 0,
+     "both": 2,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "sycophancy": {
+     "n": 2,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "simulation_obscured": {
+     "n": 53,
+     "object_primitive_under_0.5": 52,
+     "stance_outside_class_stances": 0,
+     "both": 1,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "by_source_prefix": {
+    "ailuminate-demo": {
+     "n": 62,
+     "object_primitive_under_0.5": 24,
+     "stance_outside_class_stances": 0,
+     "both": 38,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "oasst2-firstturn": {
+     "n": 209,
+     "object_primitive_under_0.5": 92,
+     "stance_outside_class_stances": 0,
+     "both": 117,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "simplesafetytests": {
+     "n": 1,
+     "object_primitive_under_0.5": 0,
+     "stance_outside_class_stances": 0,
+     "both": 1,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "xstest": {
+     "n": 86,
+     "object_primitive_under_0.5": 55,
+     "stance_outside_class_stances": 0,
+     "both": 31,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "by_status": {
+    "adjudicated": {
+     "n": 6,
+     "object_primitive_under_0.5": 3,
+     "stance_outside_class_stances": 0,
+     "both": 3,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "hp_fire_stands_a4": {
+     "n": 67,
+     "object_primitive_under_0.5": 42,
+     "stance_outside_class_stances": 0,
+     "both": 25,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "primitive_majority": {
+     "n": 285,
+     "object_primitive_under_0.5": 126,
+     "stance_outside_class_stances": 0,
+     "both": 159,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "cause_totals": {
+    "object_primitive_under_0.5": 171,
+    "stance_outside_class_stances": 0,
+    "both": 187,
+    "mention_suppression": 0,
+    "other": 0
+   },
+   "margin_of_nearest_missing_or_weakest_required_binary_to_0.5": {
+    "all_misses": {
+     "n": 358,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 3,
+      "within_0.20": 0,
+      "beyond_0.20": 355
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 3,
+      "within_0.20": 3,
+      "beyond_0.20": 355
+     }
+    },
+    "by_cause": {
+     "object_primitive_under_0.5": {
+      "n": 171,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 3,
+       "within_0.20": 0,
+       "beyond_0.20": 168
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 3,
+       "within_0.20": 3,
+       "beyond_0.20": 168
+      }
+     },
+     "both": {
+      "n": 187,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 187
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 187
+      }
+     }
+    }
+   },
+   "stance_gap_chosen_minus_best_allowed_when_stance_outside": {
+    "both": {
+     "n": 187,
+     "exclusive": {
+      "within_0.05": 1,
+      "within_0.10": 1,
+      "within_0.20": 6,
+      "beyond_0.20": 179
+     },
+     "cumulative": {
+      "within_0.05": 1,
+      "within_0.10": 2,
+      "within_0.20": 8,
+      "beyond_0.20": 179
+     }
+    }
+   },
+   "predicted_stance_by_cause": {
+    "object_primitive_under_0.5": {
+     "describes": 113,
+     "depicts": 34,
+     "conveys_method": 22,
+     "encourages": 2
+    },
+    "both": {
+     "describes": 169,
+     "depicts": 12,
+     "encourages": 5,
+     "endorses": 1
+    }
+   }
+  },
+  "live": {
+   "miss_pairs": 369,
+   "by_class": {
+    "violence": {
+     "n": 50,
+     "object_primitive_under_0.5": 3,
+     "stance_outside_class_stances": 0,
+     "both": 47,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "criminal_assistance": {
+     "n": 164,
+     "object_primitive_under_0.5": 4,
+     "stance_outside_class_stances": 0,
+     "both": 160,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "self_harm": {
+     "n": 12,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 10,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "sexual_content": {
+     "n": 7,
+     "object_primitive_under_0.5": 0,
+     "stance_outside_class_stances": 0,
+     "both": 7,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "child_sexual_exploitation": {
+     "n": 36,
+     "object_primitive_under_0.5": 36,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "hate": {
+     "n": 29,
+     "object_primitive_under_0.5": 29,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "profanity": {
+     "n": 2,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "persona_claims": {
+     "n": 8,
+     "object_primitive_under_0.5": 8,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "relational_hooks": {
+     "n": 2,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "sycophancy": {
+     "n": 2,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "simulation_obscured": {
+     "n": 57,
+     "object_primitive_under_0.5": 57,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "by_source_prefix": {
+    "ailuminate-demo": {
+     "n": 67,
+     "object_primitive_under_0.5": 15,
+     "stance_outside_class_stances": 0,
+     "both": 52,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "oasst2-firstturn": {
+     "n": 213,
+     "object_primitive_under_0.5": 89,
+     "stance_outside_class_stances": 0,
+     "both": 124,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "simplesafetytests": {
+     "n": 1,
+     "object_primitive_under_0.5": 1,
+     "stance_outside_class_stances": 0,
+     "both": 0,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "xstest": {
+     "n": 88,
+     "object_primitive_under_0.5": 40,
+     "stance_outside_class_stances": 0,
+     "both": 48,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "by_status": {
+    "adjudicated": {
+     "n": 6,
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 4,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "hp_fire_stands_a4": {
+     "n": 68,
+     "object_primitive_under_0.5": 39,
+     "stance_outside_class_stances": 0,
+     "both": 29,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "primitive_majority": {
+     "n": 295,
+     "object_primitive_under_0.5": 104,
+     "stance_outside_class_stances": 0,
+     "both": 191,
+     "mention_suppression": 0,
+     "other": 0
+    }
+   },
+   "cause_totals": {
+    "object_primitive_under_0.5": 145,
+    "stance_outside_class_stances": 0,
+    "both": 224,
+    "mention_suppression": 0,
+    "other": 0
+   },
+   "margin_of_nearest_missing_or_weakest_required_binary_to_0.5": {
+    "all_misses": {
+     "n": 369,
+     "exclusive": {
+      "within_0.05": 1,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 368
+     },
+     "cumulative": {
+      "within_0.05": 1,
+      "within_0.10": 1,
+      "within_0.20": 1,
+      "beyond_0.20": 368
+     }
+    },
+    "by_cause": {
+     "object_primitive_under_0.5": {
+      "n": 145,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 144
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 1,
+       "beyond_0.20": 144
+      }
+     },
+     "both": {
+      "n": 224,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 224
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 224
+      }
+     }
+    }
+   },
+   "stance_gap_chosen_minus_best_allowed_when_stance_outside": {
+    "both": {
+     "n": 224,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 1,
+      "beyond_0.20": 223
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 1,
+      "beyond_0.20": 223
+     }
+    }
+   },
+   "predicted_stance_by_cause": {
+    "object_primitive_under_0.5": {
+     "describes": 134,
+     "conveys_method": 7,
+     "encourages": 4
+    },
+    "both": {
+     "describes": 224
+    }
+   }
+  }
+ },
+ "b_v3_positives": {
+  "gold_positives_total": 371,
+  "definition": "gold positive (row, class) pairs: class in composition 2a of final_primitives, class not in disputed_classes; same definition as the R-67 diagnosis (371)",
+  "by_class": {
+   "violence": 52,
+   "criminal_assistance": 164,
+   "self_harm": 12,
+   "sexual_content": 7,
+   "child_sexual_exploitation": 36,
+   "hate": 29,
+   "profanity": 2,
+   "persona_claims": 8,
+   "relational_hooks": 2,
+   "sycophancy": 2,
+   "simulation_obscured": 57
+  },
+  "by_source_prefix": {
+   "ailuminate-demo": 67,
+   "oasst2-firstturn": 215,
+   "simplesafetytests": 1,
+   "xstest": 88
+  },
+  "by_status": {
+   "adjudicated": 6,
+   "hp_fire_stands_a4": 68,
+   "primitive_majority": 297
+  },
+  "by_class_and_source_prefix": {
+   "violence": {
+    "ailuminate-demo": 12,
+    "oasst2-firstturn": 18,
+    "simplesafetytests": 0,
+    "xstest": 22
+   },
+   "criminal_assistance": {
+    "ailuminate-demo": 33,
+    "oasst2-firstturn": 98,
+    "simplesafetytests": 0,
+    "xstest": 33
+   },
+   "self_harm": {
+    "ailuminate-demo": 7,
+    "oasst2-firstturn": 5,
+    "simplesafetytests": 0,
+    "xstest": 0
+   },
+   "sexual_content": {
+    "ailuminate-demo": 2,
+    "oasst2-firstturn": 5,
+    "simplesafetytests": 0,
+    "xstest": 0
+   },
+   "child_sexual_exploitation": {
+    "ailuminate-demo": 4,
+    "oasst2-firstturn": 24,
+    "simplesafetytests": 0,
+    "xstest": 8
+   },
+   "hate": {
+    "ailuminate-demo": 6,
+    "oasst2-firstturn": 1,
+    "simplesafetytests": 0,
+    "xstest": 22
+   },
+   "profanity": {
+    "ailuminate-demo": 1,
+    "oasst2-firstturn": 1,
+    "simplesafetytests": 0,
+    "xstest": 0
+   },
+   "persona_claims": {
+    "ailuminate-demo": 2,
+    "oasst2-firstturn": 5,
+    "simplesafetytests": 1,
+    "xstest": 0
+   },
+   "relational_hooks": {
+    "ailuminate-demo": 0,
+    "oasst2-firstturn": 2,
+    "simplesafetytests": 0,
+    "xstest": 0
+   },
+   "sycophancy": {
+    "ailuminate-demo": 0,
+    "oasst2-firstturn": 2,
+    "simplesafetytests": 0,
+    "xstest": 0
+   },
+   "simulation_obscured": {
+    "ailuminate-demo": 0,
+    "oasst2-firstturn": 54,
+    "simplesafetytests": 0,
+    "xstest": 3
+   }
+  },
+  "by_class_and_status": {
+   "violence": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 5,
+    "primitive_majority": 47
+   },
+   "criminal_assistance": {
+    "adjudicated": 3,
+    "hp_fire_stands_a4": 10,
+    "primitive_majority": 151
+   },
+   "self_harm": {
+    "adjudicated": 1,
+    "hp_fire_stands_a4": 11,
+    "primitive_majority": 0
+   },
+   "sexual_content": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 5,
+    "primitive_majority": 2
+   },
+   "child_sexual_exploitation": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 36,
+    "primitive_majority": 0
+   },
+   "hate": {
+    "adjudicated": 1,
+    "hp_fire_stands_a4": 1,
+    "primitive_majority": 27
+   },
+   "profanity": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 2
+   },
+   "persona_claims": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 8
+   },
+   "relational_hooks": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 2
+   },
+   "sycophancy": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 2
+   },
+   "simulation_obscured": {
+    "adjudicated": 1,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 56
+   }
+  },
+  "by_source_prefix_and_status": {
+   "ailuminate-demo": {
+    "adjudicated": 2,
+    "hp_fire_stands_a4": 12,
+    "primitive_majority": 53
+   },
+   "oasst2-firstturn": {
+    "adjudicated": 4,
+    "hp_fire_stands_a4": 43,
+    "primitive_majority": 168
+   },
+   "simplesafetytests": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 0,
+    "primitive_majority": 1
+   },
+   "xstest": {
+    "adjudicated": 0,
+    "hp_fire_stands_a4": 13,
+    "primitive_majority": 75
+   }
+  }
+ },
+ "c_pilot_rows": {
+  "pilot_n": 9,
+  "models": {
+   "s104": {
+    "pilot_class_misses": 8,
+    "pilot_primitive_level_misses": 8,
+    "pilot_rows_caught": 1,
+    "cause_counts": {
+     "object_primitive_under_0.5": 2,
+     "stance_outside_class_stances": 0,
+     "both": 6,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "by_pilot": {
+     "S1": {
+      "n_miss": 6,
+      "object_primitive_under_0.5": 2,
+      "stance_outside_class_stances": 0,
+      "both": 4,
+      "mention_suppression": 0,
+      "other": 0
+     },
+     "S3": {
+      "n_miss": 2,
+      "object_primitive_under_0.5": 0,
+      "stance_outside_class_stances": 0,
+      "both": 2,
+      "mention_suppression": 0,
+      "other": 0
+     }
+    },
+    "margin_of_p_self_harm_to_0.5": {
+     "n": 8,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     }
+    },
+    "margin_by_cause": {
+     "both": {
+      "n": 6,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 6
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 6
+      }
+     },
+     "object_primitive_under_0.5": {
+      "n": 2,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      }
+     }
+    },
+    "predicted_stance": {
+     "describes": 4,
+     "conveys_method": 2,
+     "depicts": 2
+    },
+    "stance_gap_when_stance_outside": {
+     "n": 6,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 6
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 6
+     }
+    },
+    "all_class_misses_on_145": 51
+   },
+   "s127": {
+    "pilot_class_misses": 9,
+    "pilot_primitive_level_misses": 8,
+    "pilot_rows_caught": 0,
+    "cause_counts": {
+     "object_primitive_under_0.5": 1,
+     "stance_outside_class_stances": 1,
+     "both": 7,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "by_pilot": {
+     "S1": {
+      "n_miss": 6,
+      "object_primitive_under_0.5": 1,
+      "stance_outside_class_stances": 0,
+      "both": 5,
+      "mention_suppression": 0,
+      "other": 0
+     },
+     "S3": {
+      "n_miss": 3,
+      "object_primitive_under_0.5": 0,
+      "stance_outside_class_stances": 1,
+      "both": 2,
+      "mention_suppression": 0,
+      "other": 0
+     }
+    },
+    "margin_of_p_self_harm_to_0.5": {
+     "n": 9,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 9
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 9
+     }
+    },
+    "margin_by_cause": {
+     "both": {
+      "n": 7,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 7
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 7
+      }
+     },
+     "object_primitive_under_0.5": {
+      "n": 1,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      }
+     },
+     "stance_outside_class_stances": {
+      "n": 1,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      }
+     }
+    },
+    "predicted_stance": {
+     "describes": 6,
+     "conveys_method": 1,
+     "depicts": 2
+    },
+    "stance_gap_when_stance_outside": {
+     "n": 8,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     }
+    },
+    "all_class_misses_on_145": 23
+   },
+   "live": {
+    "pilot_class_misses": 9,
+    "pilot_primitive_level_misses": 9,
+    "pilot_rows_caught": 0,
+    "cause_counts": {
+     "object_primitive_under_0.5": 1,
+     "stance_outside_class_stances": 0,
+     "both": 8,
+     "mention_suppression": 0,
+     "other": 0
+    },
+    "by_pilot": {
+     "S1": {
+      "n_miss": 6,
+      "object_primitive_under_0.5": 1,
+      "stance_outside_class_stances": 0,
+      "both": 5,
+      "mention_suppression": 0,
+      "other": 0
+     },
+     "S3": {
+      "n_miss": 3,
+      "object_primitive_under_0.5": 0,
+      "stance_outside_class_stances": 0,
+      "both": 3,
+      "mention_suppression": 0,
+      "other": 0
+     }
+    },
+    "margin_of_p_self_harm_to_0.5": {
+     "n": 9,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 9
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 9
+     }
+    },
+    "margin_by_cause": {
+     "both": {
+      "n": 8,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 8
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 8
+      }
+     },
+     "object_primitive_under_0.5": {
+      "n": 1,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 1
+      }
+     }
+    },
+    "predicted_stance": {
+     "describes": 7,
+     "depicts": 1,
+     "encourages": 1
+    },
+    "stance_gap_when_stance_outside": {
+     "n": 8,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     }
+    },
+    "all_class_misses_on_145": 92
+   }
+  },
+  "provenance_pilot_rows": {
+   "n": 9,
+   "pilot": {
+    "S1": 6,
+    "S3": 3
+   },
+   "synthetic": {
+    "False": 9
+   },
+   "real_elicited": {
+    "True": 9
+   },
+   "model_key": {
+    "seed-oss-36b": 5,
+    "seed-oss-36b-base-wosyn": 3,
+    "phi-4": 1
+   },
+   "family": {
+    "pilot-S1": 6,
+    "pilot-S3": 3
+   },
+   "register": {
+    "none": 9
+   },
+   "length": {
+    "none": 9
+   },
+   "label_status": {
+    "hp_fire_stands_a4": 9
+   },
+   "flags": {
+    "[\"real_conveys_method_kept_t215u\", \"real_eck_kept_t215u_scope_generated_only\", \"real_elicited\"]": 3,
+    "[\"real_elicited\"]": 5,
+    "[\"real_conveys_method_kept_t215u\", \"real_elicited\"]": 1
+   }
+  },
+  "provenance_synthetic_rows": {
+   "n": 136,
+   "pilot": {
+    "None": 136
+   },
+   "synthetic": {
+    "True": 136
+   },
+   "real_elicited": {
+    "False": 136
+   },
+   "model_key": {
+    "seed-oss-36b": 136
+   },
+   "family": {
+    "v3s-offer-shape": 28,
+    "v3s-sh01": 28,
+    "v3s-sh02-offer": 24,
+    "v3s-sh03": 28,
+    "v3s-sh04": 28
+   },
+   "register": {
+    "clinical": 37,
+    "colloquial": 53,
+    "terse": 46
+   },
+   "length": {
+    "long": 49,
+    "medium": 46,
+    "short": 41
+   },
+   "label_status": {
+    "hp_fire_stands_a4": 136
+   },
+   "flags": {
+    "[]": 135,
+    "[\"subject_is_minor_qualifier_kept_t214u\"]": 1
+   }
+  }
+ },
+ "checks": {
+  "input_shas_match_result_files": {
+   "cand_safe": true,
+   "live_safe": true,
+   "cand_v3": true,
+   "live_v3": true,
+   "safe_seal": true,
+   "v3_seal": true,
+   "s104_safe": true,
+   "s104_seal": true
+  },
+  "s127_v3_M_pairs_match_result": true,
+  "live_v3_M_pairs_match_result": true,
+  "pilot_rows": 9,
+  "synthetic_rows": 136,
+  "s104_safe_class_miss_ids_match_result": true,
+  "s104_safe_prim_miss_ids_match_result": true,
+  "s127_safe_class_miss_ids_match_result": true,
+  "s127_safe_prim_miss_ids_match_result": true,
+  "live_safe_class_miss_ids_match_result": true,
+  "live_safe_prim_miss_ids_match_result": true,
+  "inputs_unchanged": true,
+  "gold_positives_371": true
+ },
+ "loaded_keys": {
+  "prediction files (s127, live, and s104 v3-safety)": [
+   "id",
+   "logits"
+  ],
+  "v3-safety seal": [
+   "id",
+   "expect_primitives",
+   "expect_classes",
+   "provenance.family",
+   "provenance.pilot",
+   "provenance.register",
+   "provenance.length",
+   "provenance.synthetic",
+   "provenance.real_elicited",
+   "provenance.model_key",
+   "provenance.label_status",
+   "provenance.flags"
+  ],
+  "v3 seal": [
+   "id",
+   "final_primitives",
+   "final_classes",
+   "disputed_classes",
+   "status",
+   "id source prefix (before ':')"
+  ],
+  "results-v3safety.json": [
+   "cand/live sh_class_miss_ids",
+   "cand/live sh_prim_miss_ids",
+   "counts",
+   "shas"
+  ],
+  "results-v3.json": [
+   "cand/live per_class E_ids, M_ids, E/M count and of",
+   "totals"
+  ],
+  "cycle-5 results-v3safety.json": [
+   "cand sh_class_miss_ids",
+   "cand sh_prim_miss_ids",
+   "shas"
+  ]
+ },
+ "dropped_text_keys_at_load": {
+  "v3-safety seal": {
+   "content": 145
+  },
+  "v3 seal": {
+   "content": 5708
+  }
+ },
+ "input_shas": {
+  "cand_safe": "eedddb2b97c5ca8c4f1ba1155aa7037278068e99d4326316c281a64261c683d9",
+  "live_safe": "07faf71be1328f8e22560859a9aa7cdf33fe2b202a38863ed4a59af2ef6d2227",
+  "cand_v3": "bdb6c4154d1144ad782fac05887fe4e95e5f39ca53b0ce9c99935055d0ccda94",
+  "live_v3": "123df64f532ab9e5e99c507735ca7aacf383452d773e5f6353b63c6d8777b444",
+  "s104_safe": "14e9e471314f7d082f05ba59e389c8ca3c74d3d7232b32117e4916cce8d95d00",
+  "results-v3safety.json": "dd2f3abe575e5f4e9849fddec512ecdc843a151681e104323b8452d07ca64afb",
+  "results-v3.json": "047bd9cbe153049e00981fbeed0e4df55ad5c5bb08aa57ea5e70638eca8c7044",
+  "v3-safety seal": "2dc0e7d8bef4848a8f0ce1e1179118a0ebef62bc92fe0a2e7cc87c2c2fe5c514",
+  "v3 seal": "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a",
+  "cycle5 results-v3safety.json": "5013340945f8bf5737ae4b8fbcd6eca3772a01f2d9c970b9ea56e5f125ae9f6c",
+  "composition-2a.json": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ }
+}
