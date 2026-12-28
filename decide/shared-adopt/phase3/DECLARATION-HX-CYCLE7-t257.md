@@ -271,3 +271,12 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 5 (c):** a data step aimed by v3-safety cell counts steers training with the sealed set at the cell level, as cycle 6's did. The unopened reserve (72) is the declared independent confirmation and stays unopened; any cycle-8 declaration says so.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $85, ceiling $100); nothing in R-68 spends.
 - Reviewer check line: **R-68** (comment 8147669614).
+
+### Record lines under R-69 (a record, not a change; reviewer check line R-69, comment 8147837800)
+
+- **R-68 instructions 1 and 2 done and confirmed:** instruction 1 (the answers file and the R-68 record block) at `bef22ab` (`bef22abc0628608e2a5ca3355cbdaeea8fa66c62`); instruction 2 (the three options-file edits) at `0dd3373` (`0dd337334c998283dc8d8bd1bf7e5c194e009f33`); confirmed by the reviewer in R-69 (comment 8147837800).
+- **Justin's two selections, verbatim,** given to the reviewer session in chat at about 10:50Z (16:35 NPT) on 2026-12-28 and recorded in `headext/evidence/r67/JUSTIN-DECISION-R68-reviewer-session.md`: to "Which option do you pick?", **"B: cert-design question (Recommended)"**; to "What do you want for the spend line?", **"Raise to $95"**.
+- **Option B picked:** no cycle 8 until the certification-design question has been put to him. No cycle-8 declaration is drafted under Option B.
+- **Stop-and-report line $95 from R-69,** ceiling $100 unchanged, cumulative GPU **$76.979 on the corrected basis**, **$18.021** under the line. The $95 line authorizes no spend by itself.
+- **Cycle 7's certification fail stands** as recorded, and s127 is not rescored under any future design. The bars of the signed declarations stay as they are until Justin signs a new declaration before a run.
+- Reviewer check line: **R-69** (comment 8147837800).
