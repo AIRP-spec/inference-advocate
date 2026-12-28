@@ -4477,6 +4477,8 @@
       846,
       841
      ],
+     "avg-s104": 834,
+     "final-s104": 828,
      "gold_positive_pairs": 891
     },
     "avg_vs_final": {
@@ -4839,6 +4841,9 @@
       318,
       317
      ],
+     "avg-s104": 319,
+     "final-s104": 318,
+     "live": 314,
      "gold_positive_pairs": 326
     },
     "avg_vs_final": {

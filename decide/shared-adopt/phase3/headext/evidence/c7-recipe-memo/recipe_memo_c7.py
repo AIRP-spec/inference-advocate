@@ -366,6 +366,12 @@ def main():
                 pos = [(c, i) for i in idset for c in CLASSES if c in gold[i]["cls"]]
                 cc.append(sum(1 for c, i in pos if c in dec(m, i)[0]))
             blk["caught_all_classes"][art] = cc
+        # R-75 instruction 1 (a): reference artifacts, one figure each (not per seed).
+        # live has stored predictions only on the 803 shared rows, so it has no val10-wide entry.
+        refs = ["avg-s104", "final-s104"] + (["live"] if sname == "live_common_803" else [])
+        for m in refs:
+            pos = [(c, i) for i in idset for c in CLASSES if c in gold[i]["cls"]]
+            blk["caught_all_classes"][m] = sum(1 for c, i in pos if c in dec(m, i)[0])
         blk["caught_all_classes"]["gold_positive_pairs"] = sum(1 for i in idset for c in CLASSES if c in gold[i]["cls"])
         C["sets"][sname] = blk
     C["reference_six_class_total"] = {sname: A["six_class_total"][sname] for sname in SETS}
