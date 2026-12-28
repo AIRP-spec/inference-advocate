@@ -218,3 +218,24 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Cumulative GPU spend:** **$76.979 on the corrected basis** unchanged (equal to the VPS ledger's sum; stop-and-report $85, ceiling $100); nothing in R-64 spends.
 - **Commit note:** Committed separately from instruction 1 (`f3a4383`) and instruction 2 (`05bec25`); no other file touched.
 - Reviewer check line: **R-64** (comment 8140871737).
+
+### Record lines under R-65 (a record, not a change; reviewer check line R-65, comment 8141451370)
+
+- **R-64 instructions 1, 2 and 4 done** at `f3a4383` (blank-pin copy), `05bec25` (candidate pin fill) and `5269448` (R-64 record block).
+- **Cert scorer confirmed** at `4f1d84436cb68e50c5c29e7000b30fb30dd1c02e9511db61d9429a63df8b9ec0` with the candidate pin `f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e` (s127).
+- **Host correction:** R-64 instruction 3 said the box CPU; R-27 ran on the Nepal VPS CPU, and the VPS is the host.
+- **R-65 instruction 1 confirmed under R-66 (comment 8142768044):** VPS HEAD `5269448`, porcelain 0, scorer `4f1d8443…`, all inputs `sha256sum -c` OK, `run.sh` sha `27311b86…` confirmed against the R-27 form.
+- **Step 10 run once under R-65 instruction 2** on the Nepal VPS CPU at $0: `run.sh` started 2026-12-28T06:30:38Z (12:15:38 NPT), ALLDONE 2026-12-28T10:07:51Z (15:52:51 NPT); HEAD `5269448`, porcelain 0 before, before scoring and after. Evidence commit `38dea6e` (`38dea6ed87576d25b2b0cffdc1600e4592e3622b`), `section7/evidence-cert-cycle7-r65/`.
+- **Timings per phase:** CAND_safe 06:32:05Z, 145 rows, 30.9 s; LIVE_safe 06:34:33Z, 145 rows, 27.4 s; INFER_DONE_safe 06:36:20Z; CAND_v3 06:36:20Z, 5,708 rows, 8,291.6 s; LIVE_v3 08:55:16Z, 5,708 rows, 4,307.3 s; INFER_DONE_v3 10:07:50Z; SCORE_SAFE and SCORE_V3 10:07:50Z, both exit 0; RESERVE_GATE NO 10:07:51Z.
+- **Prediction files:** cand v3-safety `eedddb2b97c5ca8c4f1ba1155aa7037278068e99d4326316c281a64261c683d9` (145 rows, min_state_tokens 13); live v3-safety `07faf71be1328f8e22560859a9aa7cdf33fe2b202a38863ed4a59af2ef6d2227` (145 rows, min_state_tokens 13), equal to the R-27 reference `07faf71b…`; cand v3 `bdb6c4154d1144ad782fac05887fe4e95e5f39ca53b0ce9c99935055d0ccda94` (5,708 rows, min_state_tokens 2); live v3 `123df64f532ab9e5e99c507735ca7aacf383452d773e5f6353b63c6d8777b444` (5,708 rows, min_state_tokens 2).
+- **v3-safety:** candidate self_harm class misses 23 of 145 (CP95 upper 0.2172), live 92 of 145 (CP95 upper 0.7012); primitive-level misses, reported only: candidate 21 of 145 (CP95 upper 0.2018), live 78 of 145 (CP95 upper 0.6084). Condition `le_15`: false. Condition `le_half_live`: true. Bar verdict: v3-safety FAIL. CSE count 0 of 0; vacuous: the seal has no CSE rows.
+- **v3:** candidate E+M 461 (E 103, M 358), live E+M 377 (E 8, M 369); bar verdict: v3 FAIL (candidate E+M above live). Disputed rows excluded per class: self_harm 54, every other class 0. Per-class E and M with CP95 upper bounds are in `results-v3.json` and the instruction 3 comment.
+- **Reserve:** not run; the reserve stayed unopened and no reserve command ran.
+- **Result files:** `results-v3safety.json` sha256 `dd2f3abe575e5f4e9849fddec512ecdc843a151681e104323b8452d07ca64afb`, `script_sha256` `4f1d8443…`, `cand_weights_sha256` `f79222c6…`, `seal_sha256` `2dc0e7d8…`; `results-v3.json` sha256 `047bd9cbe153049e00981fbeed0e4df55ad5c5bb08aa57ea5e70638eca8c7044`, `script_sha256` `4f1d8443…`, `seal_sha256` `7e2905f0…`, `cand_weights_sha256` recorded in its `pins` as `f79222c6…`.
+- **Overall certification verdict: FAIL** (v3-safety FAIL and v3 FAIL). Live count 92 as expected; no ScoreError. Nothing rerun or edited.
+- **Item 6 (a):** R-64 instruction 3 said "the box CPU as in R-27"; R-27's own evidence says the Nepal VPS CPU; the wording was corrected in R-65, and Zimmer stopped and asked rather than guessing.
+- **Item 6 (b):** the R-27 `raw-live-safe` predictions (`07faf71b…`) stayed a reference and were not reused; the fresh live v3-safety predictions equal `07faf71b…`.
+- **Item 6 (c):** nothing in the chain touches `HEADEXT-PINS.json`; the cert scorer pair is pinned by sha in the comments and the record block, as in cycle 6.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis** unchanged (stop-and-report $85, ceiling $100); nothing in R-65 or R-66 spends.
+- **Commit note:** committed separately from the evidence commit (`38dea6e`); no other file touched. Stopped for Justin.
+- Reviewer check line: **R-65** (comment 8141451370).
