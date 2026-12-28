@@ -334,3 +334,14 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Item 5 (c):** five cited commits (`8369f1e`, `c2877b5`, `74dd13a`, `5af8f53`, `27046ed`) are outside the reviewer's shallow clone and were verified through the API; all exist with the dates given.
 - **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-72 spends.
 - Reviewer check line: **R-72** (comment 8151719739).
+
+### Record lines under R-73 (a record, not a change; reviewer check line R-73, comment 8153113313)
+
+- **R-72 instructions 1 and 2 done and confirmed:** instruction 1 (four wording edits) at `740aa79` (`740aa79e6910152733765a920423e4c21c94dbf6`); instruction 2 (record lines under R-72) at `8a94875` (`8a9487581139bfb20fe329806c09e3cf7e0d8a7f`); confirmed by the reviewer in R-73 (comment 8153113313).
+- **Cleanup at `66e332a` confirmed as two lines of wording:** `66e332a` (`66e332a5daf02752c961c3ca4cf39720caab670c`) changes only the status line and the second origin bullet of the unsigned draft. File sha256 `a293b9c6d3641c678c5e16c11b89ca8a24f1a4c5239c75a188d5479018685988`.
+- **`66e332a` is the commit put to Justin for signature;** `740aa79` is superseded for that purpose.
+- **Declaration unsigned, not in force.** The signature is Justin's and is not given in R-73.
+- **Option C picked by Justin and ordered under R-73:** a $0 recipe memo on the confident v3 extra fires, before any pod. His reply is recorded in `headext/evidence/r67/JUSTIN-REPLY-R72-zimmer-chat.md`.
+- **Item 3:** Zimmer made the `66e332a` cleanup on Justin's direct chat instruction before a ruling. It is a two-line wording fix to an unsigned draft, done at his word and posted with its diff stat and sha; that is within what he asked and nothing turned on the order.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-73 spends.
+- Reviewer check line: **R-73** (comment 8153113313).
