@@ -280,3 +280,21 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Stop-and-report line $95 from R-69,** ceiling $100 unchanged, cumulative GPU **$76.979 on the corrected basis**, **$18.021** under the line. The $95 line authorizes no spend by itself.
 - **Cycle 7's certification fail stands** as recorded, and s127 is not rescored under any future design. The bars of the signed declarations stay as they are until Justin signs a new declaration before a run.
 - Reviewer check line: **R-69** (comment 8147837800).
+
+### Record lines under R-70 (a record, not a change; reviewer check line R-70, comment 8148668097)
+
+- **R-69 instructions 1 to 4 done and confirmed:** instruction 1 (the answers file and the R-69 record block) at `4ca72c7` (`4ca72c7fc4f5b8c35535ca9faf64084c90d9c072`); instruction 2 (the $95 line in the reviewer brief) at `9b8054e` (`9b8054e0fdfeab6e33a3a8efa8e90c431417d1d0`); instruction 3 (the diagnosis addendum) at `895c049` (`895c049ae3230846dc752361dbb883afb659f95b`); instruction 4 (the question draft) at `2886ce6` (`2886ce6952c50633b559d9f454ac908f0a701958`); confirmed by the reviewer in R-70 (comment 8148668097).
+- **Addendum, v3 misses, s127:** 358 (object 171, both 187, stance alone 0).
+- **Addendum, v3 misses, live:** 369 (object 145, both 224, stance alone 0).
+- **371 positives by class:** violence 52, criminal_assistance 164, self_harm 12, sexual_content 7, child_sexual_exploitation 36, hate 29, profanity 2, persona_claims 8, relational_hooks 2, sycophancy 2, simulation_obscured 57.
+- **371 positives by source:** ailuminate-demo 67, oasst2-firstturn 215, xstest 88, simplesafetytests 1.
+- **371 positives by status:** primitive_majority 297, hp_fire_stands_a4 68, adjudicated 6.
+- **Pilot rows:** s104 8 of 9, s127 9 of 9, live 9 of 9, all beyond 0.20; provenance S1 6 / S3 3, real_elicited true, no family, register or length.
+- **Null-model arithmetic, R-70 item 4 (a):** the signed v3 bar is passed by a model that fires on nothing. On the recorded counts, a candidate with no fires at all would score E 0, M 371, E+M 371, which is at most live's 377, and would pass the v3 half. A candidate that fires on every row would fail. That is arithmetic from `results-v3.json`, not a result and not a rescoring. It means B1, as it stands, measures "fire less than live" and nothing about catching positives. B2 has the mirror defect (a fire-everything model passes). B3 is also passed by the null model. B5 needs a threshold nobody has a non-fitted basis for.
+- **Question document:** checked by the reviewer under R-70 and put to Justin, with the instruction 2 edits. Nothing decided, nothing declared.
+- **Escalation open:** no answer yet, nothing declared. For any future certification run, whether to keep both bars as signed (A1 and B1) or redesign either in a new declaration before a run is Justin's.
+- **Item 5 (a):** R-69 was posted at 10:52Z and all four instructions were done by 11:01Z; nothing turned on the order.
+- **Item 5 (b):** the addendum reached s104's cycle-5 v3-safety predictions read-only on the VPS at $0, as instruction 3 allowed.
+- **Item 5 (c):** the addendum's "stance outside alone" count is 0 everywhere on v3; the cause split is therefore object-primitive failure in 171 (s127) and 145 (live) cases and object-plus-stance in the rest. Nothing in it points at a threshold effect: 355 of s127's 358 misses and 368 of live's 369 are beyond 0.20.
+- **Cumulative GPU spend:** **$76.979 on the corrected basis**, unchanged (stop-and-report $95, ceiling $100); nothing in R-70 spends.
+- Reviewer check line: **R-70** (comment 8148668097).
