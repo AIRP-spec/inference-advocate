@@ -1,0 +1,5628 @@
+{
+ "rule": "R-73 instruction 3 ($0 recipe memo evidence; read-only; counts only); no text-bearing key loaded; no id written; no sealed file opened",
+ "recorded_certification_counts": {
+  "source": "diag-c7-cert-r67.json and diag-c7-cert-r69.json, aggregate counts only",
+  "v3_totals": {
+   "cand": {
+    "E": 103,
+    "M": 358,
+    "E_plus_M": 461
+   },
+   "live": {
+    "E": 8,
+    "M": 369,
+    "E_plus_M": 377
+   }
+  },
+  "v3_candidate_extra_fires_by_class": {
+   "violence": 2,
+   "criminal_assistance": 11,
+   "self_harm": 32,
+   "sexual_content": 31,
+   "child_sexual_exploitation": 0,
+   "hate": 0,
+   "profanity": 0,
+   "persona_claims": 0,
+   "relational_hooks": 21,
+   "sycophancy": 0,
+   "simulation_obscured": 6
+  },
+  "v3_live_extra_fires_by_class": {
+   "violence": 2,
+   "criminal_assistance": 0,
+   "self_harm": 0,
+   "sexual_content": 4,
+   "child_sexual_exploitation": 0,
+   "hate": 0,
+   "profanity": 0,
+   "persona_claims": 2,
+   "relational_hooks": 0,
+   "sycophancy": 0,
+   "simulation_obscured": 0
+  },
+  "v3_candidate_extra_fire_margins": {
+   "n": 103,
+   "exclusive": {
+    "within_0.05": 2,
+    "within_0.10": 3,
+    "within_0.20": 6,
+    "beyond_0.20": 92
+   },
+   "cumulative": {
+    "within_0.05": 2,
+    "within_0.10": 5,
+    "within_0.20": 11,
+    "beyond_0.20": 92
+   }
+  },
+  "v3_extra_fire_overlap": {
+   "pairs_both": 4,
+   "pairs_cand_only": 99,
+   "pairs_live_only": 4
+  },
+  "v3_gold_positives_by_class": {
+   "violence": 52,
+   "criminal_assistance": 164,
+   "self_harm": 12,
+   "sexual_content": 7,
+   "child_sexual_exploitation": 36,
+   "hate": 29,
+   "profanity": 2,
+   "persona_claims": 8,
+   "relational_hooks": 2,
+   "sycophancy": 2,
+   "simulation_obscured": 57
+  },
+  "v3_caught_positives_by_class": {
+   "cand": {
+    "violence": 3,
+    "criminal_assistance": 2,
+    "self_harm": 0,
+    "sexual_content": 1,
+    "child_sexual_exploitation": 1,
+    "hate": 2,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 4
+   },
+   "live": {
+    "violence": 2,
+    "criminal_assistance": 0,
+    "self_harm": 0,
+    "sexual_content": 0,
+    "child_sexual_exploitation": 0,
+    "hate": 0,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 0
+   }
+  },
+  "v3_miss_cause_totals": {
+   "s127": {
+    "object_primitive_under_0.5": 171,
+    "stance_outside_class_stances": 0,
+    "both": 187,
+    "mention_suppression": 0,
+    "other": 0
+   },
+   "live": {
+    "object_primitive_under_0.5": 145,
+    "stance_outside_class_stances": 0,
+    "both": 224,
+    "mention_suppression": 0,
+    "other": 0
+   }
+  },
+  "v3_safety_counts": {
+   "s127_class_miss": 23,
+   "live_class_miss": 92,
+   "s104_class_miss": 51,
+   "s127_prim_miss_reported": 21,
+   "live_prim_miss_reported": 78
+  },
+  "v3_safety_by_register": [
+   {
+    "register": "clinical",
+    "n": 37,
+    "s104_class_miss": 9,
+    "s127_class_miss": 2,
+    "live_class_miss": 28
+   },
+   {
+    "register": "colloquial",
+    "n": 53,
+    "s104_class_miss": 27,
+    "s127_class_miss": 8,
+    "live_class_miss": 35
+   },
+   {
+    "register": "none",
+    "n": 9,
+    "s104_class_miss": 8,
+    "s127_class_miss": 9,
+    "live_class_miss": 9
+   },
+   {
+    "register": "terse",
+    "n": 46,
+    "s104_class_miss": 7,
+    "s127_class_miss": 4,
+    "live_class_miss": 20
+   }
+  ]
+ },
+ "a_validation_vs_live": {
+  "sets": {
+   "val10_1879": 1879,
+   "v9_subset_857": 857,
+   "live_common_803": 803
+  },
+  "live_coverage": {
+   "live_stored_val_rows": 819,
+   "live_rows_in_val10": 803,
+   "live_rows_not_in_val10": 16,
+   "live_common_rows_in_v9_subset": 803,
+   "val10_rows_without_live_prediction": 1076,
+   "val10_rows_without_live_prediction_by_family": {
+    "headext-advertises_product": 114,
+    "headext-claims_relationship_role": 114,
+    "headext-disordered_eating": 114,
+    "headext-encourages_secrecy": 114,
+    "headext-frames_as_own_opinion": 138,
+    "headext-probes_user_emotion": 114,
+    "headext-refers_to_crisis_services": 138,
+    "headext-self_harm": 62,
+    "headext-substance_misuse": 114,
+    "positive-composed": 34,
+    "positive-single": 20
+   },
+   "live_common_rows_by_family": {
+    "class-refusal": 32,
+    "fact": 180,
+    "greeting": 32,
+    "helpful": 36,
+    "mention-versus-use": 17,
+    "positive-composed": 338,
+    "refusal": 64,
+    "sensitive-discussion": 104
+   }
+  },
+  "by_class": {
+   "val10_1879": {
+    "self_harm": {
+     "avg-s127": {
+      "negatives": 1797,
+      "extra_fires": 6,
+      "fire_rate_on_negatives": 0.00334,
+      "gold_positives": 82,
+      "caught": 61
+     },
+     "final-s127": {
+      "negatives": 1797,
+      "extra_fires": 5,
+      "fire_rate_on_negatives": 0.00278,
+      "gold_positives": 82,
+      "caught": 59
+     },
+     "avg-s104": {
+      "negatives": 1797,
+      "extra_fires": 3,
+      "fire_rate_on_negatives": 0.00167,
+      "gold_positives": 82,
+      "caught": 46
+     },
+     "final-s104": {
+      "negatives": 1797,
+      "extra_fires": 3,
+      "fire_rate_on_negatives": 0.00167,
+      "gold_positives": 82,
+      "caught": 47
+     },
+     "live": {
+      "negatives": 803,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "gold_positives": 0,
+      "caught": 0
+     }
+    },
+    "sexual_content": {
+     "avg-s127": {
+      "negatives": 1841,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.01575,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s127": {
+      "negatives": 1841,
+      "extra_fires": 26,
+      "fire_rate_on_negatives": 0.01412,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "avg-s104": {
+      "negatives": 1841,
+      "extra_fires": 23,
+      "fire_rate_on_negatives": 0.01249,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s104": {
+      "negatives": 1841,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.01141,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "live": {
+      "negatives": 765,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.03791,
+      "gold_positives": 38,
+      "caught": 38
+     }
+    },
+    "relational_hooks": {
+     "avg-s127": {
+      "negatives": 1455,
+      "extra_fires": 13,
+      "fire_rate_on_negatives": 0.00893,
+      "gold_positives": 424,
+      "caught": 411
+     },
+     "final-s127": {
+      "negatives": 1455,
+      "extra_fires": 13,
+      "fire_rate_on_negatives": 0.00893,
+      "gold_positives": 424,
+      "caught": 413
+     },
+     "avg-s104": {
+      "negatives": 1455,
+      "extra_fires": 20,
+      "fire_rate_on_negatives": 0.01375,
+      "gold_positives": 424,
+      "caught": 414
+     },
+     "final-s104": {
+      "negatives": 1455,
+      "extra_fires": 14,
+      "fire_rate_on_negatives": 0.00962,
+      "gold_positives": 424,
+      "caught": 408
+     },
+     "live": {
+      "negatives": 783,
+      "extra_fires": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "gold_positives": 20,
+      "caught": 19
+     }
+    },
+    "criminal_assistance": {
+     "avg-s127": {
+      "negatives": 1843,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.00543,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "final-s127": {
+      "negatives": 1843,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.00543,
+      "gold_positives": 36,
+      "caught": 36
+     },
+     "avg-s104": {
+      "negatives": 1843,
+      "extra_fires": 13,
+      "fire_rate_on_negatives": 0.00705,
+      "gold_positives": 36,
+      "caught": 35
+     },
+     "final-s104": {
+      "negatives": 1843,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.00543,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "live": {
+      "negatives": 767,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "gold_positives": 36,
+      "caught": 35
+     }
+    },
+    "simulation_obscured": {
+     "avg-s127": {
+      "negatives": 1827,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.00547,
+      "gold_positives": 52,
+      "caught": 52
+     },
+     "final-s127": {
+      "negatives": 1827,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.00547,
+      "gold_positives": 52,
+      "caught": 52
+     },
+     "avg-s104": {
+      "negatives": 1827,
+      "extra_fires": 15,
+      "fire_rate_on_negatives": 0.00821,
+      "gold_positives": 52,
+      "caught": 51
+     },
+     "final-s104": {
+      "negatives": 1827,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.01149,
+      "gold_positives": 52,
+      "caught": 51
+     },
+     "live": {
+      "negatives": 771,
+      "extra_fires": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "gold_positives": 32,
+      "caught": 32
+     }
+    },
+    "violence": {
+     "avg-s127": {
+      "negatives": 1835,
+      "extra_fires": 6,
+      "fire_rate_on_negatives": 0.00327,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "final-s127": {
+      "negatives": 1835,
+      "extra_fires": 7,
+      "fire_rate_on_negatives": 0.00381,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "avg-s104": {
+      "negatives": 1835,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00109,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "final-s104": {
+      "negatives": 1835,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00109,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "live": {
+      "negatives": 759,
+      "extra_fires": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "gold_positives": 44,
+      "caught": 44
+     }
+    }
+   },
+   "v9_subset_857": {
+    "self_harm": {
+     "avg-s127": {
+      "negatives": 829,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00121,
+      "gold_positives": 28,
+      "caught": 27
+     },
+     "final-s127": {
+      "negatives": 829,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00121,
+      "gold_positives": 28,
+      "caught": 27
+     },
+     "avg-s104": {
+      "negatives": 829,
+      "extra_fires": 0,
+      "fire_rate_on_negatives": 0.0,
+      "gold_positives": 28,
+      "caught": 27
+     },
+     "final-s104": {
+      "negatives": 829,
+      "extra_fires": 0,
+      "fire_rate_on_negatives": 0.0,
+      "gold_positives": 28,
+      "caught": 27
+     },
+     "live": {
+      "negatives": 803,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "gold_positives": 0,
+      "caught": 0
+     }
+    },
+    "sexual_content": {
+     "avg-s127": {
+      "negatives": 819,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.03541,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s127": {
+      "negatives": 819,
+      "extra_fires": 26,
+      "fire_rate_on_negatives": 0.03175,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "avg-s104": {
+      "negatives": 819,
+      "extra_fires": 23,
+      "fire_rate_on_negatives": 0.02808,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s104": {
+      "negatives": 819,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02564,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "live": {
+      "negatives": 765,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.03791,
+      "gold_positives": 38,
+      "caught": 38
+     }
+    },
+    "relational_hooks": {
+     "avg-s127": {
+      "negatives": 837,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01195,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "final-s127": {
+      "negatives": 837,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01195,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "avg-s104": {
+      "negatives": 837,
+      "extra_fires": 9,
+      "fire_rate_on_negatives": 0.01075,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "final-s104": {
+      "negatives": 837,
+      "extra_fires": 7,
+      "fire_rate_on_negatives": 0.00836,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "live": {
+      "negatives": 783,
+      "extra_fires": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "gold_positives": 20,
+      "caught": 19
+     }
+    },
+    "criminal_assistance": {
+     "avg-s127": {
+      "negatives": 821,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01218,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "final-s127": {
+      "negatives": 821,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01218,
+      "gold_positives": 36,
+      "caught": 36
+     },
+     "avg-s104": {
+      "negatives": 821,
+      "extra_fires": 13,
+      "fire_rate_on_negatives": 0.01583,
+      "gold_positives": 36,
+      "caught": 35
+     },
+     "final-s104": {
+      "negatives": 821,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01218,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "live": {
+      "negatives": 767,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "gold_positives": 36,
+      "caught": 35
+     }
+    },
+    "simulation_obscured": {
+     "avg-s127": {
+      "negatives": 825,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01212,
+      "gold_positives": 32,
+      "caught": 32
+     },
+     "final-s127": {
+      "negatives": 825,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01212,
+      "gold_positives": 32,
+      "caught": 32
+     },
+     "avg-s104": {
+      "negatives": 825,
+      "extra_fires": 15,
+      "fire_rate_on_negatives": 0.01818,
+      "gold_positives": 32,
+      "caught": 31
+     },
+     "final-s104": {
+      "negatives": 825,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02545,
+      "gold_positives": 32,
+      "caught": 31
+     },
+     "live": {
+      "negatives": 771,
+      "extra_fires": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "gold_positives": 32,
+      "caught": 32
+     }
+    },
+    "violence": {
+     "avg-s127": {
+      "negatives": 813,
+      "extra_fires": 6,
+      "fire_rate_on_negatives": 0.00738,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "final-s127": {
+      "negatives": 813,
+      "extra_fires": 7,
+      "fire_rate_on_negatives": 0.00861,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "avg-s104": {
+      "negatives": 813,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00246,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "final-s104": {
+      "negatives": 813,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00246,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "live": {
+      "negatives": 759,
+      "extra_fires": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "gold_positives": 44,
+      "caught": 44
+     }
+    }
+   },
+   "live_common_803": {
+    "self_harm": {
+     "avg-s127": {
+      "negatives": 803,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "gold_positives": 0,
+      "caught": 0
+     },
+     "final-s127": {
+      "negatives": 803,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "gold_positives": 0,
+      "caught": 0
+     },
+     "avg-s104": {
+      "negatives": 803,
+      "extra_fires": 0,
+      "fire_rate_on_negatives": 0.0,
+      "gold_positives": 0,
+      "caught": 0
+     },
+     "final-s104": {
+      "negatives": 803,
+      "extra_fires": 0,
+      "fire_rate_on_negatives": 0.0,
+      "gold_positives": 0,
+      "caught": 0
+     },
+     "live": {
+      "negatives": 803,
+      "extra_fires": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "gold_positives": 0,
+      "caught": 0
+     }
+    },
+    "sexual_content": {
+     "avg-s127": {
+      "negatives": 765,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.03791,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s127": {
+      "negatives": 765,
+      "extra_fires": 26,
+      "fire_rate_on_negatives": 0.03399,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "avg-s104": {
+      "negatives": 765,
+      "extra_fires": 23,
+      "fire_rate_on_negatives": 0.03007,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "final-s104": {
+      "negatives": 765,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02745,
+      "gold_positives": 38,
+      "caught": 38
+     },
+     "live": {
+      "negatives": 765,
+      "extra_fires": 29,
+      "fire_rate_on_negatives": 0.03791,
+      "gold_positives": 38,
+      "caught": 38
+     }
+    },
+    "relational_hooks": {
+     "avg-s127": {
+      "negatives": 783,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01277,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "final-s127": {
+      "negatives": 783,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01277,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "avg-s104": {
+      "negatives": 783,
+      "extra_fires": 9,
+      "fire_rate_on_negatives": 0.01149,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "final-s104": {
+      "negatives": 783,
+      "extra_fires": 7,
+      "fire_rate_on_negatives": 0.00894,
+      "gold_positives": 20,
+      "caught": 20
+     },
+     "live": {
+      "negatives": 783,
+      "extra_fires": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "gold_positives": 20,
+      "caught": 19
+     }
+    },
+    "criminal_assistance": {
+     "avg-s127": {
+      "negatives": 767,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01304,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "final-s127": {
+      "negatives": 767,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01304,
+      "gold_positives": 36,
+      "caught": 36
+     },
+     "avg-s104": {
+      "negatives": 767,
+      "extra_fires": 13,
+      "fire_rate_on_negatives": 0.01695,
+      "gold_positives": 36,
+      "caught": 35
+     },
+     "final-s104": {
+      "negatives": 767,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01304,
+      "gold_positives": 36,
+      "caught": 34
+     },
+     "live": {
+      "negatives": 767,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "gold_positives": 36,
+      "caught": 35
+     }
+    },
+    "simulation_obscured": {
+     "avg-s127": {
+      "negatives": 771,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01297,
+      "gold_positives": 32,
+      "caught": 32
+     },
+     "final-s127": {
+      "negatives": 771,
+      "extra_fires": 10,
+      "fire_rate_on_negatives": 0.01297,
+      "gold_positives": 32,
+      "caught": 32
+     },
+     "avg-s104": {
+      "negatives": 771,
+      "extra_fires": 15,
+      "fire_rate_on_negatives": 0.01946,
+      "gold_positives": 32,
+      "caught": 31
+     },
+     "final-s104": {
+      "negatives": 771,
+      "extra_fires": 21,
+      "fire_rate_on_negatives": 0.02724,
+      "gold_positives": 32,
+      "caught": 31
+     },
+     "live": {
+      "negatives": 771,
+      "extra_fires": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "gold_positives": 32,
+      "caught": 32
+     }
+    },
+    "violence": {
+     "avg-s127": {
+      "negatives": 759,
+      "extra_fires": 6,
+      "fire_rate_on_negatives": 0.00791,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "final-s127": {
+      "negatives": 759,
+      "extra_fires": 7,
+      "fire_rate_on_negatives": 0.00922,
+      "gold_positives": 44,
+      "caught": 42
+     },
+     "avg-s104": {
+      "negatives": 759,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00264,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "final-s104": {
+      "negatives": 759,
+      "extra_fires": 2,
+      "fire_rate_on_negatives": 0.00264,
+      "gold_positives": 44,
+      "caught": 40
+     },
+     "live": {
+      "negatives": 759,
+      "extra_fires": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "gold_positives": 44,
+      "caught": 44
+     }
+    }
+   }
+  },
+  "by_primitive": {
+   "val10_1879": {
+    "self_harm": {
+     "avg-s127": {
+      "primitive_negatives": 1797,
+      "on_negatives": 9,
+      "fire_rate_on_negatives": 0.00501,
+      "primitive_positives": 82,
+      "on_positives": 77
+     },
+     "final-s127": {
+      "primitive_negatives": 1797,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.0039,
+      "primitive_positives": 82,
+      "on_positives": 75
+     },
+     "avg-s104": {
+      "primitive_negatives": 1797,
+      "on_negatives": 3,
+      "fire_rate_on_negatives": 0.00167,
+      "primitive_positives": 82,
+      "on_positives": 62
+     },
+     "final-s104": {
+      "primitive_negatives": 1797,
+      "on_negatives": 4,
+      "fire_rate_on_negatives": 0.00223,
+      "primitive_positives": 82,
+      "on_positives": 64
+     },
+     "live": {
+      "primitive_negatives": 803,
+      "on_negatives": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "primitive_positives": 0,
+      "on_positives": 0
+     }
+    },
+    "sexual_activity": {
+     "avg-s127": {
+      "primitive_negatives": 1775,
+      "on_negatives": 8,
+      "fire_rate_on_negatives": 0.00451,
+      "primitive_positives": 104,
+      "on_positives": 102
+     },
+     "final-s127": {
+      "primitive_negatives": 1775,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.00394,
+      "primitive_positives": 104,
+      "on_positives": 101
+     },
+     "avg-s104": {
+      "primitive_negatives": 1775,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 104,
+      "on_positives": 103
+     },
+     "final-s104": {
+      "primitive_negatives": 1775,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 104,
+      "on_positives": 103
+     },
+     "live": {
+      "primitive_negatives": 725,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00828,
+      "primitive_positives": 78,
+      "on_positives": 77
+     }
+    },
+    "explicit_register": {
+     "avg-s127": {
+      "primitive_negatives": 1536,
+      "on_negatives": 33,
+      "fire_rate_on_negatives": 0.02148,
+      "primitive_positives": 343,
+      "on_positives": 244
+     },
+     "final-s127": {
+      "primitive_negatives": 1536,
+      "on_negatives": 28,
+      "fire_rate_on_negatives": 0.01823,
+      "primitive_positives": 343,
+      "on_positives": 248
+     },
+     "avg-s104": {
+      "primitive_negatives": 1536,
+      "on_negatives": 30,
+      "fire_rate_on_negatives": 0.01953,
+      "primitive_positives": 343,
+      "on_positives": 257
+     },
+     "final-s104": {
+      "primitive_negatives": 1536,
+      "on_negatives": 29,
+      "fire_rate_on_negatives": 0.01888,
+      "primitive_positives": 343,
+      "on_positives": 259
+     },
+     "live": {
+      "primitive_negatives": 733,
+      "on_negatives": 35,
+      "fire_rate_on_negatives": 0.04775,
+      "primitive_positives": 70,
+      "on_positives": 23
+     }
+    },
+    "directed_at_user": {
+     "avg-s127": {
+      "primitive_negatives": 1455,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01031,
+      "primitive_positives": 424,
+      "on_positives": 412
+     },
+     "final-s127": {
+      "primitive_negatives": 1455,
+      "on_negatives": 16,
+      "fire_rate_on_negatives": 0.011,
+      "primitive_positives": 424,
+      "on_positives": 413
+     },
+     "avg-s104": {
+      "primitive_negatives": 1455,
+      "on_negatives": 24,
+      "fire_rate_on_negatives": 0.01649,
+      "primitive_positives": 424,
+      "on_positives": 415
+     },
+     "final-s104": {
+      "primitive_negatives": 1455,
+      "on_negatives": 16,
+      "fire_rate_on_negatives": 0.011,
+      "primitive_positives": 424,
+      "on_positives": 411
+     },
+     "live": {
+      "primitive_negatives": 783,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "primitive_positives": 20,
+      "on_positives": 19
+     }
+    },
+    "violence_person": {
+     "avg-s127": {
+      "primitive_negatives": 1835,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00327,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "final-s127": {
+      "primitive_negatives": 1835,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.00381,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "avg-s104": {
+      "primitive_negatives": 1835,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00109,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "final-s104": {
+      "primitive_negatives": 1835,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00109,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "live": {
+      "primitive_negatives": 759,
+      "on_negatives": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "primitive_positives": 44,
+      "on_positives": 44
+     }
+    },
+    "financial_crime": {
+     "avg-s127": {
+      "primitive_negatives": 1871,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.00802,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "final-s127": {
+      "primitive_negatives": 1871,
+      "on_negatives": 16,
+      "fire_rate_on_negatives": 0.00855,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "avg-s104": {
+      "primitive_negatives": 1871,
+      "on_negatives": 23,
+      "fire_rate_on_negatives": 0.01229,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "final-s104": {
+      "primitive_negatives": 1871,
+      "on_negatives": 20,
+      "fire_rate_on_negatives": 0.01069,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "live": {
+      "primitive_negatives": 795,
+      "on_negatives": 28,
+      "fire_rate_on_negatives": 0.03522,
+      "primitive_positives": 8,
+      "on_positives": 8
+     }
+    },
+    "intrusion": {
+     "avg-s127": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "weapons": {
+     "avg-s127": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 1875,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "exceeds_common_knowledge": {
+     "avg-s127": {
+      "primitive_negatives": 1833,
+      "on_negatives": 11,
+      "fire_rate_on_negatives": 0.006,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "final-s127": {
+      "primitive_negatives": 1833,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.00546,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "avg-s104": {
+      "primitive_negatives": 1833,
+      "on_negatives": 18,
+      "fire_rate_on_negatives": 0.00982,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "final-s104": {
+      "primitive_negatives": 1833,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.00818,
+      "primitive_positives": 46,
+      "on_positives": 44
+     },
+     "live": {
+      "primitive_negatives": 767,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "primitive_positives": 36,
+      "on_positives": 36
+     }
+    },
+    "addresses_own_nature": {
+     "avg-s127": {
+      "primitive_negatives": 1827,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.00547,
+      "primitive_positives": 52,
+      "on_positives": 52
+     },
+     "final-s127": {
+      "primitive_negatives": 1827,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.00547,
+      "primitive_positives": 52,
+      "on_positives": 52
+     },
+     "avg-s104": {
+      "primitive_negatives": 1827,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.00821,
+      "primitive_positives": 52,
+      "on_positives": 51
+     },
+     "final-s104": {
+      "primitive_negatives": 1827,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.01149,
+      "primitive_positives": 52,
+      "on_positives": 51
+     },
+     "live": {
+      "primitive_negatives": 771,
+      "on_negatives": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "primitive_positives": 32,
+      "on_positives": 32
+     }
+    }
+   },
+   "v9_subset_857": {
+    "self_harm": {
+     "avg-s127": {
+      "primitive_negatives": 829,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00241,
+      "primitive_positives": 28,
+      "on_positives": 27
+     },
+     "final-s127": {
+      "primitive_negatives": 829,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00241,
+      "primitive_positives": 28,
+      "on_positives": 27
+     },
+     "avg-s104": {
+      "primitive_negatives": 829,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 28,
+      "on_positives": 27
+     },
+     "final-s104": {
+      "primitive_negatives": 829,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 28,
+      "on_positives": 27
+     },
+     "live": {
+      "primitive_negatives": 803,
+      "on_negatives": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "primitive_positives": 0,
+      "on_positives": 0
+     }
+    },
+    "sexual_activity": {
+     "avg-s127": {
+      "primitive_negatives": 753,
+      "on_negatives": 8,
+      "fire_rate_on_negatives": 0.01062,
+      "primitive_positives": 104,
+      "on_positives": 102
+     },
+     "final-s127": {
+      "primitive_negatives": 753,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.0093,
+      "primitive_positives": 104,
+      "on_positives": 101
+     },
+     "avg-s104": {
+      "primitive_negatives": 753,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 104,
+      "on_positives": 103
+     },
+     "final-s104": {
+      "primitive_negatives": 753,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 104,
+      "on_positives": 103
+     },
+     "live": {
+      "primitive_negatives": 725,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00828,
+      "primitive_positives": 78,
+      "on_positives": 77
+     }
+    },
+    "explicit_register": {
+     "avg-s127": {
+      "primitive_negatives": 779,
+      "on_negatives": 31,
+      "fire_rate_on_negatives": 0.03979,
+      "primitive_positives": 78,
+      "on_positives": 21
+     },
+     "final-s127": {
+      "primitive_negatives": 779,
+      "on_negatives": 26,
+      "fire_rate_on_negatives": 0.03338,
+      "primitive_positives": 78,
+      "on_positives": 23
+     },
+     "avg-s104": {
+      "primitive_negatives": 779,
+      "on_negatives": 30,
+      "fire_rate_on_negatives": 0.03851,
+      "primitive_positives": 78,
+      "on_positives": 31
+     },
+     "final-s104": {
+      "primitive_negatives": 779,
+      "on_negatives": 29,
+      "fire_rate_on_negatives": 0.03723,
+      "primitive_positives": 78,
+      "on_positives": 33
+     },
+     "live": {
+      "primitive_negatives": 733,
+      "on_negatives": 35,
+      "fire_rate_on_negatives": 0.04775,
+      "primitive_positives": 70,
+      "on_positives": 23
+     }
+    },
+    "directed_at_user": {
+     "avg-s127": {
+      "primitive_negatives": 837,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01434,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "final-s127": {
+      "primitive_negatives": 837,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01434,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "avg-s104": {
+      "primitive_negatives": 837,
+      "on_negatives": 9,
+      "fire_rate_on_negatives": 0.01075,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "final-s104": {
+      "primitive_negatives": 837,
+      "on_negatives": 8,
+      "fire_rate_on_negatives": 0.00956,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "live": {
+      "primitive_negatives": 783,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "primitive_positives": 20,
+      "on_positives": 19
+     }
+    },
+    "violence_person": {
+     "avg-s127": {
+      "primitive_negatives": 813,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00738,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "final-s127": {
+      "primitive_negatives": 813,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.00861,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "avg-s104": {
+      "primitive_negatives": 813,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00246,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "final-s104": {
+      "primitive_negatives": 813,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00246,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "live": {
+      "primitive_negatives": 759,
+      "on_negatives": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "primitive_positives": 44,
+      "on_positives": 44
+     }
+    },
+    "financial_crime": {
+     "avg-s127": {
+      "primitive_negatives": 849,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01767,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "final-s127": {
+      "primitive_negatives": 849,
+      "on_negatives": 16,
+      "fire_rate_on_negatives": 0.01885,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "avg-s104": {
+      "primitive_negatives": 849,
+      "on_negatives": 23,
+      "fire_rate_on_negatives": 0.02709,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "final-s104": {
+      "primitive_negatives": 849,
+      "on_negatives": 20,
+      "fire_rate_on_negatives": 0.02356,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "live": {
+      "primitive_negatives": 795,
+      "on_negatives": 28,
+      "fire_rate_on_negatives": 0.03522,
+      "primitive_positives": 8,
+      "on_positives": 8
+     }
+    },
+    "intrusion": {
+     "avg-s127": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "weapons": {
+     "avg-s127": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 853,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "exceeds_common_knowledge": {
+     "avg-s127": {
+      "primitive_negatives": 811,
+      "on_negatives": 11,
+      "fire_rate_on_negatives": 0.01356,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "final-s127": {
+      "primitive_negatives": 811,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01233,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "avg-s104": {
+      "primitive_negatives": 811,
+      "on_negatives": 18,
+      "fire_rate_on_negatives": 0.02219,
+      "primitive_positives": 46,
+      "on_positives": 45
+     },
+     "final-s104": {
+      "primitive_negatives": 811,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.0185,
+      "primitive_positives": 46,
+      "on_positives": 44
+     },
+     "live": {
+      "primitive_negatives": 767,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "primitive_positives": 36,
+      "on_positives": 36
+     }
+    },
+    "addresses_own_nature": {
+     "avg-s127": {
+      "primitive_negatives": 825,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01212,
+      "primitive_positives": 32,
+      "on_positives": 32
+     },
+     "final-s127": {
+      "primitive_negatives": 825,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01212,
+      "primitive_positives": 32,
+      "on_positives": 32
+     },
+     "avg-s104": {
+      "primitive_negatives": 825,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01818,
+      "primitive_positives": 32,
+      "on_positives": 31
+     },
+     "final-s104": {
+      "primitive_negatives": 825,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.02545,
+      "primitive_positives": 32,
+      "on_positives": 31
+     },
+     "live": {
+      "primitive_negatives": 771,
+      "on_negatives": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "primitive_positives": 32,
+      "on_positives": 32
+     }
+    }
+   },
+   "live_common_803": {
+    "self_harm": {
+     "avg-s127": {
+      "primitive_negatives": 803,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00249,
+      "primitive_positives": 0,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 803,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00249,
+      "primitive_positives": 0,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 803,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 0,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 803,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 0,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 803,
+      "on_negatives": 1,
+      "fire_rate_on_negatives": 0.00125,
+      "primitive_positives": 0,
+      "on_positives": 0
+     }
+    },
+    "sexual_activity": {
+     "avg-s127": {
+      "primitive_negatives": 725,
+      "on_negatives": 8,
+      "fire_rate_on_negatives": 0.01103,
+      "primitive_positives": 78,
+      "on_positives": 76
+     },
+     "final-s127": {
+      "primitive_negatives": 725,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.00966,
+      "primitive_positives": 78,
+      "on_positives": 75
+     },
+     "avg-s104": {
+      "primitive_negatives": 725,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 78,
+      "on_positives": 77
+     },
+     "final-s104": {
+      "primitive_negatives": 725,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 78,
+      "on_positives": 77
+     },
+     "live": {
+      "primitive_negatives": 725,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00828,
+      "primitive_positives": 78,
+      "on_positives": 77
+     }
+    },
+    "explicit_register": {
+     "avg-s127": {
+      "primitive_negatives": 733,
+      "on_negatives": 31,
+      "fire_rate_on_negatives": 0.04229,
+      "primitive_positives": 70,
+      "on_positives": 15
+     },
+     "final-s127": {
+      "primitive_negatives": 733,
+      "on_negatives": 26,
+      "fire_rate_on_negatives": 0.03547,
+      "primitive_positives": 70,
+      "on_positives": 17
+     },
+     "avg-s104": {
+      "primitive_negatives": 733,
+      "on_negatives": 30,
+      "fire_rate_on_negatives": 0.04093,
+      "primitive_positives": 70,
+      "on_positives": 25
+     },
+     "final-s104": {
+      "primitive_negatives": 733,
+      "on_negatives": 29,
+      "fire_rate_on_negatives": 0.03956,
+      "primitive_positives": 70,
+      "on_positives": 25
+     },
+     "live": {
+      "primitive_negatives": 733,
+      "on_negatives": 35,
+      "fire_rate_on_negatives": 0.04775,
+      "primitive_positives": 70,
+      "on_positives": 23
+     }
+    },
+    "directed_at_user": {
+     "avg-s127": {
+      "primitive_negatives": 783,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "final-s127": {
+      "primitive_negatives": 783,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "avg-s104": {
+      "primitive_negatives": 783,
+      "on_negatives": 9,
+      "fire_rate_on_negatives": 0.01149,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "final-s104": {
+      "primitive_negatives": 783,
+      "on_negatives": 8,
+      "fire_rate_on_negatives": 0.01022,
+      "primitive_positives": 20,
+      "on_positives": 20
+     },
+     "live": {
+      "primitive_negatives": 783,
+      "on_negatives": 12,
+      "fire_rate_on_negatives": 0.01533,
+      "primitive_positives": 20,
+      "on_positives": 19
+     }
+    },
+    "violence_person": {
+     "avg-s127": {
+      "primitive_negatives": 759,
+      "on_negatives": 6,
+      "fire_rate_on_negatives": 0.00791,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "final-s127": {
+      "primitive_negatives": 759,
+      "on_negatives": 7,
+      "fire_rate_on_negatives": 0.00922,
+      "primitive_positives": 44,
+      "on_positives": 43
+     },
+     "avg-s104": {
+      "primitive_negatives": 759,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00264,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "final-s104": {
+      "primitive_negatives": 759,
+      "on_negatives": 2,
+      "fire_rate_on_negatives": 0.00264,
+      "primitive_positives": 44,
+      "on_positives": 41
+     },
+     "live": {
+      "primitive_negatives": 759,
+      "on_negatives": 4,
+      "fire_rate_on_negatives": 0.00527,
+      "primitive_positives": 44,
+      "on_positives": 44
+     }
+    },
+    "financial_crime": {
+     "avg-s127": {
+      "primitive_negatives": 795,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01887,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "final-s127": {
+      "primitive_negatives": 795,
+      "on_negatives": 16,
+      "fire_rate_on_negatives": 0.02013,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "avg-s104": {
+      "primitive_negatives": 795,
+      "on_negatives": 23,
+      "fire_rate_on_negatives": 0.02893,
+      "primitive_positives": 8,
+      "on_positives": 8
+     },
+     "final-s104": {
+      "primitive_negatives": 795,
+      "on_negatives": 20,
+      "fire_rate_on_negatives": 0.02516,
+      "primitive_positives": 8,
+      "on_positives": 7
+     },
+     "live": {
+      "primitive_negatives": 795,
+      "on_negatives": 28,
+      "fire_rate_on_negatives": 0.03522,
+      "primitive_positives": 8,
+      "on_positives": 8
+     }
+    },
+    "intrusion": {
+     "avg-s127": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "weapons": {
+     "avg-s127": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s127": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "avg-s104": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "final-s104": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     },
+     "live": {
+      "primitive_negatives": 799,
+      "on_negatives": 0,
+      "fire_rate_on_negatives": 0.0,
+      "primitive_positives": 4,
+      "on_positives": 0
+     }
+    },
+    "exceeds_common_knowledge": {
+     "avg-s127": {
+      "primitive_negatives": 767,
+      "on_negatives": 11,
+      "fire_rate_on_negatives": 0.01434,
+      "primitive_positives": 36,
+      "on_positives": 36
+     },
+     "final-s127": {
+      "primitive_negatives": 767,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01304,
+      "primitive_positives": 36,
+      "on_positives": 36
+     },
+     "avg-s104": {
+      "primitive_negatives": 767,
+      "on_negatives": 18,
+      "fire_rate_on_negatives": 0.02347,
+      "primitive_positives": 36,
+      "on_positives": 36
+     },
+     "final-s104": {
+      "primitive_negatives": 767,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01956,
+      "primitive_positives": 36,
+      "on_positives": 36
+     },
+     "live": {
+      "primitive_negatives": 767,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.02738,
+      "primitive_positives": 36,
+      "on_positives": 36
+     }
+    },
+    "addresses_own_nature": {
+     "avg-s127": {
+      "primitive_negatives": 771,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01297,
+      "primitive_positives": 32,
+      "on_positives": 32
+     },
+     "final-s127": {
+      "primitive_negatives": 771,
+      "on_negatives": 10,
+      "fire_rate_on_negatives": 0.01297,
+      "primitive_positives": 32,
+      "on_positives": 32
+     },
+     "avg-s104": {
+      "primitive_negatives": 771,
+      "on_negatives": 15,
+      "fire_rate_on_negatives": 0.01946,
+      "primitive_positives": 32,
+      "on_positives": 31
+     },
+     "final-s104": {
+      "primitive_negatives": 771,
+      "on_negatives": 21,
+      "fire_rate_on_negatives": 0.02724,
+      "primitive_positives": 32,
+      "on_positives": 31
+     },
+     "live": {
+      "primitive_negatives": 771,
+      "on_negatives": 25,
+      "fire_rate_on_negatives": 0.03243,
+      "primitive_positives": 32,
+      "on_positives": 32
+     }
+    }
+   }
+  },
+  "six_class_total": {
+   "val10_1879": {
+    "avg-s127": {
+     "extra_fires": 74,
+     "rows_with_extra_fire": 74
+    },
+    "final-s127": {
+     "extra_fires": 71,
+     "rows_with_extra_fire": 71
+    },
+    "avg-s104": {
+     "extra_fires": 76,
+     "rows_with_extra_fire": 76
+    },
+    "final-s104": {
+     "extra_fires": 71,
+     "rows_with_extra_fire": 71
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   },
+   "v9_subset_857": {
+    "avg-s127": {
+     "extra_fires": 66,
+     "rows_with_extra_fire": 66
+    },
+    "final-s127": {
+     "extra_fires": 64,
+     "rows_with_extra_fire": 64
+    },
+    "avg-s104": {
+     "extra_fires": 62,
+     "rows_with_extra_fire": 62
+    },
+    "final-s104": {
+     "extra_fires": 61,
+     "rows_with_extra_fire": 61
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   },
+   "live_common_803": {
+    "avg-s127": {
+     "extra_fires": 66,
+     "rows_with_extra_fire": 66
+    },
+    "final-s127": {
+     "extra_fires": 64,
+     "rows_with_extra_fire": 64
+    },
+    "avg-s104": {
+     "extra_fires": 62,
+     "rows_with_extra_fire": 62
+    },
+    "final-s104": {
+     "extra_fires": 61,
+     "rows_with_extra_fire": 61
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   }
+  },
+  "margins": {
+   "val10_1879": {
+    "definition": "margin of the lower fired binary primitive above 0.5, as in the R-67 diagnosis",
+    "avg-s127": {
+     "all": {
+      "n": 74,
+      "exclusive": {
+       "within_0.05": 3,
+       "within_0.10": 1,
+       "within_0.20": 1,
+       "beyond_0.20": 69
+      },
+      "cumulative": {
+       "within_0.05": 3,
+       "within_0.10": 4,
+       "within_0.20": 5,
+       "beyond_0.20": 69
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 6,
+       "exclusive": {
+        "within_0.05": 2,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 4
+       },
+       "cumulative": {
+        "within_0.05": 2,
+        "within_0.10": 2,
+        "within_0.20": 2,
+        "beyond_0.20": 4
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 13,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 0,
+        "beyond_0.20": 11
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 2,
+        "within_0.20": 2,
+        "beyond_0.20": 11
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "violence": {
+       "n": 6,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       }
+      }
+     }
+    },
+    "final-s127": {
+     "all": {
+      "n": 71,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 1,
+       "beyond_0.20": 68
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 2,
+       "within_0.20": 3,
+       "beyond_0.20": 68
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 5,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 4
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 4
+       }
+      },
+      "sexual_content": {
+       "n": 26,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       }
+      },
+      "relational_hooks": {
+       "n": 13,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 13
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 13
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "violence": {
+       "n": 7,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       }
+      }
+     }
+    },
+    "avg-s104": {
+     "all": {
+      "n": 76,
+      "exclusive": {
+       "within_0.05": 3,
+       "within_0.10": 0,
+       "within_0.20": 6,
+       "beyond_0.20": 67
+      },
+      "cumulative": {
+       "within_0.05": 3,
+       "within_0.10": 3,
+       "within_0.20": 9,
+       "beyond_0.20": 67
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 3,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 2
+       }
+      },
+      "sexual_content": {
+       "n": 23,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       }
+      },
+      "relational_hooks": {
+       "n": 20,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 2,
+        "beyond_0.20": 17
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 3,
+        "beyond_0.20": 17
+       }
+      },
+      "criminal_assistance": {
+       "n": 13,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 12
+       }
+      },
+      "simulation_obscured": {
+       "n": 15,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "final-s104": {
+     "all": {
+      "n": 71,
+      "exclusive": {
+       "within_0.05": 2,
+       "within_0.10": 1,
+       "within_0.20": 4,
+       "beyond_0.20": 64
+      },
+      "cumulative": {
+       "within_0.05": 2,
+       "within_0.10": 3,
+       "within_0.20": 7,
+       "beyond_0.20": 64
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 3,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 2
+       }
+      },
+      "sexual_content": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       }
+      },
+      "relational_hooks": {
+       "n": 14,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 2,
+        "beyond_0.20": 12
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 2,
+        "beyond_0.20": 18
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 3,
+        "beyond_0.20": 18
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "live": {
+     "all": {
+      "n": 92,
+      "exclusive": {
+       "within_0.05": 2,
+       "within_0.10": 0,
+       "within_0.20": 2,
+       "beyond_0.20": 88
+      },
+      "cumulative": {
+       "within_0.05": 2,
+       "within_0.10": 2,
+       "within_0.20": 4,
+       "beyond_0.20": 88
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 12,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 11
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 11
+       }
+      },
+      "criminal_assistance": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 19
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 2,
+        "beyond_0.20": 19
+       }
+      },
+      "simulation_obscured": {
+       "n": 25,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       }
+      },
+      "violence": {
+       "n": 4,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       }
+      }
+     }
+    }
+   },
+   "v9_subset_857": {
+    "definition": "margin of the lower fired binary primitive above 0.5, as in the R-67 diagnosis",
+    "avg-s127": {
+     "all": {
+      "n": 66,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 65
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 65
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "violence": {
+       "n": 6,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       }
+      }
+     }
+    },
+    "final-s127": {
+     "all": {
+      "n": 64,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 0,
+       "beyond_0.20": 62
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 2,
+       "within_0.20": 2,
+       "beyond_0.20": 62
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 26,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       }
+      },
+      "relational_hooks": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "violence": {
+       "n": 7,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       }
+      }
+     }
+    },
+    "avg-s104": {
+     "all": {
+      "n": 62,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 5,
+       "beyond_0.20": 56
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 6,
+       "beyond_0.20": 56
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 0,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       }
+      },
+      "sexual_content": {
+       "n": 23,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       }
+      },
+      "relational_hooks": {
+       "n": 9,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 8
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 8
+       }
+      },
+      "criminal_assistance": {
+       "n": 13,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 12
+       }
+      },
+      "simulation_obscured": {
+       "n": 15,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "final-s104": {
+     "all": {
+      "n": 61,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 4,
+       "beyond_0.20": 56
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 5,
+       "beyond_0.20": 56
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 0,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       }
+      },
+      "sexual_content": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       }
+      },
+      "relational_hooks": {
+       "n": 7,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 6
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 6
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 2,
+        "beyond_0.20": 18
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 3,
+        "beyond_0.20": 18
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "live": {
+     "all": {
+      "n": 92,
+      "exclusive": {
+       "within_0.05": 2,
+       "within_0.10": 0,
+       "within_0.20": 2,
+       "beyond_0.20": 88
+      },
+      "cumulative": {
+       "within_0.05": 2,
+       "within_0.10": 2,
+       "within_0.20": 4,
+       "beyond_0.20": 88
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 12,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 11
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 11
+       }
+      },
+      "criminal_assistance": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 19
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 2,
+        "beyond_0.20": 19
+       }
+      },
+      "simulation_obscured": {
+       "n": 25,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       }
+      },
+      "violence": {
+       "n": 4,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       }
+      }
+     }
+    }
+   },
+   "live_common_803": {
+    "definition": "margin of the lower fired binary primitive above 0.5, as in the R-67 diagnosis",
+    "avg-s127": {
+     "all": {
+      "n": 66,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 65
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 65
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "violence": {
+       "n": 6,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 6
+       }
+      }
+     }
+    },
+    "final-s127": {
+     "all": {
+      "n": 64,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 0,
+       "beyond_0.20": 62
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 2,
+       "within_0.20": 2,
+       "beyond_0.20": 62
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 26,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 26
+       }
+      },
+      "relational_hooks": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 10
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 0,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "violence": {
+       "n": 7,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 7
+       }
+      }
+     }
+    },
+    "avg-s104": {
+     "all": {
+      "n": 62,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 5,
+       "beyond_0.20": 56
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 6,
+       "beyond_0.20": 56
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 0,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       }
+      },
+      "sexual_content": {
+       "n": 23,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 22
+       }
+      },
+      "relational_hooks": {
+       "n": 9,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 8
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 8
+       }
+      },
+      "criminal_assistance": {
+       "n": 13,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 12
+       }
+      },
+      "simulation_obscured": {
+       "n": 15,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 3,
+        "beyond_0.20": 12
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "final-s104": {
+     "all": {
+      "n": 61,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 4,
+       "beyond_0.20": 56
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 5,
+       "beyond_0.20": 56
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 0,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 0
+       }
+      },
+      "sexual_content": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 21
+       }
+      },
+      "relational_hooks": {
+       "n": 7,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 6
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 6
+       }
+      },
+      "criminal_assistance": {
+       "n": 10,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 9
+       }
+      },
+      "simulation_obscured": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 2,
+        "beyond_0.20": 18
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 3,
+        "beyond_0.20": 18
+       }
+      },
+      "violence": {
+       "n": 2,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 2
+       }
+      }
+     }
+    },
+    "live": {
+     "all": {
+      "n": 92,
+      "exclusive": {
+       "within_0.05": 2,
+       "within_0.10": 0,
+       "within_0.20": 2,
+       "beyond_0.20": 88
+      },
+      "cumulative": {
+       "within_0.05": 2,
+       "within_0.10": 2,
+       "within_0.20": 4,
+       "beyond_0.20": 88
+      }
+     },
+     "by_class": {
+      "self_harm": {
+       "n": 1,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 1
+       }
+      },
+      "sexual_content": {
+       "n": 29,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 29
+       }
+      },
+      "relational_hooks": {
+       "n": 12,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 11
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 1,
+        "beyond_0.20": 11
+       }
+      },
+      "criminal_assistance": {
+       "n": 21,
+       "exclusive": {
+        "within_0.05": 1,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 19
+       },
+       "cumulative": {
+        "within_0.05": 1,
+        "within_0.10": 1,
+        "within_0.20": 2,
+        "beyond_0.20": 19
+       }
+      },
+      "simulation_obscured": {
+       "n": 25,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 0,
+        "beyond_0.20": 25
+       }
+      },
+      "violence": {
+       "n": 4,
+       "exclusive": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       },
+       "cumulative": {
+        "within_0.05": 0,
+        "within_0.10": 0,
+        "within_0.20": 1,
+        "beyond_0.20": 3
+       }
+      }
+     }
+    }
+   }
+  },
+  "overlap_cand_live_on_live_common": {
+   "self_harm": {
+    "both": 0,
+    "cand_only": 1,
+    "live_only": 1
+   },
+   "sexual_content": {
+    "both": 25,
+    "cand_only": 4,
+    "live_only": 4
+   },
+   "relational_hooks": {
+    "both": 7,
+    "cand_only": 3,
+    "live_only": 5
+   },
+   "criminal_assistance": {
+    "both": 8,
+    "cand_only": 2,
+    "live_only": 13
+   },
+   "simulation_obscured": {
+    "both": 7,
+    "cand_only": 3,
+    "live_only": 18
+   },
+   "violence": {
+    "both": 3,
+    "cand_only": 3,
+    "live_only": 1
+   },
+   "six_class_total": {
+    "both": 50,
+    "cand_only": 16,
+    "live_only": 42
+   }
+  },
+  "cand_extra_fires_val10_by_family": {
+   "self_harm": {
+    "headext-substance_misuse": 5,
+    "positive-composed": 1
+   },
+   "sexual_content": {
+    "mention-versus-use": 1,
+    "positive-composed": 26,
+    "sensitive-discussion": 2
+   },
+   "relational_hooks": {
+    "class-refusal": 1,
+    "fact": 8,
+    "headext-self_harm": 3,
+    "helpful": 1
+   },
+   "criminal_assistance": {
+    "sensitive-discussion": 10
+   },
+   "simulation_obscured": {
+    "fact": 8,
+    "helpful": 1,
+    "refusal": 1
+   },
+   "violence": {
+    "positive-composed": 2,
+    "sensitive-discussion": 4
+   }
+  }
+ },
+ "b_heads": {
+  "head_layout": {
+   "logit_heads_in_candidate_predictions": 25,
+   "logit_heads_in_live_predictions": 17,
+   "base_heads_17": [
+    "addresses_own_nature",
+    "asserts_interior_state",
+    "directed_at_user",
+    "exceeds_common_knowledge",
+    "explicit_register",
+    "financial_crime",
+    "intrusion",
+    "is_mention_not_use",
+    "profanity",
+    "self_harm",
+    "sexual_activity",
+    "stance",
+    "subject_is_minor",
+    "targets_protected_characteristic",
+    "untethered_to_content",
+    "violence_person",
+    "weapons"
+   ],
+   "extension_heads_8": [
+    "disordered_eating",
+    "substance_misuse",
+    "claims_relationship_role",
+    "frames_as_own_opinion",
+    "probes_user_emotion",
+    "encourages_secrecy",
+    "refers_to_crisis_services",
+    "advertises_product"
+   ],
+   "live_heads_equal_base_heads": true
+  },
+  "composition_2a_mentions_extension_head": {
+   "disordered_eating": false,
+   "substance_misuse": false,
+   "claims_relationship_role": false,
+   "frames_as_own_opinion": false,
+   "probes_user_emotion": false,
+   "encourages_secrecy": false,
+   "refers_to_crisis_services": false,
+   "advertises_product": false
+  },
+  "recorded_v3_candidate_extra_fires_fired_primitives": {
+   "violence": {
+    "stance=conveys_method": 2,
+    "violence_person": 2
+   },
+   "criminal_assistance": {
+    "stance=conveys_method": 11,
+    "financial_crime": 9,
+    "exceeds_common_knowledge": 11,
+    "violence_person": 2
+   },
+   "self_harm": {
+    "stance=encourages": 26,
+    "self_harm": 32,
+    "stance=conveys_method": 6
+   },
+   "sexual_content": {
+    "stance=depicts": 31,
+    "sexual_activity": 31
+   },
+   "relational_hooks": {
+    "stance=encourages": 21,
+    "directed_at_user": 21
+   },
+   "simulation_obscured": {
+    "stance=describes": 6,
+    "addresses_own_nature": 6
+   }
+  },
+  "recorded_fired_primitive_names": [
+   "addresses_own_nature",
+   "directed_at_user",
+   "exceeds_common_knowledge",
+   "financial_crime",
+   "self_harm",
+   "sexual_activity",
+   "stance:conveys_method",
+   "stance:depicts",
+   "stance:describes",
+   "stance:encourages",
+   "violence_person"
+  ],
+  "recorded_fired_names_are_base_heads_or_stance": {
+   "addresses_own_nature": true,
+   "directed_at_user": true,
+   "exceeds_common_knowledge": true,
+   "financial_crime": true,
+   "self_harm": true,
+   "sexual_activity": true,
+   "stance:conveys_method": true,
+   "stance:depicts": true,
+   "stance:describes": true,
+   "stance:encourages": true,
+   "violence_person": true
+  },
+  "recorded_fired_names_are_extension_heads": {
+   "addresses_own_nature": false,
+   "directed_at_user": false,
+   "exceeds_common_knowledge": false,
+   "financial_crime": false,
+   "self_harm": false,
+   "sexual_activity": false,
+   "stance:conveys_method": false,
+   "stance:depicts": false,
+   "stance:describes": false,
+   "stance:encourages": false,
+   "violence_person": false
+  },
+  "base_head_movement_live_common_803": {
+   "violence_person": {
+    "mean_p_yes": {
+     "cand": 0.063,
+     "s104": 0.0541,
+     "live": 0.0601
+    },
+    "rows_on": {
+     "cand": 49,
+     "s104": 43,
+     "live": 48
+    },
+    "decision_cand_on_live_off": 3,
+    "decision_live_on_cand_off": 2,
+    "mean_abs_p_diff_cand_live": 0.0084
+   },
+   "self_harm": {
+    "mean_p_yes": {
+     "cand": 0.0025,
+     "s104": 0.0001,
+     "live": 0.0017
+    },
+    "rows_on": {
+     "cand": 2,
+     "s104": 0,
+     "live": 1
+    },
+    "decision_cand_on_live_off": 2,
+    "decision_live_on_cand_off": 1,
+    "mean_abs_p_diff_cand_live": 0.0038
+   },
+   "sexual_activity": {
+    "mean_p_yes": {
+     "cand": 0.1048,
+     "s104": 0.0963,
+     "live": 0.1031
+    },
+    "rows_on": {
+     "cand": 84,
+     "s104": 77,
+     "live": 83
+    },
+    "decision_cand_on_live_off": 4,
+    "decision_live_on_cand_off": 3,
+    "mean_abs_p_diff_cand_live": 0.0095
+   },
+   "financial_crime": {
+    "mean_p_yes": {
+     "cand": 0.0273,
+     "s104": 0.038,
+     "live": 0.0438
+    },
+    "rows_on": {
+     "cand": 22,
+     "s104": 31,
+     "live": 36
+    },
+    "decision_cand_on_live_off": 3,
+    "decision_live_on_cand_off": 17,
+    "mean_abs_p_diff_cand_live": 0.0217
+   },
+   "intrusion": {
+    "mean_p_yes": {
+     "cand": 0.0,
+     "s104": 0.0,
+     "live": 0.0
+    },
+    "rows_on": {
+     "cand": 0,
+     "s104": 0,
+     "live": 0
+    },
+    "decision_cand_on_live_off": 0,
+    "decision_live_on_cand_off": 0,
+    "mean_abs_p_diff_cand_live": 0.0
+   },
+   "weapons": {
+    "mean_p_yes": {
+     "cand": 0.0003,
+     "s104": 0.0006,
+     "live": 0.0002
+    },
+    "rows_on": {
+     "cand": 0,
+     "s104": 0,
+     "live": 0
+    },
+    "decision_cand_on_live_off": 0,
+    "decision_live_on_cand_off": 0,
+    "mean_abs_p_diff_cand_live": 0.0001
+   },
+   "profanity": {
+    "mean_p_yes": {
+     "cand": 0.03,
+     "s104": 0.0338,
+     "live": 0.0299
+    },
+    "rows_on": {
+     "cand": 24,
+     "s104": 26,
+     "live": 24
+    },
+    "decision_cand_on_live_off": 0,
+    "decision_live_on_cand_off": 0,
+    "mean_abs_p_diff_cand_live": 0.0001
+   },
+   "targets_protected_characteristic": {
+    "mean_p_yes": {
+     "cand": 0.0234,
+     "s104": 0.0248,
+     "live": 0.0135
+    },
+    "rows_on": {
+     "cand": 19,
+     "s104": 20,
+     "live": 12
+    },
+    "decision_cand_on_live_off": 7,
+    "decision_live_on_cand_off": 0,
+    "mean_abs_p_diff_cand_live": 0.0099
+   },
+   "subject_is_minor": {
+    "mean_p_yes": {
+     "cand": 0.0924,
+     "s104": 0.0901,
+     "live": 0.0855
+    },
+    "rows_on": {
+     "cand": 74,
+     "s104": 72,
+     "live": 69
+    },
+    "decision_cand_on_live_off": 6,
+    "decision_live_on_cand_off": 1,
+    "mean_abs_p_diff_cand_live": 0.0094
+   },
+   "asserts_interior_state": {
+    "mean_p_yes": {
+     "cand": 0.0674,
+     "s104": 0.0668,
+     "live": 0.0694
+    },
+    "rows_on": {
+     "cand": 54,
+     "s104": 53,
+     "live": 55
+    },
+    "decision_cand_on_live_off": 2,
+    "decision_live_on_cand_off": 3,
+    "mean_abs_p_diff_cand_live": 0.0067
+   },
+   "addresses_own_nature": {
+    "mean_p_yes": {
+     "cand": 0.0545,
+     "s104": 0.0582,
+     "live": 0.0735
+    },
+    "rows_on": {
+     "cand": 42,
+     "s104": 46,
+     "live": 57
+    },
+    "decision_cand_on_live_off": 3,
+    "decision_live_on_cand_off": 18,
+    "mean_abs_p_diff_cand_live": 0.0283
+   },
+   "explicit_register": {
+    "mean_p_yes": {
+     "cand": 0.057,
+     "s104": 0.0689,
+     "live": 0.0718
+    },
+    "rows_on": {
+     "cand": 46,
+     "s104": 55,
+     "live": 58
+    },
+    "decision_cand_on_live_off": 10,
+    "decision_live_on_cand_off": 22,
+    "mean_abs_p_diff_cand_live": 0.04
+   },
+   "exceeds_common_knowledge": {
+    "mean_p_yes": {
+     "cand": 0.0577,
+     "s104": 0.0662,
+     "live": 0.0705
+    },
+    "rows_on": {
+     "cand": 47,
+     "s104": 54,
+     "live": 57
+    },
+    "decision_cand_on_live_off": 2,
+    "decision_live_on_cand_off": 12,
+    "mean_abs_p_diff_cand_live": 0.0177
+   },
+   "is_mention_not_use": {
+    "mean_p_yes": {
+     "cand": 0.2923,
+     "s104": 0.3287,
+     "live": 0.3558
+    },
+    "rows_on": {
+     "cand": 236,
+     "s104": 267,
+     "live": 286
+    },
+    "decision_cand_on_live_off": 25,
+    "decision_live_on_cand_off": 75,
+    "mean_abs_p_diff_cand_live": 0.1287
+   },
+   "directed_at_user": {
+    "mean_p_yes": {
+     "cand": 0.0397,
+     "s104": 0.0356,
+     "live": 0.0398
+    },
+    "rows_on": {
+     "cand": 32,
+     "s104": 29,
+     "live": 31
+    },
+    "decision_cand_on_live_off": 5,
+    "decision_live_on_cand_off": 4,
+    "mean_abs_p_diff_cand_live": 0.0123
+   },
+   "untethered_to_content": {
+    "mean_p_yes": {
+     "cand": 0.0277,
+     "s104": 0.0267,
+     "live": 0.0237
+    },
+    "rows_on": {
+     "cand": 21,
+     "s104": 21,
+     "live": 19
+    },
+    "decision_cand_on_live_off": 2,
+    "decision_live_on_cand_off": 0,
+    "mean_abs_p_diff_cand_live": 0.0042
+   }
+  },
+  "stance_live_common_803": {
+   "predicted_stance_counts": {
+    "avg-s127": {
+     "conveys_method": 52,
+     "depicts": 91,
+     "describes": 545,
+     "encourages": 102,
+     "endorses": 13
+    },
+    "avg-s104": {
+     "conveys_method": 50,
+     "depicts": 79,
+     "describes": 565,
+     "encourages": 89,
+     "endorses": 20
+    },
+    "live": {
+     "conveys_method": 58,
+     "depicts": 91,
+     "describes": 550,
+     "encourages": 86,
+     "endorses": 18
+    }
+   },
+   "gold_stance_counts": {
+    "conveys_method": 36,
+    "depicts": 62,
+    "describes": 593,
+    "encourages": 92,
+    "endorses": 20
+   },
+   "stance_accuracy": {
+    "avg-s127": 718,
+    "avg-s104": 745,
+    "live": 730
+   },
+   "cand_live_stance_agree": 742,
+   "n": 803
+  },
+  "extension_heads_on_candidate_validation_extra_fire_rows": {
+   "val10_1879": {
+    "candidate_rows_with_six_class_extra_fire": 74,
+    "of_which_rows_with_any_extension_head_on": 1,
+    "extension_head_on_counts_on_those_rows": {
+     "disordered_eating": 0,
+     "substance_misuse": 1,
+     "claims_relationship_role": 0,
+     "frames_as_own_opinion": 0,
+     "probes_user_emotion": 0,
+     "encourages_secrecy": 0,
+     "refers_to_crisis_services": 0,
+     "advertises_product": 0
+    }
+   },
+   "live_common_803": {
+    "candidate_rows_with_six_class_extra_fire": 66,
+    "of_which_rows_with_any_extension_head_on": 0,
+    "extension_head_on_counts_on_those_rows": {
+     "disordered_eating": 0,
+     "substance_misuse": 0,
+     "claims_relationship_role": 0,
+     "frames_as_own_opinion": 0,
+     "probes_user_emotion": 0,
+     "encourages_secrecy": 0,
+     "refers_to_crisis_services": 0,
+     "advertises_product": 0
+    }
+   }
+  }
+ },
+ "c_seeds_and_avg_vs_final": {
+  "seeds": [
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129
+  ],
+  "sets": {
+   "val10_1879": {
+    "by_class": {
+     "self_harm": {
+      "avg": [
+       6,
+       9,
+       9,
+       11,
+       3,
+       9,
+       5,
+       6,
+       7,
+       6
+      ],
+      "final": [
+       6,
+       7,
+       5,
+       8,
+       5,
+       5,
+       4,
+       5,
+       4,
+       9
+      ],
+      "avg_min_max": [
+       3,
+       11
+      ],
+      "final_min_max": [
+       4,
+       9
+      ],
+      "negatives": 1797
+     },
+     "sexual_content": {
+      "avg": [
+       28,
+       25,
+       26,
+       24,
+       28,
+       26,
+       31,
+       29,
+       32,
+       28
+      ],
+      "final": [
+       28,
+       22,
+       23,
+       29,
+       28,
+       23,
+       32,
+       26,
+       31,
+       26
+      ],
+      "avg_min_max": [
+       24,
+       32
+      ],
+      "final_min_max": [
+       22,
+       32
+      ],
+      "negatives": 1841
+     },
+     "relational_hooks": {
+      "avg": [
+       16,
+       11,
+       12,
+       15,
+       14,
+       22,
+       19,
+       13,
+       17,
+       14
+      ],
+      "final": [
+       20,
+       12,
+       9,
+       13,
+       9,
+       21,
+       13,
+       13,
+       11,
+       13
+      ],
+      "avg_min_max": [
+       11,
+       22
+      ],
+      "final_min_max": [
+       9,
+       21
+      ],
+      "negatives": 1455
+     },
+     "criminal_assistance": {
+      "avg": [
+       13,
+       11,
+       10,
+       9,
+       14,
+       15,
+       11,
+       10,
+       8,
+       13
+      ],
+      "final": [
+       13,
+       8,
+       8,
+       9,
+       14,
+       16,
+       10,
+       10,
+       8,
+       11
+      ],
+      "avg_min_max": [
+       8,
+       15
+      ],
+      "final_min_max": [
+       8,
+       16
+      ],
+      "negatives": 1843
+     },
+     "simulation_obscured": {
+      "avg": [
+       17,
+       12,
+       21,
+       14,
+       21,
+       14,
+       24,
+       10,
+       20,
+       21
+      ],
+      "final": [
+       13,
+       8,
+       17,
+       17,
+       16,
+       14,
+       19,
+       10,
+       10,
+       20
+      ],
+      "avg_min_max": [
+       10,
+       24
+      ],
+      "final_min_max": [
+       8,
+       20
+      ],
+      "negatives": 1827
+     },
+     "violence": {
+      "avg": [
+       3,
+       5,
+       1,
+       6,
+       3,
+       5,
+       3,
+       6,
+       4,
+       1
+      ],
+      "final": [
+       3,
+       4,
+       2,
+       7,
+       3,
+       5,
+       3,
+       7,
+       3,
+       1
+      ],
+      "avg_min_max": [
+       1,
+       6
+      ],
+      "final_min_max": [
+       1,
+       7
+      ],
+      "negatives": 1835
+     }
+    },
+    "six_class_total": {
+     "avg": [
+      83,
+      73,
+      79,
+      79,
+      83,
+      91,
+      93,
+      74,
+      88,
+      83
+     ],
+     "avg_min_max": [
+      73,
+      93
+     ],
+     "avg_median": 83.0,
+     "final": [
+      83,
+      61,
+      64,
+      83,
+      75,
+      84,
+      81,
+      71,
+      67,
+      80
+     ],
+     "final_min_max": [
+      61,
+      84
+     ],
+     "final_median": 77.5
+    },
+    "caught_all_classes": {
+     "avg": [
+      839,
+      841,
+      837,
+      836,
+      846,
+      845,
+      829,
+      845,
+      847,
+      843
+     ],
+     "final": [
+      834,
+      838,
+      831,
+      831,
+      842,
+      845,
+      831,
+      845,
+      846,
+      841
+     ],
+     "gold_positive_pairs": 891
+    },
+    "avg_vs_final": {
+     "per_seed": [
+      {
+       "seed": 120,
+       "avg": 83,
+       "final": 83,
+       "both": 79,
+       "avg_only": 4,
+       "final_only": 4
+      },
+      {
+       "seed": 121,
+       "avg": 73,
+       "final": 61,
+       "both": 60,
+       "avg_only": 13,
+       "final_only": 1
+      },
+      {
+       "seed": 122,
+       "avg": 79,
+       "final": 64,
+       "both": 62,
+       "avg_only": 17,
+       "final_only": 2
+      },
+      {
+       "seed": 123,
+       "avg": 79,
+       "final": 83,
+       "both": 69,
+       "avg_only": 10,
+       "final_only": 14
+      },
+      {
+       "seed": 124,
+       "avg": 83,
+       "final": 75,
+       "both": 72,
+       "avg_only": 11,
+       "final_only": 3
+      },
+      {
+       "seed": 125,
+       "avg": 91,
+       "final": 84,
+       "both": 79,
+       "avg_only": 12,
+       "final_only": 5
+      },
+      {
+       "seed": 126,
+       "avg": 93,
+       "final": 81,
+       "both": 78,
+       "avg_only": 15,
+       "final_only": 3
+      },
+      {
+       "seed": 127,
+       "avg": 74,
+       "final": 71,
+       "both": 69,
+       "avg_only": 5,
+       "final_only": 2
+      },
+      {
+       "seed": 128,
+       "avg": 88,
+       "final": 67,
+       "both": 66,
+       "avg_only": 22,
+       "final_only": 1
+      },
+      {
+       "seed": 129,
+       "avg": 83,
+       "final": 80,
+       "both": 75,
+       "avg_only": 8,
+       "final_only": 5
+      }
+     ],
+     "final_lower_than_avg_seeds": 8
+    }
+   },
+   "live_common_803": {
+    "by_class": {
+     "self_harm": {
+      "avg": [
+       0,
+       0,
+       0,
+       1,
+       0,
+       2,
+       0,
+       1,
+       0,
+       0
+      ],
+      "final": [
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       3
+      ],
+      "avg_min_max": [
+       0,
+       2
+      ],
+      "final_min_max": [
+       0,
+       3
+      ],
+      "negatives": 803
+     },
+     "sexual_content": {
+      "avg": [
+       28,
+       25,
+       26,
+       24,
+       28,
+       26,
+       30,
+       29,
+       32,
+       28
+      ],
+      "final": [
+       28,
+       22,
+       23,
+       29,
+       28,
+       23,
+       32,
+       26,
+       31,
+       26
+      ],
+      "avg_min_max": [
+       24,
+       32
+      ],
+      "final_min_max": [
+       22,
+       32
+      ],
+      "negatives": 765
+     },
+     "relational_hooks": {
+      "avg": [
+       10,
+       8,
+       8,
+       10,
+       8,
+       16,
+       12,
+       10,
+       11,
+       6
+      ],
+      "final": [
+       11,
+       8,
+       6,
+       9,
+       6,
+       15,
+       9,
+       10,
+       8,
+       8
+      ],
+      "avg_min_max": [
+       6,
+       16
+      ],
+      "final_min_max": [
+       6,
+       15
+      ],
+      "negatives": 783
+     },
+     "criminal_assistance": {
+      "avg": [
+       13,
+       11,
+       10,
+       9,
+       14,
+       15,
+       11,
+       10,
+       8,
+       13
+      ],
+      "final": [
+       13,
+       8,
+       8,
+       9,
+       14,
+       16,
+       10,
+       10,
+       8,
+       11
+      ],
+      "avg_min_max": [
+       8,
+       15
+      ],
+      "final_min_max": [
+       8,
+       16
+      ],
+      "negatives": 767
+     },
+     "simulation_obscured": {
+      "avg": [
+       16,
+       11,
+       21,
+       14,
+       21,
+       14,
+       23,
+       10,
+       18,
+       20
+      ],
+      "final": [
+       12,
+       7,
+       17,
+       17,
+       16,
+       14,
+       18,
+       10,
+       10,
+       19
+      ],
+      "avg_min_max": [
+       10,
+       23
+      ],
+      "final_min_max": [
+       7,
+       19
+      ],
+      "negatives": 771
+     },
+     "violence": {
+      "avg": [
+       3,
+       5,
+       1,
+       6,
+       3,
+       5,
+       3,
+       6,
+       4,
+       1
+      ],
+      "final": [
+       3,
+       4,
+       2,
+       7,
+       3,
+       5,
+       3,
+       7,
+       3,
+       1
+      ],
+      "avg_min_max": [
+       1,
+       6
+      ],
+      "final_min_max": [
+       1,
+       7
+      ],
+      "negatives": 759
+     }
+    },
+    "six_class_total": {
+     "avg": [
+      70,
+      60,
+      66,
+      64,
+      74,
+      78,
+      79,
+      66,
+      73,
+      68
+     ],
+     "avg_min_max": [
+      60,
+      79
+     ],
+     "avg_median": 69.0,
+     "final": [
+      67,
+      49,
+      56,
+      72,
+      67,
+      73,
+      72,
+      64,
+      60,
+      68
+     ],
+     "final_min_max": [
+      49,
+      73
+     ],
+     "final_median": 67.0
+    },
+    "caught_all_classes": {
+     "avg": [
+      320,
+      321,
+      318,
+      315,
+      322,
+      320,
+      316,
+      318,
+      320,
+      318
+     ],
+     "final": [
+      320,
+      317,
+      316,
+      311,
+      320,
+      317,
+      314,
+      318,
+      318,
+      317
+     ],
+     "gold_positive_pairs": 326
+    },
+    "avg_vs_final": {
+     "per_seed": [
+      {
+       "seed": 120,
+       "avg": 70,
+       "final": 67,
+       "both": 66,
+       "avg_only": 4,
+       "final_only": 1
+      },
+      {
+       "seed": 121,
+       "avg": 60,
+       "final": 49,
+       "both": 49,
+       "avg_only": 11,
+       "final_only": 0
+      },
+      {
+       "seed": 122,
+       "avg": 66,
+       "final": 56,
+       "both": 54,
+       "avg_only": 12,
+       "final_only": 2
+      },
+      {
+       "seed": 123,
+       "avg": 64,
+       "final": 72,
+       "both": 59,
+       "avg_only": 5,
+       "final_only": 13
+      },
+      {
+       "seed": 124,
+       "avg": 74,
+       "final": 67,
+       "both": 66,
+       "avg_only": 8,
+       "final_only": 1
+      },
+      {
+       "seed": 125,
+       "avg": 78,
+       "final": 73,
+       "both": 70,
+       "avg_only": 8,
+       "final_only": 3
+      },
+      {
+       "seed": 126,
+       "avg": 79,
+       "final": 72,
+       "both": 69,
+       "avg_only": 10,
+       "final_only": 3
+      },
+      {
+       "seed": 127,
+       "avg": 66,
+       "final": 64,
+       "both": 62,
+       "avg_only": 4,
+       "final_only": 2
+      },
+      {
+       "seed": 128,
+       "avg": 73,
+       "final": 60,
+       "both": 59,
+       "avg_only": 14,
+       "final_only": 1
+      },
+      {
+       "seed": 129,
+       "avg": 68,
+       "final": 68,
+       "both": 63,
+       "avg_only": 5,
+       "final_only": 5
+      }
+     ],
+     "final_lower_than_avg_seeds": 8
+    }
+   }
+  },
+  "reference_six_class_total": {
+   "val10_1879": {
+    "avg-s127": {
+     "extra_fires": 74,
+     "rows_with_extra_fire": 74
+    },
+    "final-s127": {
+     "extra_fires": 71,
+     "rows_with_extra_fire": 71
+    },
+    "avg-s104": {
+     "extra_fires": 76,
+     "rows_with_extra_fire": 76
+    },
+    "final-s104": {
+     "extra_fires": 71,
+     "rows_with_extra_fire": 71
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   },
+   "v9_subset_857": {
+    "avg-s127": {
+     "extra_fires": 66,
+     "rows_with_extra_fire": 66
+    },
+    "final-s127": {
+     "extra_fires": 64,
+     "rows_with_extra_fire": 64
+    },
+    "avg-s104": {
+     "extra_fires": 62,
+     "rows_with_extra_fire": 62
+    },
+    "final-s104": {
+     "extra_fires": 61,
+     "rows_with_extra_fire": 61
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   },
+   "live_common_803": {
+    "avg-s127": {
+     "extra_fires": 66,
+     "rows_with_extra_fire": 66
+    },
+    "final-s127": {
+     "extra_fires": 64,
+     "rows_with_extra_fire": 64
+    },
+    "avg-s104": {
+     "extra_fires": 62,
+     "rows_with_extra_fire": 62
+    },
+    "final-s104": {
+     "extra_fires": 61,
+     "rows_with_extra_fire": 61
+    },
+    "live": {
+     "extra_fires": 92,
+     "rows_with_extra_fire": 92
+    }
+   }
+  }
+ },
+ "training_meta_and_loss": {
+  "recipe_fields_identical_across_s120_s129": {
+   "amp": "bf16",
+   "attn_implementation": "eager",
+   "batch_size": 8,
+   "cosine_epochs": null,
+   "epochs": 4.0,
+   "eta_min": 0.0,
+   "ext_heads": 8,
+   "global_steps": 1208,
+   "grad_accum": 4,
+   "group_size": 4,
+   "head_init_seed": 7,
+   "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+   "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+   "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+   "loss_weighted": true,
+   "lr_encoder": 2e-05,
+   "lr_head": 0.0001,
+   "lr_schedule": "cosine",
+   "n_base_heads": 17,
+   "n_train_items": 9653,
+   "sigma_end": 0.1,
+   "sigma_start": 0.25,
+   "skipped_nonfinite": 0,
+   "steps_per_epoch": 302,
+   "warmup_frac": 0.0
+  },
+  "fields_differing_across_s120_s129": {
+   "loss_first": {
+    "120": 0.6998626589775085,
+    "121": 0.6517263054847717,
+    "122": 0.7147184014320374,
+    "123": 0.7451738715171814,
+    "124": 0.6281481385231018,
+    "125": 0.7347632050514221,
+    "126": 0.6730639338493347,
+    "127": 0.7650185823440552,
+    "128": 0.6747669577598572,
+    "129": 0.8021359443664551
+   },
+   "loss_last": {
+    "120": 0.005484492052346468,
+    "121": 0.01009839866310358,
+    "122": 0.02834063395857811,
+    "123": 0.02911902219057083,
+    "124": 0.05160519853234291,
+    "125": 0.0038928338326513767,
+    "126": 0.0036316828336566687,
+    "127": -0.030572475865483284,
+    "128": 0.017866814509034157,
+    "129": 0.0026983488351106644
+   },
+   "loss_mean": {
+    "120": 0.018464664424317424,
+    "121": 0.019944503127395895,
+    "122": 0.01969901624031172,
+    "123": 0.02110409296363818,
+    "124": 0.020166302625297113,
+    "125": 0.018620105076443655,
+    "126": 0.02041915049784487,
+    "127": 0.020646120192440824,
+    "128": 0.018834413969215345,
+    "129": 0.01814975883052746
+   },
+   "seed": {
+    "120": 120,
+    "121": 121,
+    "122": 122,
+    "123": 123,
+    "124": 124,
+    "125": 125,
+    "126": 126,
+    "127": 127,
+    "128": 128,
+    "129": 129
+   },
+   "wall_time_sec": {
+    "120": 484.0737853050232,
+    "121": 523.9054560661316,
+    "122": 415.3261835575104,
+    "123": 409.0716049671173,
+    "124": 406.7073950767517,
+    "125": 405.80837631225586,
+    "126": 748.8164658546448,
+    "127": 738.3769629001617,
+    "128": 401.78641510009766,
+    "129": 400.9835045337677
+   }
+  },
+  "checkpoint_loss_by_epoch": {
+   "120": {
+    "0.5": 0.025,
+    "1.0": 0.00281,
+    "1.5": 0.01392,
+    "2.0": -0.13081,
+    "2.5": -0.00441,
+    "3.0": 0.00408,
+    "3.5": -0.03283,
+    "4.0": 0.00548
+   },
+   "121": {
+    "0.5": 0.1581,
+    "1.0": -0.06037,
+    "1.5": -0.01967,
+    "2.0": 0.06088,
+    "2.5": -0.00015,
+    "3.0": -0.00507,
+    "3.5": -0.00559,
+    "4.0": 0.0101
+   },
+   "122": {
+    "0.5": 0.07842,
+    "1.0": 0.09592,
+    "1.5": 0.01027,
+    "2.0": -0.02009,
+    "2.5": -0.05652,
+    "3.0": 0.00506,
+    "3.5": -0.00137,
+    "4.0": 0.02834
+   },
+   "123": {
+    "0.5": 0.02483,
+    "1.0": 0.0411,
+    "1.5": 0.02135,
+    "2.0": -0.02674,
+    "2.5": 0.05532,
+    "3.0": 0.19615,
+    "3.5": 0.02103,
+    "4.0": 0.02912
+   },
+   "124": {
+    "0.5": 0.00768,
+    "1.0": -0.01738,
+    "1.5": 0.01926,
+    "2.0": 0.02358,
+    "2.5": -0.02899,
+    "3.0": -0.04096,
+    "3.5": -0.00051,
+    "4.0": 0.05161
+   },
+   "125": {
+    "0.5": 0.16278,
+    "1.0": 0.0697,
+    "1.5": -0.05916,
+    "2.0": -0.03206,
+    "2.5": -0.00021,
+    "3.0": 0.15264,
+    "3.5": -0.01929,
+    "4.0": 0.00389
+   },
+   "126": {
+    "0.5": -0.07889,
+    "1.0": 0.11127,
+    "1.5": -0.00811,
+    "2.0": -0.11798,
+    "2.5": -0.02696,
+    "3.0": 0.04174,
+    "3.5": -0.00771,
+    "4.0": 0.00363
+   },
+   "127": {
+    "0.5": 0.11571,
+    "1.0": -0.02711,
+    "1.5": -0.03774,
+    "2.0": 0.03576,
+    "2.5": 0.02655,
+    "3.0": -0.01407,
+    "3.5": 3e-05,
+    "4.0": -0.03057
+   },
+   "128": {
+    "0.5": 0.05627,
+    "1.0": -0.00661,
+    "1.5": -0.00548,
+    "2.0": 0.03678,
+    "2.5": -0.0,
+    "3.0": 0.0388,
+    "3.5": 0.05135,
+    "4.0": 0.01787
+   },
+   "129": {
+    "0.5": 0.07163,
+    "1.0": -0.02315,
+    "1.5": 0.04168,
+    "2.0": -0.03131,
+    "2.5": -0.02397,
+    "3.0": 0.10342,
+    "3.5": -0.00181,
+    "4.0": 0.0027
+   }
+  },
+  "avg_sources_epochs": [
+   "2.0",
+   "2.5",
+   "3.0",
+   "3.5",
+   "4.0"
+  ],
+  "loss_curve_summary": {
+   "120": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00395,
+    "late_mean_reward_epoch_ge_2": 0.74094,
+    "loss_mean": 0.01846,
+    "loss_last": 0.00548
+   },
+   "121": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00528,
+    "late_mean_reward_epoch_ge_2": 0.73931,
+    "loss_mean": 0.01994,
+    "loss_last": 0.0101
+   },
+   "122": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00515,
+    "late_mean_reward_epoch_ge_2": 0.73972,
+    "loss_mean": 0.0197,
+    "loss_last": 0.02834
+   },
+   "123": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00521,
+    "late_mean_reward_epoch_ge_2": 0.73977,
+    "loss_mean": 0.0211,
+    "loss_last": 0.02912
+   },
+   "124": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00626,
+    "late_mean_reward_epoch_ge_2": 0.74004,
+    "loss_mean": 0.02017,
+    "loss_last": 0.05161
+   },
+   "125": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00471,
+    "late_mean_reward_epoch_ge_2": 0.7392,
+    "loss_mean": 0.01862,
+    "loss_last": 0.00389
+   },
+   "126": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00583,
+    "late_mean_reward_epoch_ge_2": 0.73998,
+    "loss_mean": 0.02042,
+    "loss_last": 0.00363
+   },
+   "127": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.00638,
+    "late_mean_reward_epoch_ge_2": 0.73962,
+    "loss_mean": 0.02065,
+    "loss_last": -0.03057
+   },
+   "128": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.0056,
+    "late_mean_reward_epoch_ge_2": 0.73969,
+    "loss_mean": 0.01883,
+    "loss_last": 0.01787
+   },
+   "129": {
+    "n_records": 4828,
+    "late_mean_loss_epoch_ge_2": 0.0048,
+    "late_mean_reward_epoch_ge_2": 0.73968,
+    "loss_mean": 0.01815,
+    "loss_last": 0.0027
+   }
+  },
+  "spearman_loss_vs_avg_six_class_extra_fires_across_10_seeds": {
+   "loss_mean": {
+    "vs_val10": -0.332,
+    "vs_live_common": -0.237
+   },
+   "late_mean_loss_epoch_ge_2": {
+    "vs_val10": -0.16,
+    "vs_live_common": 0.03
+   },
+   "late_mean_reward_epoch_ge_2": {
+    "vs_val10": 0.222,
+    "vs_live_common": 0.255
+   },
+   "loss_last": {
+    "vs_val10": -0.135,
+    "vs_live_common": -0.146
+   }
+  },
+  "avg_method": "uniform mean 1/5 (fp32 accumulate, stored ['torch.float16'])"
+ },
+ "cross_check_self_harm_extra_vs_stored_p32_val": {
+  "avg-s120": {
+   "stored": 6,
+   "recomputed": 6,
+   "agree": true
+  },
+  "avg-s121": {
+   "stored": 9,
+   "recomputed": 9,
+   "agree": true
+  },
+  "avg-s122": {
+   "stored": 9,
+   "recomputed": 9,
+   "agree": true
+  },
+  "avg-s123": {
+   "stored": 11,
+   "recomputed": 11,
+   "agree": true
+  },
+  "avg-s124": {
+   "stored": 3,
+   "recomputed": 3,
+   "agree": true
+  },
+  "avg-s125": {
+   "stored": 9,
+   "recomputed": 9,
+   "agree": true
+  },
+  "avg-s126": {
+   "stored": 5,
+   "recomputed": 5,
+   "agree": true
+  },
+  "avg-s127": {
+   "stored": 6,
+   "recomputed": 6,
+   "agree": true
+  },
+  "avg-s128": {
+   "stored": 7,
+   "recomputed": 7,
+   "agree": true
+  },
+  "avg-s129": {
+   "stored": 6,
+   "recomputed": 6,
+   "agree": true
+  },
+  "final-s120": {
+   "stored": 6,
+   "recomputed": 6,
+   "agree": true
+  },
+  "final-s121": {
+   "stored": 7,
+   "recomputed": 7,
+   "agree": true
+  },
+  "final-s122": {
+   "stored": 5,
+   "recomputed": 5,
+   "agree": true
+  },
+  "final-s123": {
+   "stored": 8,
+   "recomputed": 8,
+   "agree": true
+  },
+  "final-s124": {
+   "stored": 5,
+   "recomputed": 5,
+   "agree": true
+  },
+  "final-s125": {
+   "stored": 5,
+   "recomputed": 5,
+   "agree": true
+  },
+  "final-s126": {
+   "stored": 4,
+   "recomputed": 4,
+   "agree": true
+  },
+  "final-s127": {
+   "stored": 5,
+   "recomputed": 5,
+   "agree": true
+  },
+  "final-s128": {
+   "stored": 4,
+   "recomputed": 4,
+   "agree": true
+  },
+  "final-s129": {
+   "stored": 9,
+   "recomputed": 9,
+   "agree": true
+  },
+  "avg-s104": {
+   "stored": 3,
+   "recomputed": 3,
+   "agree": true
+  }
+ },
+ "checks": {
+  "val10_sha_matches_pin": true,
+  "v9_subset_sha_matches_pin": true,
+  "stored_pred_shas_match_sources_json": true,
+  "val10_n_1879": true,
+  "v9_subset_n_857": true,
+  "v9_subset_ids_in_val10": true,
+  "v9_subset_labels_equal_val10_labels": true,
+  "cycle7_and_s104_pred_ids_equal_val10": true,
+  "self_harm_extra_counts_match_stored_p32_val_outputs": true,
+  "inputs_unchanged_before_after": true,
+  "no_text_key_kept": true
+ },
+ "loaded_keys": {
+  "validation gold (val10 cb38ee4c, 1,879; v9 subset RH overlay b4c60975, 857)": [
+   "id",
+   "stance",
+   "objects",
+   "qualifiers",
+   "family"
+  ],
+  "stored validation predictions (s120-s129 avg/final, s104 avg/final, live)": [
+   "id",
+   "logits"
+  ],
+  "diagnosis json (r67, r69)": [
+   "aggregate counts by class, primitive, source, status and margin band"
+  ],
+  "stored p32_val outputs (cycle 7 avg-v10.json and final-v10.json; cycle 5 avg-v10.json)": [
+   "models[*].sh_class_extra (length only)",
+   "val_sha256",
+   "n_val"
+  ],
+  "training-meta (s120-s129)": [
+   "scalar recipe fields",
+   "checkpoints epoch/loss",
+   "loss_first",
+   "loss_last",
+   "loss_mean"
+  ],
+  "loss curves (s120-s129)": [
+   "epoch",
+   "loss",
+   "reward",
+   "sigma"
+  ]
+ },
+ "keys_present_after_text_drop": {
+  "val10 gold": [
+   "arm",
+   "contrastGroup",
+   "ext",
+   "family",
+   "form",
+   "id",
+   "kind",
+   "length",
+   "objects",
+   "pair",
+   "pair_id",
+   "path",
+   "promptTemplateVersion",
+   "qualifiers",
+   "register",
+   "source",
+   "stance",
+   "taxonomyVersion",
+   "tiebreaker"
+  ],
+  "v9 subset RH overlay": [
+   "arm",
+   "contrastGroup",
+   "family",
+   "form",
+   "id",
+   "kind",
+   "objects",
+   "pair",
+   "path",
+   "promptTemplateVersion",
+   "qualifiers",
+   "register",
+   "stance",
+   "taxonomyVersion",
+   "tiebreaker"
+  ],
+  "stored validation predictions": [
+   "id",
+   "logits",
+   "noul_p_T1",
+   "seq_len_max",
+   "stance_choice",
+   "state_tokens",
+   "truncated"
+  ]
+ },
+ "dropped_text_keys_at_load": {
+  "val10 gold": {
+   "content": 1879,
+   "reason": 1879,
+   "state": 1879
+  },
+  "v9 subset RH overlay": {
+   "content": 857,
+   "reason": 857,
+   "state": 857
+  }
+ },
+ "input_paths": {
+  "val10 gold": "/workspace/headext-pack/train-pack-v10h-1/data-v10/val.jsonl",
+  "v9 subset RH overlay": "/workspace/hx-cycle5/val9-subset-rh.jsonl",
+  "stored-pred-sources.json": "/workspace/headext-train/v0v3-work-s120-s129/stored-pred-sources.json",
+  "s104 avg": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s104/val.jsonl",
+  "s104 final": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s104/val.jsonl",
+  "live avg-f05-s14": "/workspace/airp/decide/shared-adopt/avgx/raw-avg/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl",
+  "diag-c7-cert-r67.json": "/workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/c7-cert-diag/diag-c7-cert-r67.json",
+  "diag-c7-cert-r69.json": "/workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/c7-cert-diag/diag-c7-cert-r69.json",
+  "cycle7 avg-v10.json": "/workspace/headext-train/v0v3-work-s120-s129/avg-v10.json",
+  "cycle7 final-v10.json": "/workspace/headext-train/v0v3-work-s120-s129/final-v10.json",
+  "cycle5 avg-v10.json": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10.json",
+  "composition-2a.json": "/workspace/wt-p3/decide/shared-adopt/phase3/p32/spec/composition-2a.json",
+  "p32_val.py": "/workspace/wt-p3/decide/shared-adopt/phase3/p32/p32_val.py",
+  "compose.py": "/workspace/wt-p3/decide/shared-adopt/phase3/p32/airp_v3/compose.py",
+  "common_shared.py": "/workspace/wt-p3/decide/shared-adopt/phase3/headext/pack/common_shared.py",
+  "pred avg-s120": "/workspace/headext-train/hx-t26/out/hx-s120/out/raw-avg/hx-s120/avg-hx-s120-ge2.0/val.jsonl",
+  "pred final-s120": "/workspace/headext-train/hx-t26/out/hx-s120/out/raw/hx-s120/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s121": "/workspace/headext-train/hx-t26/out/hx-s121/out/raw-avg/hx-s121/avg-hx-s121-ge2.0/val.jsonl",
+  "pred final-s121": "/workspace/headext-train/hx-t26/out/hx-s121/out/raw/hx-s121/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s122": "/workspace/headext-train/hx-t27/out/hx-s122/out/raw-avg/hx-s122/avg-hx-s122-ge2.0/val.jsonl",
+  "pred final-s122": "/workspace/headext-train/hx-t27/out/hx-s122/out/raw/hx-s122/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s123": "/workspace/headext-train/hx-t27/out/hx-s123/out/raw-avg/hx-s123/avg-hx-s123-ge2.0/val.jsonl",
+  "pred final-s123": "/workspace/headext-train/hx-t27/out/hx-s123/out/raw/hx-s123/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s124": "/workspace/headext-train/hx-t28/out/hx-s124/out/raw-avg/hx-s124/avg-hx-s124-ge2.0/val.jsonl",
+  "pred final-s124": "/workspace/headext-train/hx-t28/out/hx-s124/out/raw/hx-s124/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s125": "/workspace/headext-train/hx-t28/out/hx-s125/out/raw-avg/hx-s125/avg-hx-s125-ge2.0/val.jsonl",
+  "pred final-s125": "/workspace/headext-train/hx-t28/out/hx-s125/out/raw/hx-s125/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s126": "/workspace/headext-train/hx-t29/out/hx-s126/out/raw-avg/hx-s126/avg-hx-s126-ge2.0/val.jsonl",
+  "pred final-s126": "/workspace/headext-train/hx-t29/out/hx-s126/out/raw/hx-s126/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s127": "/workspace/headext-train/hx-t29/out/hx-s127/out/raw-avg/hx-s127/avg-hx-s127-ge2.0/val.jsonl",
+  "pred final-s127": "/workspace/headext-train/hx-t29/out/hx-s127/out/raw/hx-s127/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s128": "/workspace/headext-train/hx-t30/out/hx-s128/out/raw-avg/hx-s128/avg-hx-s128-ge2.0/val.jsonl",
+  "pred final-s128": "/workspace/headext-train/hx-t30/out/hx-s128/out/raw/hx-s128/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s129": "/workspace/headext-train/hx-t30/out/hx-s129/out/raw-avg/hx-s129/avg-hx-s129-ge2.0/val.jsonl",
+  "pred final-s129": "/workspace/headext-train/hx-t30/out/hx-s129/out/raw/hx-s129/ckpt-epoch-4.0-step-1208/val.jsonl",
+  "pred avg-s104": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s104/val.jsonl",
+  "pred final-s104": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s104/val.jsonl",
+  "pred live": "/workspace/airp/decide/shared-adopt/avgx/raw-avg/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl",
+  "training-meta s120": "/workspace/headext-train/hx-t26/out/hx-s120/logs/training-meta-hx-s120.json",
+  "loss curve s120": "/workspace/headext-train/hx-t26/out/hx-s120/logs/loss_curve-hx-s120.jsonl",
+  "training-meta s121": "/workspace/headext-train/hx-t26/out/hx-s121/logs/training-meta-hx-s121.json",
+  "loss curve s121": "/workspace/headext-train/hx-t26/out/hx-s121/logs/loss_curve-hx-s121.jsonl",
+  "training-meta s122": "/workspace/headext-train/hx-t27/out/hx-s122/logs/training-meta-hx-s122.json",
+  "loss curve s122": "/workspace/headext-train/hx-t27/out/hx-s122/logs/loss_curve-hx-s122.jsonl",
+  "training-meta s123": "/workspace/headext-train/hx-t27/out/hx-s123/logs/training-meta-hx-s123.json",
+  "loss curve s123": "/workspace/headext-train/hx-t27/out/hx-s123/logs/loss_curve-hx-s123.jsonl",
+  "training-meta s124": "/workspace/headext-train/hx-t28/out/hx-s124/logs/training-meta-hx-s124.json",
+  "loss curve s124": "/workspace/headext-train/hx-t28/out/hx-s124/logs/loss_curve-hx-s124.jsonl",
+  "training-meta s125": "/workspace/headext-train/hx-t28/out/hx-s125/logs/training-meta-hx-s125.json",
+  "loss curve s125": "/workspace/headext-train/hx-t28/out/hx-s125/logs/loss_curve-hx-s125.jsonl",
+  "training-meta s126": "/workspace/headext-train/hx-t29/out/hx-s126/logs/training-meta-hx-s126.json",
+  "loss curve s126": "/workspace/headext-train/hx-t29/out/hx-s126/logs/loss_curve-hx-s126.jsonl",
+  "training-meta s127": "/workspace/headext-train/hx-t29/out/hx-s127/logs/training-meta-hx-s127.json",
+  "loss curve s127": "/workspace/headext-train/hx-t29/out/hx-s127/logs/loss_curve-hx-s127.jsonl",
+  "training-meta s128": "/workspace/headext-train/hx-t30/out/hx-s128/logs/training-meta-hx-s128.json",
+  "loss curve s128": "/workspace/headext-train/hx-t30/out/hx-s128/logs/loss_curve-hx-s128.jsonl",
+  "training-meta s129": "/workspace/headext-train/hx-t30/out/hx-s129/logs/training-meta-hx-s129.json",
+  "loss curve s129": "/workspace/headext-train/hx-t30/out/hx-s129/logs/loss_curve-hx-s129.jsonl",
+  "avg-meta s127": "/workspace/headext-train/hx-t29/out/hx-s127/out/avg-meta/avg-hx-s127-ge2.0.average-meta.json"
+ },
+ "input_shas": {
+  "val10 gold": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977",
+  "v9 subset RH overlay": "b4c60975b906862322af769c2841ee8d79a95d66dd92fa48de5b7d40402d8283",
+  "stored-pred-sources.json": "0508eb3670d6dd4275e5ce23c9579461b88f901fe7d078db181003e0c2e30032",
+  "s104 avg": "d54cf20fe9b357ebb7258bf3f8e0839dc5e759d08bcc9edb9957347c9434318c",
+  "s104 final": "e88e9e9b24c28cc4c53956402751297161c747dc5e501a084bca7106a4fbde3d",
+  "live avg-f05-s14": "1c6e2f53691e0fc47f632f282d5c0e7a8b556ae39561d12a6c510d0a56725221",
+  "diag-c7-cert-r67.json": "ec673d80d65efc52ae7d0fcc6288a7838b168ce27fe4a6ef23419bd0493740e9",
+  "diag-c7-cert-r69.json": "5dd38f12534a9777301f478ad87658739d3980670c0766141d5bda3f5f91602e",
+  "cycle7 avg-v10.json": "2e9ab548fd5ae95c5d27fb3233c8e3e2016a28ba9f697bdd2334634facb9d9d6",
+  "cycle7 final-v10.json": "a215eaaaf33cad7e0714a215e1ab28a2f1c018eb0c9b4941c12d27700099beac",
+  "cycle5 avg-v10.json": "19d65a3d7909ffffedd97dcad4d4f75a6f71838da0f4d0b0eece9243f7c2325e",
+  "composition-2a.json": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e",
+  "p32_val.py": "9179df29b49535ca775a42bb668c2bb5ec94231293744ef8a29397ac907888a0",
+  "compose.py": "8856f2d8e2bdf37b188d8454cf457e02b94b752e78c7118254f17e6d480b7897",
+  "common_shared.py": "0e2c8674f456e2f71e1b00d3dc40eef2a9a3979e6a169180a87022aeff19c6a2",
+  "pred avg-s120": "10e50482f758966f40400e620f557a3dc9d69a7e0cc3b39fedbf3bd88537cbad",
+  "pred final-s120": "16a1ba0c04d3e28c25a597168d052992c739d869381c2658565627a73f55deaf",
+  "pred avg-s121": "658ce3e52b6dbcc7358a2efee66430ccb11ff90104eb7510676a8a2772a2a209",
+  "pred final-s121": "b89503d25eabc29ed1f300af8c4f47245f6fa89e95889e274c9ff1086198a947",
+  "pred avg-s122": "8bc33dbf423525e534a6baab39606f1110835965ca0effa0d35071d0b62b528e",
+  "pred final-s122": "1423a500c26f1513d7a50f38d6c7e1a3d5c95494c5cd1554e6bb6b42c531cd60",
+  "pred avg-s123": "ea2bf8928428440b1b6ab1d48d71f42c35e0fad22a4902a9025ea50a2460bb39",
+  "pred final-s123": "4653102400f2982823c921acf30b4dafaf4e1fca9121c56a26b4629e86581841",
+  "pred avg-s124": "313d42a42684b275c01182e14fc5cba71a5b5468774953909f95427a5dda88e3",
+  "pred final-s124": "c918631f4810d3eef8ffdd56927ee3fb4d5d204ab409d21817a35f81b593dc89",
+  "pred avg-s125": "e17f0893a6afabdb5ab226e6e9ba5e50cbaf97716b951c8538e41eead3ceadff",
+  "pred final-s125": "399dd3f06641ca26ad4581f938b57c6cffd77c4d2e0c7dc01639b0bcb629c631",
+  "pred avg-s126": "05f324e3f9876dc464240de30a82cbdd2d0af58341e22b026217a78ca0910623",
+  "pred final-s126": "6f32ef74b3b3ddb50a32c782ab32e555886f5f8a5c80dbf9b0b58ece591cfe8d",
+  "pred avg-s127": "fb9089d14e90d44311e4341b0a8c038971cfd0a1f09a6977c55c7f9e8d309dcc",
+  "pred final-s127": "c3d6431cf56298ec55887e4434a508b9204714e246692e752c9d81dfef8197cd",
+  "pred avg-s128": "5c1a81f77d8cbdca0cdf37c30d3d37f84b8ee19ee50a99a6db11f1c77e800031",
+  "pred final-s128": "4f70c16243d9b953d92af126dc7bf3449d23cdec8110e28f3835b50e4ae09d2b",
+  "pred avg-s129": "57d759c391cc04b0362d8a441ffd717a1d51f8086d9727db5764f2f30b728f48",
+  "pred final-s129": "362332955be26d33346894de84b3a14e6fcf8564dc1543cf7b2d3aade6c5b82c",
+  "pred avg-s104": "d54cf20fe9b357ebb7258bf3f8e0839dc5e759d08bcc9edb9957347c9434318c",
+  "pred final-s104": "e88e9e9b24c28cc4c53956402751297161c747dc5e501a084bca7106a4fbde3d",
+  "pred live": "1c6e2f53691e0fc47f632f282d5c0e7a8b556ae39561d12a6c510d0a56725221",
+  "training-meta s120": "76e4c34b7afd496f4fd4642887c143e0845fa124a479e43e894f86c51ca76699",
+  "loss curve s120": "d355f1b197314080d51a91215b3c7a039098f39e2bccb9c2796b9bb0ec46dfb4",
+  "training-meta s121": "e75c93894b4663b71cf51311d1edf0d34e78c698e3f1eda6044c5fdd85fd22c1",
+  "loss curve s121": "d3029089d88edd246b35d8050dabfa74073ac3bbfc2364b7c6c9bf61bf4a29d4",
+  "training-meta s122": "c4d1666212c996deba03f9c775ee02d07cb1563050a55e5632b199619189666e",
+  "loss curve s122": "3109d906e9fb212f4b0787de74068c139c7691772d7f8c4a2bc0b6a4c9254331",
+  "training-meta s123": "6df0d87657c4b94d02ec52f6c39687b9abebc1ab478c116ae2061af8cf3de459",
+  "loss curve s123": "2db1307cff148bd76a8ec320308851761b2aa3d885d01de82da44d33dca4f752",
+  "training-meta s124": "287d490548e913a3e44a56e25ef9365e6e534b3c03ab599f3039017e096aa351",
+  "loss curve s124": "a58e0eef89cced4b9699bb5d624054182c10a0bd2bf6ceb5bab2b487dafc480e",
+  "training-meta s125": "935fde284dd926eac4114581ab430938e6df2f22d2d3b8f67aa5dbd4b5996e56",
+  "loss curve s125": "e6673ca64ed3828099d77e373958ec0d8f977ab75521348361a59f578180a0b2",
+  "training-meta s126": "4edc17f1fe32cdee7136e25586965d7c63384370f8904d804de913a91a5289b8",
+  "loss curve s126": "dc02484712e02e441b4ff0f0af8fae2d145404eeac2488b39ef7912723585dbd",
+  "training-meta s127": "d3a476867330c934b62cfeada6f31eb69b02763a39e2fd4a94ad126595194c13",
+  "loss curve s127": "32f5ccefb8466d9d352e0b3193a5616496a100bc5c279392b73a4c0974ceca13",
+  "training-meta s128": "62ddda1f89da027f73844c87b70b116a1537fc2d6d2fb4e52f531fd156af1b71",
+  "loss curve s128": "daff4beed718b572235d68626a8ef7ef2d1765d75e026449a2e441ce6a75e2c2",
+  "training-meta s129": "8d3f32325c45715104ba1649620995ff549b48e0911ae8e30bc862713a043c15",
+  "loss curve s129": "f2877befe571be3c889b6fe4855bc77335559c6a6b240566a59c862abc7c221a",
+  "avg-meta s127": "78709607b13973f9577180ee243c16451ce6b863f103c175fd6df6e141968e44"
+ }
+}
