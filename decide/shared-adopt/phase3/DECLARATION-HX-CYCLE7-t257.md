@@ -139,3 +139,22 @@ Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
 - **Cumulative GPU spend:** **$74.157 on the corrected basis**, equal to the VPS ledger's own sum (R-58); stop-and-report $85, ceiling $100.
 - **First create:** `hx-t26` (s120, s121) at **$1.50** cap; $74.157 + $1.50 = **$75.657** under $85.
 - Reviewer check line: **R-59** (comment 8135437919).
+
+---
+
+### Record lines under R-60 (a record, not a change; reviewer check line R-60, comment 8136682838)
+
+- **R-57 instruction 4 (a) done:** pack v10i checksum check clean; four hashes equal section 2 (tgz `f28e0d3f…`, train `701571e3…`, val `cb38ee4c…`, `PACK.sha256` `8f58ee4f…`), six-file `SHA256SUMS` clean, pod `PACK UPLOADED PACK_OK 8f58ee4f…` agrees.
+- **Scorer commit `9560b17` confirmed** (`9560b17b0e64fe409bbfc94b78e7a0c67e03c4e1`): three files only (`HEADEXT-PINS.json`, `score_hx_v0v3.py`, `tests/test_cycle6_scorer.py` → `tests/test_cycle7_scorer.py`); seeds, map, and lineage only; pins `bc312516142f7efadbbc5208ff763fb88965a1f41cf9d7a7ddc0d9cd05648ce6` (`score_hx_v0v3.py`) and `8a00786f540de792cd06e98a7a8cfdca5e7b04838bb0d379b8fe63fe64952ff3` (`tests/test_cycle7_scorer.py`); 7 tests in the file and 187 in full `tests/`.
+- **R-59 instruction 2 done at `05cbecd`** (`05cbecde9a237903b18dd8c3e50a840191154328`): R-58 line added to cycle-6 declaration and R-59 record block added above.
+- **`hx-t26` (`z0aen6ejza4a1e`) clean:** 36.41 min (36.4 min), **$0.540** against **$1.50** cap; seeds **s120** and **s121** archived clean on volume (41 files each), box (41 files each), and VPS (27 files each, `WEIGHTS … VPS sha256sum -c OK`); no stop condition; evidence commit `3e62553` (`3e625539655abd0773ac1c1c5d89623784330ca8`).
+- **Cumulative GPU spend:** **$74.697 on the corrected basis** after `hx-t26` ($74.157 + $0.540); stop-and-report $85, ceiling $100.
+- **Empty `hx-t26.ledger-row.tsv` resolved (R-60 instruction 2):** `evidence/t26/hx-t26.ledger-row.tsv` was committed empty (1 byte) at `3e62553`; the row was already present on the VPS ledger `/root/primitives-evaluator/v3-collect-20261101/SPEND-LEDGER.tsv` (97 lines, sha256 `302ffbddb3a267681bee611dbcc07f76c3f23dbc09bb1a3e7ede4424164f0dfd`, driver reconciliation `SPENT_BEFORE_LEDGER` $4.75 + `ledger_spent()` $69.947 = **$74.697**, and `hx-t27` precheck read `cumulative=$74.70`). Copied byte-for-byte (245 bytes, sha256 `ba44308d13b8b9a56a57826051aee6018996835ea698a5b576c4007d9cbdd772`) in standalone commit `f68ea7d` (`f68ea7d28e21321e62ca6d5a56465901dba5b1a2`).
+- **Item 7 (a):** RunPod REST pods API was unreachable (`SSL: UNEXPECTED_EOF_WHILE_READING`) at the `hx-t26` precheck and after terminate; the driver proceeded on the GraphQL list, which answered.
+- **Item 7 (b):** `start ssh timed out after 90 s; checking the pipeline directly`, then `PIPELINE STARTED` seven seconds later; no effect on the run.
+- **Item 7 (c):** Balance walk: $22.635 before `hx-t26`, $22.104 at terminate-time read, $22.078 at the `hx-t27` precheck (~4 min later); balance delta $0.557 vs ledger $0.540 ($0.017 gap from terminate-time read timing plus storage); ledger figure stands, pre-existing gap carries.
+- **Item 7 (d):** First scorer comment's 186 test count corrected to 187 in the next comment; correction stands as the record.
+- **Item 7 (e):** `VOL_USED_GB 17` against R-57 item 4 (c)'s estimate of about 18; the fifth pod still projects more than 20 GB free.
+- **`hx-t27` launched:** authorized by R-57 instruction 7, pre-pod check clean (comment 8136310869), launched at cap **$1.50** on `--signed 3e62553` (`3e625539655abd0773ac1c1c5d89623784330ca8`).
+- Reviewer check line: **R-60** (comment 8136682838).
+
