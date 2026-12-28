@@ -144,3 +144,15 @@ A data step that raises recall on the self_harm shapes (what moved v3-safety fro
 6. **If Option D:** whether to keep the copies as they are; nothing is deleted without his explicit approval.
 
 *Checked by the reviewer under R-68 (comment 8147669614); the document Justin chooses from; nothing decided.*
+
+## 7. After Justin's A1 and B6 answer (R-71, comment 8150132061)
+
+**Option B: done.** Justin answered the certification-design question A1 and B6 on 2026-12-28 (comment 8149136832): the v3-safety bar stays as signed (A1), and the v3 bar keeps E+M ≤ live E+M and adds M ≤ live M (B6). The bar declaration is drafted under R-71 instruction 2 (`DECLARATION-CERT-BARS-A1B6-DRAFT-UNSIGNED.md`, `8db9e21`), unsigned and not in force.
+
+**Option A.** A cycle-8 data step, about $15 by the record, within the $95 line from $76.979. Under A1 and B6 a cycle-8 candidate would need, on the record, v3-safety synthetic misses 6 or fewer of 136 (s127 14), with the 9 pilot rows expected missed; and on v3, at its own miss count, extra fires no more than 377 minus its misses (19 at s127's 358), while missing no more than 369. Option A aims at the first and works against the second (R-67 item 4 (c)).
+
+**Option C.** Under A1 and B6, Option C's recipe question is now a concrete target: extra fires from 103 toward 19 at no loss of recall, while missing no more than 369, and with v3-safety synthetic misses 6 or fewer of 136 (s127 14).
+
+**Option D.** Option D closes the program with the record saying live `avg-f05-s14` and s127 both fail certification as signed and the B6 bar never ran. The reviewer's view is unchanged from R-70 item 4 (d): if no path to both bars exists, D is the honest end.
+
+What follows is Justin's pick among A, C and D; nothing runs before his signature on the bar declaration and, for A or C, on a cycle declaration.
