@@ -1,6 +1,6 @@
-# DECLARATION (DRAFT, UNSIGNED, NOT IN FORCE): certification bars for any future certification run of the head-extension program (A1 and B6)
+# DECLARATION (SIGNED, IN FORCE for any certification run under a cycle declaration signed after it): certification bars for any future certification run of the head-extension program (A1 and B6)
 
-**DRAFT, UNSIGNED, NOT IN FORCE. Checked by the reviewer under R-72 (comment 8151719739); ready for Justin's signature. No pod runs, nothing is scored, trained or spent, and no certification bar changes from this file until Justin has signed below.**
+**SIGNED, IN FORCE for any certification run under a cycle declaration signed after it. Checked by the reviewer under R-72 (comment 8151719739).**
 
 Written 2026-12-28 18:13 NPT (Asia/Katmandu, UTC+5:45; 12:28Z) by Zimmer under R-71 instruction 2 (PR #35, comment 8150132061). To be renamed at signing in the cycle-7 form (the cycle-7 draft was filed as `DECLARATION-HX-CYCLE7-DRAFT-UNSIGNED.md` and renamed `DECLARATION-HX-CYCLE7-t257.md` in the signing commit).
 
@@ -81,6 +81,8 @@ As R-71 item 3 (d) states it: the scorer change B6 needs is code, written only a
 
 ## Signature
 
-Signed: Justin Flores, <date NPT>
+Signed: **Justin Flores**, 2026-12-29 05:05 NPT (2026-12-28 23:20Z), confirmed in Zimmer's chat on question card t258s1749: "Confirmed: sign DECLARATION-CERT-BARS-A1B6-DRAFT-UNSIGNED.md at commit 66e332a (sha256 a293b9c6d3641c678c5e16c11b89ca8a24f1a4c5239c75a188d5479018685988), and close the head-extension program at this record (Option D)."
 
-Reviewer check: ruling R-<n> (comment <id>)
+Signed in the reviewer session, as recorded in R-77 (comment 8157830972): "Sign it (Recommended)", selected on a reviewer-session question card, 2026-12-28, 22:45 NPT (17:00Z).
+
+Reviewer check: rulings R-77 (comment 8157830972) and R-78 (comment 8158390479)
