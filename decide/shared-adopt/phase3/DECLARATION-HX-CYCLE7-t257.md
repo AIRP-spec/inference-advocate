@@ -1,6 +1,6 @@
-# DECLARATION (DRAFT, UNSIGNED, NOT IN FORCE): head-extension cycle 7 — seed-variance test of pack v10i on new seeds s120–s129
+# DECLARATION (SIGNED, IN FORCE): head-extension cycle 7 — seed-variance test of pack v10i on new seeds s120–s129
 
-**DRAFT — UNSIGNED — NOT IN FORCE.** Written 2026-12-28 01:45 NPT (Asia/Katmandu, UTC+5:45; 2026-12-27 20:00Z) by Zimmer.
+**SIGNED — IN FORCE.** Written 2026-12-28 01:45 NPT (Asia/Katmandu, UTC+5:45; 2026-12-27 20:00Z) by Zimmer.
 
 Basis:
 - Justin's answer to R-56, in chat, **t256u**, 2026-12-28 01:40 NPT, verbatim: "Option A and Correct the ledger to the billed $1.61". Posted verbatim on PR #35 as `[ZIMMER]` comment 8129124555.
@@ -124,6 +124,6 @@ Cap rule (standing): **cap = 1.5 × the last observed cost of that pod kind, nev
 
 ## Signature
 
-Signed: ______________________ (Justin Flores)   date/time (NPT): ______________________
+Signed: **Justin Flores**, 2026-12-28 07:03 NPT (t257u: "I'm signing")
 
 Reviewer check: ruling R-57 (comment 8129737968)   date (NPT): 2026-12-28
