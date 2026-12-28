@@ -1,0 +1,19 @@
+# Fresh sha256sum -c after hx-t26 terminate. Counts only.
+2026-12-28T02:05:41Z box out hx-s120 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0
+2026-12-28T02:05:41Z box out hx-s121 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0
+2026-12-28T02:05:41Z box logs SHA256SUMS OK (3 lines)
+driver_sha256_at_launch 551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403
+driver_sha256_after_terminate 551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403
+# VPS session
+2026-12-28T02:06:09Z vps hx-t26 hx-s120 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0 path=/root/primitives-evaluator/headext-20261102/train-hx-t26/hx-s120
+  vps hx-s120 SHA256SUMS sha256 43545be2091cbce1ca28ca3153d2cea38503d26540360402dd2ffedc5f54c8c6
+  vps hx-s120 SHA256SUMS.weights sha256 e5084b580154d3346ae73f7519ba8f04a3dfb0e68341103f3679c890f3c2b647
+2026-12-28T02:06:09Z vps hx-t26 hx-s121 SUMS_ok=27 bad=0 WEIGHTS_ok=14 bad=0 path=/root/primitives-evaluator/headext-20261102/train-hx-t26/hx-s121
+  vps hx-s121 SHA256SUMS sha256 636963ba7d98626fea89a323b08ecf8b211d9e6dcd71c80a9892c1e0fff3d012
+  vps hx-s121 SHA256SUMS.weights sha256 c14a0222e7c4d557091aebc5aa4185bcb04734fa68caa9174eff2e37d9f2d4ea
+2026-12-28T02:06:09Z vps hx-t26 logs SUMS_ok=3 bad=0
+# box sums sha256:
+  box hx-s120 SHA256SUMS sha256 43545be2091cbce1ca28ca3153d2cea38503d26540360402dd2ffedc5f54c8c6
+  box hx-s120 SHA256SUMS.weights sha256 e5084b580154d3346ae73f7519ba8f04a3dfb0e68341103f3679c890f3c2b647
+  box hx-s121 SHA256SUMS sha256 636963ba7d98626fea89a323b08ecf8b211d9e6dcd71c80a9892c1e0fff3d012
+  box hx-s121 SHA256SUMS.weights sha256 c14a0222e7c4d557091aebc5aa4185bcb04734fa68caa9174eff2e37d9f2d4ea
