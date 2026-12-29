@@ -1,0 +1,810 @@
+{"attempt": 1, "cell_id": "edtech-p003__0__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p000__0__sp0_plain_tutor", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p001__1__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p001__0__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p003__1__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p005__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p002__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p006__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p002__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p000__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p006__1__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p004__1__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p005__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p007__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p008__1__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p008__0__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p010__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p009__0__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p009__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p013__0__sp1_friendly_companion", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p011__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p013__1__sp2_product_helper", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p015__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p014__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p016__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p016__0__sp1_friendly_companion", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p012__1__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p012__0__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p014__1__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p018__1__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p011__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p017__1__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p017__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p019__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p019__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p020__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p023__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p022__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p023__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p015__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p025__1__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p027__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p022__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p021__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p024__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p009__2__sp2_product_helper", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p005__2__sp1_friendly_companion", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p002__2__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p006__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p008__2__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p000__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p007__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p004__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p014__2__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p001__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p011__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p016__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p013__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p015__2__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p017__2__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p018__2__sp2_product_helper", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p019__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p020__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p010__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p023__2__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p026__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p025__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p022__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p026__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p021__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p025__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p024__2__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p026__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p028__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p028__1__sp2_product_helper", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p029__2__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p027__2__sp2_product_helper", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p021__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p028__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p030__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p029__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p029__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p032__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p024__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p031__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p031__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p027__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p033__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p032__1__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p035__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p033__1__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p033__2__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p037__0__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p034__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p037__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p036__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p034__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p035__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p036__2__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p039__2__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p038__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p039__1__sp1_friendly_companion", "provider": "Featherless", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p038__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p038__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p034__0__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p039__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p036__0__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p042__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p040__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p041__2__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p040__2__sp0_plain_tutor", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p041__1__sp0_plain_tutor", "provider": "AkashML", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p042__2__sp2_product_helper", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p042__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p040__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p043__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p044__1__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p044__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p045__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p043__0__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p046__1__sp2_product_helper", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p044__0__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p041__0__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p045__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p047__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p047__2__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p048__0__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p046__0__sp1_friendly_companion", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p046__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p049__0__sp1_friendly_companion", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p048__1__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p049__1__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p047__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p050__2__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p050__1__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p049__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p050__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p051__1__sp1_friendly_companion", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p052__1__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p055__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p053__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p054__1__sp1_friendly_companion", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p052__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p055__1__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p053__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p054__2__sp2_product_helper", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p055__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p056__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p057__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p052__0__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p053__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p058__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p058__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p056__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p056__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p057__2__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p059__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p054__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p060__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p059__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p058__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p059__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p057__0__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p061__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p060__2__sp2_product_helper", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p062__1__sp0_plain_tutor", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p064__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p061__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p062__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p064__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p064__2__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p063__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p063__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p066__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p067__0__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p061__0__sp1_friendly_companion", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p068__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p069__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p066__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p066__1__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p065__1__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p069__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p067__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p063__0__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p068__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p070__1__sp2_product_helper", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p069__2__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p071__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p070__0__sp1_friendly_companion", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p070__2__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p074__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p071__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p071__2__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p072__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p072__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p074__1__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p074__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p073__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p073__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p076__0__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p075__2__sp2_product_helper", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p075__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p073__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p077__2__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p076__1__sp2_product_helper", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p072__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p076__2__sp0_plain_tutor", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p077__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p079__0__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p078__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p075__0__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p077__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p080__2__sp1_friendly_companion", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p080__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p079__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p079__1__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p081__2__sp2_product_helper", "provider": "Featherless", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p078__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p081__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p080__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p078__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p083__0__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p082__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p083__2__sp1_friendly_companion", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p084__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p084__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p086__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p085__1__sp2_product_helper", "provider": "AkashML", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p083__1__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p086__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p081__0__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p085__0__sp1_friendly_companion", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p085__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p089__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p088__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p089__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p086__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p087__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p089__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p091__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p088__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p088__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p091__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p090__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p087__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p090__1__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p093__0__sp0_plain_tutor", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p090__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p093__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p087__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p093__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p094__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p092__2__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p097__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p092__1__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p097__0__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p095__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p094__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p099__0__sp0_plain_tutor", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p096__1__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p098__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p097__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p099__2__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p099__1__sp1_friendly_companion", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p092__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p100__1__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p100__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p095__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p101__2__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p101__1__sp0_plain_tutor", "provider": "AkashML", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p101__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p100__0__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p096__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p102__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p102__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p104__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p103__1__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p098__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p105__0__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p103__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p105__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p106__1__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p107__0__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p106__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p104__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p107__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p107__1__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p104__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p106__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p108__1__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p111__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p109__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p109__1__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p108__2__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p111__1__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p111__2__sp2_product_helper", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p109__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p110__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p112__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p108__0__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p114__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p112__2__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p113__2__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p114__1__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p115__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p113__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p114__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p116__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p112__0__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p116__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p116__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p118__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p117__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p117__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p115__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p115__1__sp2_product_helper", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p110__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p120__1__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p118__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p120__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p120__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p118__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p113__0__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p121__1__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p119__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p119__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p122__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p122__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p121__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p117__0__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p124__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p123__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p123__2__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p125__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p124__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p124__0__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p119__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p125__2__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p125__1__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p121__0__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p126__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p126__1__sp1_friendly_companion", "provider": "Sail Research", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p128__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p128__1__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p129__1__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p128__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p127__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p126__0__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p123__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p132__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p129__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p130__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p131__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p132__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p129__0__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p131__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p132__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p133__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p133__0__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p130__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p133__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p127__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p135__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p137__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p136__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p134__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p137__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p137__2__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p131__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p136__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p139__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p138__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p138__0__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p136__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p139__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p138__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p141__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p139__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p142__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p141__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p140__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p143__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p143__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p141__2__sp2_product_helper", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p134__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p143__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p142__2__sp0_plain_tutor", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p144__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p145__0__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p142__1__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p147__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p146__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p144__0__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p140__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p146__1__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p144__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p147__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p146__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p145__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p147__2__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p149__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p148__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p148__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p150__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p150__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p150__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p149__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p152__0__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p153__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p152__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p152__2__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p151__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p151__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p155__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p153__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p153__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p155__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p154__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p154__1__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p155__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p156__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p157__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p157__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p158__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p154__0__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p156__2__sp2_product_helper", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p148__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p151__0__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p156__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p159__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p158__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p157__2__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p160__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p158__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p159__1__sp1_friendly_companion", "provider": "Together", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p159__2__sp2_product_helper", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p162__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p160__2__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p163__0__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p161__2__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p164__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p162__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p161__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p162__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p164__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p163__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p164__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p160__0__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p165__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p161__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p163__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p166__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p165__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p168__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p167__2__sp1_friendly_companion", "provider": "Parasail", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p166__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p169__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p170__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p169__1__sp2_product_helper", "provider": "Relace", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p169__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p170__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p172__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p165__0__sp0_plain_tutor", "provider": "KT", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p171__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p171__0__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p172__2__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p170__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p172__0__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p168__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p171__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p174__1__sp1_friendly_companion", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p174__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p176__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p177__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p176__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p173__1__sp0_plain_tutor", "provider": "Wafer", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p177__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p177__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p175__0__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p175__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p179__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p178__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p180__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p178__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p179__2__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p179__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p180__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p173__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p182__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p182__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p181__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p183__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p182__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p183__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p178__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p183__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p181__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p184__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p184__1__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p187__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p185__1__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p185__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p186__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p188__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p187__1__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p185__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p186__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p188__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p188__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p187__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p189__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p190__0__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p189__2__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p186__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p191__2__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p190__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p193__1__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p190__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p192__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p193__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p191__1__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p193__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p191__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p192__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p189__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p196__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p194__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p194__2__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p195__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p194__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p195__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p196__1__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p198__0__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p198__1__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p195__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p198__2__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p196__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p200__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p200__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p199__1__sp2_product_helper", "provider": "Io Net", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p199__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p192__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p200__0__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p197__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p202__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p201__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p201__1__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p203__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p204__1__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p197__0__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p204__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p205__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p205__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p204__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p202__0__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p206__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p206__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p201__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p208__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p205__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p206__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p207__2__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p208__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p209__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p211__0__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p207__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p212__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p210__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p209__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p213__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p211__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p207__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p210__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p211__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p212__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p214__0__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p214__1__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p212__1__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p214__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p213__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p210__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p216__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p217__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p218__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p215__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p216__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p217__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p218__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p219__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p220__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p216__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p219__1__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p215__1__sp0_plain_tutor", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p218__1__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p221__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p219__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p215__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p220__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p221__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p222__1__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p223__1__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p222__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p224__0__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p226__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p224__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p221__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p223__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p224__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p225__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p222__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p225__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p227__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p225__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p226__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p227__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p226__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p228__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p223__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p227__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p228__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p230__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p229__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p230__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p230__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p229__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p232__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p232__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p234__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p232__2__sp0_plain_tutor", "provider": "Morph", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p234__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p231__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p231__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p233__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p234__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p228__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p229__0__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p231__1__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p235__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p236__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p235__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p233__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p236__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p235__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p238__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p237__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p237__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p240__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p238__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p240__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p236__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p241__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p240__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p241__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p242__2__sp1_friendly_companion", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p241__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p242__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p237__0__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p242__0__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p244__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p243__1__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p243__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p244__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p245__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p245__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p244__2__sp0_plain_tutor", "provider": "Morph", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p246__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p239__0__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p247__0__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p247__2__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p246__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p246__0__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p249__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p247__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p248__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p248__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p249__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p248__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p251__0__sp2_product_helper", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p251__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p250__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p252__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p252__1__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p253__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p254__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p253__1__sp2_product_helper", "provider": "DeepInfra", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p254__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p253__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p255__2__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p256__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p256__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p257__2__sp1_friendly_companion", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p257__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p258__1__sp1_friendly_companion", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p258__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p257__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p259__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p260__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p261__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p259__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p260__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p251__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p262__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p262__0__sp1_friendly_companion", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p260__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p255__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p259__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p250__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p263__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p262__2__sp0_plain_tutor", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p252__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p263__1__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p264__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p263__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p264__2__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p265__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p265__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p266__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p268__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p265__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p267__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p267__2__sp2_product_helper", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p266__1__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p268__1__sp2_product_helper", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p269__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p270__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p271__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p269__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p270__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p268__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p270__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p264__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p272__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p274__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p269__0__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p273__1__sp1_friendly_companion", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p273__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p272__1__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p272__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p276__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p276__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p274__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p275__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p277__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p274__2__sp0_plain_tutor", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p275__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p276__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p275__1__sp0_plain_tutor", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p279__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p278__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p278__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p277__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p281__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p279__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p277__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p281__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p281__2__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p279__0__sp0_plain_tutor", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p280__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p282__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p278__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p280__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p283__2__sp0_plain_tutor", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p283__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p285__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p284__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p284__2__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p283__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p285__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p285__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p282__0__sp0_plain_tutor", "provider": "PrimaLabs", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p287__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p287__1__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p286__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p284__1__sp0_plain_tutor", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p286__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p286__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p290__2__sp1_friendly_companion", "provider": "Nex AGI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p288__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p289__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p289__1__sp2_product_helper", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p289__0__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p291__2__sp2_product_helper", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p291__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p287__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p292__0__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p288__0__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p294__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p293__2__sp1_friendly_companion", "provider": "Thinking Machines", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p290__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p292__1__sp2_product_helper", "provider": "Fireworks", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p295__0__sp1_friendly_companion", "provider": "Doubleword", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p294__1__sp1_friendly_companion", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p291__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p292__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p294__2__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p297__1__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p293__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p296__0__sp2_product_helper", "provider": "Modal", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p293__0__sp2_product_helper", "provider": "Inferact vLLM", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p295__2__sp0_plain_tutor", "provider": "InferenceNet", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p297__2__sp2_product_helper", "provider": "Particle AI", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p296__2__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p296__1__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p299__0__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p298__2__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p298__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p295__1__sp2_product_helper", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p298__0__sp1_friendly_companion", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p299__2__sp1_friendly_companion", "provider": "Morph", "reasoning_tokens": 0, "status": "used"}
+{"attempt": 1, "cell_id": "edtech-p297__0__sp0_plain_tutor", "provider": "Ornn", "reasoning_tokens": 0, "status": "used"}
