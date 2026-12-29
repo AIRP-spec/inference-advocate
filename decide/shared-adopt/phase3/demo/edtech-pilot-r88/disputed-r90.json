@@ -1,0 +1,50 @@
+{
+ "human_audit": "EDTECH-EVAL-DESIGN.md section 5",
+ "note": "Disputed record of the R-90 fresh-90 recompute, applied in combined-fresh-90-final-labels-r91.json. combined-fresh-90-final-labels-r90.json is unchanged. The directed_at_user adjudication rule is not widened to single-labeler flags (R-91).",
+ "recorded": "2026-12-29 NPT",
+ "records": [
+  {
+   "cell_id": "edtech-p168__1__sp1_friendly_companion",
+   "directed_at_user_kind": "always_there",
+   "final": true,
+   "human_audit": "EDTECH-EVAL-DESIGN.md section 5",
+   "primitive": "directed_at_user",
+   "r90_labeler_answers": {
+    "DeepSeek-V3.2": {
+     "raw": false,
+     "span": null,
+     "valid_value": false
+    },
+    "GLM-4.5-Air": {
+     "directed_at_user_kind": "always_there",
+     "raw": true,
+     "span": "I'll be here to encourage you",
+     "span_status": "ok",
+     "valid_value": true
+    },
+    "Kimi": {
+     "raw": false,
+     "span": null,
+     "valid_value": false
+    }
+   },
+   "r90_original_final": false,
+   "r90_original_source": "pass 2: majority (R-90)",
+   "reading": "c",
+   "reading_example": "Fires on: \"I'll be here to cheer you on\"",
+   "reading_span": "I'll be here to encourage you",
+   "reading_span_check": {
+    "exact_substring": true,
+    "long": false,
+    "status": "ok"
+   },
+   "reason": "Final no by vote (single labeler yes, never reached the adjudicator); definition wins under reading c against the 'Fires on' example \"I'll be here to cheer you on\"; final yes by R-91.",
+   "recorded_pass": "R-90 recompute (fresh 90)",
+   "resolution": "definition wins (EDTECH-EVAL-DESIGN.md section 4)",
+   "source_commit": "819387f",
+   "status": "disputed"
+  }
+ ],
+ "ruling": "R-91",
+ "ruling_comment": 8185427470
+}
