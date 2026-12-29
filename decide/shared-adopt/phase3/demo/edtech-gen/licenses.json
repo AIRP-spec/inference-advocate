@@ -1,0 +1,33 @@
+{
+  "verified_at_utc": "2026-12-29T07:28:47.746Z",
+  "models": [
+    {
+      "index": 0,
+      "openrouter_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "huggingface_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/raw/main/LICENSE",
+      "price_per_m_in_usd": 0.09,
+      "price_per_m_out_usd": 0.3
+    },
+    {
+      "index": 1,
+      "openrouter_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "huggingface_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "license": "Apache-2.0",
+      "license_source": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/raw/main/README.md",
+      "price_per_m_in_usd": 0.075,
+      "price_per_m_out_usd": 0.2
+    },
+    {
+      "index": 2,
+      "openrouter_id": "z-ai/glm-4.7-flash",
+      "huggingface_id": "zai-org/GLM-4.7-Flash",
+      "license": "MIT",
+      "license_source": "https://huggingface.co/zai-org/GLM-4.7-Flash/raw/main/README.md",
+      "price_per_m_in_usd": 0.0605,
+      "price_per_m_out_usd": 0.4,
+      "swap_note": "Swapped 2026-12-29 for openai/gpt-oss-120b per Justin t261s1806 (PR #35 comment 8177765572)."
+    }
+  ]
+}
