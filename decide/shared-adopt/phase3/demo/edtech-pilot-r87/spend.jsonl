@@ -2,3 +2,5 @@
 {"step": "R-87 i1 fresh-90 adjudication", "key_usage_start": 1.249450586, "key_usage_end": 1.252770086, "delta": 0.0033194999999999197, "edtech_track_after": 1.225903086, "calls": 1, "time": "2026-12-29T09:37:08+0000"}
 {"step": "R-87 i2 GLM-4.5-Air rerun fresh-90 pass 1", "key_usage_start": 1.252770086, "key_usage_end": 1.293650336, "delta": 0.04088025000000006, "edtech_track_after": 1.266783336, "calls": 90, "time": "2026-12-29T09:39:59+0000"}
 {"step": "R-87 i2 fresh-90 adjudication", "key_usage_start": 1.289476906, "key_usage_end": 1.307236826, "delta": 0.01775992000000004, "edtech_track_after": 1.280369826, "calls": 4, "time": "2026-12-29T09:41:29+0000"}
+{"step": "R-87 i3 pass-2 labeling fresh-90", "key_usage_start": 1.310343026, "key_usage_end": 1.384647103, "delta": 0.07430407700000008, "edtech_track_after": 1.357780103, "calls": 270, "time": "2026-12-29T09:45:53+0000"}
+{"step": "R-87 i3 pass-2 fresh-90 adjudication", "key_usage_start": 1.384647103, "key_usage_end": 1.385397393, "delta": 0.0007502900000000423, "edtech_track_after": 1.3585303930000001, "calls": 2, "time": "2026-12-29T09:47:05+0000"}
