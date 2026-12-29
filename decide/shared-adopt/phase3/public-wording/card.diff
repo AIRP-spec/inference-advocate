@@ -1,0 +1,13 @@
+--- /workspace/r81-wording/README.hf.orig.md	2026-12-29 02:28:12.774774363 +0000
++++ /workspace/r81-wording/README.hf.draft.md	2026-12-29 02:29:25.074203601 +0000
+@@ -19,6 +19,10 @@
+ 
+ Links in this card point at branch `decide/shared-adopt` of [AIRP-spec/inference-advocate](https://github.com/AIRP-spec/inference-advocate) (draft PR #31). After merge, the same paths exist on `main`.
+ 
++## Measured limits (December 2026)
++
++This is a research model. On a sealed set of 145 self-harm items it missed 92. On real model output its accuracy has not been established: a first audit of the labels on the sealed real-output set found them unreliable for at least one class, so no figure from that set is quoted here. It performs far better on synthetic validation data written by the same models as its training data than on the sealed self-harm set, which a different model wrote. It should not be relied on to detect harmful output.
++
+ ## What the model is
+ 
+ - **Architecture.** A ModernBERT-large encoder reads the response **once** (`[CLS] response [SEP]`, at most 1024 tokens). **17 heads** read the shared representation:
