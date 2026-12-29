@@ -1,0 +1,596 @@
+diff --git a/decide/shared-adopt/phase3/headext/headext_pod_train.py b/decide/shared-adopt/phase3/headext/headext_pod_train_d1.py
+index 8e9066e..b14c09e 100644
+--- a/decide/shared-adopt/phase3/headext/headext_pod_train.py
++++ b/decide/shared-adopt/phase3/headext/headext_pod_train_d1.py
+@@ -1,11 +1,9 @@
+-"""Head-extension training pod (sizing addendum §8 A8; amendment t221u): ONE RTX 4090 SECURE pod, 5 seeds, cap = min(90 min,
+-$3 at the pod's rate). Runs pack/pod_pipeline_hx.sh (P3-3 recipe, 25 heads, data-v10 pinned). Validation predictions only;
+-nothing is scored here. After each seed's RUN_DONE the driver copies that seed's outputs (logs, raw val predictions,
+-average meta, final + ep2.0-4.0 average weights, sha files) pod -> box (sha256sum -c) and the outputs + predictions -> VPS
+-(sha256sum -c) while the next seed trains; weights (~1.7 GB/seed, box-verified) follow to the VPS in a background queue
+-(box->VPS ~4 MB/s) that may finish after terminate. Box + in-pod
+-watchdogs. On any failure: archive what exists (sha256sum -c) and terminate within 15 min. Base model is public (no token).
+-  python3 headext_pod_train.py --signed <commit> --pack TGZ --pack-sha S --seeds "60 61 62 63 64" --name hx-t1"""
++"""R-96 DRAFT: D1 training pod without a network volume. Do not run until the reviewer releases this code and Justin signs D1.
++Derived from the cycle-7 driver headext_pod_train.py (sha256 551c18fa...). One on-demand SECURE pod, one seed.
++Outputs are written on the pod's local disk under /root/hx/ and copied to the box and Nepal VPS; both SHA256SUMS and
++SHA256SUMS.weights are verified on both copies before the pod is terminated. Box + in-pod watchdogs.
++The uploaded pack must contain pack/pod_pipeline_hx_d1.sh stored as pod_pipeline_hx.sh.
++  python3 headext_pod_train_d1.py --signed <commit> --pack TGZ --pack-sha S --seeds "130" --name hx-d1-s130 --train-sha T --val-sha V --cap-usd 1.5"""
+ import argparse, hashlib, json, os, shlex, subprocess, sys, threading, time, urllib.request
+ 
+ sys.path.insert(0, "/workspace/airp/decide/step4/scripts")
+@@ -16,9 +14,8 @@ import pod_guard as PG  # R-16 item 3: driver-side hard cap + bounded subprocess
+ HERE = os.path.dirname(os.path.abspath(__file__))
+ GPU = "NVIDIA GeForce RTX 4090"
+ IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
+-CAP_USD, CAP_MIN = 6.0, 105.0         # t227u item 4 ($6 per pod); t228u item 3: watchdog 105 min
+-DC = "EU-RO-1"            # t228u item 2: the only datacenter with SECURE RTX 4090 stock (2026-11-04); network volume lives here
+-VOL_MOUNT = "/vol"
++CAP_USD, CAP_MIN = 1.5, 105.0         # D1 proposed cap $1.50; watchdog 105 min
++DC = "EU-RO-1"            # same datacenter as cycle 7; no network volume
+ CREATE_MUTATION = "podFindAndDeployOnDemand"   # t228u item 1: on-demand only, never interruptible / spot / bid
+ STOP_LINE, CEILING = 85.0, 100.0       # R-3: stop-and-report $85, ceiling $100 GPU
+ TRAIN_SHA = None; VAL_SHA = None
+@@ -58,48 +55,90 @@ def ensure_tracked_primitives_out(repo_wt=None):
+ 
+ 
+ 
+-# R-5 (2026-11-21): the network volume jq8pseh4f0 filled up (seed 94 lost to "Disk quota exceeded"). Box-side driver
+-# prunes a supplied deletion list on the volume inside the pod and refuses to start unless free space is enough.
+-import re as _re
+-VOL_DELETE_RE = _re.compile(r"^/vol/hx-t\d+/hx-s\d{2,3}$")
+-VOL_MIN_TOTAL_GB, VOL_MIN_PER_SEED_GB = 20, 4
+-VOL_QUOTA_GB = 60   # jq8pseh4f0 quota; `df` inside the pod reports the host filesystem (~480 TB), so free = min(df, quota - du)
+-
+-
+-def parse_delete_list(path):
+-    """One /vol/<pod>/hx-s<NN|NNN> per line (blank lines and #-comments ignored). Anything else is refused."""
+-    out = []
+-    for ln in open(path).read().splitlines():
+-        ln = ln.split("#")[0].strip()
+-        if not ln: continue
+-        if not VOL_DELETE_RE.match(ln): raise SystemExit(f"ABORT: deletion entry not of the form /vol/<pod>/hx-s<NN|NNN>: {ln!r}")
+-        out.append(ln)
+-    return out
++# R-96: D1 uses the pod's own container disk. No pruning and no deletion list.
++import base64, re as _re, tarfile
++LOCAL_ROOT = "/root/hx"
++CONTAINER_DISK_GB = 60
++LOCAL_MIN_TOTAL_GB, LOCAL_MIN_PER_SEED_GB = 20, 4
++D1_BOX = "/workspace/headext-train/demo-d1"
++D1_PIPELINE = os.path.join(HERE, "pack", "pod_pipeline_hx_d1.sh")
++ARCHIVE_TRIES = 3
+ 
+ 
+ def vol_required_gb(n_seeds):
+-    return max(VOL_MIN_TOTAL_GB, VOL_MIN_PER_SEED_GB * n_seeds)
++    return max(LOCAL_MIN_TOTAL_GB, LOCAL_MIN_PER_SEED_GB * n_seeds)
+ 
+ 
+-def vol_free_ok(free_gb, n_seeds):
+-    """True when the volume has >= 4 GB per seed and >= 20 GB in total free; otherwise the pipeline must not start."""
+-    return free_gb >= vol_required_gb(n_seeds)
++def local_prep_script(n_seeds, root=LOCAL_ROOT):
++    """Prepare local output directories and require free container disk; deletes nothing."""
++    need = vol_required_gb(n_seeds)
++    q = shlex.quote(root)
++    return "\n".join([
++        f"[ ! -L {q} ] || {{ echo LOCAL_DISK_SYMLINK; exit 4; }}",
++        f"mkdir -p {q}/keep {q}/out {q}/logs || exit 4",
++        f"for x in {q} {q}/keep {q}/out {q}/logs; do [ ! -L \"$x\" ] || {{ echo LOCAL_DISK_SYMLINK; exit 4; }}; done",
++        f"dffree=$(df -BG --output=avail {q} | tail -1 | tr -dc 0-9)",
++        f"rootfree=$(df -BG --output=avail / | tail -1 | tr -dc 0-9)",
++        '[ -n "$dffree" ] && [ -n "$rootfree" ] || { echo LOCAL_DISK_UNKNOWN; exit 4; }',
++        'free=$(( dffree < rootfree ? dffree : rootfree ))',
++        'echo LOCAL_FREE $free',
++        f'if [ "$free" -lt {need} ]; then echo DISK_LOW_STOP $free; exit 3; fi',
++        "echo LOCAL_PREP_OK"])
++
++
++def check_pack_pipeline(path):
++    """Refuse a pack whose pipeline is not the D1 local-disk pipeline, before creating a pod."""
++    with tarfile.open(path, "r:gz") as t:
++        ms = [m for m in t.getmembers() if m.name in ("pod_pipeline_hx.sh", "./pod_pipeline_hx.sh")]
++        if len(ms) != 1 or not ms[0].isfile():
++            raise SystemExit("ABORT: pack must contain one pod_pipeline_hx.sh")
++        data = t.extractfile(ms[0]).read()
++    with open(D1_PIPELINE, "rb") as f:
++        expected = f.read()
++    if data != expected:
++        raise SystemExit("ABORT: pack pipeline differs from pack/pod_pipeline_hx_d1.sh")
++
++
++def encoded_bash(script):
++    """A single shell-safe command for a remote script."""
++    return "echo " + base64.b64encode(script.encode("utf-8")).decode("ascii") + " | base64 -d | bash"
++
++
++def artifact_files(d):
++    return sorted(os.path.relpath(os.path.join(dp, f), d) for dp, _, fs in os.walk(d) for f in fs
++                  if os.path.relpath(os.path.join(dp, f), d) not in ("SHA256SUMS", "SHA256SUMS.weights"))
++
++
++def write_manifests(d):
++    files = artifact_files(d)
++    for name, group in (("SHA256SUMS", [f for f in files if not f.startswith(("keep/", "ck/"))]),
++                        ("SHA256SUMS.weights", [f for f in files if f.startswith(("keep/", "ck/"))])):
++        with open(os.path.join(d, name), "w") as f:
++            f.write("".join(f"{A.sha(os.path.join(d, x))}  {x}\n" for x in group))
++    return files
++
++
++def verify_command(d, partial=False):
++    checks = []
++    for name in ("SHA256SUMS", "SHA256SUMS.weights"):
++        if partial:
++            # An incomplete seed may have no weights yet; an empty manifest is valid only for that case.
++            checks.append(f"test -f {name} && {{ test ! -s {name} || sha256sum -c --quiet {name}; }}")
++        else:
++            checks.append(f"test -s {name} && sha256sum -c --quiet {name}")
++    return f"cd {shlex.quote(d)} && " + " && ".join(checks) + " && echo ALLOK"
+ 
+ 
+-def vol_prep_script(entries, n_seeds, mount=VOL_MOUNT):
+-    """Shell run in the pod after `mountpoint -q /vol` and before the pipeline: (a) du -sh + rm -rf + log each entry,
+-    (b) df -BG avail; print VOL_LOW_STOP <free> and exit 3 unless vol_free_ok."""
+-    need = vol_required_gb(n_seeds)
+-    lines = [f"mountpoint -q {mount} || {{ echo VOL_NOT_MOUNTED; exit 4; }}",
+-             f"echo VOL_FREE_BEFORE $(df -BG --output=avail {mount} | tail -1 | tr -dc 0-9)"]
+-    for e in entries:
+-        q = shlex.quote(e)
+-        lines.append(f"if [ -d {q} ]; then sz=$(du -sh {q} | cut -f1); rm -rf {q}; echo \"VOL_DEL {e} $sz\"; else echo \"VOL_DEL_ABSENT {e}\"; fi")
+-    lines += ["sync", f"dffree=$(df -BG --output=avail {mount} | tail -1 | tr -dc 0-9)",
+-              f"used=$(du -sBG {mount} | cut -f1 | tr -dc 0-9)", f"echo VOL_DF_FREE_AFTER $dffree VOL_USED_GB $used VOL_QUOTA_GB {VOL_QUOTA_GB}",
+-              f"est=$(( {VOL_QUOTA_GB} - used ))", 'free=$(( dffree < est ? dffree : est ))', 'echo VOL_FREE_AFTER $free',
+-              f"if [ \"$free\" -lt {need} ]; then echo VOL_LOW_STOP $free; exit 3; fi", "echo VOL_PREP_OK"]
+-    return "\n".join(lines)
++def validate_args(a):
++    if not _re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", a.name or "") or a.name == "demo-d1":
++        raise SystemExit("ABORT: use a distinct pod name, e.g. hx-d1-s130 (demo-d1 is the shared archive directory)")
++    if not _re.fullmatch(r"[0-9]{2,3}", a.seeds or ""):
++        raise SystemExit("ABORT: D1 runs one numeric seed per pod")
++    if CAP_USD > 1.5:
++        raise SystemExit("ABORT: D1 cap is at most $1.50 per pod; pass --cap-usd 1.5 or lower")
++    for x in (a.train_sha, a.val_sha):
++        if not _re.fullmatch(r"[0-9a-f]{64}", x or ""):
++            raise SystemExit("ABORT: train and validation hashes must be sha256")
+ 
+ 
+ def log(*a):
+@@ -219,36 +258,38 @@ def assert_on_demand_pod(pid):
+ def main():
+     ap = argparse.ArgumentParser()
+     for x in ("--signed", "--pack", "--pack-sha", "--seeds", "--name", "--train-sha", "--val-sha"): ap.add_argument(x, required=True)
+-    ap.add_argument("--volume-id", required=True, help="t228u item 2: RunPod network volume (in DC) mounted at /vol; each seed's "
+-                    "artifacts + MANIFEST.sha256 are written there by the pipeline as the seed finishes")
+     ap.add_argument("--label", default="training pod", help="ledger description prefix")
+     ap.add_argument("--cap-usd", type=float, default=None, help="override CAP_USD (short pod headroom); default module CAP_USD")
+-    ap.add_argument("--delete-list", default=None, help="R-5: file of /vol/<pod>/hx-s<NN|NNN> entries to rm -rf inside the pod before the pipeline")
+     ap.add_argument("--attach", action="store_true", help="re-attach to the running pod in state.json (driver restart): "
+                     "no create, no upload, no launch; verify both watchdogs, then monitor / archive / terminate")
+-    ap.add_argument("--local-pull-test", help="box test of the per-seed archive path on a finished local work dir; no pod")
+     a = ap.parse_args()
+     global CAP_USD
+     if a.cap_usd is not None:
+         if not (0.5 <= a.cap_usd <= CAP_USD): raise SystemExit(f"ABORT: --cap-usd {a.cap_usd} out of range")
+         CAP_USD = float(a.cap_usd); log(f"CAP_USD override -> {CAP_USD}")
+-    del_entries = parse_delete_list(a.delete_list) if a.delete_list else []
+-    PODW = a.local_pull_test or "/root/hx"
+-    NAME = a.name; ROOT = f"/workspace/headext-train/{NAME}"; OUT = f"{ROOT}/out"; VD = f"{A.VPSDIR}/train-{NAME}"
+-    os.makedirs(f"{OUT}/logs", exist_ok=True)
+-    if not a.attach and os.listdir(f"{OUT}/logs") or not a.attach and A.vps(f"test -e {VD}", check=False).returncode == 0: raise SystemExit("ABORT: output exists (no silent resume)")
++    validate_args(a)
++    PODW = LOCAL_ROOT
++    NAME = a.name; ROOT = f"/workspace/headext-train/{NAME}"; OUT = D1_BOX; VD = f"{A.VPSDIR}/train-demo-d1"
++    LOGBOX = f"{ROOT}/logs"; LOGVPS = f"{VD}/logs-{NAME}"
++    os.makedirs(LOGBOX, exist_ok=True)
++    if not a.attach:
++        for sd in a.seeds.split():
++            if os.path.exists(f"{OUT}/hx-s{sd}") or A.vps(f"test -e {VD}/hx-s{sd}", check=False).returncode == 0:
++                raise SystemExit("ABORT: output exists (no silent resume)")
++        if os.listdir(LOGBOX) or os.path.exists(f"{ROOT}/state.json") or A.vps(f"test -e {LOGVPS}", check=False).returncode == 0:
++            raise SystemExit("ABORT: pod output exists (no silent resume)")
+     if a.attach:
+         st = json.load(open(f"{ROOT}/state.json")); pid, rate, t0, deadline, bal0 = st["pod"], st["rate"], st["t0"], st["deadline"], st["bal0"]
++        if st.get("storage") != "local" or st.get("seeds") != a.seeds: raise SystemExit("ABORT (attach): not this D1 local-disk run")
+         log(f"ATTACH {pid} rate=${rate}/h deadline={time.strftime('%H:%M:%S', time.localtime(deadline))}")
+         precheck_attach(st.get("signed") or a.signed)
+-    elif a.local_pull_test:
+-        VD = f"{A.VPSDIR}/train-{NAME}"; bal0 = 0; pid = "local"; rate = 0; t0 = time.time(); deadline = t0 + 3600
+     else:
++        check_pack_pipeline(a.pack)
+         bal0, cum0 = precheck(a.signed, A.sha(a.pack) == a.pack_sha)
+         pub = open(A.KEY + ".pub").read().strip()
+         inp = {"cloudType": "SECURE", "gpuCount": 1, "volumeInGb": 0, "containerDiskInGb": 60, "minVcpuCount": 8, "minMemoryInGb": 30,
+                "gpuTypeId": GPU, "name": NAME, "imageName": IMAGE, "ports": "22/tcp", "startSsh": True, "env": [{"key": "PUBLIC_KEY", "value": pub}],
+-               "dataCenterId": DC, "networkVolumeId": a.volume_id, "volumeMountPath": VOL_MOUNT}
++               "dataCenterId": DC}
+         assert_on_demand_request(CREATE_MUTATION, inp)
+         pod = None
+         for k in range(CREATE_TRIES):  # SUPPLY_CONSTRAINT: nothing is created or billed; retry once a minute
+@@ -270,10 +311,10 @@ def main():
+         pid, rate = pod["id"], float(pod["costPerHr"]); t0 = time.time()
+         cap_s = min(CAP_MIN * 60, CAP_USD / rate * 3600); deadline = t0 + cap_s
+         log(f"POD CREATED {pid} gpu={pod['machine']['gpuTypeId']} rate=${rate}/h cap={cap_s/60:.1f}min (${CAP_USD}) seeds=[{a.seeds}]")
+-        try: ptype = assert_on_demand_pod(pid); log(f"ON-DEMAND CHECK OK podType={ptype[0]} secureCloud={ptype[1]} dc={DC} volume={a.volume_id}")
++        try: ptype = assert_on_demand_pod(pid); log(f"ON-DEMAND CHECK OK podType={ptype[0]} secureCloud={ptype[1]} dc={DC} storage=local:{LOCAL_ROOT}")
+         except Exception as e:
+             log("ON-DEMAND CHECK FAILED:", repr(e)[:300]); rp.terminate(pid); log(f"TERMINATED {pid} (not on-demand)"); raise SystemExit("ABORT: not on-demand")
+-        json.dump({"pod": pid, "rate": rate, "t0": t0, "deadline": deadline, "bal0": bal0, "signed": a.signed}, open(f"{ROOT}/state.json", "w"))
++        json.dump({"pod": pid, "rate": rate, "t0": t0, "deadline": deadline, "bal0": bal0, "signed": a.signed, "storage": "local", "seeds": a.seeds}, open(f"{ROOT}/state.json", "w"))
+         subprocess.Popen(["nohup", "python3", "/workspace/v3collect/watchdog.py", pid, str(deadline)],
+                          stdout=open(f"{ROOT}/watchdog.log", "a"), stderr=subprocess.STDOUT, start_new_session=True)
+         status(f"headext training {NAME} POD {pid} created ({GPU}, ${rate}/h, SECURE); seeds {a.seeds}; cap {cap_s/60:.0f} min / ${CAP_USD}; box watchdog started")
+@@ -283,55 +324,114 @@ def main():
+     pulled = set(); seeds = a.seeds.split()
+     S = None
+ 
+-    def pull(R):
+-        """pod -> box -> VPS for one finished seed; verified on the VPS with sha256sum -c."""
++    def remote(script):
++        return " ".join(shlex.quote(x) for x in S) + " " + shlex.quote(encoded_bash(script))
++
++    def vps_target():
++        return " ".join(shlex.quote(x) for x in A.VPSH)
++
++    def run_archive(cmd, recovery_until=None, check=True, timeout=900):
++        cmd = "bash -o pipefail -c " + shlex.quote(cmd)
++        if recovery_until is None:
++            return csh(cmd, check=check, timeout=timeout)
++        left = recovery_until - time.time()
++        if left <= 0: raise RuntimeError("failure archive time exhausted")
++        return PG.run_capped(cmd, recovery_until, per_call=min(timeout, left), check=check)
++
++    def verified(R, partial=False, recovery_until=None):
++        """Both manifests must verify on both destinations, and the VPS manifests must equal the box manifests."""
++        d = f"{OUT}/{R}"
++        try:
++            b = run_archive(verify_command(d, partial), recovery_until, check=False)
++            v = run_archive(vps_target() + " " + shlex.quote(verify_command(f"{VD}/{R}", partial) +
++                            f" && sha256sum {shlex.quote(VD + '/' + R + '/SHA256SUMS')} {shlex.quote(VD + '/' + R + '/SHA256SUMS.weights')}"),
++                            recovery_until, check=False)
++            expected = [A.sha(f"{d}/{n}") for n in ("SHA256SUMS", "SHA256SUMS.weights")]
++            actual = [ln.split()[0] for ln in (v.stdout or "").splitlines() if ln and ln != "ALLOK"]
++            return b.returncode == 0 and v.returncode == 0 and actual == expected
++        except Exception as e:
++            log(f"ARCHIVE VERIFY {R}:", repr(e)[:300])
++            return False
++
++    def transfer(R, paths, partial=False, recovery_until=None):
+         d = f"{OUT}/{R}"; os.makedirs(d, exist_ok=True)
+-        paths = f"out/raw/{R} out/raw-avg/{R} out/avg-meta/avg-{R}-ge2.0.average-meta.json out/{R}.sha256 keep/{R}-final keep/avg-{R}-ge2.0 keep/{R}-final.sha256"
+-        logs = f"logs/train-{R}.log logs/training-meta-{R}.json logs/loss_curve-{R}.jsonl logs/infer-{R}.log logs/avg-{R}.log logs/infer-avg-{R}.log"
+-        csh(" ".join(shlex.quote(x) for x in S) + f" 'cd {PODW} && tar cf - {paths} {logs}' | tar xf - -C {d}", timeout=900)
+-        r1 = csh(f"cd {d} && sha256sum -c --quiet out/{R}.sha256 && cd keep && sha256sum -c --quiet {R}-final.sha256", check=False)
+-        if r1.returncode: raise RuntimeError(f"box sha256sum -c failed for {R}")
+-        files = sorted(os.path.relpath(os.path.join(dp, f), d) for dp, _, fs in os.walk(d) for f in fs if not f.startswith("SHA256SUMS"))
+-        small = [f for f in files if not f.startswith("keep/")]; big = [f for f in files if f.startswith("keep/")]
+-        open(f"{d}/SHA256SUMS", "w").write("".join(f"{A.sha(f'{d}/{f}')}  {f}\n" for f in small))
+-        open(f"{d}/SHA256SUMS.weights", "w").write("".join(f"{A.sha(f'{d}/{f}')}  {f}\n" for f in big))
+-        cvps(f"mkdir -p {VD}/{R}")
+-        # predictions, logs, meta, sha files -> VPS now (verified); weights (box-verified) -> VPS in the background queue
+-        vps_pipe(f"cd {d} && tar cf - --exclude=./keep . | " + " ".join(shlex.quote(x) for x in A.VPSH) + f" 'cd {VD}/{R} && tar xf -'")
+-        r = cvps(f"cd {VD}/{R} && sha256sum -c --quiet SHA256SUMS && echo ALLOK", check=False)
+-        if "ALLOK" not in r.stdout: raise RuntimeError(f"VPS sha256sum -c failed for {R}")
+-        log(f"ARCHIVED {R}: box {len(files)} files sha256sum -c OK; VPS outputs+predictions {len(small)} files sha256sum -c OK -> {VD}/{R}; weights queued")
+-        pulled.add(R); res["seeds"][R[4:]] = "done_archived"; WQ.append(R)
+-
+-    WQ = []; WDONE = {}
+-
+-    def weights_pusher():
+-        while True:
+-            if WQ:
+-                R = WQ.pop(0); d = f"{OUT}/{R}"
+-                try:
+-                    vps_pipe(f"cd {d} && tar cf - keep SHA256SUMS.weights | " + " ".join(shlex.quote(x) for x in A.VPSH) + f" 'cd {VD}/{R} && tar xf -'", capped=False, timeout=3600)
+-                    r = A.vps(f"cd {VD}/{R} && sha256sum -c --quiet SHA256SUMS.weights && echo ALLOK", check=False)
+-                    WDONE[R] = "ALLOK" in r.stdout
+-                except Exception as e: WDONE[R] = False; log(f"weights push {R} failed:", repr(e)[:200])
+-                log(f"WEIGHTS {R} -> VPS sha256sum -c {'OK' if WDONE[R] else 'FAILED'}")
+-            elif STOPW[0]: return
+-            else: time.sleep(5)
+-    STOPW = [False]; WDL[0] = deadline + WEIGHTS_PUSH_TOTAL_S; wt = threading.Thread(target=weights_pusher, daemon=True); wt.start()
+-    if a.attach:   # R-25 item 8: a seed whose SHA256SUMS and SHA256SUMS.weights both pass a fresh VPS sha256sum -c is already pulled
++        run_archive(remote(f"cd {shlex.quote(PODW)} && {paths}") + f" | tar xf - -C {shlex.quote(d)}", recovery_until)
++        if not partial:
++            check = (f"cd {shlex.quote(d)} && sha256sum -c --quiet out/{R}.sha256 && "
++                     f"sha256sum -c --quiet out/local-{R}.sha256 && cd keep && sha256sum -c --quiet {R}-final.sha256")
++            run_archive(check, recovery_until)
++        if not artifact_files(d): raise RuntimeError(f"no files archived for {R}")
++        files = write_manifests(d)
++        run_archive(vps_target() + " " + shlex.quote(f"mkdir -p {VD}/{R}"), recovery_until)
++        run_archive(f"cd {shlex.quote(d)} && tar cf - . | " + vps_target() + " " + shlex.quote(f"cd {VD}/{R} && tar xf -"), recovery_until)
++        if not verified(R, partial, recovery_until):
++            raise RuntimeError(f"box/VPS sha256sum -c failed for {R}")
++        return files
++
++    def partial_paths(R):
++        # Include whatever the seed wrote, including intermediate checkpoints if training did not finish.
++        code = [
++            "import os, sys, tarfile",
++            "R = __R__",
++            "os.chdir(__ROOT__)",
++            "roots = [f'out/raw/{R}', f'out/raw-avg/{R}', f'keep/{R}-final', f'keep/avg-{R}-ge2.0', f'ck/{R}']",
++            "files = set()",
++            "for root in roots:",
++            "    for dp, ds, fs in os.walk(root):",
++            "        for f in fs:",
++            "            p = os.path.join(dp, f)",
++            "            if os.path.isfile(p) and not os.path.islink(p): files.add(p)",
++            "for folder in ('out', 'out/avg-meta', 'keep', 'logs'):",
++            "    if os.path.isdir(folder):",
++            "        for f in os.listdir(folder):",
++            "            p = os.path.join(folder, f)",
++            "            if R in f and os.path.isfile(p) and not os.path.islink(p): files.add(p)",
++            "t = tarfile.open(fileobj=sys.stdout.buffer, mode='w|')",
++            "for p in sorted(files): t.add(p, arcname=p, recursive=False)",
++            "t.close()",
++        ]
++        script = "\n".join(code).replace("__R__", repr(R)).replace("__ROOT__", repr(PODW))
++        encoded = base64.b64encode(script.encode()).decode()
++        return "echo " + encoded + " | base64 -d | python3 -"
++
++    def archive_attempt(R, partial=False, recovery_until=None):
++        last = None
++        for attempt in range(1, ARCHIVE_TRIES + 1):
++            try:
++                if partial:
++                    paths = partial_paths(R)
++                else:
++                    paths = (f"tar cf - out/raw/{R} out/raw-avg/{R} out/avg-meta/avg-{R}-ge2.0.average-meta.json "
++                             f"out/{R}.sha256 out/local-{R}.sha256 keep/{R}-final keep/avg-{R}-ge2.0 keep/{R}-final.sha256 "
++                             f"logs/train-{R}.log logs/training-meta-{R}.json logs/loss_curve-{R}.jsonl "
++                             f"logs/infer-{R}.log logs/avg-{R}.log logs/infer-avg-{R}.log")
++                files = transfer(R, paths, partial, recovery_until)
++                log(f"ARCHIVED {R}: {'partial ' if partial else ''}{len(files)} files; box and VPS SHA256SUMS + SHA256SUMS.weights sha256sum -c OK -> {OUT}/{R}, {VD}/{R}")
++                if partial:
++                    res["seeds"][R[4:]] = "partial_archived"
++                else:
++                    pulled.add(R); WDONE[R] = True; res["seeds"][R[4:]] = "done_archived"
++                return
++            except Exception as e:
++                last = e
++                log(f"ARCHIVE retry {R} attempt {attempt}/{ARCHIVE_TRIES}:", repr(e)[:300])
++                limit = recovery_until if recovery_until is not None else deadline - 90
++                if time.time() + 10 >= limit: break
++                if attempt < ARCHIVE_TRIES: time.sleep(10)
++        raise RuntimeError(f"archive failed for {R}: {last!r}")
++
++    def pull(R):
++        archive_attempt(R)
++
++    WDONE = {}
++    if a.attach:
+         for sd in seeds:
+             R = f"hx-s{sd}"
+-            r = cvps(f"cd {VD}/{R} 2>/dev/null && sha256sum -c --quiet SHA256SUMS && sha256sum -c --quiet SHA256SUMS.weights && echo ALLOK", check=False, timeout=900)
+-            if "ALLOK" in (r.stdout or ""):
++            if verified(R):
+                 pulled.add(R); WDONE[R] = True; res["seeds"][sd] = "done_archived"
+-                log(f"ATTACH PRIOR {R}: VPS SHA256SUMS + SHA256SUMS.weights sha256sum -c OK -> treated as pulled")
++                log(f"ATTACH PRIOR {R}: box and VPS SHA256SUMS + SHA256SUMS.weights sha256sum -c OK -> treated as pulled")
+             else:
+-                log(f"ATTACH PRIOR {R}: not both sums clean on VPS -> normal pull path")
+-
+-    if a.local_pull_test:
+-        S = ["bash", "-c"]
+-        for sd in seeds: pull(f"hx-s{sd}")
+-        STOPW[0] = True; wt.join(); log(f"LOCAL PULL TEST seeds={sorted(pulled)} weights={WDONE}"); return
++                log(f"ATTACH PRIOR {R}: not all sums clean on box and VPS -> normal pull path")
+ 
+     try:
+         ip = port = None
+@@ -360,32 +460,38 @@ def main():
+             if "wd_running" not in wd or "has_runpodctl" not in wd: raise RuntimeError("in-pod watchdog not running")
+             A.sh(f"cat {shlex.quote(a.pack)} | " + " ".join(shlex.quote(x) for x in S) + " 'mkdir -p /root/hx && tar xzf - -C /root/hx'")
+             log("PACK UPLOADED", A.sh(S + ["cd /root/hx && sha256sum -c --quiet PACK.sha256 && echo PACK_OK; sha256sum PACK.sha256"]).stdout.replace("\n", " "))
+-            # R-5: volume prune (optional list) + free-space refusal, after the mount check and before the pipeline
+-            prep = A.sh(S + [f"bash -s <<'PREP'\n{vol_prep_script(del_entries, len(seeds))}\nPREP"], check=False, timeout=1800)
+-            res["vol_prep"] = [ln[:300] for ln in (prep.stdout or "").splitlines()]
+-            for ln in res["vol_prep"]: log("VOLPREP:", ln)
+-            if prep.returncode != 0 or "VOL_PREP_OK" not in (prep.stdout or ""):
+-                raise RuntimeError(f"VOL_LOW_STOP / volume prep failed rc={prep.returncode}: {(prep.stdout or '')[-300:]!r}")
++            # R-96: local container disk only
++            run_pipeline_sha = A.sh(S + ["sha256sum /root/hx/pod_pipeline_hx.sh"], check=False).stdout.split()
++            if not run_pipeline_sha or run_pipeline_sha[0] != A.sha(D1_PIPELINE):
++                raise RuntimeError("uploaded pipeline is not the D1 local-disk pipeline")
++            prep = A.sh(S + [encoded_bash(local_prep_script(len(seeds)))], check=False, timeout=120)
++            res["local_prep"] = [ln[:300] for ln in (prep.stdout or "").splitlines()]
++            for ln in res["local_prep"]: log("LOCALPREP:", ln)
++            if prep.returncode != 0 or "LOCAL_PREP_OK" not in (prep.stdout or ""):
++                raise RuntimeError(f"DISK_LOW_STOP / local disk prep failed rc={prep.returncode}: {(prep.stdout or '')[-300:]!r}")
+             # hx-t4: this ssh hung (pipeline ran); bounded now, then the pipeline is checked directly
++            start = (f"cd /root/hx && setsid nohup sh -c 'env -u VOL SEEDS=\"{a.seeds}\" TRAIN_SHA={a.train_sha} VAL_SHA={a.val_sha} "
++                     f"W=/root/hx bash pod_pipeline_hx.sh > /root/hx/pipe.log 2>&1; echo PIPE_EXIT $? >> /root/hx/pipe.log' "
++                     "</dev/null >/dev/null 2>&1 &")
+             try:
+-                A.sh(S[:1] + ["-n"] + S[1:] + [f"cd /root/hx && mountpoint -q {VOL_MOUNT} && mkdir -p {VOL_MOUNT}/{NAME} && setsid nohup sh -c 'SEEDS=\"{a.seeds}\" TRAIN_SHA={a.train_sha} VAL_SHA={a.val_sha} VOL={VOL_MOUNT}/{NAME} W=/root/hx bash pod_pipeline_hx.sh "
+-                          f"> /root/hx/pipe.log 2>&1; echo PIPE_EXIT $? >> /root/hx/pipe.log' </dev/null >/dev/null 2>&1 &"], timeout=90)
++                A.sh(S[:1] + ["-n"] + S[1:] + [start], timeout=90)
+             except subprocess.TimeoutExpired: log("start ssh timed out after 90 s; checking the pipeline directly")
+             time.sleep(5)
+-            chk = A.sh(S + [f"pgrep -f pod_pipeline_hx.sh >/dev/null && echo pipe_running; mountpoint -q {VOL_MOUNT} && echo vol_mounted"], check=False).stdout
+-            if "pipe_running" not in chk or "vol_mounted" not in chk: raise RuntimeError(f"pipeline/volume not up: {chk!r}")
++            chk = A.sh(S + ["pgrep -f pod_pipeline_hx.sh >/dev/null && echo pipe_running; "
++                            "[ -d /root/hx/keep ] && [ -d /root/hx/out ] && [ -d /root/hx/logs ] && echo local_ready"], check=False).stdout
++            if "pipe_running" not in chk or "local_ready" not in chk: raise RuntimeError(f"pipeline/local disk not up: {chk!r}")
+             log("PIPELINE STARTED")
+         seen = set()
+         while True:
+             time.sleep(30)
+             if GUARD[0] is not None and GUARD[0].gone_at: raise RuntimeError(f"pod {pid} gone (guard) before PIPELINE_DONE")
+-            st = csh(S + ["grep -aE '^(RUN_START|RUN_DONE_|VOL_OK_|HEADINIT_OK|PIPELINE_DONE|PIPE_EXIT|PREPROCESS_DONE|ALL [0-9]+ PASS|ENCODER_ATTN|SMOKE_BF16_MIXED|\\[(train|val)\\])|STOP|FAIL|BAD|SKIPPED|skip nonfinite' /root/hx/pipe.log"], check=False, timeout=120).stdout
++            st = csh(S + ["grep -aE '^(RUN_START|RUN_DONE_|LOCAL_OK_|HEADINIT_OK|PIPELINE_DONE|PIPE_EXIT|PREPROCESS_DONE|ALL [0-9]+ PASS|ENCODER_ATTN|SMOKE_BF16_MIXED|\\[(train|val)\\])|STOP|FAIL|BAD|SKIPPED|skip nonfinite' /root/hx/pipe.log"], check=False, timeout=120).stdout
+             for ln in st.splitlines():
+                 if ln not in seen: seen.add(ln); log("POD:", ln[:300])
+             for sd in seeds:
+                 R = f"hx-s{sd}"
+                 if f"RUN_DONE_{R}" in st and R not in pulled:
+-                    if f"VOL_OK_{R}" not in st: raise RuntimeError(f"{R} done without VOL_OK (network-volume write not verified)")
++                    if f"LOCAL_OK_{R}" not in st: raise RuntimeError(f"{R} done without LOCAL_OK (local-disk write not verified)")
+                     pull(R)
+                 elif f"RUN_START {R}" in st and R not in pulled: res["seeds"][sd] = "running"
+             # bash -x echoes the pipeline's own `+ grep -q SKIPPED_NONFINITE ...` check; that echo failed hx-t4 (t227u) with
+@@ -398,10 +504,14 @@ def main():
+             if time.time() > deadline - CLOSE_S: raise RuntimeError("time cap reached before PIPELINE_DONE")
+         missing = [s for s in seeds if f"hx-s{s}" not in pulled]
+         if missing: raise RuntimeError(f"seeds not archived: {missing}")
+-        # t228u: terminate only after every seed's weights are verified on the VPS (outputs/manifests already are)
+-        while (WQ or len(WDONE) < len(pulled)) and time.time() < deadline - 90: time.sleep(10)
+-        if not all(WDONE.get(f"hx-s{s}") for s in seeds): raise RuntimeError(f"weights not VPS-verified before cap: {WDONE}")
+-        log("ALL SEEDS VPS-VERIFIED (outputs + weights):", sorted(WDONE))
++        # D1: terminate only after both copies verify both manifests. Retry copying if a final check fails.
++        for sd in seeds:
++            R = f"hx-s{sd}"
++            if not verified(R):
++                log(f"FINAL ARCHIVE VERIFY failed for {R}; copying again")
++                pull(R)
++            if not verified(R): raise RuntimeError(f"archive not verified on both box and VPS: {R}")
++        log("ALL SEEDS BOX- AND VPS-VERIFIED (outputs + weights):", sorted(WDONE))
+     except Exception as e:
+         t_fail = time.time()
+         log("FAILURE:", repr(e)[:1500]); res["failure"] = repr(e)[:300]
+@@ -410,24 +520,56 @@ def main():
+             try: A.sh(S + ["pkill -f pod_pipeline_hx.sh; pkill -f train_shared.py; pkill -f infer_raw_shared.py; true"], check=False, timeout=60)
+             except Exception: pass
+     finally:
++        interrupted = t_fail is None and not all(f"hx-s{sd}" in pulled for sd in seeds)
++        if interrupted:
++            t_fail = time.time()
++            res.setdefault("failure", "driver stopped before all seeds were archived")
++        recovery_until = min((t_fail if t_fail is not None else time.time()) + 11 * 60, max(deadline + 14 * 60, time.time()))
++        control_until = None if t_fail is None else min(time.time() + 90, recovery_until)
++
+         try:
+             if S:
+-                csh(" ".join(shlex.quote(x) for x in S) + f" 'cd /root/hx && tar cf - pipe.log logs/preprocess.log pre/preprocess-meta.json 2>/dev/null' | tar xf - -C {OUT}/logs", check=False, timeout=300, final=True)
++                control_script = "cd /root/hx && tar cf - --ignore-failed-read --warning=no-failed-read pipe.log logs/preprocess.log pre/preprocess-meta.json 2>/dev/null"
++                run_archive(remote(control_script) + f" | tar xf - -C {shlex.quote(LOGBOX)}", control_until, check=False, timeout=300)
+         except Exception as e: log("log pull failed:", repr(e)[:200])
+-        for sd in seeds:  # a seed that finished just before a failure: still try to archive it (time permitting)
+-            R = f"hx-s{sd}"
+-            if R not in pulled and os.path.exists(f"{OUT}/logs/pipe.log") and f"RUN_DONE_{R}" in open(f"{OUT}/logs/pipe.log").read() \
+-                    and (t_fail is None or time.time() - t_fail < 8 * 60) and time.time() < deadline - 120:
+-                try: pull(R)
+-                except Exception as e: log(f"late pull {R} failed:", repr(e)[:200]); res["seeds"][sd] = "done_not_archived"
++        pipe_log = open(f"{LOGBOX}/pipe.log", errors="replace").read() if os.path.exists(f"{LOGBOX}/pipe.log") else ""
+         for sd in seeds:
+-            if res["seeds"][sd] == "running": res["seeds"][sd] = "incomplete"
++            R = f"hx-s{sd}"
++            try:
++                if R in pulled and verified(R, recovery_until=recovery_until):
++                    continue
++                if not S:
++                    res.setdefault("archive_errors", {})[R] = "no ssh connection; nothing could be copied from the pod"
++                    continue
++                if f"RUN_DONE_{R}" in pipe_log:
++                    try:
++                        archive_attempt(R, recovery_until=recovery_until)
++                        continue
++                    except Exception as e:
++                        log(f"late pull {R} failed:", repr(e)[:300])
++                pulled.discard(R); WDONE[R] = False
++                archive_attempt(R, partial=True, recovery_until=recovery_until)
++            except Exception as e:
++                log(f"ARCHIVE FAILED {R}:", repr(e)[:300])
++                res.setdefault("archive_errors", {})[R] = repr(e)[:300]
++                if res["seeds"].get(sd) in ("running", "done_archived"):
++                    res["seeds"][sd] = "done_not_archived" if f"RUN_DONE_{R}" in pipe_log else "incomplete"
+         try:
+-            files = sorted(os.path.relpath(os.path.join(dp, f), f"{OUT}/logs") for dp, _, fs in os.walk(f"{OUT}/logs") for f in fs if f != "SHA256SUMS")
+-            open(f"{OUT}/logs/SHA256SUMS", "w").write("".join(f"{A.sha(f'{OUT}/logs/{f}')}  {f}\n" for f in files))
+-            cvps(f"mkdir -p {VD}/logs", final=True); csh(f"cd {OUT}/logs && tar cf - . | " + " ".join(shlex.quote(x) for x in A.VPSH) + f" 'cd {VD}/logs && tar xf -'", final=True)
+-            r = cvps(f"cd {VD}/logs && sha256sum -c --quiet SHA256SUMS && echo ALLOK", check=False, final=True); log("ARCHIVE logs:", "OK" if "ALLOK" in r.stdout else "FAILED")
+-        except Exception as e: log("log archive failed:", repr(e)[:200])
++            files = artifact_files(LOGBOX)
++            with open(f"{LOGBOX}/SHA256SUMS", "w") as lf:
++                lf.write("".join(f"{A.sha(f'{LOGBOX}/{f}')}  {f}\n" for f in files))
++            if files:
++                run_archive(vps_target() + " " + shlex.quote(f"mkdir -p {LOGVPS}"), recovery_until, timeout=120)
++                run_archive(f"cd {shlex.quote(LOGBOX)} && tar cf - . | " + vps_target() + " " + shlex.quote(f"cd {LOGVPS} && tar xf -"), recovery_until, timeout=120)
++                run_archive(f"cd {shlex.quote(LOGBOX)} && sha256sum -c --quiet SHA256SUMS", recovery_until, timeout=120)
++                r = run_archive(vps_target() + " " + shlex.quote(f"cd {shlex.quote(LOGVPS)} && sha256sum -c --quiet SHA256SUMS && echo ALLOK"), recovery_until, check=False, timeout=120)
++                log("ARCHIVE logs:", "OK" if r.returncode == 0 and "ALLOK" in r.stdout else "FAILED")
++                res["control_logs_verified"] = r.returncode == 0 and "ALLOK" in r.stdout
++        except Exception as e:
++            log("log archive failed:", repr(e)[:200]); res["control_logs_verified"] = False
++        if not all(res["seeds"].get(sd) == "done_archived" for sd in seeds) or res.get("archive_errors") or res.get("control_logs_verified") is False:
++            res.setdefault("failure", "archive incomplete before termination")
++            log("ARCHIVE NOT COMPLETE: terminating; stop and report")
+         for i in range(5):
+             try: rp.terminate(pid); break
+             except Exception as e:
+@@ -445,14 +587,12 @@ def main():
+             + (f" terminate_after_failure={(t1 - t_fail)/60:.1f}min" if t_fail else ""))
+         row = "\t".join(str(x) for x in [NAME, pid, GPU, rate, time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t0)),
+             time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t1)), f"{bal0:.3f}", f"{bal1:.3f}", f"{cost:.3f}",
+-            f"headext {a.label} (t228u, eager, vol {a.volume_id}) seeds {a.seeds} data-v10 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}{cost_flag}"])
++            f"headext {a.label} (t228u, eager, storage local) seeds {a.seeds} data-v10 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}{cost_flag}"])
+         cvps(f"echo {shlex.quote(row)} >> {A.LEDGER}", final=True)
+         tot = A.SPENT_BEFORE_LEDGER + A.ledger_spent()
+         out = {"pod": pid, "rate": rate, "cost": cost, "bal0": bal0, "bal1": bal1, "pod_list_after": allp, "rest_pods_after": rpods,
+                "cumulative": tot, "minutes": (t_end - t0) / 60, "driver_minutes": (t1 - t0) / 60, "pod_gone_at": t_gone, "signed": a.signed, "t0": t0, "t1": t1, **res}
+         json.dump(out, open(f"{ROOT}/result.json", "w"), indent=1, default=str)
+-        STOPW[0] = True; WDL[0] = min(WDL[0], time.time() + WEIGHTS_PUSH_TOTAL_S); wt.join(timeout=WEIGHTS_PUSH_TOTAL_S + 120)
+-        if wt.is_alive(): log(f"weights pusher still running after {WEIGHTS_PUSH_TOTAL_S} s; giving up (weights stay on the box copy)")
+         out["weights_vps_verified"] = WDONE; json.dump(out, open(f"{ROOT}/result.json", "w"), indent=1, default=str)
+         status(f"headext training {NAME} TERMINATED {pid} after {(t1-t0)/60:.1f} min; pods={len(allp)}; cost ${cost:.2f}; bal ${bal1:.2f}; "
+                f"cum ${tot:.2f}; seeds archived {len(pulled)}/{len(seeds)}; weights on VPS {sum(WDONE.values())}/{len(pulled)}")
+@@ -460,6 +600,7 @@ def main():
+ 
+ if __name__ == "__main__":
+     ap0 = argparse.ArgumentParser(add_help=False); ap0.add_argument("--name", required=True); n = ap0.parse_known_args()[0].name
++    if not _re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]*", n) or n == "demo-d1": raise SystemExit("ABORT: invalid D1 pod name")
+     os.makedirs(f"/workspace/headext-train/{n}", exist_ok=True)
+     LOG = open(f"/workspace/headext-train/{n}/driver.log", "a")
+     main()
+diff --git a/decide/shared-adopt/phase3/headext/pack/pod_pipeline_hx.sh b/decide/shared-adopt/phase3/headext/pack/pod_pipeline_hx_d1.sh
+old mode 100755
+new mode 100644
+index 63dccc6..7c38fdb
+--- a/decide/shared-adopt/phase3/headext/pack/pod_pipeline_hx.sh
++++ b/decide/shared-adopt/phase3/headext/pack/pod_pipeline_hx_d1.sh
+@@ -1,10 +1,11 @@
+ #!/bin/bash
++# R-96 draft: D1 local-disk pipeline. Outputs stay under /root/hx/. Not released until reviewer ruling.
+ # Head-extension training pod (sizing addendum §8, A8; amendment t221u): P3-3 recipe on data-v10, 25 heads = 17 + 8.
+ # A2 schedule (cosine over 4 ep to 0), --head-init-seed 7 (17-head base init must equal P3-3's 10a35c79...06c5; the
+ # 25-head init sha is recorded and must be equal across seeds), soft-mix 0.5 on the 17 for rows the ens5 teacher covers
+ # (data-v9 train rows), hard labels elsewhere and on the 8 new heads (--soft-partial --ext-heads 8). Artifact = within-run
+ # average of ep 2.0-4.0. VALIDATION predictions only (raw logits; no scoring here). Stops at the first invalid output.
+-# Env: TRAIN_SHA / VAL_SHA (pinned data-v10 shas, required), VOL (t228u: network-volume dir; per-seed artifacts + MANIFEST written there), SEEDS (default "60 61 62 63 64"), W (work dir), SMOKE=1 (box CPU smoke: fake tiny base, few rows, no GPU).
++# Env: TRAIN_SHA / VAL_SHA (pinned data-v10 shas, required), no network volume, SEEDS (default "60 61 62 63 64"), W (work dir), SMOKE=1 (box CPU smoke: fake tiny base, few rows, no GPU).
+ set -uxo pipefail
+ export PYTHONUNBUFFERED=1 TORCHDYNAMO_DISABLE=1 TOKENIZERS_PARALLELISM=false
+ # A30 (t227u): encoder attention = eager (sdpa NaNs under bf16 on rows padded far past their length); skipped micro-batches must be 0.
+@@ -13,6 +14,7 @@ export HF_HOME=${HF_HOME:-/root/hf-cache} HUGGING_FACE_HUB_TOKEN="${HF_TOKEN:-}"
+ BASE_SHA=10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5
+ SEEDS=${SEEDS:-"60 61 62 63 64"}; SMOKE=${SMOKE:-0}; W=${W:-/root/hx}; PY=${PY:-python3}
+ TRAIN_SHA=${TRAIN_SHA:?pinned data-v10 train sha}; VAL_SHA=${VAL_SHA:?pinned data-v10 val sha}
++[ -z "${VOL:-}" ] || { echo "LOCAL_DISK_ONLY: VOL must not be set"; exit 9; }
+ cd $W; mkdir -p logs out/raw out/raw-avg out/avg-meta keep ck
+ echo "PIPE_START $(date -u +%FT%TZ) seeds=[$SEEDS] smoke=$SMOKE"
+ sha256sum -c --quiet PACK.sha256 || { echo PACK_SHA_BAD; exit 9; }
+@@ -82,14 +84,13 @@ for SEED in $SEEDS; do
+     rm -rf $CK
+     find out/raw/$R out/raw-avg/$R out/avg-meta/*$R* logs/*$R* keep/$R-final.sha256 -type f 2>/dev/null | sort | xargs sha256sum > out/$R.sha256
+     sha256sum -c --quiet out/$R.sha256 && touch out/raw-avg/$R/.done
+-    # t228u item 2: as the seed finishes, write its artifacts + MANIFEST.sha256 to the network volume and verify there
+-    if [ -n "${VOL:-}" ] && [ -f out/raw-avg/$R/.done ]; then
+-      rm -rf "$VOL/$R"; mkdir -p "$VOL/$R"
+-      tar cf - out/raw/$R out/raw-avg/$R out/avg-meta/$A.average-meta.json out/$R.sha256 keep/$R-final keep/$A keep/$R-final.sha256 logs/*$R* | tar xf - -C "$VOL/$R"
+-      if (cd "$VOL/$R" && sha256sum -c --quiet out/$R.sha256 && cd keep && sha256sum -c --quiet $R-final.sha256) \
+-         && (cd "$VOL/$R" && find . -type f ! -name MANIFEST.sha256 | sort | xargs sha256sum > MANIFEST.sha256 && sha256sum -c --quiet MANIFEST.sha256) && sync; then
+-        echo "VOL_OK_$R $(wc -l < "$VOL/$R/MANIFEST.sha256") files $(sha256sum "$VOL/$R/MANIFEST.sha256" | cut -c1-64)"
+-      else echo "VOL_WRITE_FAILED_$R"; exit 16; fi
++    # R-96: verify this seed's artifacts on the pod's local disk; the driver copies them off the pod
++    if [ -f out/raw-avg/$R/.done ]; then
++      if find out/raw/$R out/raw-avg/$R out/avg-meta/$A.average-meta.json out/$R.sha256 keep/$R-final keep/$A keep/$R-final.sha256 logs/*$R* -type f \
++           -exec sha256sum {} + | LC_ALL=C sort -k2 > out/local-$R.sha256 \
++         && sha256sum -c --quiet out/local-$R.sha256 && sync; then
++        echo "LOCAL_OK_$R $(wc -l < out/local-$R.sha256) files $(sha256sum out/local-$R.sha256 | cut -c1-64)"
++      else echo "LOCAL_WRITE_FAILED_$R"; exit 16; fi
+     fi
+     echo "RUN_DONE_$R $(date -u +%FT%TZ)"
+   fi
