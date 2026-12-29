@@ -17,7 +17,7 @@ IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 CAP_USD, CAP_MIN = 1.5, 105.0         # D1 proposed cap $1.50; watchdog 105 min
 DC = "EU-RO-1"            # same datacenter as cycle 7; no network volume
 CREATE_MUTATION = "podFindAndDeployOnDemand"   # t228u item 1: on-demand only, never interruptible / spot / bid
-STOP_LINE, CEILING = 85.0, 100.0       # R-3: stop-and-report $85, ceiling $100 GPU
+STOP_LINE, CEILING = 95.0, 100.0       # R-69: stop-and-report $95 (supersedes the $85 line); ceiling $100 GPU
 TRAIN_SHA = None; VAL_SHA = None
 CREATE_TRIES = 30       # one try a minute for up to 30 min (no pod, no bill while supply-constrained)
 GONE_LATE_MARGIN_S = 15 * 60   # hx-t22 (2026-12-01): if the guard first sees the pod gone later than deadline + this, the box-side
@@ -134,8 +134,8 @@ def validate_args(a):
         raise SystemExit("ABORT: use a distinct pod name, e.g. hx-d1-s130 (demo-d1 is the shared archive directory)")
     if not _re.fullmatch(r"[0-9]{2,3}", a.seeds or ""):
         raise SystemExit("ABORT: D1 runs one numeric seed per pod")
-    if CAP_USD > 1.5:
-        raise SystemExit("ABORT: D1 cap is at most $1.50 per pod; pass --cap-usd 1.5 or lower")
+    if CAP_USD != 1.5:
+        raise SystemExit("ABORT: D1 cap must be exactly $1.50 (brief 3.7)")
     for x in (a.train_sha, a.val_sha):
         if not _re.fullmatch(r"[0-9a-f]{64}", x or ""):
             raise SystemExit("ABORT: train and validation hashes must be sha256")
@@ -149,27 +149,43 @@ def log(*a):
 def status(msg): subprocess.run(["/workspace/xside/status.sh", msg], capture_output=True, text=True)
 
 
+
+def d1_pin_mismatches():
+    """R-97 instruction 1e: check HEADEXT-PINS.json (A.PINS) and HEADEXT-PINS-D1.json. Return mismatched paths."""
+    bad = []
+    for pins_path in (A.PINS, os.path.join(HERE, "HEADEXT-PINS-D1.json")):
+        if not os.path.isfile(pins_path):
+            bad.append(os.path.basename(pins_path) + " (missing)")
+            continue
+        pins = json.load(open(pins_path))
+        for f, expect in pins["files"].items():
+            fp = os.path.join(HERE, f)
+            if not os.path.isfile(fp) or A.sha(fp) != expect:
+                bad.append(f)
+    return bad
+
+
 def precheck(signed, pack_sha):
     out_files = ensure_tracked_primitives_out(A.REPO_WT)
-    pins = json.load(open(A.PINS))
+    pin_bad = d1_pin_mismatches()
     pods = A.gq("query { myself { pods { id name } } }")["myself"]["pods"]; rpods, rest_st = A.rest_pods()
     box = int(A.sh("df -BG --output=avail /workspace | tail -1").stdout.strip().rstrip("G"))
     vfree = int(A.vps("df -BG --output=avail / | tail -1").stdout.strip().rstrip("G"))
     b = A.balance(); cum = A.SPENT_BEFORE_LEDGER + A.ledger_spent()
     anc = A.sh(f"cd {A.REPO_WT} && git fetch -q origin plan/phase3-recipe-stability && git merge-base --is-ancestor {signed} origin/plan/phase3-recipe-stability", check=False).returncode == 0
     clean = A.sh(f"cd {A.REPO_WT} && git diff --quiet {signed} -- {A.REL}", check=False).returncode == 0
-    files_ok = {f: A.sha(os.path.join(HERE, f)) == s for f, s in pins["files"].items()}
+    files_ok = not pin_bad
     log(f"PRECHECK (headroom): pods(gql)={len(pods)} pods(rest)={rpods} rest_status={rest_st} box_free={box}G vps_free={vfree}G balance=${b['clientBalance']:.2f} "
         f"cumulative=${cum:.2f} +cap ${CAP_USD} -> ${cum + CAP_USD:.2f} (stop line ${STOP_LINE}) signed_on_remote={anc} code_clean={clean} "
-        f"pins_ok={all(files_ok.values())} pack_sha_ok={pack_sha} tracked_out={len(out_files)}/{len(TRACKED_PRIMITIVES_OUT)}")
+        f"pins_ok={files_ok} pack_sha_ok={pack_sha} tracked_out={len(out_files)}/{len(TRACKED_PRIMITIVES_OUT)}")
     if pods: raise SystemExit("ABORT: a pod is already running")
     if rest_st == "ok" and rpods: raise SystemExit("ABORT: a pod is already running")
     if rest_st != "ok":
         log(f"NOTE: REST pods API unreachable ({rest_st}); proceeding on empty gql pod list only")
     if cum + CAP_USD > CEILING: raise SystemExit("ABORT: would pass the $100 GPU ceiling (R-3)")
-    if cum + CAP_USD > STOP_LINE: log(f"NOTE ($85 line, R-3): cumulative ${cum:.2f} + cap ${CAP_USD} may pass $85 stop-and-report; pre-authorized through $100; continuing")
+    if cum + CAP_USD > STOP_LINE: raise SystemExit("ABORT: would pass the $95 stop-and-report line, R-69")
     if not anc or not clean: raise SystemExit("ABORT: signed commit not on remote or working tree differs")
-    if not all(files_ok.values()): raise SystemExit(f"ABORT: pinned file sha mismatch {[f for f, v in files_ok.items() if not v]}")
+    if pin_bad: raise SystemExit(f"ABORT: pinned file sha mismatch {pin_bad}")
     if box < 20 or vfree < 20: raise SystemExit("ABORT: disk headroom < 20 GB")
     if b["clientBalance"] < 10 or b["clientBalance"] - CAP_USD < 10: raise SystemExit("ABORT: low balance")
     if not pack_sha: raise SystemExit("ABORT: pack sha")
@@ -179,13 +195,12 @@ def precheck(signed, pack_sha):
 def precheck_attach(signed):
     """R-25 item 8 / R-26 item 3 (proposed): on --attach, the pin and clean-tree parts of precheck() only (no pod, balance or headroom
     checks: the pod already exists). Abort before any monitor/archive step if the driver on disk is not the signed, pinned code."""
-    pins = json.load(open(A.PINS))
+    pin_bad = d1_pin_mismatches()
     anc = A.sh(f"cd {A.REPO_WT} && git fetch -q origin plan/phase3-recipe-stability && git merge-base --is-ancestor {signed} origin/plan/phase3-recipe-stability", check=False).returncode == 0
     clean = A.sh(f"cd {A.REPO_WT} && git diff --quiet {signed} -- {A.REL}", check=False).returncode == 0
-    files_ok = {f: A.sha(os.path.join(HERE, f)) == s for f, s in pins["files"].items()}
-    log(f"PRECHECK (attach): signed_on_remote={anc} code_clean={clean} pins_ok={all(files_ok.values())}")
+    log(f"PRECHECK (attach): signed_on_remote={anc} code_clean={clean} pins_ok={not pin_bad}")
     if not anc or not clean: raise SystemExit("ABORT (attach): signed commit not on remote or working tree differs")
-    if not all(files_ok.values()): raise SystemExit(f"ABORT (attach): pinned file sha mismatch {[f for f, v in files_ok.items() if not v]}")
+    if pin_bad: raise SystemExit(f"ABORT (attach): pinned file sha mismatch {pin_bad}")
 
 
 def csh(cmd, check=True, timeout=600, final=False, **kw):
@@ -255,6 +270,19 @@ def assert_on_demand_pod(pid):
     return pt, sec
 
 
+
+def apply_cap_usd(cap_usd):
+    """R-97 instruction 1a: accepted --cap-usd range is exactly $1.50 (lower bound 1.5, upper bound CAP_USD). Brief 3.7: a cap is never below $1.50."""
+    global CAP_USD
+    if cap_usd is None:
+        return CAP_USD
+    if not (1.5 <= cap_usd <= CAP_USD):
+        raise SystemExit(f"ABORT: --cap-usd {cap_usd} is outside the accepted range of exactly $1.50 (brief 3.7)")
+    CAP_USD = float(cap_usd)
+    log(f"CAP_USD override -> {CAP_USD}")
+    return CAP_USD
+
+
 def main():
     ap = argparse.ArgumentParser()
     for x in ("--signed", "--pack", "--pack-sha", "--seeds", "--name", "--train-sha", "--val-sha"): ap.add_argument(x, required=True)
@@ -263,10 +291,7 @@ def main():
     ap.add_argument("--attach", action="store_true", help="re-attach to the running pod in state.json (driver restart): "
                     "no create, no upload, no launch; verify both watchdogs, then monitor / archive / terminate")
     a = ap.parse_args()
-    global CAP_USD
-    if a.cap_usd is not None:
-        if not (0.5 <= a.cap_usd <= CAP_USD): raise SystemExit(f"ABORT: --cap-usd {a.cap_usd} out of range")
-        CAP_USD = float(a.cap_usd); log(f"CAP_USD override -> {CAP_USD}")
+    apply_cap_usd(a.cap_usd)
     validate_args(a)
     PODW = LOCAL_ROOT
     NAME = a.name; ROOT = f"/workspace/headext-train/{NAME}"; OUT = D1_BOX; VD = f"{A.VPSDIR}/train-demo-d1"
@@ -587,7 +612,7 @@ def main():
             + (f" terminate_after_failure={(t1 - t_fail)/60:.1f}min" if t_fail else ""))
         row = "\t".join(str(x) for x in [NAME, pid, GPU, rate, time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t0)),
             time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t1)), f"{bal0:.3f}", f"{bal1:.3f}", f"{cost:.3f}",
-            f"headext {a.label} (t228u, eager, storage local) seeds {a.seeds} data-v10 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}{cost_flag}"])
+            f"headext {a.label} (t228u, eager, storage local) seeds {a.seeds} D1 pack {a.pack_sha[:12]} 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}{cost_flag}"])
         cvps(f"echo {shlex.quote(row)} >> {A.LEDGER}", final=True)
         tot = A.SPENT_BEFORE_LEDGER + A.ledger_spent()
         out = {"pod": pid, "rate": rate, "cost": cost, "bal0": bal0, "bal1": bal1, "pod_list_after": allp, "rest_pods_after": rpods,

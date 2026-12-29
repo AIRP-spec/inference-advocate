@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline tests for the R-96 D1 local-disk draft. Imports stubs only; no RunPod, SSH or VPS."""
+"""Offline tests for the R-96 D1 local-disk draft, updated for R-97. Imports stubs only; no RunPod, SSH or VPS."""
 import ast, hashlib, io, json, os, shlex, subprocess, sys, tarfile, tempfile, time, types, unittest
 from pathlib import Path
 
@@ -215,6 +215,69 @@ class D1Tests(unittest.TestCase):
         self.put("ck/hx-s999/checkpoint/model.bin", "weights")
         env["archive_attempt"](self.R, partial=True, recovery_until=time.time() + 60)
         self.assertTrue((self.vps / self.R / "ck/hx-s999/checkpoint/model.bin").exists())
+
+    def test_cap_usd_exactly_1_50(self):
+        self.m.LOG = io.StringIO()
+        self.assertEqual(self.m.CAP_USD, 1.5)
+        self.assertEqual(self.m.apply_cap_usd(None), 1.5)
+        self.assertEqual(self.m.apply_cap_usd(1.5), 1.5)
+        for bad in (0.5, 1.0, 1.49, 1.51, 2.0, 0.0):
+            self.m.CAP_USD = 1.5
+            with self.assertRaises(SystemExit) as cm:
+                self.m.apply_cap_usd(bad)
+            self.assertIn("brief 3.7", str(cm.exception))
+        a = types.SimpleNamespace(name="hx-d1-test", seeds="999", train_sha="a" * 64, val_sha="b" * 64)
+        self.m.CAP_USD = 1.49
+        with self.assertRaises(SystemExit) as cm:
+            self.m.validate_args(a)
+        self.assertIn("brief 3.7", str(cm.exception))
+
+    def test_stop_line_95_aborts(self):
+        self.assertEqual(self.m.STOP_LINE, 95.0)
+        self.assertEqual(self.m.CEILING, 100.0)
+        src = DRIVER.read_text()
+        self.assertIn("R-69", src)
+        self.assertIn('raise SystemExit("ABORT: would pass the $95 stop-and-report line, R-69")', src)
+        self.assertNotIn("NOTE ($85 line", src)
+        self.assertNotIn("STOP_LINE, CEILING = 85.0", src)
+
+    def test_ledger_names_d1_pack(self):
+        src = DRIVER.read_text()
+        self.assertIn("D1 pack {a.pack_sha[:12]} 25 heads", src)
+        self.assertIn("storage local", src)
+        self.assertNotIn("data-v10 25 heads", src)
+
+    def test_pipeline_executable_and_d1_pins(self):
+        mode = subprocess.run(["git", "ls-files", "-s", "pack/pod_pipeline_hx_d1.sh"], cwd=HERE, capture_output=True, text=True, check=True).stdout
+        self.assertTrue(mode.startswith("100755"), mode)
+        pins_path = HERE / "HEADEXT-PINS-D1.json"
+        pins = json.loads(pins_path.read_text())
+        self.assertIn("R-96", pins["record"])
+        self.assertIn("R-97", pins["record"])
+        expected = {
+            "headext_pod_train_d1.py",
+            "pack/pod_pipeline_hx_d1.sh",
+            "tests/test_d1_local_disk.py",
+        }
+        self.assertEqual(set(pins["files"]), expected)
+        for rel, digest in pins["files"].items():
+            self.assertEqual(sha(HERE / rel), digest, rel)
+        self.m.A.PINS = str(HERE / "HEADEXT-PINS.json")
+        self.assertEqual(self.m.d1_pin_mismatches(), [])
+        fake = self.t / "pins"
+        fake.mkdir()
+        (fake / "HEADEXT-PINS.json").write_text((HERE / "HEADEXT-PINS.json").read_text())
+        bad = json.loads(pins_path.read_text())
+        bad["files"]["headext_pod_train_d1.py"] = "0" * 64
+        (fake / "HEADEXT-PINS-D1.json").write_text(json.dumps(bad))
+        self.m.HERE = str(fake)
+        self.m.A.PINS = str(fake / "HEADEXT-PINS.json")
+        mism = self.m.d1_pin_mismatches()
+        self.assertIn("headext_pod_train_d1.py", mism)
+        (fake / "HEADEXT-PINS-D1.json").unlink()
+        self.assertTrue(any("HEADEXT-PINS-D1.json" in x for x in self.m.d1_pin_mismatches()))
+
+
 
 
 if __name__ == "__main__":
