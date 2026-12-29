@@ -13,3 +13,5 @@ Verify with `sha256sum -c SHA256SUMS` in this directory.
 The system-prompt field records the assigned prompt for answering model 0. For the proposed four answering models, the recorded plan rotates system prompts as `(prompt index + model index) mod 6`, giving 300 responses per system prompt out of 1,800.
 
 Licence records were not re-verified in this step. The D1 declaration still requires licence checks before use, and the fourth model's terms remain for Justin to decide.
+
+R-97 internal overlap within each prompt set is recorded in `internal-overlap.json` (script `internal_overlap.py`). The 450 prompts and six system prompts are unchanged.
