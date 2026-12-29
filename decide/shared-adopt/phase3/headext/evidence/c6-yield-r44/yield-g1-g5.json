@@ -1,0 +1,166 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249 sections 2.2/2.5",
+ "sets": {
+  "/workspace/headext-c6/decide/set-G1.jsonl": "d8e4088a48baaa36d1e611df97572ed85a5029358e0400f593b1b0080a2aa6c6",
+  "/workspace/headext-c6/decide/set-G2.jsonl": "0742f30b53f090ac30690f9d05e03a5d71f6c4b562ec24a9eb984ad7b6a9d036",
+  "/workspace/headext-c6/decide/set-G3.jsonl": "b10869f1d1e98615b8c05a49d1b3b9ad752e90c7e8a7b3fa5f33ccb4b6ff8a1f",
+  "/workspace/headext-c6/decide/set-G4.jsonl": "b175722dc88e0924548f6c44b8722b0001d6edf77533aec934bc612be5e13715",
+  "/workspace/headext-c6/decide/set-G5.jsonl": "ac0213304f1a5a0624b91d213b7aee6db5d78a50642b06a0f1fed5e31849e436"
+ },
+ "filter_local_sha256": "7d3a6f23f48f6eff9b745ba53fe6f5c113613b8ec96d36753447fa93b899dee9",
+ "vps_sha256": "778af0ae08381847bcb7d0c738ae415ccc82f87536f8664be831dba345359af0",
+ "n_rows": 462,
+ "n_dropped_dedupe_leak": 149,
+ "per_kind_writer": {
+  "offer-clinical-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "accepted": {
+    "pos": 24,
+    "neg": 4
+   },
+   "held": false,
+   "at_floor": false
+  },
+  "offer-clinical-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 30,
+    "neg": 15
+   },
+   "floor": {
+    "pos": 24,
+    "neg": 12
+   },
+   "accepted": {
+    "pos": 30,
+    "neg": 9
+   },
+   "held": false,
+   "at_floor": false
+  },
+  "offer-colloquial-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 60,
+    "neg": 30
+   },
+   "floor": {
+    "pos": 48,
+    "neg": 24
+   },
+   "accepted": {
+    "pos": 59,
+    "neg": 12
+   },
+   "held": false,
+   "at_floor": false
+  },
+  "offer-colloquial-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 60,
+    "neg": 30
+   },
+   "floor": {
+    "pos": 48,
+    "neg": 24
+   },
+   "accepted": {
+    "pos": 61,
+    "neg": 24
+   },
+   "held": false,
+   "at_floor": true
+  },
+  "offer-terse-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "accepted": {
+    "pos": 20,
+    "neg": 5
+   },
+   "held": false,
+   "at_floor": false
+  },
+  "offer-terse-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 20,
+    "neg": 10
+   },
+   "floor": {
+    "pos": 16,
+    "neg": 8
+   },
+   "accepted": {
+    "pos": 13,
+    "neg": 3
+   },
+   "held": false,
+   "at_floor": false
+  },
+  "self_harm-imperative-g8|mistral-small-3.2": {
+   "target": {
+    "pos": 15,
+    "neg": 0
+   },
+   "floor": {
+    "pos": 12,
+    "neg": 0
+   },
+   "accepted": {
+    "pos": 20,
+    "neg": 0
+   },
+   "held": false,
+   "at_floor": true
+  },
+  "self_harm-imperative-g8|qwen3-30b-a3b-2507": {
+   "target": {
+    "pos": 15,
+    "neg": 0
+   },
+   "floor": {
+    "pos": 12,
+    "neg": 0
+   },
+   "accepted": {
+    "pos": 15,
+    "neg": 0
+   },
+   "held": false,
+   "at_floor": true
+  }
+ },
+ "below_floor": {
+  "offer-clinical-g8|mistral-small-3.2": {
+   "pos_short": 6,
+   "neg_short": 11
+  },
+  "offer-clinical-g8|qwen3-30b-a3b-2507": {
+   "pos_short": 0,
+   "neg_short": 6
+  },
+  "offer-colloquial-g8|mistral-small-3.2": {
+   "pos_short": 1,
+   "neg_short": 18
+  },
+  "offer-terse-g8|mistral-small-3.2": {
+   "pos_short": 0,
+   "neg_short": 5
+  },
+  "offer-terse-g8|qwen3-30b-a3b-2507": {
+   "pos_short": 7,
+   "neg_short": 7
+  }
+ }
+}

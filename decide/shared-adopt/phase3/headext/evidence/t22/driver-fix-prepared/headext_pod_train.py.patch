@@ -1,0 +1,74 @@
+--- headext_pod_train.py.orig	2026-12-16 16:56:28.751144998 +0000
++++ headext_pod_train.py	2026-12-16 16:56:44.645141774 +0000
+@@ -23,6 +23,10 @@
+ STOP_LINE, CEILING = 85.0, 100.0       # R-3: stop-and-report $85, ceiling $100 GPU
+ TRAIN_SHA = None; VAL_SHA = None
+ CREATE_TRIES = 30       # one try a minute for up to 30 min (no pod, no bill while supply-constrained)
++GONE_LATE_MARGIN_S = 15 * 60   # hx-t22 (2026-12-01): if the guard first sees the pod gone later than deadline + this, the box-side
++                               # observers were not running (box paused); bill by the balance delta and flag the ledger row
++WEIGHTS_PUSH_TOTAL_S = 30 * 60  # hx-t22: the background weights pusher ran unbounded (capped=False) until 2026-12-02 22:42Z
++WDL = [float("inf")]           # absolute time after which the background weights pusher stops retrying
+ PULL_MARGIN_S = 60        # R-16: pod->box->VPS pulls on the main thread never run past deadline - this
+ GUARD = [None]            # the PodGuard thread (None for --local-pull-test)
+ CLOSE_S = 8 * 60          # stop the pipeline this long before the deadline to archive the last seed and terminate
+@@ -165,7 +169,10 @@
+         if capped:
+             if g is not None and g.remaining(PULL_MARGIN_S) <= 0: raise PG.CapExceeded(f"cap reached before VPS pipe attempt {i + 1}")
+             r = csh(cmd, check=False, timeout=kw.get("timeout", 900))
+-        else: r = A.sh(cmd, check=False, **kw)
++        else:
++            left = WDL[0] - time.time()
++            if left <= 0: raise RuntimeError(f"weights push total time {WEIGHTS_PUSH_TOTAL_S} s spent before attempt {i + 1}")
++            r = A.sh(cmd, check=False, timeout=min(kw.get("timeout", 900), left))
+         if r.returncode == 0: return r
+         log(f"VPS pipe retry {i + 1}/4 rc={r.returncode}:", r.stderr[-160:].replace("\n", " "))
+         back = 30 * 2 ** i
+@@ -174,6 +181,15 @@
+     raise RuntimeError(f"VPS pipe failed 5x: {cmd[:120]}")
+ 
+ 
++def pod_cost(rate, t0, t_end, t_gone, deadline, bal0, bal1):
++    """Pod cost and ledger flag. Normal: max(rate x minutes to t_end, balance delta), as before.
++    Late gone (hx-t22): the guard saw the pod gone after deadline + GONE_LATE_MARGIN_S, so t_end overstates the pod's life;
++    bill the balance delta (never negative) and flag the row."""
++    if t_gone is not None and t_gone > deadline + GONE_LATE_MARGIN_S:
++        return max(0.0, bal0 - bal1), f"; cost_basis:balance_delta gone_late gone_at={time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(t_gone))}"
++    return max(rate * (t_end - t0) / 3600, bal0 - bal1), ""
++
++
+ def rstatus(pid):
+     """rp.status with retry: a transient SSL EOF on the status poll failed hx-t2 (t227u) 30 s after create."""
+     for i in range(6):
+@@ -300,7 +316,7 @@
+                 log(f"WEIGHTS {R} -> VPS sha256sum -c {'OK' if WDONE[R] else 'FAILED'}")
+             elif STOPW[0]: return
+             else: time.sleep(5)
+-    STOPW = [False]; wt = threading.Thread(target=weights_pusher, daemon=True); wt.start()
++    STOPW = [False]; WDL[0] = deadline + WEIGHTS_PUSH_TOTAL_S; wt = threading.Thread(target=weights_pusher, daemon=True); wt.start()
+     if a.attach:   # R-25 item 8: a seed whose SHA256SUMS and SHA256SUMS.weights both pass a fresh VPS sha256sum -c is already pulled
+         for sd in seeds:
+             R = f"hx-s{sd}"
+@@ -422,18 +438,20 @@
+         try: rpods = A.rest_pods()
+         except Exception as e: rpods = f"rest error {repr(e)[:100]}"
+         bal1 = A.balance()["clientBalance"]; t_end = t_gone or t1   # R-16: bill to the moment the pod was seen gone, not to the driver's own wall clock (hx-t16: $3.752 vs $1.60 real)
+-        cost = max(rate * (t_end - t0) / 3600, bal0 - bal1)
++        cost, cost_flag = pod_cost(rate, t0, t_end, t_gone, deadline, bal0, bal1)
++        if cost_flag: log(f"COST BASIS: guard saw the pod gone after deadline + {GONE_LATE_MARGIN_S // 60} min; billed by balance delta ${cost:.3f}{cost_flag}")
+         log(f"TERMINATED {pid} pod_list_after(gql)={allp} rest={rpods} minutes={(t_end-t0)/60:.1f} driver_minutes={(t1-t0)/60:.1f} balance {bal0:.3f}->{bal1:.3f} cost=${cost:.3f}"
+             + (f" terminate_after_failure={(t1 - t_fail)/60:.1f}min" if t_fail else ""))
+         row = "\t".join(str(x) for x in [NAME, pid, GPU, rate, time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t0)),
+             time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(t1)), f"{bal0:.3f}", f"{bal1:.3f}", f"{cost:.3f}",
+-            f"headext {a.label} (t228u, eager, vol {a.volume_id}) seeds {a.seeds} data-v10 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}"])
++            f"headext {a.label} (t228u, eager, vol {a.volume_id}) seeds {a.seeds} data-v10 25 heads; seeds_archived:{len(pulled)} failure:{bool(res.get('failure'))}{cost_flag}"])
+         cvps(f"echo {shlex.quote(row)} >> {A.LEDGER}", final=True)
+         tot = A.SPENT_BEFORE_LEDGER + A.ledger_spent()
+         out = {"pod": pid, "rate": rate, "cost": cost, "bal0": bal0, "bal1": bal1, "pod_list_after": allp, "rest_pods_after": rpods,
+                "cumulative": tot, "minutes": (t_end - t0) / 60, "driver_minutes": (t1 - t0) / 60, "pod_gone_at": t_gone, "signed": a.signed, "t0": t0, "t1": t1, **res}
+         json.dump(out, open(f"{ROOT}/result.json", "w"), indent=1, default=str)
+-        STOPW[0] = True; wt.join(timeout=3 * 3600)
++        STOPW[0] = True; WDL[0] = min(WDL[0], time.time() + WEIGHTS_PUSH_TOTAL_S); wt.join(timeout=WEIGHTS_PUSH_TOTAL_S + 120)
++        if wt.is_alive(): log(f"weights pusher still running after {WEIGHTS_PUSH_TOTAL_S} s; giving up (weights stay on the box copy)")
+         out["weights_vps_verified"] = WDONE; json.dump(out, open(f"{ROOT}/result.json", "w"), indent=1, default=str)
+         status(f"headext training {NAME} TERMINATED {pid} after {(t1-t0)/60:.1f} min; pods={len(allp)}; cost ${cost:.2f}; bal ${bal1:.2f}; "
+                f"cum ${tot:.2f}; seeds archived {len(pulled)}/{len(seeds)}; weights on VPS {sum(WDONE.values())}/{len(pulled)}")

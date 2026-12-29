@@ -1,0 +1,11 @@
+total 11785
+drwxrwxrwx 5 root root 3000162 Dec  1 12:58 .
+drwxrwxrwx 4 root root 3000324 Dec  1 13:39 ..
+-rw-rw-rw- 1 root root    4589 Dec  1 12:58 MANIFEST.sha256
+drwxrwxrwx 4 root root 3000157 Dec  1 12:58 keep
+drwxrwxrwx 2 root root 1056338 Dec  1 12:58 logs
+drwxrwxrwx 5 root root 2004602 Dec  1 12:54 out
+41
+0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9  MANIFEST.sha256
+S112_MANIFEST_PASS
+S112_SHA_FILES_PASS

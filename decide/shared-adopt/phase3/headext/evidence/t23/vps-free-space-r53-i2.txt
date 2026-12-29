@@ -1,0 +1,445 @@
+# R-53 instruction 2: VPS free-space check (read only; nothing deleted, nothing moved)
+UTC_START 2026-12-16T19:30:10Z
+== load average
+4.30 3.01 2.46 9/1366 2681130
+ 19:30:10 up 6 days,  4:48,  1 user,  load average: 4.30, 3.01, 2.46
+== df -h (filesystem holding /root/primitives-evaluator)
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  490G  452G   36G  93% /
+/dev/mapper/ubuntu--vg-ubuntu--lv 525176635392 485129908224 37903986688  93% /
+== df -h all
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  490G  452G   36G  93% /
+/dev/sda2                          2.0G  201M  1.6G  11% /boot
+== du -sh /root/primitives-evaluator/headext-20261102
+92G	/root/primitives-evaluator/headext-20261102
+== du -sh each directory directly under headext-20261102
+6.1M	/root/primitives-evaluator/headext-20261102/in-hx-a17
+380K	/root/primitives-evaluator/headext-20261102/out-hx-a17
+500K	/root/primitives-evaluator/headext-20261102/out-hx-a25
+9.1M	/root/primitives-evaluator/headext-20261102/out-hx-g1
+13M	/root/primitives-evaluator/headext-20261102/out-hx-g2
+836K	/root/primitives-evaluator/headext-20261102/out-hx-g3
+876K	/root/primitives-evaluator/headext-20261102/out-hx-g4
+20K	/root/primitives-evaluator/headext-20261102/out-hx-g5-audit
+76K	/root/primitives-evaluator/headext-20261102/out-hx-g5-audit-2
+1.1M	/root/primitives-evaluator/headext-20261102/out-hx-g5-gen
+68K	/root/primitives-evaluator/headext-20261102/out-hx-g5-seedcheck
+472K	/root/primitives-evaluator/headext-20261102/out-hx-g6-gen
+392K	/root/primitives-evaluator/headext-20261102/out-hx-g7-gen
+20K	/root/primitives-evaluator/headext-20261102/out-hx-g7x-gen
+100K	/root/primitives-evaluator/headext-20261102/out-hx-g7x-gen-2
+18M	/root/primitives-evaluator/headext-20261102/pack-v10
+16M	/root/primitives-evaluator/headext-20261102/pack-v10c
+22M	/root/primitives-evaluator/headext-20261102/pack-v10d
+19M	/root/primitives-evaluator/headext-20261102/pack-v10e
+14M	/root/primitives-evaluator/headext-20261102/pack-v10f
+14M	/root/primitives-evaluator/headext-20261102/pack-v10g
+14M	/root/primitives-evaluator/headext-20261102/pack-v10h
+19M	/root/primitives-evaluator/headext-20261102/pins-0c25984
+636K	/root/primitives-evaluator/headext-20261102/pins-g2-4e3fa57
+708K	/root/primitives-evaluator/headext-20261102/pins-t219-ab3476e
+772K	/root/primitives-evaluator/headext-20261102/pins-t220-07abe91
+64K	/root/primitives-evaluator/headext-20261102/post-g1
+5.8M	/root/primitives-evaluator/headext-20261102/set-t235
+71M	/root/primitives-evaluator/headext-20261102/train-hx-pulltest
+48K	/root/primitives-evaluator/headext-20261102/train-hx-t1
+8.2G	/root/primitives-evaluator/headext-20261102/train-hx-t10
+3.3G	/root/primitives-evaluator/headext-20261102/train-hx-t11
+4.9G	/root/primitives-evaluator/headext-20261102/train-hx-t12
+6.6G	/root/primitives-evaluator/headext-20261102/train-hx-t13
+1.7G	/root/primitives-evaluator/headext-20261102/train-hx-t14
+8.2G	/root/primitives-evaluator/headext-20261102/train-hx-t15
+6.6G	/root/primitives-evaluator/headext-20261102/train-hx-t16
+8.0K	/root/primitives-evaluator/headext-20261102/train-hx-t17
+1.7G	/root/primitives-evaluator/headext-20261102/train-hx-t18
+6.6G	/root/primitives-evaluator/headext-20261102/train-hx-t19
+8.0K	/root/primitives-evaluator/headext-20261102/train-hx-t2
+1.7G	/root/primitives-evaluator/headext-20261102/train-hx-t20
+3.3G	/root/primitives-evaluator/headext-20261102/train-hx-t21
+3.3G	/root/primitives-evaluator/headext-20261102/train-hx-t22
+3.3G	/root/primitives-evaluator/headext-20261102/train-hx-t23
+16K	/root/primitives-evaluator/headext-20261102/train-hx-t3
+48K	/root/primitives-evaluator/headext-20261102/train-hx-t4
+8.2G	/root/primitives-evaluator/headext-20261102/train-hx-t5
+8.2G	/root/primitives-evaluator/headext-20261102/train-hx-t6
+8.2G	/root/primitives-evaluator/headext-20261102/train-hx-t7
+6.5G	/root/primitives-evaluator/headext-20261102/train-hx-t8
+1.7G	/root/primitives-evaluator/headext-20261102/train-hx-t9
+60K	/root/primitives-evaluator/headext-20261102/vgrun-filter-g7-plus-g7x
+1.8M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10b-1
+1.8M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10b-2
+1.8M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10c-1
+1.8M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10c-2
+1.9M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10d-1
+1.9M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10d-2
+1.9M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10e-1
+1.9M	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10e-2
+60K	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10f-1
+60K	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10f-2
+60K	/root/primitives-evaluator/headext-20261102/vgrun-pack-v10g-1
+7.2M	/root/primitives-evaluator/headext-20261102/work-t219
+7.4M	/root/primitives-evaluator/headext-20261102/work-t220
+== du -sh files directly under headext-20261102 (for completeness)
+== five largest directories directly under /
+371G	/root/
+64G	/home/
+5.2G	/usr/
+4.6G	/tmp/
+4.0G	/var/
+== five largest directories directly under /root
+315G	/root/primitives-evaluator/
+44G	/root/cold-storage/
+6.9G	/root/inference-advocate/
+6.2G	/root/inference-advocate-dev/
+137M	/root/gh-runner-dist/
+== ledger tail
+hx-t21	mo85fsqkv75bjm	NVIDIA GeForce RTX 4090	0.89	2026-12-01T11:36:16+0000	2026-12-01T12:06:53+0000	34.799	34.339	0.460	headext training pod (t228u, eager, vol jq8pseh4f0) seeds 110 111 data-v10 25 heads; seeds_archived:2 failure:False
+hx-t22	2tq1wdmn483qo6	NVIDIA GeForce RTX 4090	0.89	2026-12-01T12:11:00+0000	2026-12-01T22:35:03+0000	34.339	32.734	9.234	headext training pod (t228u, eager, vol jq8pseh4f0) seeds 112 113 data-v10 25 heads; seeds_archived:1 failure:True
+hx-t22-s113-inspect	qz2zh4dfk8zm61	NVIDIA GeForce RTX 4090	0.89	2026-12-16T17:36:11+0000	2026-12-16T17:37:27+0000	28.749	28.749	0.018	headext s113 inspection pod (R-51 instruction 2; read-only on vol jq8pseh4f0); s113_copied:False; error:False
+hx-t22-s113-copy	pab7urodalsuf6	NVIDIA GeForce RTX 4090	0.89	2026-12-16T18:31:45+0000	2026-12-16T18:34:38+0000	28.720	28.720	0.042	headext s113 copy pod (R-52 instruction 2; read-only on vol jq8pseh4f0); s113_copied_box_verified:True; error:False
+hx-t23	rfosdxpa8uxsuw	NVIDIA GeForce RTX 4090	0.89	2026-12-16T18:46:43+0000	2026-12-16T19:27:04+0000	28.679	28.075	0.605	headext training pod (t228u, eager, vol jq8pseh4f0) seeds 114 115 data-v10 25 heads; seeds_archived:2 failure:False
+== VPS sums file hashes
+vps hx-s114 SHA256SUMS 5311b56db7c27f2e
+vps hx-s114 SHA256SUMS.weights ccbc56e9c21bcbd6
+vps hx-s115 SHA256SUMS f53b55372622ed5b
+vps hx-s115 SHA256SUMS.weights 1246f26276d3b651
+UTC_END 2026-12-16T19:31:49Z
+
+# Additional read-only placement checks (not required by the instruction; nothing deleted, nothing moved)
+UTC 2026-12-16T19:32:08Z
+== directories directly under /root/primitives-evaluator
+185G	/root/primitives-evaluator/decide-2026-10-13/
+92G	/root/primitives-evaluator/headext-20261102/
+22G	/root/primitives-evaluator/decide-2026-10-06/
+9.5G	/root/primitives-evaluator/hf-verify-avg-f05-s14/
+5.7G	/root/primitives-evaluator/box-leftovers-20261103/
+3.2G	/root/primitives-evaluator/decide-2026-10-05/
+1.0G	/root/primitives-evaluator/demo-switch/
+100M	/root/primitives-evaluator/cert-cycle5-20261130/
+75M	/root/primitives-evaluator/v3-collect-20261101/
+45M	/root/primitives-evaluator/v3-xside-20261101/
+33M	/root/primitives-evaluator/v3-main-20261130-reseal/
+33M	/root/primitives-evaluator/headext-cycle6-20261130/
+== directories directly under /home
+35G	/home/ghrunner/
+29G	/home/aashish/
+1.3G	/home/interns/
+1.1G	/home/justin/
+48K	/home/himalogic/
+28K	/home/edvdeployprod/
+28K	/home/edvdeployclear/
+28K	/home/edvdeploy/
+== regular files >= 300M changed (ctime) or modified since 2026-12-16 17:00 UTC, with mtime/ctime
+2026-12-01T13:26:09.0000000000Z mtime | 2026-12-16T18:40:33.1141468990Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113/keep/hx-s113-final/model.safetensors
+2026-12-01T13:37:31.0000000000Z mtime | 2026-12-16T18:43:57.3020265030Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/model.safetensors
+2026-12-16T18:54:41.0000000000Z mtime | 2026-12-16T19:17:00.7388353270Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t23/hx-s114/keep/hx-s114-final/model.safetensors
+2026-12-16T18:57:49.0000000000Z mtime | 2026-12-16T19:19:40.0480483210Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t23/hx-s114/keep/avg-hx-s114-ge2.0/model.safetensors
+2026-12-16T19:05:44.0000000000Z mtime | 2026-12-16T19:26:36.9634034830Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t23/hx-s115/keep/hx-s115-final/model.safetensors
+2026-12-16T19:08:47.0000000000Z mtime | 2026-12-16T19:22:58.3686532470Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t23/hx-s115/keep/avg-hx-s115-ge2.0/model.safetensors
+== directories modified since 2026-12-16 17:30 UTC (depth<=4)
+2026-12-16T19:29:24.4084853000Z /tmp/go-build1617153418/b1092
+2026-12-16T19:29:24.5134852480Z /tmp/go-build1617153418/b1093
+2026-12-16T19:29:24.5224852440Z /tmp/go-build1617153418/b1094
+2026-12-16T19:29:24.5704852200Z /tmp/go-build1617153418/b1097
+2026-12-16T19:29:24.6534851790Z /tmp/go-build1617153418/b1096
+2026-12-16T19:29:24.6814851650Z /tmp/go-build1617153418/b1098
+2026-12-16T19:29:24.7814851150Z /tmp/go-build1617153418/b1095
+2026-12-16T19:29:24.9374850380Z /tmp/go-build1617153418/b1089
+2026-12-16T19:29:24.9574850280Z /tmp/go-build1617153418/b1099
+2026-12-16T19:29:25.0334849900Z /tmp/go-build1617153418/b1100
+2026-12-16T19:29:25.0514849800Z /tmp/go-build1617153418/b1103
+2026-12-16T19:29:25.0914849600Z /tmp/go-build1617153418/b1104
+2026-12-16T19:29:26.1554844190Z /tmp/go-build1617153418/b1102
+2026-12-16T19:29:26.1784844080Z /tmp/go-build1617153418/b1106
+2026-12-16T19:29:26.1934844000Z /tmp/go-build1617153418/b1107
+2026-12-16T19:29:26.2824843540Z /tmp/go-build1617153418/b1108
+2026-12-16T19:29:26.8304840700Z /tmp/go-build1617153418/b1110
+2026-12-16T19:29:26.9244840220Z /tmp/go-build1617153418/b1111
+2026-12-16T19:29:27.1144839230Z /tmp/go-build1617153418/b1112
+2026-12-16T19:29:27.5294837030Z /tmp/go-build1617153418/b1109
+2026-12-16T19:29:27.6124836590Z /tmp/go-build1617153418/b1113
+2026-12-16T19:29:27.6254836520Z /tmp/go-build1617153418/b1114
+2026-12-16T19:29:27.6534836370Z /tmp/go-build1617153418/b1116
+2026-12-16T19:29:27.7064836100Z /tmp/go-build1617153418/b1117
+2026-12-16T19:29:27.7264835990Z /tmp/go-build1617153418/b1118
+2026-12-16T19:29:27.7384835930Z /tmp/go-build1617153418/b1121
+2026-12-16T19:29:27.7614835810Z /tmp/go-build1617153418/b1122
+2026-12-16T19:29:27.8124835540Z /tmp/go-build1617153418/b1120
+2026-12-16T19:29:27.8804835180Z /tmp/go-build1617153418/b1119
+2026-12-16T19:29:27.8904835130Z /tmp/go-build1617153418/b1125
+2026-12-16T19:29:27.9024835060Z /tmp/go-build1617153418/b1124
+2026-12-16T19:29:28.1584833700Z /tmp/go-build1617153418/b1126
+2026-12-16T19:29:28.1964833490Z /tmp/go-build1617153418/b1128
+2026-12-16T19:29:28.2104833420Z /tmp/go-build1617153418/b1129
+2026-12-16T19:29:28.2214833360Z /tmp/go-build1617153418/b1127
+2026-12-16T19:29:28.2464833220Z /tmp/go-build1617153418/b1123
+2026-12-16T19:29:28.2814833030Z /tmp/go-build1617153418/b1133
+2026-12-16T19:29:28.2874833000Z /tmp/go-build1617153418/b1134
+2026-12-16T19:29:28.3274832790Z /tmp/go-build1617153418/b1136
+2026-12-16T19:29:28.3814832500Z /tmp/go-build1617153418/b1135
+2026-12-16T19:29:28.4834831950Z /tmp/go-build1617153418/b1132
+2026-12-16T19:29:28.5224831740Z /tmp/go-build1617153418/b1138
+2026-12-16T19:29:28.6334831140Z /tmp/go-build1617153418/b1137
+2026-12-16T19:29:28.7064830750Z /tmp/go-build1617153418/b1131
+2026-12-16T19:29:28.8024830230Z /tmp/go-build1617153418/b1130
+2026-12-16T19:29:29.1264828480Z /tmp/go-build1617153418/b1115
+2026-12-16T19:29:29.1894828130Z /tmp/go-build1617153418/b1140
+2026-12-16T19:29:29.2414827840Z /tmp/go-build1617153418/b1141
+2026-12-16T19:29:29.3014827510Z /tmp/go-build1617153418/b1142
+2026-12-16T19:29:29.4144826900Z /tmp/go-build1617153418/b1139
+2026-12-16T19:29:29.4794826540Z /tmp/go-build1617153418/b1143
+2026-12-16T19:29:30.7944819250Z /tmp/go-build1617153418/b1105
+2026-12-16T19:29:31.0474817830Z /tmp/go-build1617153418/b1101
+2026-12-16T19:29:31.7084814060Z /tmp/go-build1617153418/b915
+2026-12-16T19:29:31.9224812840Z /tmp/probo-e2e-3918990592
+2026-12-16T19:30:17.4234447790Z /var/lib/secwatch
+2026-12-16T19:30:17.4414447610Z /var/tmp
+2026-12-16T19:31:46.7103176770Z /home/ghrunner/.npm/_logs
+2026-12-16T19:32:07.4552786430Z /run
+2026-12-16T19:33:51.1820366950Z /tmp
+== open deleted files holding space >= 100M
+2199023255552 /memfd:doublemapper (deleted) pid=2680630 cmd=/home/ghrunner/runners/r1/bin/Runner.Worker spawnclient 159 164 
+2199023255552 /memfd:doublemapper (deleted) pid=2670773 cmd=/home/ghrunner/runners/r2/bin/Runner.Worker spawnclient 161 164 
+2199023255552 /memfd:doublemapper (deleted) pid=1872867 cmd=/home/ghrunner/runners/r2/bin/Runner.Listener run 
+2199023255552 /memfd:doublemapper (deleted) pid=1872843 cmd=/home/ghrunner/runners/r1/bin/Runner.Listener run 
+== UTC end 2026-12-16T19:34:30Z
+
+UTC 2026-12-16T19:34:43Z
+== /tmp entries by size (top 10)
+1.2G	/tmp/go-build637125400
+1.2G	/tmp/go-build138994989
+882M	/tmp/go-build2752959151
+202M	/tmp/go-build1268798651
+141M	/tmp/go-build1916427924
+115M	/tmp/go-build922704863
+115M	/tmp/go-build465469017
+115M	/tmp/go-build2161300307
+115M	/tmp/go-build2149366963
+114M	/tmp/go-build2571775095
+== go-build dirs in /tmp: count and total
+19
+4.5G	total
+== /home/ghrunner subdirs
+24G	/home/ghrunner/runners
+9.1G	/home/ghrunner/.local
+1.1G	/home/ghrunner/.npm
+678M	/home/ghrunner/.bun
+617M	/home/ghrunner/.cache
+40M	/home/ghrunner/golangci-lint-2.14.0-linux-amd64
+6.7M	/home/ghrunner/go
+604K	/home/ghrunner/.config
+== files >= 50M with ctime between 18:00 and 18:50 UTC today
+2026-12-16T18:40:33.1141468990Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113/keep/hx-s113-final/model.safetensors
+2026-12-16T18:43:57.3020265030Z ctime | 842389130 | /root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113/keep/avg-hx-s113-ge2.0/model.safetensors
+== count and total size of ALL files with ctime between 18:25 and 18:50 UTC, by top-level dir (depth 3 grouping)
+      68 entries   1740944730 bytes /root/primitives-evaluator/headext-20261102
+      43 entries      3563138 bytes /home/ghrunner/runners
+       9 entries         1158 bytes /home/ghrunner/.cache
+       4 entries        89448 bytes /tmp/node-compile-cache/v24.19.0-x64-cf738c9d-990
+       3 entries     19334450 bytes /home/ghrunner/.local
+       1 entries     16213136 bytes /tmp/shellcheck-v0.11.0/shellcheck
+       1 entries      3117218 bytes /tmp/shfmt/
+       1 entries      2559196 bytes /tmp/shellcheck.tar.xz/
+       1 entries        35149 bytes /tmp/shellcheck-v0.11.0/LICENSE.txt
+       1 entries         4589 bytes /tmp/r52-MANIFEST-hx-s113.sha256/
+       1 entries         4096 bytes /tmp/shellcheck-v0.11.0/
+       1 entries         2374 bytes /tmp/shellcheck-v0.11.0/README.txt
+== docker?
+no docker or no access
+== lvm snapshots?
+  LV        VG        Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  ubuntu-lv ubuntu-vg -wi-ao---- 497.99g                                                    
+UTC end 2026-12-16T19:35:04Z
+
+UTC 2026-12-16T19:35:15Z
+/dev/mapper/ubuntu--vg-ubuntu--lv 525176635392 487006244864 36027650048  94% /
+/dev/mapper/ubuntu--vg-ubuntu--lv  490G  454G   34G  94% /
+== /tmp total and go-build dirs with mtimes
+4.6G	/tmp
+4.0K 2026-12-14 07:43:18 /tmp/go-build2050944373
+115M 2026-12-14 07:45:46 /tmp/go-build2149366963
+16K 2026-12-14 07:45:48 /tmp/go-build1952520291
+1.2G 2026-12-14 09:30:40 /tmp/go-build637125400
+1.2G 2026-12-14 18:57:57 /tmp/go-build138994989
+4.0K 2026-12-15 14:11:01 /tmp/go-build2178555800
+4.0K 2026-12-15 14:11:01 /tmp/go-build853384790
+114M 2026-12-15 14:11:42 /tmp/go-build2571775095
+115M 2026-12-15 14:11:42 /tmp/go-build465469017
+882M 2026-12-16 04:03:17 /tmp/go-build2752959151
+115M 2026-12-16 06:33:27 /tmp/go-build922704863
+115M 2026-12-16 06:33:29 /tmp/go-build2161300307
+113M 2026-12-16 12:31:02 /tmp/go-build1649531635
+113M 2026-12-16 12:31:02 /tmp/go-build3070021957
+42M 2026-12-16 15:54:33 /tmp/go-build1638138186
+202M 2026-12-16 15:55:08 /tmp/go-build1268798651
+141M 2026-12-16 15:55:08 /tmp/go-build1916427924
+13M 2026-12-16 19:28:53 /tmp/go-build740961073
+102M 2026-12-16 19:29:22 /tmp/go-build1617153418
+== entries changed (ctime) since 18:50 UTC grouped by depth-3 dir, top 15 by bytes
+  255516 entries   9341803238 bytes /home/ghrunner/runners
+   63689 entries     54572353 bytes /home/ghrunner/.cache
+    8104 entries    613532685 bytes /home/ghrunner/.local
+    6716 entries    693012561 bytes /home/ghrunner/.npm
+     143 entries   3481944058 bytes /root/primitives-evaluator/headext-20261102
+      43 entries     30787263 bytes /var/log/apache2
+      11 entries        41686 bytes /tmp/go-build1617153418/b196
+       9 entries       147456 bytes /home/ghrunner/.config
+       8 entries        19786 bytes /tmp/go-build1617153418/b264
+       7 entries     18474904 bytes /tmp/go-build1617153418/b1115
+       7 entries      1950125 bytes /tmp/go-build1617153418/b974
+       7 entries       602967 bytes /tmp/go-build1617153418/b777
+       7 entries       190163 bytes /tmp/go-build1617153418/b1121
+       7 entries        15579 bytes /tmp/go-build1617153418/b200
+       6 entries     58338854 bytes /tmp/go-build1617153418/b914
+== runners dirs
+12G	/home/ghrunner/runners/r2/
+6.5G	/home/ghrunner/runners/r1/
+5.5G	/home/ghrunner/runners/r3/
+-- /home/ghrunner/runners/r1/_work
+3.4G	/home/ghrunner/runners/r1/_work/_tool
+1.8G	/home/ghrunner/runners/r1/_work/probo
+686M	/home/ghrunner/runners/r1/_work/compliance
+110M	/home/ghrunner/runners/r1/_work/_actions
+32M	/home/ghrunner/runners/r1/_work/Edverity-Website
+-- /home/ghrunner/runners/r2/_work
+7.2G	/home/ghrunner/runners/r2/_work/_temp
+3.2G	/home/ghrunner/runners/r2/_work/_tool
+257M	/home/ghrunner/runners/r2/_work/probo
+133M	/home/ghrunner/runners/r2/_work/_actions
+73M	/home/ghrunner/runners/r2/_work/compliance
+-- /home/ghrunner/runners/r3/_work
+4.6G	/home/ghrunner/runners/r3/_work/_temp
+283M	/home/ghrunner/runners/r3/_work/_tool
+118M	/home/ghrunner/runners/r3/_work/_actions
+105M	/home/ghrunner/runners/r3/_work/probo
+16K	/home/ghrunner/runners/r3/_work/_PipelineMapping
+== running processes (top by rss)
+    PID USER         ELAPSED   RSS CMD
+2673222 ghrunner       06:40 677864 java -Dkc.config.built=true -Djava.util.concurrent.ForkJoinPool.common.threadFactory=io.quarkus.bootstrap.forkjoin.QuarkusFo
+  37121 root      3-13:21:02 649012 node /root/inference-advocate/packages/daemon/dist/server.js
+  37134 root      3-13:21:02 537704 node /root/inference-advocate-dev/packages/daemon/dist/server.js
+2674212 559223         06:38 242496 grafana server --homepath=/usr/share/grafana --config=/etc/grafana/grafana.ini --packaging=docker cfg:default.log.mode=conso
+2680630 ghrunner       05:35 180460 /home/ghrunner/runners/r1/bin/Runner.Worker spawnclient 159 164
+2679988 ghrunner       05:56 179416 /home/ghrunner/runners/r2/_work/probo/probo/bin/probod -cfg-file /tmp/probo-e2e-3918990592/probod.yml -format pretty
+2710573 ghrunner       00:00 178464 node /home/ghrunner/runners/r1/_work/probo/probo/node_modules/.bin/eslint --concurrency off eslint.config.mjs packages/autom
+1757702 ghrunner  1-08:18:04 153532 slirp4netns --mtu 65520 -r 3 --disable-host-loopback --enable-seccomp --userns-path=/proc/1757655/ns/user --netns-type=path 
+2670773 ghrunner       10:51 129900 /home/ghrunner/runners/r2/bin/Runner.Worker spawnclient 161 164
+  36951 aipace    3-13:21:03 121072 /usr/bin/node --import tsx src/server.ts
+1757715 ghrunner  1-08:18:04 116560 dockerd
+UTC end 2026-12-16T19:35:28Z
+
+# Resample
+2026-12-16T19:35:36Z
+/dev/mapper/ubuntu--vg-ubuntu--lv  490G  454G   34G  94% /
+6.0G	/home/ghrunner/runners/r1/_work
+11G	/home/ghrunner/runners/r2/_work
+5.1G	/home/ghrunner/runners/r3/_work
+9.2G	/home/ghrunner/.local
+92G	/root/primitives-evaluator/headext-20261102
+4.6G	/tmp
+/home/ghrunner/runners/r2/_work/_temp:
+total 116
+drwxr-xr-x   9 ghrunner ghrunner  4096 2026-12-16 19:28:52.814495595 +0000 .
+drwxr-xr-x   8 ghrunner ghrunner  4096 2026-12-16 19:24:38.969106639 +0000 ..
+-rw-r--r--   1 ghrunner ghrunner   194 2026-12-16 19:28:52.814495595 +0000 1b27841e-69a2-49d0-96e2-96da97ac75a5.sh
+-rw-r--r--   1 ghrunner ghrunner   140 2026-12-16 19:24:59.037173630 +0000 258807dd-853b-4821-9f07-4ba4cb113e04.sh
+-rw-r--r--   1 ghrunner ghrunner   198 2026-12-16 19:28:50.779495883 +0000 30d3e913-52e5-4693-8eb2-684b2ec80e73.sh
+-rw-r--r--   1 ghrunner ghrunner    19 2026-12-16 19:28:35.977496568 +0000 38f772c3-4e42-4ed9-b60c-a80bab955b54.sh
+-rw-r--r--   1 ghrunner ghrunner    13 2026-12-16 19:28:44.028496505 +0000 3ae6d5ff-81d4-4051-965b-86c502361e80.sh
+-rw-r--r--   1 ghrunner ghrunner   952 2026-12-16 19:28:50.008495981 +0000 43381c03-1eb0-4cd3-90fe-d5c7fcd5ccc9.sh
+-rw-r--r--   1 ghrunner ghrunner   354 2026-12-16 19:28:41.957496592 +0000 57f368d7-ee18-4a4f-bec0-270857238857.sh
+-rw-r--r--   1 ghrunner ghrunner    13 2026-12-16 19:28:50.557495911 +0000 81f203ea-1c18-4b38-9913-69a1318b8311.sh
+-rw-r--r--   1 ghrunner ghrunner   442 2026-12-16 19:28:41.944496592 +0000 86d72fdc-f03e-46eb-ac51-6e90abd2dd5c.sh
+-rw-r--r--   1 ghrunner ghrunner   399 2026-12-16 19:24:56.540165686 +0000 9e698624-3bda-4645-9440-c25dd57f9ce8.sh
+drwxr-xr-x   2 ghrunner ghrunner  4096 2026-12-16 19:24:56.447165387 +0000 _github_workflow
+drwxr-xr-x   2 ghrunner ghrunner 20480 2026-12-16 19:28:52.809495595 +0000 _runner_file_commands
+-rw-r--r--   1 ghrunner ghrunner   216 2026-12-16 19:28:50.764495884 +0000 a421eea3-00d5-4d34-afce-7c2a6404e0c9.sh
+-rw-r--r--   1 ghrunner ghrunner    19 2026-12-16 19:28:41.731496598 +0000 bae57a20-68c6-4085-88b2-21a29f13c118.sh
+drwxr-xr-x   2 ghrunner ghrunner  4096 2026-12-16 19:28:14.188492951 +0000 ccb49c18-c0c7-4186-b21d-842ddbe838e0
+-rw-r--r--   1 ghrunner ghrunner    15 2026-12-16 19:28:14.422493019 +0000 d37d4686-e390-468b-bc32-5ff68f73654e.sh
+drwx------   2 ghrunner ghrunner  4096 2026-12-16 19:28:36.159496575 +0000 docker-actions-toolkit-7GPyYf
+-rw-r--r--   1 ghrunner ghrunner   223 2026-12-16 19:28:36.454496584 +0000 eccdbe1d-5932-4f81-b7cd-abbbb0e046be.sh
+-rw-r--r--   1 ghrunner ghrunner   590 2026-12-16 19:24:58.556172107 +0000 git-credentials-889219b9-b46a-4192-821c-b116df88e2dc.config
+drwxr-xr-x 258 ghrunner ghrunner  4096 2026-12-16 14:33:47.428332779 +0000 go-build
+drwxr-xr-x  24 ghrunner ghrunner  4096 2026-12-16 14:33:42.082369314 +0000 go-mod
+drwxr-xr-x   2 ghrunner ghrunner  4096 2026-12-16 19:28:41.696496598 +0000 mkcert-ca
+
+/home/ghrunner/runners/r3/_work/_temp:
+total 15216
+drwxr-xr-x   6 ghrunner ghrunner     4096 2026-12-14 07:45:59.990982499 +0000 .
+2.66 2.90 2.56 2/1343 2711001
+
+# Monitor samples (df avail and directory sizes, about every 2 min)
+UTC 2026-12-16T19:35:47Z avail_bytes=36005916672 34G load=2.49 2.85 2.55
+  6079M /home/ghrunner/runners/r1/_work
+  11062M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9329M /home/ghrunner/.local
+  1080M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4708M /tmp
+  44822M /root/cold-storage
+    local: 9294M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest
+UTC 2026-12-16T19:37:33Z avail_bytes=37339271168 35G load=1.09 2.23 2.36
+  4361M /home/ghrunner/runners/r1/_work
+  11062M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9383M /home/ghrunner/.local
+  1080M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4708M /tmp
+  44822M /root/cold-storage
+    local: 9349M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest
+UTC 2026-12-16T19:39:42Z avail_bytes=36367396864 34G load=2.38 2.20 2.32
+  6156M /home/ghrunner/runners/r1/_work
+  6879M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9018M /home/ghrunner/.local
+  1080M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4595M /tmp
+  44822M /root/cold-storage
+    local: 8982M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest
+UTC 2026-12-16T19:41:51Z avail_bytes=44371038208 42G load=1.44 1.92 2.20
+  4368M /home/ghrunner/runners/r1/_work
+  5220M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9018M /home/ghrunner/.local
+  1092M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4595M /tmp
+  44822M /root/cold-storage
+    local: 8982M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest
+UTC 2026-12-16T19:43:47Z avail_bytes=44100317184 42G load=1.22 1.80 2.13
+  4626M /home/ghrunner/runners/r1/_work
+  5220M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9018M /home/ghrunner/.local
+  1080M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4595M /tmp
+  44822M /root/cold-storage
+    local: 8982M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest
+UTC 2026-12-16T19:45:36Z avail_bytes=42892230656 40G load=0.71 1.37 1.93
+  5778M /home/ghrunner/runners/r1/_work
+  5220M /home/ghrunner/runners/r2/_work
+  5191M /home/ghrunner/runners/r3/_work
+  9018M /home/ghrunner/.local
+  1080M /home/ghrunner/.npm
+  321954M /root/primitives-evaluator
+  4595M /tmp
+  44822M /root/cold-storage
+    local: 8982M	/home/ghrunner/.local/share/docker
+    local: 9M	/home/ghrunner/.local/share/gh
+    local: 1M	/home/ghrunner/.local/share/vitest

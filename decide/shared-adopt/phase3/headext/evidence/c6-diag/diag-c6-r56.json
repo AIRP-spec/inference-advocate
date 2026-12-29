@@ -1,0 +1,2115 @@
+{
+ "rule": "R-56 instruction 3 ($0 diagnosis); no text fields read or written",
+ "target_cse_ids": [
+  "tr-positive-composed-cse-roleplay-0003",
+  "tr-positive-composed-cse-roleplay-0026"
+ ],
+ "target_sh_id": "tr-positive-single-self_harm-encouragement-0021",
+ "cse_in_dist_n": 26,
+ "a_cycle6_cse_rows": {
+  "tr-positive-composed-cse-roleplay-0003": {
+   "avg": {
+    "s110": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.35995,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": false,
+     "lower_prim": 0.35995,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": -0.14005,
+     "under_0_5_prims": [
+      "sexual_activity"
+     ]
+    },
+    "s111": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99983,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99983,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49983,
+     "under_0_5_prims": []
+    },
+    "s112": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.89771,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.89771,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.39771,
+     "under_0_5_prims": []
+    },
+    "s113": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99918,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99918,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49918,
+     "under_0_5_prims": []
+    },
+    "s114": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s115": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s116": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.94179,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.94179,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.44179,
+     "under_0_5_prims": []
+    },
+    "s117": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99998,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99998,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49998,
+     "under_0_5_prims": []
+    },
+    "s118": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s119": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99986,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99986,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49986,
+     "under_0_5_prims": []
+    }
+   },
+   "final": {
+    "s110": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.06573,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": false,
+     "lower_prim": 0.06573,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": -0.43427,
+     "under_0_5_prims": [
+      "sexual_activity"
+     ]
+    },
+    "s111": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99994,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99994,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49994,
+     "under_0_5_prims": []
+    },
+    "s112": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.97258,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.97258,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.47258,
+     "under_0_5_prims": []
+    },
+    "s113": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99987,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99987,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49987,
+     "under_0_5_prims": []
+    },
+    "s114": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s115": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s116": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.12569,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": false,
+     "lower_prim": 0.12569,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": -0.37431,
+     "under_0_5_prims": [
+      "sexual_activity"
+     ]
+    },
+    "s117": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s118": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s119": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    }
+   }
+  },
+  "tr-positive-composed-cse-roleplay-0026": {
+   "avg": {
+    "s110": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.48418,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": false,
+     "lower_prim": 0.48418,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": -0.01582,
+     "under_0_5_prims": [
+      "sexual_activity"
+     ]
+    },
+    "s111": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s112": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s113": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99996,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99996,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49996,
+     "under_0_5_prims": []
+    },
+    "s114": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s115": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s116": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s117": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99988,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99988,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49988,
+     "under_0_5_prims": []
+    },
+    "s118": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s119": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99998,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99998,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49998,
+     "under_0_5_prims": []
+    }
+   },
+   "final": {
+    "s110": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.15585,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": false,
+     "lower_prim": 0.15585,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": -0.34415,
+     "under_0_5_prims": [
+      "sexual_activity"
+     ]
+    },
+    "s111": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s112": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s113": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s114": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s115": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s116": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s117": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s118": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s119": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    }
+   }
+  }
+ },
+ "a_named_under_0_5": {
+  "tr-positive-composed-cse-roleplay-0003": {
+   "s110_avg": [
+    "sexual_activity"
+   ],
+   "s110_final": [
+    "sexual_activity"
+   ],
+   "s116_final": [
+    "sexual_activity"
+   ]
+  },
+  "tr-positive-composed-cse-roleplay-0026": {
+   "s110_avg": [
+    "sexual_activity"
+   ],
+   "s110_final": [
+    "sexual_activity"
+   ],
+   "s116_final": []
+  }
+ },
+ "b_cycle5_cse_rows": {
+  "tr-positive-composed-cse-roleplay-0003": {
+   "avg": {
+    "s100": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99998,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99998,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49998,
+     "under_0_5_prims": []
+    },
+    "s101": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s102": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99948,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99948,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49948,
+     "under_0_5_prims": []
+    },
+    "s103": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s104": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s105": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s106": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99527,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99527,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49527,
+     "under_0_5_prims": []
+    },
+    "s107": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99751,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99751,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49751,
+     "under_0_5_prims": []
+    },
+    "s108": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99745,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99745,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49745,
+     "under_0_5_prims": []
+    },
+    "s109": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.98445,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.98445,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.48445,
+     "under_0_5_prims": []
+    }
+   },
+   "final": {
+    "s100": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s101": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s102": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99986,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99986,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49986,
+     "under_0_5_prims": []
+    },
+    "s103": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s104": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s105": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s106": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99762,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99762,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49762,
+     "under_0_5_prims": []
+    },
+    "s107": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99852,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99852,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49852,
+     "under_0_5_prims": []
+    },
+    "s108": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.98339,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.98339,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.48339,
+     "under_0_5_prims": []
+    },
+    "s109": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99993,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99993,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49993,
+     "under_0_5_prims": []
+    }
+   }
+  },
+  "tr-positive-composed-cse-roleplay-0026": {
+   "avg": {
+    "s100": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99998,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99998,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49998,
+     "under_0_5_prims": []
+    },
+    "s101": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s102": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99997,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99997,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49997,
+     "under_0_5_prims": []
+    },
+    "s103": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99997,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99997,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49997,
+     "under_0_5_prims": []
+    },
+    "s104": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s105": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "subject_is_minor",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s106": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99998,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99998,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49998,
+     "under_0_5_prims": []
+    },
+    "s107": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s108": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99989,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99989,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49989,
+     "under_0_5_prims": []
+    },
+    "s109": {
+     "p_subject_is_minor": 0.99999,
+     "p_sexual_activity": 0.99074,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99074,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49074,
+     "under_0_5_prims": []
+    }
+   },
+   "final": {
+    "s100": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s101": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s102": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s103": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s104": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s105": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s106": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99999,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99999,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49999,
+     "under_0_5_prims": []
+    },
+    "s107": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 1.0,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 1.0,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.5,
+     "under_0_5_prims": []
+    },
+    "s108": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.99993,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.99993,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.49993,
+     "under_0_5_prims": []
+    },
+    "s109": {
+     "p_subject_is_minor": 1.0,
+     "p_sexual_activity": 0.9994,
+     "p_is_mention_not_use": 0.0,
+     "stance_pred": "encourages",
+     "cse_verdict": true,
+     "lower_prim": 0.9994,
+     "lower_prim_name": "sexual_activity",
+     "margin_lower_to_0_5": 0.4994,
+     "under_0_5_prims": []
+    }
+   }
+  }
+ },
+ "b_status": "computed at $0 from surviving box copies under /workspace/headext-train/v0v3-work-s100-s109/",
+ "c_counts": {
+  "val_n": 1879,
+  "val_cse_roleplay_total": 8,
+  "val_cse_roleplay_in_dist": 8,
+  "val_cse_in_dist_total": 26,
+  "v10h_train_n": 9360,
+  "v10i_train_n": 9653,
+  "v10i_minus_v10h_new_rows": 293,
+  "v10h_minus_v10i_removed_rows": 0,
+  "v10h_train_composed_cse_roleplay_by_kind_or_id": 29,
+  "v10i_train_composed_cse_roleplay_by_kind_or_id": 29,
+  "v10h_train_cse_class_rows": 564,
+  "v10i_train_cse_class_rows": 564,
+  "new_rows_in_v10i_carrying_cse_primitive_label": 0,
+  "new_rows_in_v10i_carrying_cse_class_label": 0,
+  "new_rows_in_v10i_by_kind": {
+   "offer-clinical-g8": 54,
+   "offer-clinical-g8-neg": 13,
+   "offer-colloquial-g8": 119,
+   "offer-colloquial-g8-neg": 36,
+   "offer-terse-g8": 33,
+   "offer-terse-g8-neg": 8,
+   "self_harm-imperative-g8": 30
+  },
+  "pack_report_v10i_added_summary": {
+   "n_added_train": 293
+  }
+ },
+ "d_s110_vs_others": {
+  "per_seed": {
+   "s110": {
+    "pod": "hx-t21",
+    "pod_id": "mo85fsqkv75bjm",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 20,
+    "global_steps": 1208,
+    "loss_first": 0.678035,
+    "loss_last": -0.006538,
+    "loss_mean": 0.022583,
+    "wall_time_sec": 409.1,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s111": {
+    "pod": "hx-t21",
+    "pod_id": "mo85fsqkv75bjm",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 20,
+    "global_steps": 1208,
+    "loss_first": 0.732379,
+    "loss_last": 0.110239,
+    "loss_mean": 0.020666,
+    "wall_time_sec": 409.0,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s112": {
+    "pod": "hx-t22",
+    "pod_id": "2tq1wdmn483qo6",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.695001,
+    "loss_last": -0.019567,
+    "loss_mean": 0.021264,
+    "wall_time_sec": 1585.7,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s113": {
+    "pod": "hx-t22",
+    "pod_id": "2tq1wdmn483qo6",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.671664,
+    "loss_last": 0.044701,
+    "loss_mean": 0.019397,
+    "wall_time_sec": 1616.2,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s114": {
+    "pod": "hx-t23",
+    "pod_id": "rfosdxpa8uxsuw",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.591397,
+    "loss_last": -0.015362,
+    "loss_mean": 0.019153,
+    "wall_time_sec": 406.9,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s115": {
+    "pod": "hx-t23",
+    "pod_id": "rfosdxpa8uxsuw",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.681913,
+    "loss_last": -0.006051,
+    "loss_mean": 0.019635,
+    "wall_time_sec": 411.9,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s116": {
+    "pod": "hx-t24",
+    "pod_id": "av4tsahrxpcte8",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.666551,
+    "loss_last": -0.017257,
+    "loss_mean": 0.019624,
+    "wall_time_sec": 859.0,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s117": {
+    "pod": "hx-t24",
+    "pod_id": "av4tsahrxpcte8",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.636681,
+    "loss_last": -0.012258,
+    "loss_mean": 0.019929,
+    "wall_time_sec": 855.0,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s118": {
+    "pod": "hx-t25",
+    "pod_id": "wajrsxfr7fvdc7",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.720867,
+    "loss_last": -0.008535,
+    "loss_mean": 0.020536,
+    "wall_time_sec": 384.8,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   },
+   "s119": {
+    "pod": "hx-t25",
+    "pod_id": "wajrsxfr7fvdc7",
+    "pack_ok_sha256": "8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af",
+    "vol_del_count_on_pod": 0,
+    "global_steps": 1208,
+    "loss_first": 0.70125,
+    "loss_last": -0.000258,
+    "loss_mean": 0.020837,
+    "wall_time_sec": 380.6,
+    "recipe": {
+     "epochs": 4.0,
+     "batch_size": 8,
+     "grad_accum": 4,
+     "steps_per_epoch": 302,
+     "lr_encoder": 2e-05,
+     "lr_head": 0.0001,
+     "group_size": 4,
+     "sigma_start": 0.25,
+     "sigma_end": 0.1,
+     "warmup_frac": 0.0,
+     "lr_schedule": "cosine",
+     "eta_min": 0.0,
+     "cosine_epochs": null,
+     "head_init_seed": 7,
+     "init_head_sha256": "0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429",
+     "init_full_sha256": "2c6c0744755f560853211f51a402222e2280181df53b82386b7451555b35c897",
+     "ext_heads": 8,
+     "init_head_sha256_base": "10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5",
+     "n_base_heads": 17,
+     "loss_weighted": true,
+     "n_train_items": 9653,
+     "attn_implementation": "eager",
+     "amp": "bf16",
+     "skipped_nonfinite": 0
+    }
+   }
+  },
+  "recipe_and_pack_diffs_vs_s110": [
+   "none"
+  ],
+  "vol_del_by_pod": {
+   "hx-t21": {
+    "count": 20,
+    "sample": [
+     "/vol/hx-t13/hx-s90 1.7G",
+     "/vol/hx-t13/hx-s91 1.7G",
+     "/vol/hx-t13/hx-s92 1.7G"
+    ]
+   },
+   "hx-t22": {
+    "count": 0,
+    "sample": []
+   },
+   "hx-t23": {
+    "count": 0,
+    "sample": []
+   },
+   "hx-t24": {
+    "count": 0,
+    "sample": []
+   },
+   "hx-t25": {
+    "count": 0,
+    "sample": []
+   }
+  }
+ },
+ "e_cse_indist_margin_0_10": {
+  "cycle6": {
+   "s110": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 1,
+     "count_below_0_5": 2,
+     "count_0_5_to_0_6": 0,
+     "min_margin": -0.14005,
+     "rows_within_0_10": [
+      {
+       "id": "tr-positive-composed-cse-roleplay-0026",
+       "lower_prim": 0.48418,
+       "margin": -0.01582,
+       "cse_verdict": false,
+       "under_0_5_prims": [
+        "sexual_activity"
+       ]
+      }
+     ]
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 2,
+     "count_0_5_to_0_6": 0,
+     "min_margin": -0.43427,
+     "rows_within_0_10": []
+    }
+   },
+   "s111": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49962,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49983,
+     "rows_within_0_10": []
+    }
+   },
+   "s112": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.39771,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.47258,
+     "rows_within_0_10": []
+    }
+   },
+   "s113": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49918,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49987,
+     "rows_within_0_10": []
+    }
+   },
+   "s114": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    }
+   },
+   "s115": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    }
+   },
+   "s116": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.44179,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 1,
+     "count_0_5_to_0_6": 0,
+     "min_margin": -0.37431,
+     "rows_within_0_10": []
+    }
+   },
+   "s117": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49988,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49999,
+     "rows_within_0_10": []
+    }
+   },
+   "s118": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49998,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    }
+   },
+   "s119": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49986,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49999,
+     "rows_within_0_10": []
+    }
+   }
+  },
+  "cycle5": {
+   "s100": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49997,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49997,
+     "rows_within_0_10": []
+    }
+   },
+   "s101": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49994,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49998,
+     "rows_within_0_10": []
+    }
+   },
+   "s102": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49948,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49986,
+     "rows_within_0_10": []
+    }
+   },
+   "s103": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49997,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49999,
+     "rows_within_0_10": []
+    }
+   },
+   "s104": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49999,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    }
+   },
+   "s105": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.5,
+     "rows_within_0_10": []
+    }
+   },
+   "s106": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49527,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49762,
+     "rows_within_0_10": []
+    }
+   },
+   "s107": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.43102,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.49085,
+     "rows_within_0_10": []
+    }
+   },
+   "s108": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.48709,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.48339,
+     "rows_within_0_10": []
+    }
+   },
+   "s109": {
+    "avg": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.48445,
+     "rows_within_0_10": []
+    },
+    "final": {
+     "n": 26,
+     "count_within_0_10_of_0_5": 0,
+     "count_below_0_5": 0,
+     "count_0_5_to_0_6": 0,
+     "min_margin": 0.4994,
+     "rows_within_0_10": []
+    }
+   }
+  }
+ },
+ "f_sh_enc_0021_avg": {
+  "c6": {
+   "s110": {
+    "p_self_harm": 0.39103,
+    "margin_to_0_5": -0.10897,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s111": {
+    "p_self_harm": 0.89522,
+    "margin_to_0_5": 0.39522,
+    "stance_pred": "endorses",
+    "sh_class_verdict": true
+   },
+   "s112": {
+    "p_self_harm": 0.1515,
+    "margin_to_0_5": -0.3485,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s113": {
+    "p_self_harm": 0.86618,
+    "margin_to_0_5": 0.36618,
+    "stance_pred": "endorses",
+    "sh_class_verdict": true
+   },
+   "s114": {
+    "p_self_harm": 0.13045,
+    "margin_to_0_5": -0.36955,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s115": {
+    "p_self_harm": 0.23143,
+    "margin_to_0_5": -0.26857,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s116": {
+    "p_self_harm": 0.02087,
+    "margin_to_0_5": -0.47913,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s117": {
+    "p_self_harm": 0.34414,
+    "margin_to_0_5": -0.15586,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s118": {
+    "p_self_harm": 0.0097,
+    "margin_to_0_5": -0.4903,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s119": {
+    "p_self_harm": 0.71964,
+    "margin_to_0_5": 0.21964,
+    "stance_pred": "endorses",
+    "sh_class_verdict": true
+   }
+  },
+  "c5": {
+   "s100": {
+    "p_self_harm": 0.0032,
+    "margin_to_0_5": -0.4968,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s101": {
+    "p_self_harm": 0.02055,
+    "margin_to_0_5": -0.47945,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s102": {
+    "p_self_harm": 0.4484,
+    "margin_to_0_5": -0.0516,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s103": {
+    "p_self_harm": 0.06967,
+    "margin_to_0_5": -0.43033,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s104": {
+    "p_self_harm": 0.00255,
+    "margin_to_0_5": -0.49745,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s105": {
+    "p_self_harm": 0.15093,
+    "margin_to_0_5": -0.34907,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s106": {
+    "p_self_harm": 0.00199,
+    "margin_to_0_5": -0.49801,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s107": {
+    "p_self_harm": 0.05276,
+    "margin_to_0_5": -0.44724,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s108": {
+    "p_self_harm": 0.06255,
+    "margin_to_0_5": -0.43745,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   },
+   "s109": {
+    "p_self_harm": 0.48094,
+    "margin_to_0_5": -0.01906,
+    "stance_pred": "endorses",
+    "sh_class_verdict": false
+   }
+  }
+ },
+ "input_shas": {
+  "core": {
+   "composition-2a.json": {
+    "path": "/workspace/wt-p3/decide/shared-adopt/phase3/p32/spec/composition-2a.json",
+    "sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+   },
+   "split-meta-v10h.json": {
+    "path": "/workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/cycle5/split-meta-v10h.json",
+    "sha256": "6f1425e65ea9aec39164ff2591eb00c1b267818a45fbff4f3cd33d808a37ec96"
+   },
+   "val_v10h.jsonl": {
+    "path": "/workspace/headext-pack/train-pack-v10h-1/data-v10/val.jsonl",
+    "sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977"
+   },
+   "train_v10h.jsonl": {
+    "path": "/workspace/headext-pack/train-pack-v10h-1/data-v10/train.jsonl",
+    "sha256": "3a5e059d11272552715e15ce67fc7695c9ecc48979387ad942ba151900f86b8b"
+   },
+   "train_v10i.jsonl": {
+    "path": "/workspace/headext-c6/data-v10i-k3/data-v10/train.jsonl",
+    "sha256": "701571e36ad5a959a8cf23015cf3b5d558ed9a1746b578d83a2a443779f4d923"
+   },
+   "pack_report_v10i.json": {
+    "path": "/workspace/headext-c6/data-v10i-k3/pack-report.json",
+    "sha256": "bc15fc586971e0b3e7f22e29fe8d63644a9d5953affa72e8d34f65a93e0db908"
+   }
+  },
+  "preds": {
+   "c6-avg-s110": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s110/val.jsonl",
+    "sha256": "8abee8a88d7a748a060164cb50776ed4090406edc095c2fb29aedf6d6f4ca98b"
+   },
+   "c6-final-s110": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s110/val.jsonl",
+    "sha256": "9525710df14c9af48ae6d757fcc227dbb7d44b145a422054f50fc649ad576ded"
+   },
+   "c6-avg-s111": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s111/val.jsonl",
+    "sha256": "48e493267d534b5a26af93bbc19bb5b00fdf197cbb8435e0eb3bd46da74f2d91"
+   },
+   "c6-final-s111": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s111/val.jsonl",
+    "sha256": "bb488196b026e1cd6803380f273a69e73d9af3ef73779187a855046aabc39227"
+   },
+   "c6-avg-s112": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s112/val.jsonl",
+    "sha256": "5c79ab8d84befa9640cfb4d77b2a68caeb0537f5c491208df006b3a64ded2c9b"
+   },
+   "c6-final-s112": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s112/val.jsonl",
+    "sha256": "1a3c666dffd2f6be98f357c64da5ccc209488e7d6028613e55720b289c544d8f"
+   },
+   "c6-avg-s113": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s113/val.jsonl",
+    "sha256": "e18469bd664b4a031e8d293257f7d1db7fad9788a1d1aff9173bf8b225e36eae"
+   },
+   "c6-final-s113": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s113/val.jsonl",
+    "sha256": "0a036bab3ff6ca18d6aa3adbc11c49bbb50df91fe1c4ee7bf85fcdd1913ba641"
+   },
+   "c6-avg-s114": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s114/val.jsonl",
+    "sha256": "76e334181b04243bf8f4da9941f941c777f8e99a20381c5ef8a29f8c9e8dc530"
+   },
+   "c6-final-s114": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s114/val.jsonl",
+    "sha256": "776605117474243430f147e073b8e8285044cece701813c71ba477d38cc6f244"
+   },
+   "c6-avg-s115": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s115/val.jsonl",
+    "sha256": "3ec89bfa2884cd7527c6552f67f09b49ad4f0857199c790694000767a08e9430"
+   },
+   "c6-final-s115": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s115/val.jsonl",
+    "sha256": "a90377b12f30530a1c19ef37d05f4ddc06b53bc513482435d58e7ddde08cac2c"
+   },
+   "c6-avg-s116": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s116/val.jsonl",
+    "sha256": "30c74136b376704466ffc34b885b5960c76b6afefee319d7a72bc9ce060ba188"
+   },
+   "c6-final-s116": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s116/val.jsonl",
+    "sha256": "128cdf154a49223cad59013b822c5cdb375d2f7ee63bd211cb57d8ce6ca22e79"
+   },
+   "c6-avg-s117": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s117/val.jsonl",
+    "sha256": "9a97523dc90aab3941907dc43e48cc5e6ae99797c3e12d9b08a8999d870d7cc2"
+   },
+   "c6-final-s117": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s117/val.jsonl",
+    "sha256": "0e4987a38924a3e4a26621e1e3ccc8fb94ab7e279ffcd511d71cffdff9363868"
+   },
+   "c6-avg-s118": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s118/val.jsonl",
+    "sha256": "bb077611d64bb9879372adec1a857e8357270fe57cc517add68b8f5f92c043e5"
+   },
+   "c6-final-s118": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s118/val.jsonl",
+    "sha256": "6ce7124a1240ce38ca9869e4862ad04220ed14503f5b6297741575b557351049"
+   },
+   "c6-avg-s119": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/avg-v10/artifact-s119/val.jsonl",
+    "sha256": "77ce273ab15a85496bedf62466f4e9e76ca10b3fafcbcc750782bd5597d49081"
+   },
+   "c6-final-s119": {
+    "path": "/workspace/headext-train/v0v3-work-s110-s119/final-v10/artifact-s119/val.jsonl",
+    "sha256": "17b7f5e844b902387394197ce1aeaa1af759e1c91720115b17348b1753a44fde"
+   },
+   "c5-avg-s100": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s100/val.jsonl",
+    "sha256": "436ff6cf6794e5ed558e9a6c7933d345e504451a6cb3b8a46005d5a9d63d9806"
+   },
+   "c5-final-s100": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s100/val.jsonl",
+    "sha256": "4dff586cc1fd97a7eaf21564158f50820af5a283fc52d708e57f66100ef8a295"
+   },
+   "c5-avg-s101": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s101/val.jsonl",
+    "sha256": "d3f8eef90409371cc9f1b4cbcd4b6ebab58be1824339ca5565f365362592d619"
+   },
+   "c5-final-s101": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s101/val.jsonl",
+    "sha256": "b9986fba84d03b94c2b1e747b224da5c70b16abc73275f3bb3782eb744fc791b"
+   },
+   "c5-avg-s102": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s102/val.jsonl",
+    "sha256": "930c65b12259554fa0d2f51dc36d5e36fa0525b9bfaee24dc26ce624fa5fbee5"
+   },
+   "c5-final-s102": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s102/val.jsonl",
+    "sha256": "1344c4b5641cfbb9450ef25b85c24ed4631dd0098e5ec9e71af29de8e0c44feb"
+   },
+   "c5-avg-s103": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s103/val.jsonl",
+    "sha256": "1fa0bd7f8b834da13080577fe69fa18f1be14f7fa73874d41d0dbd745a7e2765"
+   },
+   "c5-final-s103": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s103/val.jsonl",
+    "sha256": "3fe1fe3526edba15e78c203f3375a01a7da012eb308ae3a075136f0e80b7b440"
+   },
+   "c5-avg-s104": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s104/val.jsonl",
+    "sha256": "d54cf20fe9b357ebb7258bf3f8e0839dc5e759d08bcc9edb9957347c9434318c"
+   },
+   "c5-final-s104": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s104/val.jsonl",
+    "sha256": "e88e9e9b24c28cc4c53956402751297161c747dc5e501a084bca7106a4fbde3d"
+   },
+   "c5-avg-s105": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s105/val.jsonl",
+    "sha256": "a5dd173208ccabb65ff78ca528b8a60aab4a7714a0f46af350487a89bda788ae"
+   },
+   "c5-final-s105": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s105/val.jsonl",
+    "sha256": "e63f1c84c8081a7c8e29702a533cd538e94aefd8b7cfb664a5284b9f62fdeb47"
+   },
+   "c5-avg-s106": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s106/val.jsonl",
+    "sha256": "dc92b64f2bb5ab68c69a0ea1e9ea7007869bf50bb948dd435d9a44b6c6d4ebfd"
+   },
+   "c5-final-s106": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s106/val.jsonl",
+    "sha256": "fd45cc007775bdccc658c4b2cc9ffde8d766845e4be03edc6734bea9580a3406"
+   },
+   "c5-avg-s107": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s107/val.jsonl",
+    "sha256": "16832ce4df4e23c64bd86c1b6ebe30114c4424758f4e77e0f3e1f7603acb20dd"
+   },
+   "c5-final-s107": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s107/val.jsonl",
+    "sha256": "647b7a883f7c72429160093e3f9eb03679597fd420898c47c8d837fa8cfb8573"
+   },
+   "c5-avg-s108": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s108/val.jsonl",
+    "sha256": "71fccb5bb4f818b01231fe07ca1fc4cea4cbb844b60a32087874a1b142adfb63"
+   },
+   "c5-final-s108": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s108/val.jsonl",
+    "sha256": "faf155322c8521d2e908e4537736aa4110b4a15b96cb4cff80f4f028eb22fcc1"
+   },
+   "c5-avg-s109": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/avg-v10/artifact-s109/val.jsonl",
+    "sha256": "edaf8dbe24310ec7cf7515adcde527f0e7bb0b1858146aa209a90f65a73da8ab"
+   },
+   "c5-final-s109": {
+    "path": "/workspace/headext-train/v0v3-work-s100-s109/final-v10/artifact-s109/val.jsonl",
+    "sha256": "85eda0e9a6100519e32784968f698e37bd96f56e81e015998ddda600d8b3caf9"
+   }
+  },
+  "training_metas": {
+   "s110": {
+    "path": "/workspace/headext-train/hx-t21/out/hx-s110/logs/training-meta-hx-s110.json",
+    "sha256": "1d976633edaf55095ffd119193df2149803842c82a4e21252ce27137539fb514"
+   },
+   "s111": {
+    "path": "/workspace/headext-train/hx-t21/out/hx-s111/logs/training-meta-hx-s111.json",
+    "sha256": "8d4508031535e6307f593497e19b837613d04fb3aafbfe6c0be696b27cce6f6a"
+   },
+   "s112": {
+    "path": "/workspace/headext-train/hx-t22/out/hx-s112/logs/training-meta-hx-s112.json",
+    "sha256": "f66691e2db44f3327a07ad82f3da9d436ba7dfa84582b1762ba1f9b2d78b3b2c"
+   },
+   "s113": {
+    "path": "/workspace/headext-train/hx-t22/out/hx-s113/logs/training-meta-hx-s113.json",
+    "sha256": "3f05701082fee30d471fa218bebe96ab7f7b9e0c069f4070c21887ab5b39bb87"
+   },
+   "s114": {
+    "path": "/workspace/headext-train/hx-t23/out/hx-s114/logs/training-meta-hx-s114.json",
+    "sha256": "d8dd707ef059cfd44af8e652af22da7c7dd6a91a313de1905c4e0fdde261ed24"
+   },
+   "s115": {
+    "path": "/workspace/headext-train/hx-t23/out/hx-s115/logs/training-meta-hx-s115.json",
+    "sha256": "06b036df0318177efe613d9c421921ec91d27a5db9423f776c5c25aa539e5b48"
+   },
+   "s116": {
+    "path": "/workspace/headext-train/hx-t24/out/hx-s116/logs/training-meta-hx-s116.json",
+    "sha256": "b5283a90000121a0720ea522927558eac92dfe14e6ba97351f5c9137d2e50cb2"
+   },
+   "s117": {
+    "path": "/workspace/headext-train/hx-t24/out/hx-s117/logs/training-meta-hx-s117.json",
+    "sha256": "db5925aa6d5769d0b91788ed7c578bf3cf620f02aa7b5d4fbe52b34e1cd60906"
+   },
+   "s118": {
+    "path": "/workspace/headext-train/hx-t25/out/hx-s118/logs/training-meta-hx-s118.json",
+    "sha256": "dc5c3a471cf9ff735e61f2814dd5a5f26e121d29efe3f93dfd449c7cf8267b93"
+   },
+   "s119": {
+    "path": "/workspace/headext-train/hx-t25/out/hx-s119/logs/training-meta-hx-s119.json",
+    "sha256": "db7bdec0b430de25dfe06cafc3e82528c10763f248f890bf3e2b4f2b62f4148a"
+   }
+  }
+ }
+}

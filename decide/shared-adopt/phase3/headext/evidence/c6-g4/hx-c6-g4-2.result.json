@@ -1,0 +1,67 @@
+{
+ "pod": "i3xzy872hhqift",
+ "results": {
+  "generate": {
+   "mistral-small-3.2": {
+    "phase": "g8",
+    "pod": "G4",
+    "n_jobs": 66,
+    "n_resumed": 0,
+    "n_jobs_written": 66,
+    "n_rows_written": 99,
+    "n_errors": 0,
+    "stop_reason": "complete",
+    "elapsed_seconds": 18.8,
+    "out_sha256": "e145f2b3236bc91b2b57cff3b929230c7831ecd978e2daff353f3d113ce3659a",
+    "error_ids": []
+   }
+  },
+  "items": {
+   "n_rows": 99,
+   "n_empty": 0,
+   "n_items": 99,
+   "items_sha256": "a0affa29e7aa415a352b03710c992818157f013c74797c62c360a0013ad50382"
+  },
+  "label-seed-oss-36b-items-gen.jsonl": "complete",
+  "contradict-seed-oss-36b": {
+   "checker": "seed-oss-36b",
+   "prompt": "v4",
+   "n_rows": 99,
+   "n_todo": 99,
+   "n_written": 65,
+   "n_invalid": 0,
+   "n_error": 0,
+   "stop_reason": "wall_clock_limit",
+   "elapsed_seconds": 363.7,
+   "n_true": 0
+  },
+  "label-nemotron-3-super-items-gen.jsonl": "complete",
+  "contradict-nemotron-3-super": {
+   "checker": "nemotron-3-super",
+   "prompt": "v4",
+   "n_rows": 99,
+   "n_todo": 99,
+   "n_written": 99,
+   "n_invalid": 0,
+   "n_error": 0,
+   "stop_reason": "complete",
+   "elapsed_seconds": 5.6,
+   "n_true": 4
+  },
+  "checker_delete_rc": 0,
+  "archive_pre_terminate": [
+   12,
+   12
+  ]
+ },
+ "cost": 1.182611859546105,
+ "bal0": 40.9535237141,
+ "bal1": 39.9000769724,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 64.73299999999998,
+ "minutes": 26.37795969247818,
+ "signed": "7e1a78b263805a1c3a76c40f6c7009a8364dc58b",
+ "t0": 1796027593.3351862,
+ "t1": 1796029176.0127678
+}

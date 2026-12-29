@@ -1,0 +1,8 @@
+2026-12-16T19:49:23Z watchdog for av4tsahrxpcte8 until 2026-12-16T21:30:30Z
+2026-12-16T20:24:38Z BOX PAUSED/RESUMED: 372 s between polls (expected ~30 s)
+2026-12-16T20:40:40Z BOX PAUSED/RESUMED: 122 s between polls (expected ~30 s)
+2026-12-16T20:51:33Z poll error TimeoutError('The read operation timed out')
+2026-12-16T20:51:33Z BOX PAUSED/RESUMED: 255 s during a poll (expected seconds)
+2026-12-16T20:58:57Z BOX PAUSED/RESUMED: 169 s between polls (expected ~30 s)
+2026-12-16T21:07:18Z BOX PAUSED/RESUMED: 126 s between polls (expected ~30 s)
+2026-12-16T21:18:02Z pod gone; watchdog exits

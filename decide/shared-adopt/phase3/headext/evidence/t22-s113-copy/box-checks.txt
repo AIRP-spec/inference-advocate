@@ -1,0 +1,12 @@
+# box checks, s113 (R-52 instruction 2 (d) and sums re-check), 2026-12-16T18:44:34Z
+$ cd /workspace/headext-train/hx-t22/out/hx-s113 && sha256sum -c /workspace/hx-t22-s113-copy/MANIFEST-hx-s113.sha256
+MANIFEST: ok=41 bad=0 of 41
+$ sha256sum -c --quiet out/hx-s113.sha256
+out/hx-s113.sha256 (26 lines): PASS
+$ (cd keep && sha256sum -c --quiet hx-s113-final.sha256)
+keep/hx-s113-final.sha256 (13 lines): PASS
+$ sha256sum -c --quiet SHA256SUMS
+SHA256SUMS (27 lines): PASS
+$ sha256sum -c --quiet SHA256SUMS.weights
+SHA256SUMS.weights (14 lines): PASS
+files in box seed dir: 43 (41 + SHA256SUMS + SHA256SUMS.weights); MANIFEST.sha256 in seed dir: no

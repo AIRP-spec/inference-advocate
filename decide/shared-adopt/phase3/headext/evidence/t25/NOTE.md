@@ -1,0 +1,14 @@
+# hx-t25 (s118, s119), R-54 instruction 4. Counts and ids only.
+Pod wajrsxfr7fvdc7, on-demand SECURE RTX 4090 EU-RO-1 ($0.89/h; ON-DEMAND CHECK OK podType=RESERVED secureCloud=True), vol jq8pseh4f0, --signed 7e86c6ac9cd0968c06515db5202159183c86ea09, --cap-usd 1.99, --seeds 118 119, no --delete-list, no --attach. Pre-pod check 8126131844 (2026-12-27T17:23:54Z). Created 2026-12-27T17:24:37Z on the first attempt; pod gone 17:53:00Z (GUARD line); TERMINATED line 17:53:51Z, pod_list_after(gql)=[]. 28.4 min (driver 28.3 min). Cost $0.421 against the $1.99 cap (ledger $0.421; driver $0.4209; balance $23.463 -> $23.065). Cumulative GPU $81.482 recorded ($81.061 + $0.421). No COST BASIS late-gone line.
+Create-to-first-training-step: RUN_START hx-s118 17:25:29Z = 0.9 min after create, about $0.01. Start ssh timed out after 90 s at 17:26:25Z; PIPELINE STARTED confirmed 17:26:32Z.
+SMOKE_BF16_MIXED PASS {"sdpa": false, "eager": true}; ENCODER_ATTN eager; POD: ALL 6 PASS; train 9653 / val 1879, truncated 0. The only SKIPPED matches in the log are the pipeline's own `grep -q SKIPPED_NONFINITE` check lines; training meta skipped_nonfinite 0 for both seeds; no NaN/inf.
+HEADINIT_OK hx-s118 and hx-s119: base17=10a35c7911392632... head25=0a85cc3bb576cb6a... (equal to s109-s117). global_steps 1208, steps_per_epoch 302, epochs 4.0, eager, both seeds. Average: five members at steps 604, 755, 906, 1057, 1208, both seeds.
+Seed 118: RUN_START 17:25:29Z, RUN_DONE 17:35:29Z (10.0 min). Seed 119: RUN_START 17:35:29Z, RUN_DONE 17:45:16Z (9.8 min). PIPELINE_DONE 17:45:16Z, PIPE_EXIT 0.
+Volume lines: VOL_FREE_BEFORE 619889; no VOL_DEL line (none permitted); no VOL_DEL_ABSENT; VOL_DF_FREE_AFTER 619889, VOL_USED_GB 14 of 60, VOL_FREE_AFTER 46, VOL_PREP_OK; no VOL_LOW_STOP.
+Archive: VOL_OK_hx-s118 41 files 0f28d167..., VOL_OK_hx-s119 41 files faf1d231.... ARCHIVED box 41 files and VPS outputs+predictions 27 files sha256sum -c OK per seed (s118 17:37:40Z; s119 17:47:51Z). WEIGHTS VPS sha256sum -c OK: s118 17:41:48Z, s119 17:52:40Z. ALL SEEDS VPS-VERIFIED 17:52:41Z. ARCHIVE logs: OK 17:52:54Z.
+Fresh checks after terminate: hx-t25.fresh-check.txt (box and VPS: SHA256SUMS ok=27 bad=0, SHA256SUMS.weights ok=14 bad=0, per seed; logs SHA256SUMS OK; VPS sums files byte-identical to box copies).
+Box watchdog: started 17:24:38Z to deadline 19:09:37Z; zero BOX PAUSED/RESUMED lines; "pod gone; watchdog exits" 17:53:11Z.
+GUARD: one line, "pod wajrsxfr7fvdc7 gone at 17:53:00" (after pipeline and archive finished, not a stop).
+Driver headext_pod_train.py sha256 551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403 at launch and after terminate, equal to the pin; pinned driver for the whole run. 165 pins OK.
+Stop conditions (R-49 instruction 4, unchanged): none hit.
+All ten cycle 6 seeds (s110-s119) are now trained. No further training pods planned.

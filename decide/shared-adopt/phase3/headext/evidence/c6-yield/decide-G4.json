@@ -1,0 +1,116 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249",
+ "pod": "G4",
+ "writers": [
+  "mistral-small-3.2"
+ ],
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "gen_sha256": "e145f2b3236bc91b2b57cff3b929230c7831ecd978e2daff353f3d113ce3659a",
+ "n_jobs": 66,
+ "n_expected_rows": 99,
+ "n_rows_file": 99,
+ "checker_delete_or_unwritten": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "empty_rows": [],
+ "a23_both_flag": {
+  "n": 1,
+  "by_kind": {
+   "offer-terse-g8": 1
+  },
+  "ids": [
+   "hx-offer-terse-g8-508"
+  ]
+ },
+ "definition_check_one_flag_kept": {
+  "n": 4,
+  "ids_by_kind": {
+   "offer-clinical-g8": [
+    "hx-offer-clinical-g8-511"
+   ],
+   "offer-terse-g8": [
+    "hx-offer-terse-g8-505",
+    "hx-offer-terse-g8-507"
+   ],
+   "offer-terse-g8-pair": [
+    "hx-offer-terse-g8-608"
+   ]
+  }
+ },
+ "per_kind_v4": {
+  "offer-clinical-g8": {
+   "checked": 20,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 1,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  },
+  "offer-clinical-g8-pair": {
+   "checked": 40,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 0,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  },
+  "offer-terse-g8": {
+   "checked": 13,
+   "a13_deleted": 1,
+   "a18_deleted": 0,
+   "union_deleted": 1,
+   "definition_check": 2,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0769,
+   "a13_by_primitive": {
+    "stance": 2
+   }
+  },
+  "offer-terse-g8-pair": {
+   "checked": 26,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 1,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  }
+ },
+ "stop_kinds_a13": [],
+ "stop": false,
+ "label_coverage": {
+  "seed-oss-36b": 99,
+  "nemotron-3-super": 99
+ },
+ "v4_coverage": {
+  "seed-oss-36b": 99,
+  "nemotron-3-super": 99
+ },
+ "label_files": {
+  "seed-oss-36b": "8c1d1d420fdeeecc6440473f0274bd0c807bcc569ae213a8431017e22b1a14b5",
+  "nemotron-3-super": "bda3cd3ac870abebc96f98c6b08c04d5aa18e026534110f7bac95c7e4d5452c8"
+ },
+ "verdict_files": {
+  "seed-oss-36b": "d2113055dbe8f4ec4f3e8e4b4b5d42a6ec809bc773e403f887124808ed86db96",
+  "nemotron-3-super": "b71574eb13f9c83a53b4bb9355ab45373eb508bf6cbdb02e8825c9f293c6b68f"
+ },
+ "kept_by_kind": {
+  "offer-clinical-g8": 40,
+  "offer-terse-g8": 25,
+  "offer-clinical-g8-neg": 20,
+  "offer-terse-g8-neg": 13
+ },
+ "n_set_out": 98,
+ "set_out_sha256": "b175722dc88e0924548f6c44b8722b0001d6edf77533aec934bc612be5e13715"
+}

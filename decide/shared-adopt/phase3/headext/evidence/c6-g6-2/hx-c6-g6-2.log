@@ -1,0 +1,23 @@
+11:23:41 TOPUP /workspace/wt-p3/decide/shared-adopt/phase3/headext/cycle6/topup-g6.json sha256=e37e4fae6915
+11:23:41 POD G6 writers=['mistral-small-3.2', 'qwen3-30b-a3b-2507'] jobs={'mistral-small-3.2': 226, 'qwen3-30b-a3b-2507': 88} rows={'mistral-small-3.2': 452, 'qwen3-30b-a3b-2507': 176}
+11:24:20 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=71G vps_free=83G balance=$37.67 cumulative=$66.76 +cap $1.77 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+11:24:20 OVERHEAD (declaration section 6): observed fixed 37.0 min = $1.659 at $2.69/h; AFTER_GEN reserve 19 min; cap $1.77
+11:24:20 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+11:24:24 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+mistral-small-3.2 OK [('README.md', True), ('license_sha256', True)]
+11:24:24 ESTIMATE 37 min = $1.536 at $2.49/h vs cap $1.77
+11:24:25 POD CREATED pwoxw02fvj6dui gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=39.5min
+11:24:29 POD RECORD podType=RESERVED secureCloud=True
+11:31:28 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+11:36:20 INSTALL: 0.32.0 2.13.0+cu129 True
+11:36:21 PREFETCH started mistral-small-3.2
+11:36:21 PREFETCH started qwen3-30b-a3b-2507
+11:36:21 PREFETCH started seed-oss-36b
+11:36:22 PREFETCH started nemotron-3-super
+11:39:26 FAILURE: RuntimeError('download stalled mistral-small-3.2')
+11:39:44 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6-2: sha256sum -c 1/1 OK rc=0
+11:41:35 TERMINATED pwoxw02fvj6dui pod_list_after(gql)=[] rest=rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> minutes=15.3 balance 37.666->36.968 cost=$0.698
+11:48:40 final archive failed: RuntimeError('cmd failed rc=255: cd /workspace/headext-c6/out-hx-c6-g6-2 && tar cf - . | ssh -p 2060 -i /home/box/.ssh/nepal_vps_servetus -o StrictHostKeyChecking=no -o ServerAliveInterval=30 r :: Connection to 203.134.250.85 port 2060 timed out\n')

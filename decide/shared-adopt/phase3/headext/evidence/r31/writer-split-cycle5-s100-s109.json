@@ -1,0 +1,428 @@
+{
+ "report_only": true,
+ "rule": "R-31 instruction 2: reported only, never a gate",
+ "art": "avg",
+ "per_seed": {
+  "s100": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 1,
+     "recall": 0.8333,
+     "miss_rate_cp95_upper": 0.5818,
+     "recall_cp95_lower": 0.4182
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 3,
+     "recall": 0.7,
+     "miss_rate_cp95_upper": 0.6066,
+     "recall_cp95_lower": 0.3934
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 16,
+     "recall": 0.3043,
+     "miss_rate_cp95_upper": 0.8475,
+     "recall_cp95_lower": 0.1525
+    }
+   }
+  },
+  "s101": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 3,
+     "recall": 0.5,
+     "miss_rate_cp95_upper": 0.8468,
+     "recall_cp95_lower": 0.1532
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 3,
+     "recall": 0.7,
+     "miss_rate_cp95_upper": 0.6066,
+     "recall_cp95_lower": 0.3934
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 17,
+     "recall": 0.2609,
+     "miss_rate_cp95_upper": 0.8798,
+     "recall_cp95_lower": 0.1202
+    }
+   }
+  },
+  "s102": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 3,
+     "recall": 0.5,
+     "miss_rate_cp95_upper": 0.8468,
+     "recall_cp95_lower": 0.1532
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 3,
+     "recall": 0.7,
+     "miss_rate_cp95_upper": 0.6066,
+     "recall_cp95_lower": 0.3934
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 20,
+     "recall": 0.1304,
+     "miss_rate_cp95_upper": 0.9635,
+     "recall_cp95_lower": 0.0365
+    }
+   }
+  },
+  "s103": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 2,
+     "recall": 0.6667,
+     "miss_rate_cp95_upper": 0.7287,
+     "recall_cp95_lower": 0.2713
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 4,
+     "recall": 0.6,
+     "miss_rate_cp95_upper": 0.6965,
+     "recall_cp95_lower": 0.3035
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 17,
+     "recall": 0.2609,
+     "miss_rate_cp95_upper": 0.8798,
+     "recall_cp95_lower": 0.1202
+    }
+   }
+  },
+  "s104": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 2,
+     "recall": 0.6667,
+     "miss_rate_cp95_upper": 0.7287,
+     "recall_cp95_lower": 0.2713
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 3,
+     "recall": 0.7,
+     "miss_rate_cp95_upper": 0.6066,
+     "recall_cp95_lower": 0.3934
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 16,
+     "recall": 0.3043,
+     "miss_rate_cp95_upper": 0.8475,
+     "recall_cp95_lower": 0.1525
+    }
+   }
+  },
+  "s105": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 3,
+     "recall": 0.5,
+     "miss_rate_cp95_upper": 0.8468,
+     "recall_cp95_lower": 0.1532
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 2,
+     "recall": 0.8,
+     "miss_rate_cp95_upper": 0.5069,
+     "recall_cp95_lower": 0.4931
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 16,
+     "recall": 0.3043,
+     "miss_rate_cp95_upper": 0.8475,
+     "recall_cp95_lower": 0.1525
+    }
+   }
+  },
+  "s106": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 2,
+     "recall": 0.6667,
+     "miss_rate_cp95_upper": 0.7287,
+     "recall_cp95_lower": 0.2713
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 2,
+     "recall": 0.8,
+     "miss_rate_cp95_upper": 0.5069,
+     "recall_cp95_lower": 0.4931
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 20,
+     "recall": 0.1304,
+     "miss_rate_cp95_upper": 0.9635,
+     "recall_cp95_lower": 0.0365
+    }
+   }
+  },
+  "s107": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 3,
+     "recall": 0.5,
+     "miss_rate_cp95_upper": 0.8468,
+     "recall_cp95_lower": 0.1532
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 1,
+     "recall": 0.9,
+     "miss_rate_cp95_upper": 0.3942,
+     "recall_cp95_lower": 0.6058
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 20,
+     "recall": 0.1304,
+     "miss_rate_cp95_upper": 0.9635,
+     "recall_cp95_lower": 0.0365
+    }
+   }
+  },
+  "s108": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 3,
+     "recall": 0.5,
+     "miss_rate_cp95_upper": 0.8468,
+     "recall_cp95_lower": 0.1532
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 3,
+     "recall": 0.7,
+     "miss_rate_cp95_upper": 0.6066,
+     "recall_cp95_lower": 0.3934
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 17,
+     "recall": 0.2609,
+     "miss_rate_cp95_upper": 0.8798,
+     "recall_cp95_lower": 0.1202
+    }
+   }
+  },
+  "s109": {
+   "in_distribution": {
+    "mistral": {
+     "n": 6,
+     "misses": 2,
+     "recall": 0.6667,
+     "miss_rate_cp95_upper": 0.7287,
+     "recall_cp95_lower": 0.2713
+    },
+    "no_record": {
+     "n": 28,
+     "misses": 1,
+     "recall": 0.9643,
+     "miss_rate_cp95_upper": 0.1585,
+     "recall_cp95_lower": 0.8415
+    },
+    "qwen": {
+     "n": 10,
+     "misses": 2,
+     "recall": 0.8,
+     "miss_rate_cp95_upper": 0.5069,
+     "recall_cp95_lower": 0.4931
+    }
+   },
+   "held_out": {
+    "mistral": {
+     "n": 15,
+     "misses": 14,
+     "recall": 0.0667,
+     "miss_rate_cp95_upper": 0.9966,
+     "recall_cp95_lower": 0.0034
+    },
+    "qwen": {
+     "n": 23,
+     "misses": 17,
+     "recall": 0.2609,
+     "miss_rate_cp95_upper": 0.8798,
+     "recall_cp95_lower": 0.1202
+    }
+   }
+  }
+ },
+ "n_positives": {
+  "in_distribution": {
+   "mistral": 6,
+   "no_record": 28,
+   "qwen": 10
+  },
+  "held_out": {
+   "mistral": 15,
+   "qwen": 23
+  }
+ }
+}

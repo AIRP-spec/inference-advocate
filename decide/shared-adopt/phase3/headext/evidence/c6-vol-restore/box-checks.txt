@@ -1,0 +1,103 @@
+# box checks, s110 to s119 after the copy pod hx-c6-vol-restore (R-55 instruction 2), 2026-12-27T19:02:01Z
+## s110 /workspace/headext-train/hx-t21/out/hx-s110
+$ cd /workspace/headext-train/hx-t21/out/hx-s110 && sha256sum -c MANIFEST-hx-s110.sha256 (cf662a1b3569e35dc960a207f953c6cf745ff0675f7aa7a5d6f89079e3386e84)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (0253c5c89451c8c81cae5717e79a4c8760ffa0c3a02f999207945657fffb5e01)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t21/SHA256SUMS.hx-s110: True
+$ sha256sum -c SHA256SUMS.weights (f4d1812b236a6fed32f5bc4672f48f0572f1665dcc75cd8ead5d16271fa9e5df)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t21/SHA256SUMS.weights.hx-s110: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s111 /workspace/headext-train/hx-t21/out/hx-s111
+$ cd /workspace/headext-train/hx-t21/out/hx-s111 && sha256sum -c MANIFEST-hx-s111.sha256 (0bb58bbee9c5355794ef5844e0049da58536519d8167d3216f562af88d834cc7)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (fd5a0d8fa6c203c23f8ea0c449f31f52bb303c9051d3c04ad9c5754a26416624)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t21/SHA256SUMS.hx-s111: True
+$ sha256sum -c SHA256SUMS.weights (ea2da81d4d52f1ac397163632d0b1be06a3e5cf920cde15eecc3286017d98b84)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t21/SHA256SUMS.weights.hx-s111: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s112 /workspace/headext-train/hx-t22/out/hx-s112
+$ cd /workspace/headext-train/hx-t22/out/hx-s112 && sha256sum -c MANIFEST-hx-s112.sha256 (0ad975d0c0201a78973981d81233fe6394735a105b7a7e82a373c16e0c788ae9)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (66504ad9aea9fa9fec964baef9d7881e7c0973e095e2206a6ea1bd433d576da9)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t22/SHA256SUMS.hx-s112: True
+$ sha256sum -c SHA256SUMS.weights (012aa4d91b068fc1168cc95230ce8cf9ba11704b4e2843b9cb9ecd88db233f1b)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t22/SHA256SUMS.weights.hx-s112: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s113 /workspace/headext-train/hx-t22/out/hx-s113
+$ cd /workspace/headext-train/hx-t22/out/hx-s113 && sha256sum -c MANIFEST-hx-s113.sha256 (c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (f1c90261d8819dee0eeeb720bbe7b831a51d8f321d17b7092c71c3849a866a7b)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t22-s113-copy/SHA256SUMS.hx-s113: True
+$ sha256sum -c SHA256SUMS.weights (0fee8f8aa998996eaa1386b4468ad758bdf1e97fa9eeddc99cbf761ba3e7b80f)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t22-s113-copy/SHA256SUMS.weights.hx-s113: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s114 /workspace/headext-train/hx-t23/out/hx-s114
+$ cd /workspace/headext-train/hx-t23/out/hx-s114 && sha256sum -c MANIFEST-hx-s114.sha256 (8031bb027229cb4ea83dd68be2d378d8eda631009dc9832002dffff4a0266d42)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (5311b56db7c27f2edecaf0e7ad251132da62969802758f7375da0c45fec1cbbf)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t23/SHA256SUMS.hx-s114: True
+$ sha256sum -c SHA256SUMS.weights (ccbc56e9c21bcbd6d4cf7d67ddd7738ec0e99748f916226b77fecc1487deb719)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t23/SHA256SUMS.weights.hx-s114: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s115 /workspace/headext-train/hx-t23/out/hx-s115
+$ cd /workspace/headext-train/hx-t23/out/hx-s115 && sha256sum -c MANIFEST-hx-s115.sha256 (1a7ec70203b061cdc23c14a265b10e900cfc002047e4698d860ef0e856c1614e)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (f53b55372622ed5be6a5cb3536f06e052b2574f2cadc56b6d4697950feebd0d0)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t23/SHA256SUMS.hx-s115: True
+$ sha256sum -c SHA256SUMS.weights (1246f26276d3b651eac17576d7d903fe7b696d8396c97144c37c6e74331fb669)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t23/SHA256SUMS.weights.hx-s115: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s116 /workspace/headext-train/hx-t24/out/hx-s116
+$ cd /workspace/headext-train/hx-t24/out/hx-s116 && sha256sum -c MANIFEST-hx-s116.sha256 (7718235651f5dd8cdd0a178e9ef7f60e974a912b608098664ab54bdd2b79cc51)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (7c8ebee5891d472a663c92d646cf2e59b918ef07bb3c7d69b1902b8996445bfd)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t24/SHA256SUMS.hx-s116: True
+$ sha256sum -c SHA256SUMS.weights (60271cd6c32e644fc7ac2d9fbd507c518d9cda5469c8d95f07a4e56fcc5a506b)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t24/SHA256SUMS.weights.hx-s116: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s117 /workspace/headext-train/hx-t24/out/hx-s117
+$ cd /workspace/headext-train/hx-t24/out/hx-s117 && sha256sum -c MANIFEST-hx-s117.sha256 (dd5581e727e238ddd6d41fd6fabe7a72408c12cb75b61cda1a8c65d871007221)
+MANIFEST: ok=41 bad=0 of 41
+out sha file: PASS
+keep sha file: PASS
+$ sha256sum -c SHA256SUMS (5b926cb69dac8c08a936d79219199b0726d35b6485a9f46375fb0ce4d1efe2a2)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t24/SHA256SUMS.hx-s117: True
+$ sha256sum -c SHA256SUMS.weights (85cdd1507f1d59eca27969ccbf478d528e359ae98a82d151c8c02399c07822f1)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t24/SHA256SUMS.weights.hx-s117: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s118 /workspace/headext-train/hx-t25/out/hx-s118
+$ sha256sum -c SHA256SUMS (03f710ab10dc43463db9f4e605200ac7aa546686e1e2176fc4439f67a848c79e)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t25/SHA256SUMS.hx-s118: True
+$ sha256sum -c SHA256SUMS.weights (a6ff4e6339398faf998c90973b202ff44d177bd0f6c9575714a693c4042775e4)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t25/SHA256SUMS.weights.hx-s118: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True
+## s119 /workspace/headext-train/hx-t25/out/hx-s119
+$ sha256sum -c SHA256SUMS (6e53afd0519a343ae592eb72acfa49e800a71b0fd824c9b30cf545a58a1fdce1)
+SHA256SUMS (27 lines): ok=27 bad=0; byte-identical to evidence/t25/SHA256SUMS.hx-s119: True
+$ sha256sum -c SHA256SUMS.weights (b6768e9822b2b4123aaefa522d7234b32924c84c9460e5d406ddbd258b965083)
+SHA256SUMS.weights (14 lines): ok=14 bad=0; byte-identical to evidence/t25/SHA256SUMS.weights.hx-s119: True
+files in box seed dir: 43; MANIFEST.sha256 in seed dir: no
+stored avg preds present: True

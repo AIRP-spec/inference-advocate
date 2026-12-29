@@ -1,0 +1,13 @@
+3c1af48c794f54378025c882ba14660fa4187df2b2da18c4f5061a4ff5a18ffa  checker-delete-nemotron-3-super.json
+81c32ee9b758adce968bfd9fa96484cbb9e5782d0dba55a4dd74d9d223b1b38c  checker-delete-seed-oss-36b.json
+b2786741b682ba147a4208969b08798d5a8839082355e38c9dcc4be7f648a478  contradict-v4-nemotron-3-super-gen.jsonl
+be23931655a64e289c2f1ce4083e8ee03e0d364264aca432039d0bb4615ae192  contradict-v4-seed-oss-36b-gen.jsonl
+c7eec58737eaa108a63e16783b296346eb6284665a4fd6383ba3773c45012a83  gen-g8-G3.jsonl
+865cff46639d4682e2d6b7292bea2dc91e18639cc650a309605c5213782a6b2b  items-gen.jsonl
+c603b09c85f6ddd6a671872d8bc548fa698d575d7da583aa49e74573325f4569  labels-nemotron-3-super-gen.jsonl
+b79277a0f52cc4d8878c0450687a5ff3ceefa487ce80ebc6ba615a4fcad12241  labels-seed-oss-36b-gen.jsonl
+f5cc902727b88499d31c63774c5662b92ea88859e6c9c23b287418a8918e4593  logs/hx-c6-g3-2.log.snapshot
+eeea1c295cb387825ba882039a7c308bd269c738e70a0a4c03142bfdc2bb8ca3  logs/hx-c6-g3-2.result.json
+eec37b09e4483a6c6011d5fa2b11d2376a1163b07ae52db5a9e2a69f3c644667  logs/serve-nemotron-3-super.log.tail
+253c4c55cfecc87b7b7891f501061203b4ed8860556b4e9eb1c05ffa4e9747d4  logs/serve-qwen3-30b-a3b-2507.log.tail
+6aa0fac5a49d73f52dbad07cbe6a70f1615a61593fea0971d895ea3cb7e2a84c  logs/serve-seed-oss-36b.log.tail

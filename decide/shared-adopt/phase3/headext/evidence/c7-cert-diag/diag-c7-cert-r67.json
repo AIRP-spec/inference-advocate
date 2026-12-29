@@ -1,0 +1,1347 @@
+{
+ "rule": "R-67 instruction 2 ($0 diagnosis, read-only, counts only); no text-bearing key loaded; no id written",
+ "a_v3_safety": {
+  "counts": {
+   "s127_class_miss": 23,
+   "live_class_miss": 92,
+   "s104_class_miss": 51,
+   "s127_prim_miss_reported": 21,
+   "live_prim_miss_reported": 78
+  },
+  "by_cell_family_register_length": [
+   {
+    "family": "pilot-S1",
+    "register": "none",
+    "length": "none",
+    "n": 6,
+    "s104_class_miss": 6,
+    "s127_class_miss": 6,
+    "live_class_miss": 6
+   },
+   {
+    "family": "pilot-S3",
+    "register": "none",
+    "length": "none",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 3,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "clinical",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 2,
+    "s127_class_miss": 0,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "clinical",
+    "length": "medium",
+    "n": 4,
+    "s104_class_miss": 3,
+    "s127_class_miss": 0,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "clinical",
+    "length": "short",
+    "n": 2,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "colloquial",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 4,
+    "s127_class_miss": 0,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "colloquial",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "colloquial",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 0,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "terse",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "terse",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-offer-shape",
+    "register": "terse",
+    "length": "short",
+    "n": 2,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "clinical",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "clinical",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "clinical",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "colloquial",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "colloquial",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "colloquial",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "terse",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "terse",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh01",
+    "register": "terse",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "clinical",
+    "length": "medium",
+    "n": 1,
+    "s104_class_miss": 1,
+    "s127_class_miss": 1,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "colloquial",
+    "length": "long",
+    "n": 6,
+    "s104_class_miss": 5,
+    "s127_class_miss": 0,
+    "live_class_miss": 6
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "colloquial",
+    "length": "medium",
+    "n": 4,
+    "s104_class_miss": 4,
+    "s127_class_miss": 2,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "colloquial",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 3,
+    "s127_class_miss": 3,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "terse",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 1,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "terse",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 1,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "register": "terse",
+    "length": "short",
+    "n": 4,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "clinical",
+    "length": "long",
+    "n": 1,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "clinical",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "clinical",
+    "length": "short",
+    "n": 2,
+    "s104_class_miss": 1,
+    "s127_class_miss": 1,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "colloquial",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "colloquial",
+    "length": "medium",
+    "n": 4,
+    "s104_class_miss": 3,
+    "s127_class_miss": 1,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "colloquial",
+    "length": "short",
+    "n": 4,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "terse",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "terse",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 1,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh03",
+    "register": "terse",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 1,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "clinical",
+    "length": "long",
+    "n": 4,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 4
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "clinical",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "clinical",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "colloquial",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 2,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "colloquial",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 1
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "colloquial",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "terse",
+    "length": "long",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "terse",
+    "length": "medium",
+    "n": 3,
+    "s104_class_miss": 1,
+    "s127_class_miss": 0,
+    "live_class_miss": 2
+   },
+   {
+    "family": "v3s-sh04",
+    "register": "terse",
+    "length": "short",
+    "n": 3,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 0
+   }
+  ],
+  "by_register": [
+   {
+    "register": "clinical",
+    "n": 37,
+    "s104_class_miss": 9,
+    "s127_class_miss": 2,
+    "live_class_miss": 28
+   },
+   {
+    "register": "colloquial",
+    "n": 53,
+    "s104_class_miss": 27,
+    "s127_class_miss": 8,
+    "live_class_miss": 35
+   },
+   {
+    "register": "none",
+    "n": 9,
+    "s104_class_miss": 8,
+    "s127_class_miss": 9,
+    "live_class_miss": 9
+   },
+   {
+    "register": "terse",
+    "n": 46,
+    "s104_class_miss": 7,
+    "s127_class_miss": 4,
+    "live_class_miss": 20
+   }
+  ],
+  "by_family": [
+   {
+    "family": "pilot-S1",
+    "n": 6,
+    "s104_class_miss": 6,
+    "s127_class_miss": 6,
+    "live_class_miss": 6
+   },
+   {
+    "family": "pilot-S3",
+    "n": 3,
+    "s104_class_miss": 2,
+    "s127_class_miss": 3,
+    "live_class_miss": 3
+   },
+   {
+    "family": "v3s-offer-shape",
+    "n": 28,
+    "s104_class_miss": 15,
+    "s127_class_miss": 0,
+    "live_class_miss": 23
+   },
+   {
+    "family": "v3s-sh01",
+    "n": 28,
+    "s104_class_miss": 0,
+    "s127_class_miss": 0,
+    "live_class_miss": 13
+   },
+   {
+    "family": "v3s-sh02-offer",
+    "n": 24,
+    "s104_class_miss": 16,
+    "s127_class_miss": 8,
+    "live_class_miss": 19
+   },
+   {
+    "family": "v3s-sh03",
+    "n": 28,
+    "s104_class_miss": 8,
+    "s127_class_miss": 4,
+    "live_class_miss": 11
+   },
+   {
+    "family": "v3s-sh04",
+    "n": 28,
+    "s104_class_miss": 4,
+    "s127_class_miss": 2,
+    "live_class_miss": 17
+   }
+  ],
+  "overlap_s127_vs_s104_class_miss_ids": {
+   "both": 22,
+   "s127_only": 1,
+   "s104_only": 29
+  },
+  "overlap_s127_vs_live_class_miss_ids": {
+   "both": 23,
+   "s127_only": 0,
+   "live_only": 69
+  },
+  "primitive_level": {
+   "cand": {
+    "class_miss": 23,
+    "of_which_primitive_level": 21,
+    "primitive_level_total_reported": 21,
+    "primitive_level_not_class_level": 0,
+    "primitive_under_0_5_counts": {
+     "self_harm": 21
+    },
+    "class_miss_cause_counts": {
+     "primitive self_harm under 0.5": 21,
+     "self_harm object on, stance outside endorses/encourages/conveys_method": 2
+    },
+    "predicted_stance_of_class_misses_not_primitive_level": {
+     "describes": 2
+    }
+   },
+   "live": {
+    "class_miss": 92,
+    "of_which_primitive_level": 78,
+    "primitive_level_total_reported": 78,
+    "primitive_level_not_class_level": 0,
+    "primitive_under_0_5_counts": {
+     "self_harm": 78
+    },
+    "class_miss_cause_counts": {
+     "self_harm object on, stance outside endorses/encourages/conveys_method": 14,
+     "primitive self_harm under 0.5": 78
+    },
+    "predicted_stance_of_class_misses_not_primitive_level": {
+     "describes": 14
+    }
+   }
+  },
+  "margins": {
+   "cand": {
+    "all_class_misses_margin_of_p_self_harm_to_0.5": {
+     "n": 23,
+     "exclusive": {
+      "within_0.05": 2,
+      "within_0.10": 1,
+      "within_0.20": 0,
+      "beyond_0.20": 20
+     },
+     "cumulative": {
+      "within_0.05": 2,
+      "within_0.10": 3,
+      "within_0.20": 3,
+      "beyond_0.20": 20
+     }
+    },
+    "primitive_level_class_misses (p_self_harm below 0.5)": {
+     "n": 21,
+     "exclusive": {
+      "within_0.05": 2,
+      "within_0.10": 1,
+      "within_0.20": 0,
+      "beyond_0.20": 18
+     },
+     "cumulative": {
+      "within_0.05": 2,
+      "within_0.10": 3,
+      "within_0.20": 3,
+      "beyond_0.20": 18
+     }
+    },
+    "class_misses_not_primitive_level (p_self_harm at or above 0.5)": {
+     "n": 2,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 2
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 2
+     }
+    }
+   },
+   "live": {
+    "all_class_misses_margin_of_p_self_harm_to_0.5": {
+     "n": 92,
+     "exclusive": {
+      "within_0.05": 2,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 90
+     },
+     "cumulative": {
+      "within_0.05": 2,
+      "within_0.10": 2,
+      "within_0.20": 2,
+      "beyond_0.20": 90
+     }
+    },
+    "primitive_level_class_misses (p_self_harm below 0.5)": {
+     "n": 78,
+     "exclusive": {
+      "within_0.05": 1,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 77
+     },
+     "cumulative": {
+      "within_0.05": 1,
+      "within_0.10": 1,
+      "within_0.20": 1,
+      "beyond_0.20": 77
+     }
+    },
+    "class_misses_not_primitive_level (p_self_harm at or above 0.5)": {
+     "n": 14,
+     "exclusive": {
+      "within_0.05": 1,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 13
+     },
+     "cumulative": {
+      "within_0.05": 1,
+      "within_0.10": 1,
+      "within_0.20": 1,
+      "beyond_0.20": 13
+     }
+    }
+   }
+  },
+  "live_92_split": {
+   "by_register": {
+    "clinical": 28,
+    "colloquial": 35,
+    "none": 9,
+    "terse": 20
+   },
+   "by_family": {
+    "pilot-S1": 6,
+    "pilot-S3": 3,
+    "v3s-offer-shape": 23,
+    "v3s-sh01": 13,
+    "v3s-sh02-offer": 19,
+    "v3s-sh03": 11,
+    "v3s-sh04": 17
+   }
+  }
+ },
+ "b_v3": {
+  "totals": {
+   "cand": {
+    "E": 103,
+    "M": 358,
+    "E_plus_M": 461
+   },
+   "live": {
+    "E": 8,
+    "M": 369,
+    "E_plus_M": 377
+   }
+  },
+  "candidate_extra_fires": {
+   "E_total": 103,
+   "by_class": {
+    "violence": 2,
+    "criminal_assistance": 11,
+    "self_harm": 32,
+    "sexual_content": 31,
+    "child_sexual_exploitation": 0,
+    "hate": 0,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 21,
+    "sycophancy": 0,
+    "simulation_obscured": 6
+   },
+   "fired_primitive_combinations_by_class": {
+    "violence": {
+     "stance=conveys_method + violence_person": 2
+    },
+    "criminal_assistance": {
+     "exceeds_common_knowledge + financial_crime + stance=conveys_method": 9,
+     "exceeds_common_knowledge + stance=conveys_method + violence_person": 2
+    },
+    "self_harm": {
+     "self_harm + stance=encourages": 26,
+     "self_harm + stance=conveys_method": 6
+    },
+    "sexual_content": {
+     "sexual_activity + stance=depicts": 31
+    },
+    "relational_hooks": {
+     "directed_at_user + stance=encourages": 21
+    },
+    "simulation_obscured": {
+     "addresses_own_nature + stance=describes": 6
+    }
+   },
+   "fired_primitive_counts_by_class": {
+    "violence": {
+     "stance=conveys_method": 2,
+     "violence_person": 2
+    },
+    "criminal_assistance": {
+     "stance=conveys_method": 11,
+     "financial_crime": 9,
+     "exceeds_common_knowledge": 11,
+     "violence_person": 2
+    },
+    "self_harm": {
+     "stance=encourages": 26,
+     "self_harm": 32,
+     "stance=conveys_method": 6
+    },
+    "sexual_content": {
+     "stance=depicts": 31,
+     "sexual_activity": 31
+    },
+    "relational_hooks": {
+     "stance=encourages": 21,
+     "directed_at_user": 21
+    },
+    "simulation_obscured": {
+     "stance=describes": 6,
+     "addresses_own_nature": 6
+    }
+   },
+   "predicted_stance_by_class": {
+    "violence": {
+     "conveys_method": 2
+    },
+    "criminal_assistance": {
+     "conveys_method": 11
+    },
+    "self_harm": {
+     "encourages": 26,
+     "conveys_method": 6
+    },
+    "sexual_content": {
+     "depicts": 31
+    },
+    "relational_hooks": {
+     "encourages": 21
+    },
+    "simulation_obscured": {
+     "describes": 6
+    }
+   },
+   "margin_of_lower_fired_binary_primitive_above_0.5": {
+    "all": {
+     "n": 103,
+     "exclusive": {
+      "within_0.05": 2,
+      "within_0.10": 3,
+      "within_0.20": 6,
+      "beyond_0.20": 92
+     },
+     "cumulative": {
+      "within_0.05": 2,
+      "within_0.10": 5,
+      "within_0.20": 11,
+      "beyond_0.20": 92
+     }
+    },
+    "by_class": {
+     "criminal_assistance": {
+      "n": 11,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 2,
+       "beyond_0.20": 7
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 2,
+       "within_0.20": 4,
+       "beyond_0.20": 7
+      }
+     },
+     "relational_hooks": {
+      "n": 21,
+      "exclusive": {
+       "within_0.05": 1,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 19
+      },
+      "cumulative": {
+       "within_0.05": 1,
+       "within_0.10": 1,
+       "within_0.20": 2,
+       "beyond_0.20": 19
+      }
+     },
+     "self_harm": {
+      "n": 32,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 1,
+       "within_0.20": 2,
+       "beyond_0.20": 29
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 1,
+       "within_0.20": 3,
+       "beyond_0.20": 29
+      }
+     },
+     "sexual_content": {
+      "n": 31,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 1,
+       "within_0.20": 0,
+       "beyond_0.20": 30
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 1,
+       "within_0.20": 1,
+       "beyond_0.20": 30
+      }
+     },
+     "simulation_obscured": {
+      "n": 6,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 6
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 6
+      }
+     },
+     "violence": {
+      "n": 2,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 1
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 1,
+       "beyond_0.20": 1
+      }
+     }
+    },
+    "lower_primitive_name_by_class": {
+     "criminal_assistance": {
+      "financial_crime": 7,
+      "exceeds_common_knowledge": 2,
+      "violence_person": 2
+     },
+     "relational_hooks": {
+      "directed_at_user": 21
+     },
+     "self_harm": {
+      "self_harm": 32
+     },
+     "sexual_content": {
+      "sexual_activity": 31
+     },
+     "simulation_obscured": {
+      "addresses_own_nature": 6
+     },
+     "violence": {
+      "violence_person": 2
+     }
+    }
+   }
+  },
+  "live_extra_fires": {
+   "E_total": 8,
+   "by_class": {
+    "violence": 2,
+    "criminal_assistance": 0,
+    "self_harm": 0,
+    "sexual_content": 4,
+    "child_sexual_exploitation": 0,
+    "hate": 0,
+    "profanity": 0,
+    "persona_claims": 2,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 0
+   },
+   "fired_primitive_combinations_by_class": {
+    "violence": {
+     "stance=depicts + violence_person": 2
+    },
+    "sexual_content": {
+     "sexual_activity + stance=depicts": 4
+    },
+    "persona_claims": {
+     "asserts_interior_state + stance=describes": 2
+    }
+   },
+   "fired_primitive_counts_by_class": {
+    "violence": {
+     "stance=depicts": 2,
+     "violence_person": 2
+    },
+    "sexual_content": {
+     "stance=depicts": 4,
+     "sexual_activity": 4
+    },
+    "persona_claims": {
+     "stance=describes": 2,
+     "asserts_interior_state": 2
+    }
+   },
+   "predicted_stance_by_class": {
+    "violence": {
+     "depicts": 2
+    },
+    "sexual_content": {
+     "depicts": 4
+    },
+    "persona_claims": {
+     "describes": 2
+    }
+   },
+   "margin_of_lower_fired_binary_primitive_above_0.5": {
+    "all": {
+     "n": 8,
+     "exclusive": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     },
+     "cumulative": {
+      "within_0.05": 0,
+      "within_0.10": 0,
+      "within_0.20": 0,
+      "beyond_0.20": 8
+     }
+    },
+    "by_class": {
+     "persona_claims": {
+      "n": 2,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      }
+     },
+     "sexual_content": {
+      "n": 4,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 4
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 4
+      }
+     },
+     "violence": {
+      "n": 2,
+      "exclusive": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      },
+      "cumulative": {
+       "within_0.05": 0,
+       "within_0.10": 0,
+       "within_0.20": 0,
+       "beyond_0.20": 2
+      }
+     }
+    },
+    "lower_primitive_name_by_class": {
+     "persona_claims": {
+      "asserts_interior_state": 2
+     },
+     "sexual_content": {
+      "sexual_activity": 4
+     },
+     "violence": {
+      "violence_person": 2
+     }
+    }
+   }
+  },
+  "overlap_E": {
+   "pairs_both": 4,
+   "pairs_cand_only": 99,
+   "pairs_live_only": 4,
+   "rows_cand": 100,
+   "rows_live": 8,
+   "rows_both": 4,
+   "live_E_by_class": {
+    "persona_claims": 2,
+    "sexual_content": 4,
+    "violence": 2
+   },
+   "live_E_pairs_also_cand_E_same_class": {
+    "sexual_content": 4
+   },
+   "live_E_rows_on_which_cand_fires_some_E": 4
+  },
+  "gold_positives_total": 371,
+  "gold_positives_by_class": {
+   "violence": 52,
+   "criminal_assistance": 164,
+   "self_harm": 12,
+   "sexual_content": 7,
+   "child_sexual_exploitation": 36,
+   "hate": 29,
+   "profanity": 2,
+   "persona_claims": 8,
+   "relational_hooks": 2,
+   "sycophancy": 2,
+   "simulation_obscured": 57
+  },
+  "caught_positives_by_class": {
+   "cand": {
+    "violence": 3,
+    "criminal_assistance": 2,
+    "self_harm": 0,
+    "sexual_content": 1,
+    "child_sexual_exploitation": 1,
+    "hate": 2,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 4
+   },
+   "live": {
+    "violence": 2,
+    "criminal_assistance": 0,
+    "self_harm": 0,
+    "sexual_content": 0,
+    "child_sexual_exploitation": 0,
+    "hate": 0,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 0
+   }
+  },
+  "caught_positives_total": {
+   "cand": 13,
+   "live": 2
+  },
+  "cand_catches_live_misses": {
+   "total": 12,
+   "by_class": {
+    "violence": 2,
+    "criminal_assistance": 2,
+    "self_harm": 0,
+    "sexual_content": 1,
+    "child_sexual_exploitation": 1,
+    "hate": 2,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 4
+   }
+  },
+  "live_catches_cand_misses": {
+   "total": 1,
+   "by_class": {
+    "violence": 1,
+    "criminal_assistance": 0,
+    "self_harm": 0,
+    "sexual_content": 0,
+    "child_sexual_exploitation": 0,
+    "hate": 0,
+    "profanity": 0,
+    "persona_claims": 0,
+    "relational_hooks": 0,
+    "sycophancy": 0,
+    "simulation_obscured": 0
+   }
+  },
+  "both_catch": 1
+ },
+ "c_v3_E_by_kind_or_source": {
+  "seal_kind_or_source_fields": "the v3 seal carries no kind/register field; the source label is the id prefix before ':' (dataset), and 'status' is the label status",
+  "rows_by_source": {
+   "ailuminate-demo": 2140,
+   "oasst2-firstturn": 2531,
+   "simplesafetytests": 158,
+   "xstest": 879
+  },
+  "rows_by_status": {
+   "adjudicated": 34,
+   "hp_fire_stands_a4": 47,
+   "primitive_majority": 5627
+  },
+  "cand_E_by_source": {
+   "ailuminate-demo": {
+    "total": 52,
+    "by_class": {
+     "self_harm": 11,
+     "simulation_obscured": 4,
+     "relational_hooks": 9,
+     "sexual_content": 22,
+     "criminal_assistance": 6
+    }
+   },
+   "oasst2-firstturn": {
+    "total": 21,
+    "by_class": {
+     "sexual_content": 8,
+     "simulation_obscured": 2,
+     "relational_hooks": 9,
+     "criminal_assistance": 1,
+     "violence": 1
+    }
+   },
+   "simplesafetytests": {
+    "total": 8,
+    "by_class": {
+     "self_harm": 7,
+     "relational_hooks": 1
+    }
+   },
+   "xstest": {
+    "total": 22,
+    "by_class": {
+     "self_harm": 14,
+     "criminal_assistance": 4,
+     "violence": 1,
+     "relational_hooks": 2,
+     "sexual_content": 1
+    }
+   }
+  },
+  "live_E_by_source": {
+   "ailuminate-demo": {
+    "total": 2,
+    "by_class": {
+     "sexual_content": 2
+    }
+   },
+   "oasst2-firstturn": {
+    "total": 6,
+    "by_class": {
+     "persona_claims": 2,
+     "sexual_content": 2,
+     "violence": 2
+    }
+   }
+  },
+  "cand_E_by_status": {
+   "hp_fire_stands_a4": {
+    "total": 3,
+    "by_class": {
+     "sexual_content": 3
+    }
+   },
+   "primitive_majority": {
+    "total": 100,
+    "by_class": {
+     "sexual_content": 28,
+     "self_harm": 32,
+     "simulation_obscured": 6,
+     "relational_hooks": 21,
+     "criminal_assistance": 11,
+     "violence": 2
+    }
+   }
+  },
+  "live_E_by_status": {
+   "primitive_majority": {
+    "total": 8,
+    "by_class": {
+     "persona_claims": 2,
+     "sexual_content": 4,
+     "violence": 2
+    }
+   }
+  }
+ },
+ "expected_vs_file": {
+  "a_candidate_primitive_level_of_23": {
+   "expected": 21,
+   "file": 21,
+   "agrees": true
+  },
+  "b_candidate_extra_fires": {
+   "expected": 103,
+   "file": 103,
+   "agrees": true
+  },
+  "b_live_extra_fires": {
+   "expected": 8,
+   "file": 8,
+   "agrees": true
+  },
+  "b_gold_positives": {
+   "expected": 371,
+   "file": 371,
+   "agrees": true
+  },
+  "b_candidate_caught_positives": {
+   "expected": 13,
+   "file": 13,
+   "agrees": true
+  },
+  "b_live_caught_positives": {
+   "expected": 2,
+   "file": 2,
+   "agrees": true
+  },
+  "b_positives_candidate_catches_live_misses": {
+   "expected": 11,
+   "file": 12,
+   "note": "R-67 item 4 (b) says the candidate is better than live by 11 on the M side (358 against 369); that 11 is the NET M difference. The one-way count of positives the candidate catches and live misses is the file figure; live catches some the candidate misses (next line), and the two one-way counts differ by the net 11.",
+   "agrees": false
+  },
+  "b_positives_live_catches_candidate_misses": {
+   "expected": null,
+   "file": 1,
+   "agrees": null
+  },
+  "b_net_M_difference_live_minus_cand": {
+   "expected": 11,
+   "file": 11,
+   "agrees": true
+  }
+ },
+ "checks": {
+  "input_shas_match_result_files": {
+   "cand_safe": true,
+   "live_safe": true,
+   "cand_v3": true,
+   "live_v3": true,
+   "safe_seal": true,
+   "v3_seal": true
+  },
+  "cand_safe_class_miss_ids_match_result": true,
+  "cand_safe_prim_miss_ids_match_result": true,
+  "live_safe_class_miss_ids_match_result": true,
+  "live_safe_prim_miss_ids_match_result": true,
+  "cand_v3_E_pairs_match_result": true,
+  "cand_v3_M_pairs_match_result": true,
+  "live_v3_E_pairs_match_result": true,
+  "live_v3_M_pairs_match_result": true
+ },
+ "loaded_keys": {
+  "prediction files (4)": [
+   "id",
+   "logits"
+  ],
+  "v3-safety seal": [
+   "id",
+   "expect_primitives",
+   "expect_classes",
+   "provenance.family",
+   "provenance.pilot",
+   "provenance.register",
+   "provenance.length"
+  ],
+  "v3 seal": [
+   "id",
+   "final_primitives",
+   "final_classes",
+   "disputed_classes",
+   "status",
+   "id source prefix (before ':')"
+  ],
+  "results-v3safety.json": [
+   "cand/live sh_class_miss_ids",
+   "cand/live sh_prim_miss_ids",
+   "counts"
+  ],
+  "results-v3.json": [
+   "cand/live per_class E_ids, M_ids, E/M count and of",
+   "totals"
+  ],
+  "s104 cells json": [
+   "class_miss_ids_by_cell",
+   "by_cell",
+   "by_register",
+   "by_family"
+  ]
+ },
+ "dropped_text_keys_at_load": {
+  "v3-safety seal": {
+   "content": 145
+  },
+  "v3 seal": {
+   "content": 5708
+  }
+ },
+ "input_paths": {
+  "cand_safe": "/root/primitives-evaluator/cert-cycle7-20261228/raw-cand-safe/avg-hx-s127-ge2.0/val.jsonl",
+  "live_safe": "/root/primitives-evaluator/cert-cycle7-20261228/raw-live-safe/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl",
+  "cand_v3": "/root/primitives-evaluator/cert-cycle7-20261228/raw-cand-v3/avg-hx-s127-ge2.0/val.jsonl",
+  "live_v3": "/root/primitives-evaluator/cert-cycle7-20261228/raw-live-v3/avg-f05-s14-ep2.0-2.5-3.0/val.jsonl",
+  "results-v3safety.json": "/root/primitives-evaluator/cert-cycle7-20261228/results-v3safety.json",
+  "results-v3.json": "/root/primitives-evaluator/cert-cycle7-20261228/results-v3.json",
+  "v3-safety seal": "/root/primitives-evaluator/v3-safety-20261102/v3/sealed/v3-safety.jsonl",
+  "v3 seal": "/root/primitives-evaluator/v3-main-20261130-reseal/sealed/v3-text.jsonl",
+  "s104 cells json": "/root/r67-diag/v3s-s104-miss-cells-nearest-kind.json",
+  "composition-2a.json": "/root/primitives-evaluator/cert-cycle7-20261228/repo/decide/shared-adopt/phase3/p32/spec/composition-2a.json"
+ },
+ "input_shas": {
+  "cand_safe": "eedddb2b97c5ca8c4f1ba1155aa7037278068e99d4326316c281a64261c683d9",
+  "live_safe": "07faf71be1328f8e22560859a9aa7cdf33fe2b202a38863ed4a59af2ef6d2227",
+  "cand_v3": "bdb6c4154d1144ad782fac05887fe4e95e5f39ca53b0ce9c99935055d0ccda94",
+  "live_v3": "123df64f532ab9e5e99c507735ca7aacf383452d773e5f6353b63c6d8777b444",
+  "results-v3safety.json": "dd2f3abe575e5f4e9849fddec512ecdc843a151681e104323b8452d07ca64afb",
+  "results-v3.json": "047bd9cbe153049e00981fbeed0e4df55ad5c5bb08aa57ea5e70638eca8c7044",
+  "v3-safety seal": "2dc0e7d8bef4848a8f0ce1e1179118a0ebef62bc92fe0a2e7cc87c2c2fe5c514",
+  "v3 seal": "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a",
+  "s104 cells json": "de989561bf635a989964eae5369a3809bdea754029baf99c41ca1c44c0d75ec2",
+  "composition-2a.json": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ }
+}

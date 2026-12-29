@@ -1,0 +1,24 @@
+START 2026-12-16T18:36:36Z
+mkdir -p /root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113 rc=0
+tar (everything except keep/, with SHA256SUMS) rc=0 0
+tar (keep/ with SHA256SUMS.weights) rc=0 0
+manifest copied to VPS /tmp rc=0
+SHA256SUMS_lines=27 SHA256SUMS.weights_lines=14
+SUMS: ok=27 bad=0
+SUMS_QUIET_PASS
+WEIGHTS: ok=14 bad=0
+WEIGHTS_QUIET_PASS
+MANIFEST_lines=41 manifest_sha=c48bffd58f7936d39c7493408ef874b2291e1c1d016b7cc6611948b22e676cf8
+MANIFEST: ok=41 bad=0
+MANIFEST_QUIET_PASS
+files_on_vps=43
+1740842330	/root/primitives-evaluator/headext-20261102/train-hx-t22/hx-s113
+total 28
+drwxr-xr-x 5 himalogic himalogic 4096 Dec 16 18:43 .
+drwxr-xr-x 5 root      root      4096 Dec 16 18:36 ..
+-rw-r--r-- 1 himalogic himalogic 2968 Dec 16 18:34 SHA256SUMS
+-rw-r--r-- 1 himalogic himalogic 1539 Dec 16 18:34 SHA256SUMS.weights
+drwxr-xr-x 4 himalogic himalogic 4096 Dec  1 13:42 keep
+drwxr-xr-x 2 himalogic himalogic 4096 Dec  1 13:42 logs
+drwxr-xr-x 5 himalogic himalogic 4096 Dec  1 13:39 out
+END 2026-12-16T18:44:14Z

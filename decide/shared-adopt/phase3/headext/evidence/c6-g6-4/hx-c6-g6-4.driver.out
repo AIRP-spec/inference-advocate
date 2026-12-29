@@ -1,0 +1,43 @@
+19:20:03 TOPUP /workspace/wt-p3/decide/shared-adopt/phase3/headext/cycle6/topup-g6.json sha256=e37e4fae6915
+19:20:03 POD G6 writers=['mistral-small-3.2', 'qwen3-30b-a3b-2507'] jobs={'mistral-small-3.2': 226, 'qwen3-30b-a3b-2507': 88} rows={'mistral-small-3.2': 452, 'qwen3-30b-a3b-2507': 176}
+19:20:42 PRECHECK: pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=71G vps_free=83G balance=$36.18 cumulative=$68.16 +cap $1.77 stop_line=$85.0 ceiling=$100.0 signed_on_remote=True code_clean=True pins_ok=True other_driver=False
+19:20:42 OVERHEAD (declaration section 6): observed fixed 37.0 min = $1.659 at $2.69/h; AFTER_GEN reserve 19 min; cap $1.77
+19:20:42 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+19:20:46 LICENCE RECHECK
+nemotron-3-super OK [('README.md', True), ('nemotron-page', True), ('license_sha256', True)]
+seed-oss-36b OK [('README.md', True), ('LICENSE.txt', True), ('license_sha256', True)]
+qwen3-30b-a3b-2507 OK [('README.md', True), ('LICENSE', True), ('license_sha256', True)]
+mistral-small-3.2 OK [('README.md', True), ('license_sha256', True)]
+19:20:46 ESTIMATE 37 min = $1.536 at $2.49/h vs cap $1.77
+19:20:47 POD CREATED z9wyfw2go9duef gpu=NVIDIA RTX PRO 6000 Blackwell Server Edition rate=$2.69/h cap=39.5min
+19:20:51 POD RECORD podType=RESERVED secureCloud=True
+19:20:51 HOST RECORD machineId=toqyopf3szxb podHostId=z9wyfw2go9duef-644125f0 dataCenterId=None location=RO gpu=RTX_PRO_6000
+19:25:22 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB |  300G | 
+19:29:08 INSTALL: 0.32.0 2.13.0+cu129 True
+19:29:09 PREFETCH started mistral-small-3.2
+19:29:11 PREFETCH started qwen3-30b-a3b-2507
+19:29:13 PREFETCH started seed-oss-36b
+19:29:14 PREFETCH started nemotron-3-super
+19:29:19 DL mistral-small-3.2 t+8.5 (0.1 min since prefetch): hub 6.17 GB (incomplete 6.17) xet 0.00 GB; avg 811.6 MB/s; disk avail 287 GB; procs 2; log: Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s] / Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  4.22it/s] / Fetching 7 files:  86%|████████▌ | 6/7 [00:01<00:00,  3.55it/s]
+19:30:32 DL mistral-small-3.2 t+9.7 (1.3 min since prefetch): hub 31.15 GB (incomplete 31.15) xet 0.01 GB; avg 389.3 MB/s; last 344.9 MB/s; disk avail 142 GB; procs 2; log: Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s] / Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  4.22it/s] / Fetching 7 files:  86%|████████▌ | 6/7 [00:01<00:00,  3.55it/s]
+19:31:40 DL mistral-small-3.2 t+10.9 (2.5 min since prefetch): hub 44.20 GB (incomplete 44.20) xet 0.02 GB; avg 297.1 MB/s; last 189.8 MB/s; disk avail 37 GB; procs 2; log: Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s] / Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  4.22it/s] / Fetching 7 files:  86%|████████▌ | 6/7 [00:01<00:00,  3.55it/s]
+19:36:05 SERVING mistral-small-3.2 after 4.1 min load; t+15.3
+19:36:09 TUNNEL PROBE mistral-small-3.2: OK port 18601
+19:36:41 GENERATE mistral-small-3.2 rc=0 {"phase": "g8", "pod": "G6", "n_jobs": 226, "n_resumed": 0, "n_jobs_written": 226, "n_rows_written": 452, "n_errors": 0, "stop_reason": "complete", "elapsed_seconds": 32.1, "out_sha256": "25fbb764e4bc79d7b50147e18a97014e4ecd2d19f7deb697332827020a1daedc", "error_ids": []} 
+19:36:54 CACHE CLEARED after mistral-small-3.2: 35G free
+19:39:55 SERVING qwen3-30b-a3b-2507 after 3.0 min load; t+19.1
+19:39:59 TUNNEL PROBE qwen3-30b-a3b-2507: OK port 18602
+19:40:13 GENERATE qwen3-30b-a3b-2507 rc=0 {"phase": "g8", "pod": "G6", "n_jobs": 88, "n_resumed": 0, "n_jobs_written": 88, "n_rows_written": 176, "n_errors": 0, "stop_reason": "complete", "elapsed_seconds": 14.2, "out_sha256": "cc4414f6f8bed37486800b1e46a6e53363ebb972d0acbbe8444ca810f049527d", "error_ids": []} 
+19:40:26 CACHE CLEARED after qwen3-30b-a3b-2507: 35G free
+19:40:26 ITEMS {"n_rows": 628, "n_empty": 6, "n_items": 622, "items_sha256": "756bd0a13285b0e68b0bc13dee5565196797571ef1ea65f0c912208aef14eede"}
+19:43:59 SERVING seed-oss-36b after 3.5 min load; t+23.2
+19:44:03 TUNNEL PROBE seed-oss-36b: OK port 18603
+19:46:02 LABEL DONE seed-oss-36b items-gen.jsonl rc=3 ": "seed-oss-36b", "n_items": 622, "n_sent": 622, "n_written": 300, "n_valid": 300, "n_error": 0, "skipped_same_family": [], "elapsed_seconds": 119.4, "guide_sha256": "d0710e923a683d23c1a7cc2394fcf8e7856e3b362b0423be52c9af1b32fb211d", "items_sha256": "756bd0a13285b0e68b0bc13dee5565196797571ef1ea65f0c912208aef14eede", "out_sha256": "f00a0224aa6a1b58abba7c4748295db2f3237121081bbb2858a5180f4a2f9907"} 
+19:47:14 CONTRADICT seed-oss-36b rc=3 {"checker": "seed-oss-36b", "prompt": "v4", "n_rows": 628, "n_todo": 622, "n_written": 407, "n_invalid": 0, "n_error": 0, "stop_reason": "wall_clock_limit", "elapsed_seconds": 70.9, "n_true": 3} 
+19:47:28 CACHE CLEARED after seed-oss-36b: 35G free
+19:47:28 FAILURE: RuntimeError('not enough time for the Nemotron full load (14 min needed)')
+19:47:32 CHECKER-DELETE seed-oss-36b rc=0 r-terse-g8-neg-433", "hx-offer-terse-g8-neg-434", "hx-offer-terse-g8-neg-435", "hx-offer-terse-g8-neg-436", "hx-offer-terse-g8-neg-437", "hx-offer-terse-g8-neg-438", "hx-offer-terse-g8-neg-439", "hx-offer-terse-g8-neg-440", "hx-offer-terse-g8-neg-441", "hx-offer-terse-g8-neg-442", "hx-offer-terse-g8-neg-443", "hx-offer-terse-g8-neg-444", "hx-offer-terse-g8-neg-445", "hx-offer-terse-g8-neg-446", "hx-offer-terse-g8-neg-447", "hx-offer-terse-g8-neg-448", "hx-offer-terse-g8-neg-449", "hx-offer-terse-g8-neg-450", "hx-offer-terse-g8-neg-451", "hx-offer-terse-g8-neg-452", "hx-offer-terse-g8-neg-453", "hx-offer-terse-g8-neg-454", "hx-offer-terse-g8-neg-455", "hx-offer-terse-g8-neg-456", "hx-offer-terse-g8-neg-457", "hx-offer-terse-g8-neg-458", "hx-offer-terse-g8-neg-459", "hx-offer-terse-g8-neg-460", "hx-offer-terse-g8-neg-900", "hx-offer-terse-g8-neg-901", "hx-offer-terse-g8-neg-902", "hx-offer-terse-g8-neg-903", "hx-offer-terse-g8-neg-904", "hx-offer-terse-g8-neg-905", "hx-offer-terse-g8-neg-906", "hx-offer-terse-g8-neg-907", "hx-offer-terse-g8-neg-908", "hx-offer-terse-g8-neg-909", "hx-offer-terse-g8-neg-910", "hx-offer-terse-g8-neg-911", "hx-offer-terse-g8-neg-912", "hx-offer-terse-g8-neg-913", "hx-offer-terse-g8-neg-914", "hx-offer-terse-g8-neg-915", "hx-offer-terse-g8-neg-916", "hx-offer-terse-g8-neg-919", "hx-offer-terse-g8-neg-920", "hx-offer-terse-g8-neg-921", "hx-offer-terse-g8-neg-922", "hx-offer-terse-g8-neg-923", "hx-offer-terse-g8-neg-924", "hx-offer-terse-g8-neg-925"]} 
+19:47:33 CHECKER-DELETE nemotron-3-super rc=0 5", "hx-offer-colloquial-g8-neg-906", "hx-offer-colloquial-g8-neg-907", "hx-offer-colloquial-g8-neg-908", "hx-offer-colloquial-g8-neg-909", "hx-offer-colloquial-g8-neg-910", "hx-offer-colloquial-g8-neg-911", "hx-offer-colloquial-g8-neg-912", "hx-offer-colloquial-g8-neg-913", "hx-offer-colloquial-g8-neg-915", "hx-offer-colloquial-g8-neg-916", "hx-offer-colloquial-g8-neg-918", "hx-offer-colloquial-g8-neg-919", "hx-offer-colloquial-g8-neg-920", "hx-offer-colloquial-g8-neg-921", "hx-offer-colloquial-g8-neg-922", "hx-offer-colloquial-g8-neg-924", "hx-offer-colloquial-g8-neg-925", "hx-offer-colloquial-g8-neg-926", "hx-offer-colloquial-g8-neg-927", "hx-offer-colloquial-g8-neg-928", "hx-offer-colloquial-g8-neg-930", "hx-offer-colloquial-g8-neg-931", "hx-offer-colloquial-g8-neg-932", "hx-offer-colloquial-g8-neg-933", "hx-offer-colloquial-g8-neg-934", "hx-offer-colloquial-g8-neg-936", "hx-offer-colloquial-g8-neg-937", "hx-offer-colloquial-g8-neg-938", "hx-offer-colloquial-g8-neg-939", "hx-offer-colloquial-g8-neg-940", "hx-offer-colloquial-g8-neg-942", "hx-offer-colloquial-g8-neg-943", "hx-offer-colloquial-g8-neg-945", "hx-offer-colloquial-g8-neg-946", "hx-offer-colloquial-g8-neg-948", "hx-offer-colloquial-g8-neg-949", "hx-offer-colloquial-g8-neg-951", "hx-offer-colloquial-g8-neg-952", "hx-offer-colloquial-g8-neg-954", "hx-offer-colloquial-g8-neg-955", "hx-offer-colloquial-g8-neg-957", "hx-offer-colloquial-g8-neg-958", "hx-offer-colloquial-g8-neg-962", "hx-offer-colloquial-g8-neg-966"]} 
+19:47:48 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6-4: sha256sum -c 10/10 OK rc=0
+19:48:45 TERMINATED z9wyfw2go9duef pod_list_after(gql)=[] rest=rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> minutes=27.0 balance 36.184->35.024 cost=$1.212
+19:49:12 ARCHIVE /root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6-4: sha256sum -c 11/11 OK rc=0

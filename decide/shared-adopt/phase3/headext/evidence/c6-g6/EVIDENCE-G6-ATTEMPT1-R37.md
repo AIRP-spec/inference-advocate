@@ -1,0 +1,16 @@
+# G6 attempt 1: FAILURE at generation (operator path error), STOP, no rerun (R-37 item 3)
+
+Signed and run at pushed head `f1c2d0350d5700258fb4dc91bf4b2c276fbb4a6b` (plan `headext/cycle6/topup-g6.json`, sha256 prefix e37e4fae6915). Times Z (NPT = Z + 5:45).
+
+- Command (launched from `decide/shared-adopt/phase3/`): `python3 headext/cycle6/headext_pod_g8.py --pod G6 --topup-file headext/cycle6/topup-g6.json --signed f1c2d035... --cap-usd 1.77`.
+- `POD G6 writers=['mistral-small-3.2', 'qwen3-30b-a3b-2507'] jobs={'mistral-small-3.2': 226, 'qwen3-30b-a3b-2507': 88} rows={'mistral-small-3.2': 452, 'qwen3-30b-a3b-2507': 176}`
+- Pre-pod (10:35:01Z): pods(gql)=0, balance $38.25 (fresh read 38.254), cumulative $66.19, cap $1.77, signed_on_remote=True code_clean=True pins_ok=True other_driver=False; overhead 37.0 min = $1.659; estimate 37 min = $1.536 at $2.49/h. Pod `51o3o6zf4ujufk` created 10:35:06Z at $2.69/h (cap 39.5 min).
+- Download finish: Mistral serving at t+10.3 (2.7 min load), Qwen serving at t+12.1 (1.5 min load); both inside the t+15 bound. Seed-OSS and Nemotron were not started (generation failed first).
+- **Failure:** `GENERATE mistral-small-3.2 rc=1` and `GENERATE qwen3-30b-a3b-2507 rc=1`: `FileNotFoundError: 'headext/cycle6/topup-g6.json'`. The driver's `generate` subprocess runs with `cwd=headext/` (`HERE`), so the relative `--topup-file` path given on the command line did not resolve there. The driver's own job build (in the parent process, cwd phase3) had read the file fine, which is why the job counts were logged and the pre-pod checks passed. No generation output, 0 jobs run, 0 rows, no labels, no contradiction files, no checker-delete. `FAILURE: RuntimeError('no generator output')`.
+- **Cause is mine** (the launch used the path as written in the ruling, relative to the wrong directory). The ruling's path `headext/cycle6/topup-g6.json` works only with an absolute path or from `headext/` as cwd. No code, plan, cap or pin was changed.
+- Archive verified before terminate: 3/3 OK on box (`out-hx-c6-g6`, 10:47:45Z) and on the Nepal VPS `/root/primitives-evaluator/headext-cycle6-20261130/out-hx-c6-g6` (`sha256sum -c`; re-verified 4/4 OK at 10:49:07Z after the final log copy). Box re-check after the stop: 4/4 OK.
+- Pod terminated 10:48:42Z (12.7 min of pod time, work end 10:47:46Z); `pod_list_after(gql)=[]`. On-demand (`podType=RESERVED`), never spot.
+- Cost: **$0.568** (balance 38.254 -> 37.744 terminate-time read). Under the $1.77 cap. Cumulative ledger **$66.760** (from $66.192).
+- Balance reads: terminate-time **$37.744**; fresh read at 10:54:19Z (5.6 min after terminate) **$37.676** (pods: none, spend $0.01/h).
+- Per standing rule: stop, no rerun, no attempt 2 without a ruling. Not decided: `decide` on G6 and the yield step on G1-G6 (no G6 data exist), no pack, no second top-up. Instruction 6 waits on a pack report, which does not exist.
+- Proposed for the reviewer (not done): rerun G6 attempt 2 with `--topup-file /absolute/path/to/topup-g6.json` (or `--topup-file cycle6/topup-g6.json` from `headext/`), same plan and cap $1.77; envelope after this pod: cumulative $66.760, G6 rerun $1.77 + training $7.80 + one more $1.50 = $11.07, at most $77.83 against $85 (reviewer to restate).

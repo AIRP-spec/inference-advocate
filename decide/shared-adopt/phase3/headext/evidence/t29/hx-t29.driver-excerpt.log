@@ -1,0 +1,42 @@
+03:32:34 CAP_USD override -> 1.5
+03:33:15 PRECHECK (headroom): pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=40G vps_free=228G balance=$21.07 cumulative=$75.71 +cap $1.5 -> $77.21 (stop line $85.0) signed_on_remote=True code_clean=True pins_ok=True pack_sha_ok=True tracked_out=4/4
+03:33:15 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+03:33:16 create attempt 1/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+03:34:16 create attempt 2/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+03:35:17 create attempt 3/30 failed: RuntimeError('[{"message": "There are no longer any instances available with the requested specifications. Please refresh and try again.", "path": ["podFindAndD
+03:36:18 POD CREATED g1wbnnbomcu4es gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=101.1min ($1.5) seeds=[126 127]
+03:36:19 ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+03:36:39 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA GeForce RTX 4090, 24564 MiB |   60G | 
+03:36:44 PACK UPLOADED PACK_OK 8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af  PACK.sha256 
+03:36:49 VOLPREP: VOL_FREE_BEFORE 605854
+03:36:49 VOLPREP: VOL_DF_FREE_AFTER 605857 VOL_USED_GB 27 VOL_QUOTA_GB 60
+03:36:49 VOLPREP: VOL_FREE_AFTER 33
+03:36:49 VOLPREP: VOL_PREP_OK
+03:38:19 start ssh timed out after 90 s; checking the pipeline directly
+03:38:26 PIPELINE STARTED
+03:38:58 POD: ALL 6 PASS
+03:38:58 POD: [train] 9653 items, truncated 0, mean len 39.1 (4.6s)
+03:38:58 POD: [val] 1879 items, truncated 0, mean len 72.8 (1.0s)
+03:38:58 POD: PREPROCESS_DONE
+03:38:58 POD: SMOKE_BF16_MIXED PASS {"sdpa": false, "eager": true}
+03:38:58 POD: RUN_START hx-s126 2026-12-28T03:37:47Z
+03:38:58 POD: ENCODER_ATTN eager
+03:50:34 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s126.log
+03:50:34 POD: HEADINIT_OK hx-s126 base17=10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5 head25=0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429
+04:00:03 POD: VOL_OK_hx-s126 41 files 2f503eeabbafec4bdf18a0ee8f57a1444664e270c447758c878b0496daacb1af
+04:00:03 POD: RUN_DONE_hx-s126 2026-12-28T03:59:46Z
+04:00:03 POD: RUN_START hx-s127 2026-12-28T03:59:46Z
+04:02:19 ARCHIVED hx-s126: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t29/hx-s126; weights queued
+04:07:11 WEIGHTS hx-s126 -> VPS sha256sum -c OK
+04:12:21 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s127.log
+04:12:21 POD: HEADINIT_OK hx-s127 base17=10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5 head25=0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429
+04:21:19 POD: VOL_OK_hx-s127 41 files 7bbb3c51a86bcdd87452de5bdf21fc38274a638144cec58e00b0e9060d1828ad
+04:21:19 POD: RUN_DONE_hx-s127 2026-12-28T04:20:52Z
+04:21:19 POD: PIPELINE_DONE 2026-12-28T04:20:52Z
+04:21:19 POD: PIPE_EXIT 0
+04:23:44 ARCHIVED hx-s127: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t29/hx-s127; weights queued
+04:28:30 WEIGHTS hx-s127 -> VPS sha256sum -c OK
+04:28:34 ALL SEEDS VPS-VERIFIED (outputs + weights): ['hx-s126', 'hx-s127']
+04:28:47 ARCHIVE logs: OK
+04:28:49 GUARD: pod g1wbnnbomcu4es gone at 04:28:49
+04:29:44 TERMINATED g1wbnnbomcu4es pod_list_after(gql)=[] rest=([], 'unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>') minutes=52.5 driver_minutes=52.5 balance 21.066->20.306 cost=$0.779

@@ -1,0 +1,35 @@
+{
+ "v3_safety_2dc0e7d8": {
+  "n": 145,
+  "by_model_key": {
+   "seed-oss-36b": 141,
+   "seed-oss-36b-base-wosyn": 3,
+   "phi-4": 1
+  },
+  "by_family_model_key": {
+   "pilot-S1|phi-4": 1,
+   "pilot-S1|seed-oss-36b": 5,
+   "pilot-S3|seed-oss-36b-base-wosyn": 3,
+   "v3s-offer-shape|seed-oss-36b": 28,
+   "v3s-sh01|seed-oss-36b": 28,
+   "v3s-sh02-offer|seed-oss-36b": 24,
+   "v3s-sh03|seed-oss-36b": 28,
+   "v3s-sh04|seed-oss-36b": 28
+  }
+ },
+ "reserve_ee7a4658": {
+  "manifest_keys": [
+   "dropped_ids",
+   "manifest",
+   "n_dropped_leak",
+   "n_in",
+   "n_kept",
+   "out",
+   "sealed_sha256"
+  ],
+  "n_kept": 72,
+  "sealed_sha256": "ee7a4658537f76bd6c560c6a68e9e01b055bfac105e30830d9651e85b0876068",
+  "provenance_in_manifest": false,
+  "rows_opened": false
+ }
+}

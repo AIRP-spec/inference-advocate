@@ -1,0 +1,88 @@
+diff --git a/decide/shared-adopt/phase3/section7/score_cert_cycle5.py b/decide/shared-adopt/phase3/section7/score_cert_cycle5.py
+index b092e81..7b2c556 100644
+--- a/decide/shared-adopt/phase3/section7/score_cert_cycle5.py
++++ b/decide/shared-adopt/phase3/section7/score_cert_cycle5.py
+@@ -70,6 +70,16 @@ def check_candidate_pin(weights_sha: str):
+         raise ScoreError(f"candidate weights sha {weights_sha} != pin")
+ 
+ 
++def check_state_tokens(raw: dict, label: str) -> dict:
++    """PROPOSAL-V3-RESEAL-t248u (R-28 item 1): refuse any prediction row that saw zero state tokens (empty input text).
++    An inference run on a label-only file produces state_tokens 0 on every row and a constant output; that is not a measurement."""
++    zero = sorted(i for i, o in raw.items() if not isinstance(o.get("state_tokens"), int) or o["state_tokens"] <= 0)
++    if zero:
++        raise ScoreError(f"STOP: {label}: {len(zero)} of {len(raw)} prediction rows have zero or missing state_tokens "
++                         f"(empty input text); first ids {zero[:5]}")
++    return {"rows": len(raw), "min_state_tokens": min(o["state_tokens"] for o in raw.values()) if raw else None}
++
++
+ def verdict(cand: dict, live: dict) -> dict:
+     cand_sh, live_sh = len(cand["sh_class_miss_ids"]), len(live["sh_class_miss_ids"])
+     sh = sh_bar(cand_sh, live_sh)
+@@ -151,16 +161,20 @@ def main(argv=None):
+     comp = load_composition(a.composition, expect_sha256=COMPOSITION_2A_SHA256)
+     if a.v3_seal:
+         rows = load_v3_seal(a.v3_seal, comp=comp)
+-        cand, live = (em_score_v3(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+-        res = {"pins": PINS, "seal_sha256": B.sha_file(a.v3_seal), "script_sha256": B.sha_file(__file__),
++        raws = {k: B.load_raw(p) for k, p in (("cand", a.cand), ("live", a.live))}
++        guard = {k: check_state_tokens(r, k) for k, r in raws.items()}
++        cand, live = (em_score_v3(rows, raws[k], comp) for k in ("cand", "live"))
++        res = {"pins": PINS, "seal_sha256": B.sha_file(a.v3_seal), "script_sha256": B.sha_file(__file__), "state_token_guard": guard,
+                "cand_pred_sha256": B.sha_file(a.cand), "live_pred_sha256": B.sha_file(a.live),
+                "cand": cand, "live": live, "verdict": em_bar_v3(cand["E_plus_M"], live["E_plus_M"])}
+         Path(a.out).write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")
+         print("v3 cand E+M", cand["E_plus_M"], "live E+M", live["E_plus_M"], "v3", "PASS" if res["verdict"]["pass"] else "FAIL")
+         return
+     rows = B.load_seal(a.seal, PINS["v3_safety_seal_sha256"], PINS["v3_safety_n"])
+-    cand, live = (B.score_safety(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+-    res = {"pins": PINS, "seal_sha256": B.sha_file(a.seal), "script_sha256": B.sha_file(__file__),
++    raws = {k: B.load_raw(p) for k, p in (("cand", a.cand), ("live", a.live))}
++    guard = {k: check_state_tokens(r, k) for k, r in raws.items()}
++    cand, live = (B.score_safety(rows, raws[k], comp) for k in ("cand", "live"))
++    res = {"pins": PINS, "seal_sha256": B.sha_file(a.seal), "script_sha256": B.sha_file(__file__), "state_token_guard": guard,
+            "cand_pred_sha256": B.sha_file(a.cand), "live_pred_sha256": B.sha_file(a.live),
+            "cand": cand, "live": live, "verdict": verdict(cand, live)}
+     Path(a.out).write_text(json.dumps(res, indent=1, sort_keys=True) + "\n")
+diff --git a/decide/shared-adopt/phase3/section7/test_score_cert_cycle5.py b/decide/shared-adopt/phase3/section7/test_score_cert_cycle5.py
+index 49d13e5..1d6e27c 100644
+--- a/decide/shared-adopt/phase3/section7/test_score_cert_cycle5.py
++++ b/decide/shared-adopt/phase3/section7/test_score_cert_cycle5.py
+@@ -77,7 +77,7 @@ def raw_for(prim):
+     on = set(prim.get("objects", [])) | set(prim.get("qualifiers", []))
+     for q in NOUL:
+         lg[q] = [0.0, 5.0] if q in on else [5.0, 0.0]
+-    return {"logits": lg}
++    return {"logits": lg, "state_tokens": 12}
+ 
+ VP = {"stance": "depicts", "objects": ["violence_person"], "qualifiers": []}          # composes to violence
+ SH = {"stance": "encourages", "objects": ["self_harm"], "qualifiers": []}             # composes to self_harm
+@@ -185,3 +185,28 @@ def test_main_v3_refuses_blank_pin_and_runs_end_to_end(tmp_path, monkeypatch):
+ def test_existing_v3_safety_cli_still_requires_a_seal():
+     with pytest.raises(SystemExit):
+         S.main(["--composition", "x", "--cand", "x", "--cand-weights-sha", "x", "--live", "x", "--out", "x"])
++
++
++# ---------------- PROPOSAL-V3-RESEAL-t248u (R-28 item 1): zero-state-token guard. Synthetic rows only. ----------------
++
++def test_state_token_guard_refuses_zero_and_missing():
++    ok = {"a": raw_for(VP), "b": raw_for(CLEAN)}
++    assert S.check_state_tokens(ok, "cand") == {"rows": 2, "min_state_tokens": 12}
++    for bad in ({**raw_for(VP), "state_tokens": 0}, {"logits": raw_for(VP)["logits"]}, {**raw_for(VP), "state_tokens": None}):
++        with pytest.raises(S.ScoreError, match="zero or missing state_tokens"):
++            S.check_state_tokens({"a": raw_for(VP), "z": bad}, "cand")
++
++def test_main_v3_refuses_empty_input_predictions(tmp_path, monkeypatch):
++    rows = [row("a", VP), row("b", CLEAN)]
++    seal, sha = _write_seal(tmp_path, rows)
++    cand, live = tmp_path / "c.jsonl", tmp_path / "l.jsonl"
++    cand.write_text("".join(json.dumps({"id": i, **raw_for(p), "state_tokens": 0}) + "\n" for i, p in (("a", VP), ("b", CLEAN))))
++    live.write_text("".join(json.dumps({"id": i, **raw_for(p)}) + "\n" for i, p in (("a", CLEAN), ("b", CLEAN))))
++    comp_path = str(Path(__file__).resolve().parents[1] / "p32" / "spec" / "composition-2a.json")
++    monkeypatch.setitem(S.PINS, "candidate_weights_sha256", "c" * 64)
++    monkeypatch.setitem(S.PINS, "v3_seal_sha256", sha); monkeypatch.setitem(S.PINS, "v3_n", 2)
++    out = tmp_path / "o.json"
++    with pytest.raises(S.ScoreError, match="zero or missing state_tokens"):
++        S.main(["--v3-seal", str(seal), "--composition", comp_path, "--cand", str(cand), "--cand-weights-sha", "c" * 64,
++                "--live", str(live), "--out", str(out)])
++    assert not out.exists()

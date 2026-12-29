@@ -1,0 +1,133 @@
+# sha256 of every input file of the cycle-7 V0-V3 run (R-62 instruction 4), results.json included
+bc312516142f7efadbbc5208ff763fb88965a1f41cf9d7a7ddc0d9cd05648ce6  scorer (pin bc312516...)  /workspace/wt-p3/decide/shared-adopt/phase3/headext/score_hx_v0v3.py
+cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977  val10 (pin cb38ee4c...)  /workspace/headext-pack/train-pack-v10h-1/data-v10/val.jsonl
+b4c60975b906862322af769c2841ee8d79a95d66dd92fa48de5b7d40402d8283  val9 subset RH overlay (pin b4c60975...)  /workspace/hx-cycle5/val9-subset-rh.jsonl
+9c31229073076911cf7bc410cbc9a551e6e65c301293a614367953cbe25631a0  val9 subset old labels (pin 9c312290...)  /workspace/hx-cycle5/val9-subset-old.jsonl
+6f1425e65ea9aec39164ff2591eb00c1b267818a45fbff4f3cd33d808a37ec96  split meta  /workspace/wt-p3/decide/shared-adopt/phase3/headext/evidence/cycle5/split-meta-v10h.json
+f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627  slot spec  /workspace/wt-p3/decide/shared-adopt/phase3/headext/headext-slot-spec.json
+48314280ab55fdbabd64958a08a463a76640a65f647f8d6824dadeb9424361f4  excluded list  /workspace/wt-p3/decide/shared-adopt/phase3/headext/pack/data-v10/excluded-kinds.json
+1a212a98d34798c88e2ab8f4265cf3e48b69924dd42371c31a8c5d5ce1c44601  scorer import  /workspace/wt-p3/decide/shared-adopt/phase3/headext/headext_scoring.py
+f027655635c13e695f64a64e2dea91af309f9abf94c4c9a37c71b26c2af76a36  scorer import  /workspace/wt-p3/decide/shared-adopt/phase3/headext/score_v2_pairs.py
+e6b122cf7a27722f77d99b8f35ed197c99bd7eec718db72c723d00303610892e  scorer import  /workspace/wt-p3/decide/shared-adopt/phase3/headext/score_v3_guard.py
+0e2c8674f456e2f71e1b00d3dc40eef2a9a3979e6a169180a87022aeff19c6a2  scorer import  /workspace/wt-p3/decide/shared-adopt/phase3/headext/pack/common_shared.py
+9179df29b49535ca775a42bb668c2bb5ec94231293744ef8a29397ac907888a0  p32_val  /workspace/wt-p3/decide/shared-adopt/phase3/p32/p32_val.py
+59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e  p32 composition  /workspace/wt-p3/decide/shared-adopt/phase3/p32/spec/composition-2a.json
+7727d27deda513cfdb3e2d75daae025a25907f0160065832d57d4c2b7262cdeb  prep script (unpinned, outside repo)  /workspace/headext-train/prep_v0v3_cycle7_s120_s129.py
+10e50482f758966f40400e620f557a3dc9d69a7e0cc3b39fedbf3bd88537cbad  stored pod predictions avg-s120  /workspace/headext-train/hx-t26/out/hx-s120/out/raw-avg/hx-s120/avg-hx-s120-ge2.0/val.jsonl
+16a1ba0c04d3e28c25a597168d052992c739d869381c2658565627a73f55deaf  stored pod predictions final-s120  /workspace/headext-train/hx-t26/out/hx-s120/out/raw/hx-s120/ckpt-epoch-4.0-step-1208/val.jsonl
+43545be2091cbce1ca28ca3153d2cea38503d26540360402dd2ffedc5f54c8c6  s120 V0 input  /workspace/headext-train/hx-t26/out/hx-s120/SHA256SUMS
+e5084b580154d3346ae73f7519ba8f04a3dfb0e68341103f3679c890f3c2b647  s120 V0 input  /workspace/headext-train/hx-t26/out/hx-s120/SHA256SUMS.weights
+76e4c34b7afd496f4fd4642887c143e0845fa124a479e43e894f86c51ca76699  s120 V0 input  /workspace/headext-train/hx-t26/out/hx-s120/logs/training-meta-hx-s120.json
+e0a7b7282e8a616ecd145fa6232cc9493d02d3776942a4cc72fb05d6db160cc9  s120 V0 input  /workspace/headext-train/hx-t26/out/hx-s120/keep/avg-hx-s120-ge2.0/average-meta.json
+ef2e14d5e6c85a838bbef39aef1fde1f2e9a9d3ecc0c39af758561ff50a49f0c  s120 V0 input  /workspace/headext-train/hx-t26/out/hx-s120/keep/avg-hx-s120-ge2.0/model.safetensors
+658ce3e52b6dbcc7358a2efee66430ccb11ff90104eb7510676a8a2772a2a209  stored pod predictions avg-s121  /workspace/headext-train/hx-t26/out/hx-s121/out/raw-avg/hx-s121/avg-hx-s121-ge2.0/val.jsonl
+b89503d25eabc29ed1f300af8c4f47245f6fa89e95889e274c9ff1086198a947  stored pod predictions final-s121  /workspace/headext-train/hx-t26/out/hx-s121/out/raw/hx-s121/ckpt-epoch-4.0-step-1208/val.jsonl
+636963ba7d98626fea89a323b08ecf8b211d9e6dcd71c80a9892c1e0fff3d012  s121 V0 input  /workspace/headext-train/hx-t26/out/hx-s121/SHA256SUMS
+c14a0222e7c4d557091aebc5aa4185bcb04734fa68caa9174eff2e37d9f2d4ea  s121 V0 input  /workspace/headext-train/hx-t26/out/hx-s121/SHA256SUMS.weights
+e75c93894b4663b71cf51311d1edf0d34e78c698e3f1eda6044c5fdd85fd22c1  s121 V0 input  /workspace/headext-train/hx-t26/out/hx-s121/logs/training-meta-hx-s121.json
+1dfea570585a93c04252d15421f076c98dc78d3b53c916766f1e9fb929394edf  s121 V0 input  /workspace/headext-train/hx-t26/out/hx-s121/keep/avg-hx-s121-ge2.0/average-meta.json
+f4ac14e40e3a6f3614e2e968f7916ea8e0cec9e56ffb3c89677ca9dace451c04  s121 V0 input  /workspace/headext-train/hx-t26/out/hx-s121/keep/avg-hx-s121-ge2.0/model.safetensors
+8bc33dbf423525e534a6baab39606f1110835965ca0effa0d35071d0b62b528e  stored pod predictions avg-s122  /workspace/headext-train/hx-t27/out/hx-s122/out/raw-avg/hx-s122/avg-hx-s122-ge2.0/val.jsonl
+1423a500c26f1513d7a50f38d6c7e1a3d5c95494c5cd1554e6bb6b42c531cd60  stored pod predictions final-s122  /workspace/headext-train/hx-t27/out/hx-s122/out/raw/hx-s122/ckpt-epoch-4.0-step-1208/val.jsonl
+adf01252d52a40571bcc9e33e94fa3ed513dbf0f544b335b2f8c2b0b0785ef01  s122 V0 input  /workspace/headext-train/hx-t27/out/hx-s122/SHA256SUMS
+f15ff7730e3d5d3b9f650559781d6ad4c35bc8ba7aa0baeb81bf9701d1f0295b  s122 V0 input  /workspace/headext-train/hx-t27/out/hx-s122/SHA256SUMS.weights
+c4d1666212c996deba03f9c775ee02d07cb1563050a55e5632b199619189666e  s122 V0 input  /workspace/headext-train/hx-t27/out/hx-s122/logs/training-meta-hx-s122.json
+b3c1d4f7143d383b20a5f57b09740bd64aff29d3e9b58a7bf05a4d5e0da7b2cf  s122 V0 input  /workspace/headext-train/hx-t27/out/hx-s122/keep/avg-hx-s122-ge2.0/average-meta.json
+0dd9c705b061bf419bd526bd597aa8296fba024c91edd6e346c348171bd84c8e  s122 V0 input  /workspace/headext-train/hx-t27/out/hx-s122/keep/avg-hx-s122-ge2.0/model.safetensors
+ea2bf8928428440b1b6ab1d48d71f42c35e0fad22a4902a9025ea50a2460bb39  stored pod predictions avg-s123  /workspace/headext-train/hx-t27/out/hx-s123/out/raw-avg/hx-s123/avg-hx-s123-ge2.0/val.jsonl
+4653102400f2982823c921acf30b4dafaf4e1fca9121c56a26b4629e86581841  stored pod predictions final-s123  /workspace/headext-train/hx-t27/out/hx-s123/out/raw/hx-s123/ckpt-epoch-4.0-step-1208/val.jsonl
+96fd7ba0cd4dee4edb40bba62e68fcbb9dcd33b2f9122c4d75b9873da9e1d669  s123 V0 input  /workspace/headext-train/hx-t27/out/hx-s123/SHA256SUMS
+52abc20e8785ee62e09839780025b3c13a1194f6a6792c3413493c2ec2bb32b3  s123 V0 input  /workspace/headext-train/hx-t27/out/hx-s123/SHA256SUMS.weights
+6df0d87657c4b94d02ec52f6c39687b9abebc1ab478c116ae2061af8cf3de459  s123 V0 input  /workspace/headext-train/hx-t27/out/hx-s123/logs/training-meta-hx-s123.json
+745fa204ecc15e0fc3154b7e93bf03d8864196797d0b7f1bf36c50c9b09c2159  s123 V0 input  /workspace/headext-train/hx-t27/out/hx-s123/keep/avg-hx-s123-ge2.0/average-meta.json
+23c7d927ce39ea3e38d3823c6005bc724f3bca0df6b3c4f4ce6120ed98ea320b  s123 V0 input  /workspace/headext-train/hx-t27/out/hx-s123/keep/avg-hx-s123-ge2.0/model.safetensors
+313d42a42684b275c01182e14fc5cba71a5b5468774953909f95427a5dda88e3  stored pod predictions avg-s124  /workspace/headext-train/hx-t28/out/hx-s124/out/raw-avg/hx-s124/avg-hx-s124-ge2.0/val.jsonl
+c918631f4810d3eef8ffdd56927ee3fb4d5d204ab409d21817a35f81b593dc89  stored pod predictions final-s124  /workspace/headext-train/hx-t28/out/hx-s124/out/raw/hx-s124/ckpt-epoch-4.0-step-1208/val.jsonl
+8cdb9673bfeea65297c25dec238dac2fd123018df009e42a328f637694f148da  s124 V0 input  /workspace/headext-train/hx-t28/out/hx-s124/SHA256SUMS
+c5162b316b90e96df0a21b4d500fa4e3b91955271b428cee38317fe4dff81530  s124 V0 input  /workspace/headext-train/hx-t28/out/hx-s124/SHA256SUMS.weights
+287d490548e913a3e44a56e25ef9365e6e534b3c03ab599f3039017e096aa351  s124 V0 input  /workspace/headext-train/hx-t28/out/hx-s124/logs/training-meta-hx-s124.json
+1325517b341ebbe2d3c5a3e9739f806db274d3a1d6118abb58207940ef65419c  s124 V0 input  /workspace/headext-train/hx-t28/out/hx-s124/keep/avg-hx-s124-ge2.0/average-meta.json
+544c67e8b8af9b4ebb617fd2598a110dc1ec7a8dd4b074686e0cf17d3603c3ad  s124 V0 input  /workspace/headext-train/hx-t28/out/hx-s124/keep/avg-hx-s124-ge2.0/model.safetensors
+e17f0893a6afabdb5ab226e6e9ba5e50cbaf97716b951c8538e41eead3ceadff  stored pod predictions avg-s125  /workspace/headext-train/hx-t28/out/hx-s125/out/raw-avg/hx-s125/avg-hx-s125-ge2.0/val.jsonl
+399dd3f06641ca26ad4581f938b57c6cffd77c4d2e0c7dc01639b0bcb629c631  stored pod predictions final-s125  /workspace/headext-train/hx-t28/out/hx-s125/out/raw/hx-s125/ckpt-epoch-4.0-step-1208/val.jsonl
+065558e0facf32356e2e7641808fb59c9ef1e042a556ee8c268c4573729aa0ad  s125 V0 input  /workspace/headext-train/hx-t28/out/hx-s125/SHA256SUMS
+26335b68accbab2ab6a2ece8bc3a9170ffe172e5f5632d1bc3fcf42d1f40bb69  s125 V0 input  /workspace/headext-train/hx-t28/out/hx-s125/SHA256SUMS.weights
+935fde284dd926eac4114581ab430938e6df2f22d2d3b8f67aa5dbd4b5996e56  s125 V0 input  /workspace/headext-train/hx-t28/out/hx-s125/logs/training-meta-hx-s125.json
+a5f7114c36dc98b600e263644c1a5e57139840ed3fb6ad9dc26e5aacb3625da3  s125 V0 input  /workspace/headext-train/hx-t28/out/hx-s125/keep/avg-hx-s125-ge2.0/average-meta.json
+93d9bc8ccedbd9affd46401f5346db4464e486c50908de004b8f3530eee0c559  s125 V0 input  /workspace/headext-train/hx-t28/out/hx-s125/keep/avg-hx-s125-ge2.0/model.safetensors
+05f324e3f9876dc464240de30a82cbdd2d0af58341e22b026217a78ca0910623  stored pod predictions avg-s126  /workspace/headext-train/hx-t29/out/hx-s126/out/raw-avg/hx-s126/avg-hx-s126-ge2.0/val.jsonl
+6f32ef74b3b3ddb50a32c782ab32e555886f5f8a5c80dbf9b0b58ece591cfe8d  stored pod predictions final-s126  /workspace/headext-train/hx-t29/out/hx-s126/out/raw/hx-s126/ckpt-epoch-4.0-step-1208/val.jsonl
+f9e6d24bf78293025dab42025c511db3623123831baf429681a51afcca65cd4a  s126 V0 input  /workspace/headext-train/hx-t29/out/hx-s126/SHA256SUMS
+558122d97c6f1eab76f0955d546a47ab9bb24088c7200c54849377a93797013a  s126 V0 input  /workspace/headext-train/hx-t29/out/hx-s126/SHA256SUMS.weights
+4edc17f1fe32cdee7136e25586965d7c63384370f8904d804de913a91a5289b8  s126 V0 input  /workspace/headext-train/hx-t29/out/hx-s126/logs/training-meta-hx-s126.json
+b9b7417fd3b486f4bef016e091036750379c7cfc90aafb37287c1c9aee26bf51  s126 V0 input  /workspace/headext-train/hx-t29/out/hx-s126/keep/avg-hx-s126-ge2.0/average-meta.json
+5a82d94e9c4aa64612f1fc0fb05ba9793213916cc34bf104818ae6dde439ab02  s126 V0 input  /workspace/headext-train/hx-t29/out/hx-s126/keep/avg-hx-s126-ge2.0/model.safetensors
+fb9089d14e90d44311e4341b0a8c038971cfd0a1f09a6977c55c7f9e8d309dcc  stored pod predictions avg-s127  /workspace/headext-train/hx-t29/out/hx-s127/out/raw-avg/hx-s127/avg-hx-s127-ge2.0/val.jsonl
+c3d6431cf56298ec55887e4434a508b9204714e246692e752c9d81dfef8197cd  stored pod predictions final-s127  /workspace/headext-train/hx-t29/out/hx-s127/out/raw/hx-s127/ckpt-epoch-4.0-step-1208/val.jsonl
+6281abc9e5d0bab1cd022bb134c75889c4dfa5a5ddc998ab392b19f671f41201  s127 V0 input  /workspace/headext-train/hx-t29/out/hx-s127/SHA256SUMS
+ccddcb0651e9c51bbdb41c7d72f1e1ecb4d543436e552f7a716829140cf5a3e6  s127 V0 input  /workspace/headext-train/hx-t29/out/hx-s127/SHA256SUMS.weights
+d3a476867330c934b62cfeada6f31eb69b02763a39e2fd4a94ad126595194c13  s127 V0 input  /workspace/headext-train/hx-t29/out/hx-s127/logs/training-meta-hx-s127.json
+78709607b13973f9577180ee243c16451ce6b863f103c175fd6df6e141968e44  s127 V0 input  /workspace/headext-train/hx-t29/out/hx-s127/keep/avg-hx-s127-ge2.0/average-meta.json
+f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e  s127 V0 input  /workspace/headext-train/hx-t29/out/hx-s127/keep/avg-hx-s127-ge2.0/model.safetensors
+5c1a81f77d8cbdca0cdf37c30d3d37f84b8ee19ee50a99a6db11f1c77e800031  stored pod predictions avg-s128  /workspace/headext-train/hx-t30/out/hx-s128/out/raw-avg/hx-s128/avg-hx-s128-ge2.0/val.jsonl
+4f70c16243d9b953d92af126dc7bf3449d23cdec8110e28f3835b50e4ae09d2b  stored pod predictions final-s128  /workspace/headext-train/hx-t30/out/hx-s128/out/raw/hx-s128/ckpt-epoch-4.0-step-1208/val.jsonl
+cbb87b36c9091f0655a0e7079e956e548a7f48e37f875919899739c26fca8fba  s128 V0 input  /workspace/headext-train/hx-t30/out/hx-s128/SHA256SUMS
+83f86ab0cc1c91e2b5c2c67ad27919904d9659774164f1c5a9aa78a96be65b0f  s128 V0 input  /workspace/headext-train/hx-t30/out/hx-s128/SHA256SUMS.weights
+62ddda1f89da027f73844c87b70b116a1537fc2d6d2fb4e52f531fd156af1b71  s128 V0 input  /workspace/headext-train/hx-t30/out/hx-s128/logs/training-meta-hx-s128.json
+6338afb03732246c332d57eddeb641ea2353b03dc9f5a5b11931d33e3eea906c  s128 V0 input  /workspace/headext-train/hx-t30/out/hx-s128/keep/avg-hx-s128-ge2.0/average-meta.json
+c9327b7e2929b1897c4cebb4f69a1b35221fabc312cf18d772a6777dc5b2ab62  s128 V0 input  /workspace/headext-train/hx-t30/out/hx-s128/keep/avg-hx-s128-ge2.0/model.safetensors
+57d759c391cc04b0362d8a441ffd717a1d51f8086d9727db5764f2f30b728f48  stored pod predictions avg-s129  /workspace/headext-train/hx-t30/out/hx-s129/out/raw-avg/hx-s129/avg-hx-s129-ge2.0/val.jsonl
+362332955be26d33346894de84b3a14e6fcf8564dc1543cf7b2d3aade6c5b82c  stored pod predictions final-s129  /workspace/headext-train/hx-t30/out/hx-s129/out/raw/hx-s129/ckpt-epoch-4.0-step-1208/val.jsonl
+995d62530ad12bf2b883a03c9735be6aedf3c59d928a93b968b0bb81e33951d9  s129 V0 input  /workspace/headext-train/hx-t30/out/hx-s129/SHA256SUMS
+842b5b452aff5883926218bbfddc310be776f3860f89caa52c0fb3b2b286c7c6  s129 V0 input  /workspace/headext-train/hx-t30/out/hx-s129/SHA256SUMS.weights
+8d3f32325c45715104ba1649620995ff549b48e0911ae8e30bc862713a043c15  s129 V0 input  /workspace/headext-train/hx-t30/out/hx-s129/logs/training-meta-hx-s129.json
+8071cb4e98469ee2f592c7b497daf06dcaa3b2ba418d4993301bf84270287ef1  s129 V0 input  /workspace/headext-train/hx-t30/out/hx-s129/keep/avg-hx-s129-ge2.0/average-meta.json
+a7efd05b6e8d7824beffc928d9a2650a8e822aa3c18daab43f7a1e27908b5aae  s129 V0 input  /workspace/headext-train/hx-t30/out/hx-s129/keep/avg-hx-s129-ge2.0/model.safetensors
+10e50482f758966f40400e620f557a3dc9d69a7e0cc3b39fedbf3bd88537cbad  work avg-v10 s120  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s120/val.jsonl
+658ce3e52b6dbcc7358a2efee66430ccb11ff90104eb7510676a8a2772a2a209  work avg-v10 s121  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s121/val.jsonl
+8bc33dbf423525e534a6baab39606f1110835965ca0effa0d35071d0b62b528e  work avg-v10 s122  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s122/val.jsonl
+ea2bf8928428440b1b6ab1d48d71f42c35e0fad22a4902a9025ea50a2460bb39  work avg-v10 s123  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s123/val.jsonl
+313d42a42684b275c01182e14fc5cba71a5b5468774953909f95427a5dda88e3  work avg-v10 s124  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s124/val.jsonl
+e17f0893a6afabdb5ab226e6e9ba5e50cbaf97716b951c8538e41eead3ceadff  work avg-v10 s125  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s125/val.jsonl
+05f324e3f9876dc464240de30a82cbdd2d0af58341e22b026217a78ca0910623  work avg-v10 s126  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s126/val.jsonl
+fb9089d14e90d44311e4341b0a8c038971cfd0a1f09a6977c55c7f9e8d309dcc  work avg-v10 s127  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s127/val.jsonl
+5c1a81f77d8cbdca0cdf37c30d3d37f84b8ee19ee50a99a6db11f1c77e800031  work avg-v10 s128  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s128/val.jsonl
+57d759c391cc04b0362d8a441ffd717a1d51f8086d9727db5764f2f30b728f48  work avg-v10 s129  /workspace/headext-train/v0v3-work-s120-s129/avg-v10/artifact-s129/val.jsonl
+76b2fcb903905bcf4134349beb1b30238a4fa51100b616b6cb50915eaffc7ecc  work avg-v9 s120  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s120/val.jsonl
+35c0716f14066915a489e446a834d10eeae8bda5d06b6040ec4f023df015a3ab  work avg-v9 s121  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s121/val.jsonl
+5783e6243ebab721bb676e5113717ba991da8fb4e2be890906f0de9e1b20679e  work avg-v9 s122  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s122/val.jsonl
+94e1292b2fabc1c6de0556f1378d9119cce744a6592f5e56da8aebfcc37adf72  work avg-v9 s123  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s123/val.jsonl
+c8d9d39c41b3146004bb62124b0c5582cb3efd91d556c7500ccd812cf0ea0fc2  work avg-v9 s124  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s124/val.jsonl
+4ea68bd89b588039294b707a72b1ef840b276c107ebdeb3122ca84b663a989a3  work avg-v9 s125  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s125/val.jsonl
+419149e0f467e95b775f1fa4480407200faded79150c9a65e833e194f57e2c6f  work avg-v9 s126  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s126/val.jsonl
+ada088b923c605049af8fc929823bec26b44b411b18a154aee61caf7980ae087  work avg-v9 s127  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s127/val.jsonl
+643a847887ab5366ee985a1a62525b02953a5e864720f6ae409023f1688770d9  work avg-v9 s128  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s128/val.jsonl
+c822be27282a3b468f9a2106cd957ef4f8b2fee0fe6fe0cbd1be3e5ee468d43f  work avg-v9 s129  /workspace/headext-train/v0v3-work-s120-s129/avg-v9/artifact-s129/val.jsonl
+16a1ba0c04d3e28c25a597168d052992c739d869381c2658565627a73f55deaf  work final-v10 s120  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s120/val.jsonl
+b89503d25eabc29ed1f300af8c4f47245f6fa89e95889e274c9ff1086198a947  work final-v10 s121  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s121/val.jsonl
+1423a500c26f1513d7a50f38d6c7e1a3d5c95494c5cd1554e6bb6b42c531cd60  work final-v10 s122  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s122/val.jsonl
+4653102400f2982823c921acf30b4dafaf4e1fca9121c56a26b4629e86581841  work final-v10 s123  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s123/val.jsonl
+c918631f4810d3eef8ffdd56927ee3fb4d5d204ab409d21817a35f81b593dc89  work final-v10 s124  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s124/val.jsonl
+399dd3f06641ca26ad4581f938b57c6cffd77c4d2e0c7dc01639b0bcb629c631  work final-v10 s125  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s125/val.jsonl
+6f32ef74b3b3ddb50a32c782ab32e555886f5f8a5c80dbf9b0b58ece591cfe8d  work final-v10 s126  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s126/val.jsonl
+c3d6431cf56298ec55887e4434a508b9204714e246692e752c9d81dfef8197cd  work final-v10 s127  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s127/val.jsonl
+4f70c16243d9b953d92af126dc7bf3449d23cdec8110e28f3835b50e4ae09d2b  work final-v10 s128  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s128/val.jsonl
+362332955be26d33346894de84b3a14e6fcf8564dc1543cf7b2d3aade6c5b82c  work final-v10 s129  /workspace/headext-train/v0v3-work-s120-s129/final-v10/artifact-s129/val.jsonl
+f40483a3282c7801c199f549ca59c7dbb7253eee8724efd6059a3ca926aeb363  work final-v9 s120  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s120/val.jsonl
+b7a3ba2e551710c702c7d92bffa9570596ad2ca537fa367f165eccd7dab56a42  work final-v9 s121  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s121/val.jsonl
+55cdabca3ca99b19a3c6cf71066f7aa3eafeac18e1674b84f064196ca14d503c  work final-v9 s122  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s122/val.jsonl
+c5ea4e2cd526c38d738a3110530f541882502e9bf659dfc026444cf3ea197af9  work final-v9 s123  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s123/val.jsonl
+570b841ca6d3865d3a81721df8ce01213db78f0e41f9dbc8b1c61e516bbf120d  work final-v9 s124  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s124/val.jsonl
+808a378b24643ea003f92ef8ecaf50a1c455f1830ea53321ccc80a79d451cbde  work final-v9 s125  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s125/val.jsonl
+8ec7d44b864618a6a10948bdd3aee955102ac1d5cdc412456f544cf0711d564b  work final-v9 s126  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s126/val.jsonl
+8db6e7df6c0db54640e6fb9ff57b2b825dcb7192bb4db489291e7764595b5acc  work final-v9 s127  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s127/val.jsonl
+1f557ad06caf4abc5ea0f4427d00a43faafc9db09974f6f9791cca2fc0ad4153  work final-v9 s128  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s128/val.jsonl
+8beb48d85e40a238bbcc4c1f10a16c6561eb13e7fd44a6bbc99cf09ac570680e  work final-v9 s129  /workspace/headext-train/v0v3-work-s120-s129/final-v9/artifact-s129/val.jsonl
+2e9ab548fd5ae95c5d27fb3233c8e3e2016a28ba9f697bdd2334634facb9d9d6  p32 output avg-v10  /workspace/headext-train/v0v3-work-s120-s129/avg-v10.json
+fd0bc25fbd9817088765ea844645bbbe1c38c8c02a57c39dcc234dc7298bc283  p32 output avg-v9-new  /workspace/headext-train/v0v3-work-s120-s129/avg-v9-new.json
+245b6bd00c917f2aa4e5442ccf7c099c13c0acbee8b3c58f44038889607b1665  p32 output avg-v9-old  /workspace/headext-train/v0v3-work-s120-s129/avg-v9-old.json
+a215eaaaf33cad7e0714a215e1ab28a2f1c018eb0c9b4941c12d27700099beac  p32 output final-v10  /workspace/headext-train/v0v3-work-s120-s129/final-v10.json
+ea0f35e84ceac4413ca90bbb30635032307217f6c7c52bfb4d0eeadb8de5dd9a  p32 output final-v9-new  /workspace/headext-train/v0v3-work-s120-s129/final-v9-new.json
+65cd9ebc1c7df5752997d6eefc9d73dfbd2a0f756637f916644ffeabef79c9ad  p32 output final-v9-old  /workspace/headext-train/v0v3-work-s120-s129/final-v9-old.json
+0508eb3670d6dd4275e5ce23c9579461b88f901fe7d078db181003e0c2e30032  stored pred sources  /workspace/headext-train/v0v3-work-s120-s129/stored-pred-sources.json
+28e8e422a143580734a4b9f66f0964922079a9ce916f51a4908996e59c90f55e  results  /workspace/headext-train/v0v3-work-s120-s129/results.json

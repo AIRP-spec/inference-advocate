@@ -1,0 +1,15 @@
+Justin's chat answers of 2026-11-30, recorded verbatim with time and scope, in the form of headext/evidence/r21/JUSTIN-APPROVAL-standing.txt (R-29 item 1).
+
+Time: 08:26 AM NPT on 2026-11-30 (02:41Z), chat card t249s1547. Posted verbatim in [ZIMMER] comment 7267302805 (02:46Z), supplementing 7267297203.
+
+Questions they answered (R-28, comment 7266946144, ESCALATED TO JUSTIN; PROPOSAL-V3-RESEAL-t248u.md at 8f17fca):
+  (1) whether to confirm the v3 re-seal (same 5,708 ids and labels as d98a9258..., item text joined by id from 5e13f235..., new sha 7e2905f0...) and the zero-state-token scorer guard;
+  (2) whether the v3 E+M comparison is run for s104 now that v3-safety failed;
+  (3) what happens next (the next cycle's design is his).
+
+Justin's words, as he wrote them:
+  1. "Approve the reseal (7e2905f0) and the zero-state-token guard."
+  2. "No, skip the v3 E+M comparison for s104."
+  3. "Draft next-cycle design options for the self_harm offer-colloquial gap for me to choose from, $0 until I pick."
+
+Scope as stated: (1) the re-seal 7e2905f0... and the guard as proposed (executed at b20debe, accepted in R-29 item 2); (2) s104 only - no v3 E+M comparison is run for s104; (3) a draft of options only, $0 until he picks (NEXT-CYCLE-OPTIONS-t249.md at 3827b3b).

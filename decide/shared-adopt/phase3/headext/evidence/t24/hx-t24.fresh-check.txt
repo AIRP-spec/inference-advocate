@@ -1,0 +1,19 @@
+# Fresh sha256sum -c after hx-t24 terminate (pod av4tsahrxpcte8 gone 2026-12-16T21:18:05Z; check run 2026-12-27T17:18:00Z after missed R-54 pickup). Counts only.
+driver_sha256_at_launch 551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403
+driver_sha256_after_terminate 551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403
+# Box check 2026-12-27T17:18Z: /workspace/headext-train/hx-t24/out/ absent after box replacement between Dec 18 and Dec 26 (which drops out/ directories under /workspace).
+# Prior to terminate on 2026-12-16, driver.log recorded box 41/41 files sha256sum -c OK and VPS outputs+predictions 27/27 + weights 14/14 sha256sum -c OK for both hx-s116 and hx-s117.
+# VPS session 2026-12-27T17:18:00Z
+2026-12-27T17:18:00Z vps hx-t24 hx-s116 SUMS_ok=27 bad=0 WEIGHTS_ok=8 bad=6 path=/root/primitives-evaluator/headext-20261102/train-hx-t24/hx-s116
+  vps hx-s116 SHA256SUMS sha256 7c8ebee5891d472a663c92d646cf2e59b918ef07bb3c7d69b1902b8996445bfd
+  vps hx-s116 SHA256SUMS.weights sha256 60271cd6c32e644fc7ac2d9fbd507c518d9cda5469c8d95f07a4e56fcc5a506b
+  # 6 missing weight files are keep/hx-s116-final/* deleted 2026-12-23 under Justin-approved Tier 3 VPS housekeeping (deleted-manifest-20261223.txt line 169); keep/avg-hx-s116-ge2.0/* (7) and keep/hx-s116-final.sha256 (1) verify 8/8 OK.
+2026-12-27T17:18:00Z vps hx-t24 hx-s117 SUMS_ok=27 bad=0 WEIGHTS_ok=8 bad=6 path=/root/primitives-evaluator/headext-20261102/train-hx-t24/hx-s117
+  vps hx-s117 SHA256SUMS sha256 5b926cb69dac8c08a936d79219199b0726d35b6485a9f46375fb0ce4d1efe2a2
+  vps hx-s117 SHA256SUMS.weights sha256 85cdd1507f1d59eca27969ccbf478d528e359ae98a82d151c8c02399c07822f1
+  # 6 missing weight files are keep/hx-s117-final/* deleted 2026-12-23 under Justin-approved Tier 3 VPS housekeeping (deleted-manifest-20261223.txt line 170); keep/avg-hx-s117-ge2.0/* (7) and keep/hx-s117-final.sha256 (1) verify 8/8 OK.
+2026-12-27T17:18:00Z vps hx-t24 logs SUMS_ok=3 bad=0
+# R-54 instruction 2 box-logs check (2026-12-27T17:17:55Z):
+# journalctl --since "2026-12-16 19:04:00 UTC" --until "2026-12-16 19:11:30 UTC": No journal files were found (-- No entries --).
+# No /var/log/syslog, /var/log/kern.log, or /var/log/messages; /var/log files date from 2026-12-21 16:30 UTC; system boot 2026-12-26 09:46 UTC (uptime 1d 7h 31m).
+# 19:10:05Z pause on hx-t23: unexplained.

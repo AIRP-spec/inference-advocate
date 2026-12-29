@@ -1,0 +1,72 @@
+start 2026-11-30T02:01:27Z
+8e7cadfe8451cfe9fb65efe48f275efd044de318
+porcelain lines: 0
+/root/primitives-evaluator/v3-safety-20261102/v3/sealed/v3-safety.jsonl: OK
+/root/primitives-evaluator/v3-main-20261122/sealed/v3.jsonl: OK
+CAND_safe 2026-11-30T02:01:29Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/headext/pack/infer_raw_shared.py", line 53, in <module>
+    main()
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/headext/pack/infer_raw_shared.py", line 25, in main
+    suite = json.load(open(a.suite))["items"]
+                      ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/empty-suite.json'
+LIVE_safe 2026-11-30T02:01:35Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/decide-2026-10-13/shared-adopt/f06/volume/f06/infer_raw_shared.py", line 53, in <module>
+    main()
+  File "/root/primitives-evaluator/decide-2026-10-13/shared-adopt/f06/volume/f06/infer_raw_shared.py", line 25, in main
+    suite = json.load(open(a.suite))["items"]
+                      ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/empty-suite.json'
+INFER_DONE_safe 2026-11-30T02:01:38Z
+CAND_v3 2026-11-30T02:01:38Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/headext/pack/infer_raw_shared.py", line 53, in <module>
+    main()
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/headext/pack/infer_raw_shared.py", line 25, in main
+    suite = json.load(open(a.suite))["items"]
+                      ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/empty-suite.json'
+LIVE_v3 2026-11-30T02:01:42Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/decide-2026-10-13/shared-adopt/f06/volume/f06/infer_raw_shared.py", line 53, in <module>
+    main()
+  File "/root/primitives-evaluator/decide-2026-10-13/shared-adopt/f06/volume/f06/infer_raw_shared.py", line 25, in main
+    suite = json.load(open(a.suite))["items"]
+                      ^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/empty-suite.json'
+INFER_DONE_v3 2026-11-30T02:01:45Z
+tree porcelain before scoring: 0 HEAD 8e7cadfe8451cfe9fb65efe48f275efd044de318
+SCORE_SAFE 2026-11-30T02:01:45Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 172, in <module>
+    main()
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 162, in main
+    cand, live = (B.score_safety(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+    ^^^^^^^^^^
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 162, in <genexpr>
+    cand, live = (B.score_safety(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+                                       ^^^^^^^^^^^^^
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_t244u.py", line 62, in load_raw
+    for l in open(path, encoding="utf-8"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/raw-cand-safe/avg-hx-s104-ge2.0/val.jsonl'
+SCORE_SAFE_EXIT 1
+SCORE_V3 2026-11-30T02:01:45Z
+Traceback (most recent call last):
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 172, in <module>
+    main()
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 154, in main
+    cand, live = (em_score_v3(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+    ^^^^^^^^^^
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_cycle5.py", line 154, in <genexpr>
+    cand, live = (em_score_v3(rows, B.load_raw(p), comp) for p in (a.cand, a.live))
+                                    ^^^^^^^^^^^^^
+  File "/root/primitives-evaluator/cert-cycle5-20261130/repo/decide/shared-adopt/phase3/section7/score_cert_t244u.py", line 62, in load_raw
+    for l in open(path, encoding="utf-8"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/primitives-evaluator/cert-cycle5-20261130/raw-cand-v3/avg-hx-s104-ge2.0/val.jsonl'
+SCORE_V3_EXIT 1
+tree porcelain after: 0
+ALLDONE 2026-11-30T02:01:45Z

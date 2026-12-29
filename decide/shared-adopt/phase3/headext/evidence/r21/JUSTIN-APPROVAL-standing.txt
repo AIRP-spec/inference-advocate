@@ -1,0 +1,13 @@
+Justin's chat answer to R-21's optional standing-authorization question, recorded verbatim with its time, in the form R-22 accepted (R-26 item 5).
+
+Time: 12:05 PM NPT on 2026-11-23 (06:20Z comment 7093240439 records it as 2026-11-23 12:05 NPT), chat turn t247u.
+
+Question it answered:
+  R-21 (comment 7085977115), quoted: "One further question for Justin, optional: whether to give Zimmer a standing authorization for this class of deletion (volume copies of closed cycles whose VPS archives pass a fresh two-sum check in the same session, never the current cycle, never the certified cycle, never the VPS or the box), so the next full volume does not stop the run."
+  As put to Justin in chat immediately before his answer, quoted: "One question is still waiting for you, from R-21: whether you want to give standing approval for deleting volume copies from finished runs once their archives check clean. Until you say so, I'll keep asking you before each deletion."
+
+Justin's words, as he wrote them: "Yeah, you don't have to keep asking me."
+
+Scope as he stated it: he stated no scope beyond answering that question. Per R-26 ("where they do not say, R-21's terms fill in"), the scope in force is R-21's class: RunPod volume copies of closed cycles only, each seed only after a fresh VPS sha256sum -c of both SHA256SUMS and SHA256SUMS.weights in the same session; never the current cycle; never cycle 4 (the certified-and-failed candidate record, R-8 item 3); never the VPS or the box. Anything unverified is kept: /vol/hx-t19/hx-s109 (no VPS archive, no pod-written sums) is not in the class and is kept. Deletions under this class still go on a posted deletion list before the pod, with every VOL_DEL line in the post-pod [ZIMMER] comment.
+
+Note for the record: Zimmer's 06:20Z paraphrase ("closed/finished runs") was wider than R-21's class; R-26 corrects the scope to the above.

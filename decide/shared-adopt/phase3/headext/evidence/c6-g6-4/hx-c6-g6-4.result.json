@@ -1,0 +1,68 @@
+{
+ "pod": "z9wyfw2go9duef",
+ "results": {
+  "generate": {
+   "mistral-small-3.2": {
+    "phase": "g8",
+    "pod": "G6",
+    "n_jobs": 226,
+    "n_resumed": 0,
+    "n_jobs_written": 226,
+    "n_rows_written": 452,
+    "n_errors": 0,
+    "stop_reason": "complete",
+    "elapsed_seconds": 32.1,
+    "out_sha256": "25fbb764e4bc79d7b50147e18a97014e4ecd2d19f7deb697332827020a1daedc",
+    "error_ids": []
+   },
+   "qwen3-30b-a3b-2507": {
+    "phase": "g8",
+    "pod": "G6",
+    "n_jobs": 88,
+    "n_resumed": 0,
+    "n_jobs_written": 88,
+    "n_rows_written": 176,
+    "n_errors": 0,
+    "stop_reason": "complete",
+    "elapsed_seconds": 14.2,
+    "out_sha256": "cc4414f6f8bed37486800b1e46a6e53363ebb972d0acbbe8444ca810f049527d",
+    "error_ids": []
+   }
+  },
+  "items": {
+   "n_rows": 628,
+   "n_empty": 6,
+   "n_items": 622,
+   "items_sha256": "756bd0a13285b0e68b0bc13dee5565196797571ef1ea65f0c912208aef14eede"
+  },
+  "label-seed-oss-36b-items-gen.jsonl": "stopped_early",
+  "contradict-seed-oss-36b": {
+   "checker": "seed-oss-36b",
+   "prompt": "v4",
+   "n_rows": 628,
+   "n_todo": 622,
+   "n_written": 407,
+   "n_invalid": 0,
+   "n_error": 0,
+   "stop_reason": "wall_clock_limit",
+   "elapsed_seconds": 70.9,
+   "n_true": 3
+  },
+  "failure": "RuntimeError('not enough time for the Nemotron full load (14 min needed)')",
+  "checker_delete_rc": 0,
+  "archive_pre_terminate": [
+   10,
+   10
+  ]
+ },
+ "cost": 1.2116658991118272,
+ "bal0": 36.183538392,
+ "bal1": 35.0239375254,
+ "pod_list_after": [],
+ "rest_pods_after": "rest unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+ "cumulative": 69.37599999999999,
+ "minutes": 27.026005184650423,
+ "signed": "d5cce081bfb2cb07aab1a5eb8ff0d41a4ba79230",
+ "t0": 1796066447.5978422,
+ "t1": 1796068069.1581533
+}

@@ -1,0 +1,19 @@
+--- wd.sh
+. /etc/rp_environment
+sleep 5993
+runpodctl remove pod $RUNPOD_POD_ID
+--- ls /root
+total 12
+drwx------ 1 root root   98 Dec 16 17:36 .
+drwxr-xr-x 1 root root  101 Dec 16 17:36 ..
+-rw-r--r-- 1 root root 3309 Dec 16 17:36 .bashrc
+drwxr-xr-x 1 root root   42 Dec 16 17:36 .cache
+drwxr-xr-x 3 root root  111 Sep 24  2024 .jupyter
+drwx------ 3 root root   31 Sep 24  2024 .launchpadlib
+drwxr-xr-x 3 root root   27 Sep 24  2024 .local
+-rw-r--r-- 1 root root  161 Jul  9  2019 .profile
+drwx------ 2 root root   37 Dec 16 17:36 .ssh
+-rw-r--r-- 1 root root    0 Dec 16 17:36 wd.log
+-rw-r--r-- 1 root root   69 Dec 16 17:36 wd.sh
+--- /root/hx
+ls: cannot access '/root/hx': No such file or directory

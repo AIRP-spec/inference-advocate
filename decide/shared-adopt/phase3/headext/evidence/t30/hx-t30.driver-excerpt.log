@@ -1,0 +1,39 @@
+04:34:49 CAP_USD override -> 1.5
+04:35:32 PRECHECK (headroom): pods(gql)=0 pods(rest)=[] rest_status=unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)> box_free=37G vps_free=224G balance=$20.27 cumulative=$76.48 +cap $1.5 -> $77.98 (stop line $85.0) signed_on_remote=True code_clean=True pins_ok=True pack_sha_ok=True tracked_out=4/4
+04:35:32 NOTE: REST pods API unreachable (unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>); proceeding on empty gql pod list only
+04:35:33 POD CREATED j07er5fgec6dil gpu=NVIDIA GeForce RTX 4090 rate=$0.89/h cap=101.1min ($1.5) seeds=[128 129]
+04:35:33 ON-DEMAND CHECK OK podType=RESERVED secureCloud=True dc=EU-RO-1 volume=jq8pseh4f0
+04:35:43 IN-POD WATCHDOG + GPU: wd_running | has_pod_id | has_runpodctl | NVIDIA GeForce RTX 4090, 24564 MiB |   60G | 
+04:35:48 PACK UPLOADED PACK_OK 8f58ee4f1e8a0f9138b13b3a8546c5af015682811030412e5547209d52d558af  PACK.sha256 
+04:35:51 VOLPREP: VOL_FREE_BEFORE 606049
+04:35:51 VOLPREP: VOL_DF_FREE_AFTER 606049 VOL_USED_GB 30 VOL_QUOTA_GB 60
+04:35:51 VOLPREP: VOL_FREE_AFTER 30
+04:35:51 VOLPREP: VOL_PREP_OK
+04:37:21 start ssh timed out after 90 s; checking the pipeline directly
+04:37:28 PIPELINE STARTED
+04:37:59 POD: ALL 6 PASS
+04:37:59 POD: [train] 9653 items, truncated 0, mean len 39.1 (2.2s)
+04:37:59 POD: [val] 1879 items, truncated 0, mean len 72.8 (0.5s)
+04:37:59 POD: PREPROCESS_DONE
+04:37:59 POD: SMOKE_BF16_MIXED PASS {"sdpa": false, "eager": true}
+04:37:59 POD: RUN_START hx-s128 2026-12-28T04:36:27Z
+04:37:59 POD: ENCODER_ATTN eager
+04:43:47 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s128.log
+04:43:47 POD: HEADINIT_OK hx-s128 base17=10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5 head25=0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429
+04:47:28 POD: VOL_OK_hx-s128 41 files 9857026a5bed52bc65794f29e638f1f067c24b5ee57e8e66a80f9d0444d1cfea
+04:47:28 POD: RUN_DONE_hx-s128 2026-12-28T04:47:11Z
+04:47:28 POD: RUN_START hx-s129 2026-12-28T04:47:11Z
+04:51:10 ARCHIVED hx-s128: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t30/hx-s128; weights queued
+04:54:19 POD: + grep -q SKIPPED_NONFINITE logs/train-hx-s129.log
+04:54:19 POD: HEADINIT_OK hx-s129 base17=10a35c7911392632d212b188849fae39fd9fe583252eb07ba27873d0c17106c5 head25=0a85cc3bb576cb6a9ead6902284be5908b1866e6dfb1d7ba05d741ddcfa5d429
+04:56:40 WEIGHTS hx-s128 -> VPS sha256sum -c OK
+04:58:00 POD: VOL_OK_hx-s129 41 files 10870b6a8a421f4a23c231bc2c8f38dbc6e62ff07c7d9b3dc3dbca1b5320f0a2
+04:58:00 POD: RUN_DONE_hx-s129 2026-12-28T04:57:55Z
+04:58:00 POD: PIPELINE_DONE 2026-12-28T04:57:55Z
+04:58:00 POD: PIPE_EXIT 0
+05:00:15 ARCHIVED hx-s129: box 41 files sha256sum -c OK; VPS outputs+predictions 27 files sha256sum -c OK -> /root/primitives-evaluator/headext-20261102/train-hx-t30/hx-s129; weights queued
+05:08:24 WEIGHTS hx-s129 -> VPS sha256sum -c OK
+05:08:25 ALL SEEDS VPS-VERIFIED (outputs + weights): ['hx-s128', 'hx-s129']
+05:08:38 ARCHIVE logs: OK
+05:08:53 GUARD: pod j07er5fgec6dil gone at 05:08:53
+05:09:35 TERMINATED j07er5fgec6dil pod_list_after(gql)=[] rest=([], 'unreachable:URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>') minutes=33.3 driver_minutes=33.1 balance 20.268->19.797 cost=$0.494

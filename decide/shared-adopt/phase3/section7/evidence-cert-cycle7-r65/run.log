@@ -1,0 +1,34 @@
+start 2026-12-28T06:30:38Z
+HEAD 526944814634d152d305358f0e2d76530a555f69
+porcelain lines: 0
+scorer diff vs 05bec25 lines: 0
+/root/primitives-evaluator/cert-cycle7-20261228/repo/decide/shared-adopt/phase3/section7/score_cert_cycle7.py: OK
+/root/primitives-evaluator/v3-safety-20261102/v3/sealed/v3-safety.jsonl: OK
+/root/primitives-evaluator/v3-main-20261130-reseal/sealed/v3-text.jsonl: OK
+/root/primitives-evaluator/v3-safety-20261102/v3/sealed/reserve/v3-safety-reserve.jsonl: OK
+/root/primitives-evaluator/decide-2026-10-13/shared-adopt/f06/avgx/avg/avg-f05-s14-ep2.0-2.5-3.0/model.safetensors: OK
+CAND_safe 2026-12-28T06:32:05Z
+avg-hx-s127-ge2.0 val n=145 30.9s
+avg-hx-s127-ge2.0 heldout n=0 0.0s
+LIVE_safe 2026-12-28T06:34:33Z
+avg-f05-s14-ep2.0-2.5-3.0 val n=145 27.4s
+avg-f05-s14-ep2.0-2.5-3.0 heldout n=0 0.0s
+INFER_DONE_safe 2026-12-28T06:36:20Z
+CAND_v3 2026-12-28T06:36:20Z
+avg-hx-s127-ge2.0 val n=5708 8291.6s
+avg-hx-s127-ge2.0 heldout n=0 0.0s
+LIVE_v3 2026-12-28T08:55:16Z
+avg-f05-s14-ep2.0-2.5-3.0 val n=5708 4307.3s
+avg-f05-s14-ep2.0-2.5-3.0 heldout n=0 0.0s
+INFER_DONE_v3 2026-12-28T10:07:50Z
+tree porcelain before scoring: 0 HEAD 526944814634d152d305358f0e2d76530a555f69
+SCORE_SAFE 2026-12-28T10:07:50Z
+cand sh_class 23 live 92 v3-safety FAIL | vacuous: the seal has no CSE rows
+SCORE_SAFE_EXIT 0
+SCORE_V3 2026-12-28T10:07:50Z
+v3 cand E+M 461 live E+M 377 v3 FAIL
+SCORE_V3_EXIT 0
+RESERVE_GATE NO 2026-12-28T10:07:51Z
+RESERVE_SKIPPED: v3-safety did not pass both conditions; reserve unopened and no reserve command run
+tree porcelain after: 0
+ALLDONE 2026-12-28T10:07:51Z

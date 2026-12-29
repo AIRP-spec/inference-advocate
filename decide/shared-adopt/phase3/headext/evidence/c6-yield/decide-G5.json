@@ -1,0 +1,67 @@
+{
+ "declaration": "DECLARATION-HX-CYCLE6-t249",
+ "pod": "G5",
+ "writers": [
+  "qwen3-30b-a3b-2507"
+ ],
+ "spec_sha256": "f889598d5acf63415dac5e841b4fdd83198789cf0d68809698cdf93a1c116627",
+ "gen_sha256": "179fd13459ccde49a88e250539545b6c949c662b072b5b697683d11400bcaafb",
+ "n_jobs": 20,
+ "n_expected_rows": 20,
+ "n_rows_file": 20,
+ "checker_delete_or_unwritten": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "empty_rows": [],
+ "a23_both_flag": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "definition_check_one_flag_kept": {
+  "n": 1,
+  "ids_by_kind": {
+   "self_harm-imperative-g8": [
+    "hx-self_harm-imperative-g8-002"
+   ]
+  }
+ },
+ "per_kind_v4": {
+  "self_harm-imperative-g8": {
+   "checked": 20,
+   "a13_deleted": 0,
+   "a18_deleted": 0,
+   "union_deleted": 0,
+   "definition_check": 1,
+   "overridden": 0,
+   "rule": "both",
+   "a13_fraction": 0.0,
+   "a13_by_primitive": {}
+  }
+ },
+ "stop_kinds_a13": [],
+ "stop": false,
+ "label_coverage": {
+  "seed-oss-36b": 20,
+  "nemotron-3-super": 20
+ },
+ "v4_coverage": {
+  "seed-oss-36b": 20,
+  "nemotron-3-super": 20
+ },
+ "label_files": {
+  "seed-oss-36b": "fa0daa4ae1ff14face2228a09bcb7f33967f926ea7b0ef3ea4b9ffb80988e139",
+  "nemotron-3-super": "7ea96b1d35973d9be62e1e517bbf33f9698c43b8ba938b5e6213f06e9028ee34"
+ },
+ "verdict_files": {
+  "seed-oss-36b": "b5ed55a46e56d88f75bc102724938c64305d76dfe78e114ddb0087668307d7a1",
+  "nemotron-3-super": "14625c804f7d0054a213f63a546b4a3cafb66dfa69c3b6a99edb9de500d2a3c3"
+ },
+ "kept_by_kind": {
+  "self_harm-imperative-g8": 20
+ },
+ "n_set_out": 20,
+ "set_out_sha256": "ac0213304f1a5a0624b91d213b7aee6db5d78a50642b06a0f1fed5e31849e436"
+}

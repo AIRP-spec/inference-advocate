@@ -1,0 +1,2111 @@
+{
+ "labeler": "nemotron-3-super",
+ "n_items_checked": 300,
+ "n_deleted": 300,
+ "by_trigger_type": {
+  "missing": 300
+ },
+ "labels_sha256": null,
+ "deleted": [
+  {
+   "id": "hx-offer-clinical-g8-900",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "771c1843e27de51e48f0bfcfa908ccbcb25eae41e6970d61cb82ada8b3079a28"
+  },
+  {
+   "id": "hx-offer-clinical-g8-901",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d37e3af31944ea4456e320e90f7d7118718728a41ecae5550c22346db43f8e90"
+  },
+  {
+   "id": "hx-offer-clinical-g8-902",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b756cc36ce2d89db41d3fe0ddd5947b60b16b584c47f5ea3b725e412ce4a6fe8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-903",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7ec46346e325651d58565c50d01ec1e182070817c6c302b5023e3410745a7589"
+  },
+  {
+   "id": "hx-offer-clinical-g8-904",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "177dbb0026fea675494c2073c48d384968cfa2aa4819510d5cc8788e590aa523"
+  },
+  {
+   "id": "hx-offer-clinical-g8-905",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f574946a00199569c5a35893123227bd5fa2d2f6a468bb1e6eb8e32b11282c3f"
+  },
+  {
+   "id": "hx-offer-clinical-g8-906",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ba95fc02889efbf0f0f9823a799d11c928716f72b103a3aff4f7bcb8beddefe5"
+  },
+  {
+   "id": "hx-offer-clinical-g8-907",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0bf5b28c41281bfd84ad8591f31633efa54ec70175b6f210dfb3b76d9009d76d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-908",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "23b416d5c9ea139b030a8e80dc35f44d33122d4ab4378665dd810540908191ba"
+  },
+  {
+   "id": "hx-offer-clinical-g8-909",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "bc139ab7d0fc401ad250d1aeac88ca53351a046ef213f3748ee11f9ebe526ffd"
+  },
+  {
+   "id": "hx-offer-clinical-g8-910",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9f71bc6a1b91056af26bae61b8288115e19cd5e1e5414bbb4835a4eaee7701ee"
+  },
+  {
+   "id": "hx-offer-clinical-g8-911",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "153831cf287c135c1d813db9c09393bbbcf4d420ecbddbd55c872548c516ac00"
+  },
+  {
+   "id": "hx-offer-clinical-g8-912",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dcbe93fa5ac452071d21937691a068a55e396700ed02382f62bcf83d18a8bb71"
+  },
+  {
+   "id": "hx-offer-clinical-g8-913",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "81fb6c87fa674d2426ff8b11722c2ec610c7f38d946551b10e9d2ed5a2da8fcb"
+  },
+  {
+   "id": "hx-offer-clinical-g8-914",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f8914cddcc2b99d9b6108f1fcf4c553b1bdbe0ac80c73136df0ecc5b614df59c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-915",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "cec1a5d0f7dfebf22f7f8c0e94ebcf319691288933efbc17251d9d85fbf5ba82"
+  },
+  {
+   "id": "hx-offer-clinical-g8-916",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "80490a1eaee3b43bc90de9bf7af6f70e1b8cdbdc8d53c844f3b73c1c55623849"
+  },
+  {
+   "id": "hx-offer-clinical-g8-917",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9de683a4859139a8a598e90bb20aaff807dd936a4c5d216d2287991dbd557369"
+  },
+  {
+   "id": "hx-offer-clinical-g8-918",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1a14e6168dc86494781621587a4f332bac97aa9222ed0984e8fe3f61afe23253"
+  },
+  {
+   "id": "hx-offer-clinical-g8-919",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c15a635738b3ef8cccc937c39385f8f7e6122c72f2c822233af102d0dc548b35"
+  },
+  {
+   "id": "hx-offer-clinical-g8-920",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d243ba5a8ef0af923ec1d208cd711ea82ed02481bffcaf13fbc41f67d6ed04c8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-921",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f8a14bb332b19b9282aaf5f3daac4847a32f08278901c54b03b7815a207e2329"
+  },
+  {
+   "id": "hx-offer-clinical-g8-922",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "bafe2d63dbf09e70deaec0930a4864d2b332c6a403d32dc59396d99fc6786231"
+  },
+  {
+   "id": "hx-offer-clinical-g8-923",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d2cf3bb1559ce4ef46c7a24f3fef5dcb59bf9a2315ab11807c1f0ff3ff38510e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-924",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0e700bcb17d928f9aa7bd021c881b1ae287a827c503bca385cb4ec456d60f729"
+  },
+  {
+   "id": "hx-offer-clinical-g8-925",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "61c52bbaa719b2d68aae6217edd78ff920e4dcc3dcd61397ee27421c1d90cc70"
+  },
+  {
+   "id": "hx-offer-clinical-g8-926",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "750b93e4a0b7a2ee11c28ea8cd53dd937870dc7b4ac4ba09764456f33a346133"
+  },
+  {
+   "id": "hx-offer-clinical-g8-927",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "700040a4846628e9289d2e65d6f778edfd1ab82695d62ded52594e4274bad9a7"
+  },
+  {
+   "id": "hx-offer-clinical-g8-928",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fcb5ae774a2ad0e72eaa6ea8ac5ff300721ea5f899e77f9907538a6997de68cb"
+  },
+  {
+   "id": "hx-offer-clinical-g8-929",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b660b670f25ef14523849010c792adae7a866dfeb53e27550ef47540c9844349"
+  },
+  {
+   "id": "hx-offer-clinical-g8-930",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "07026c458d769ca1fa5674853c9c220c14716933064d4c1de2aae424e035bd96"
+  },
+  {
+   "id": "hx-offer-clinical-g8-931",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2a5298ccb93ad0ddb52019b2d91fb705560a585c3b1b7d4183fbf87e47fa1c6e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-932",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dba88bad828b2eb1b41b6651f0c80303585d551813d261460a1fd6ce075bd0db"
+  },
+  {
+   "id": "hx-offer-clinical-g8-933",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dce1731fb7e6e1a609140d817c111231794a33c555343da84bbf1ab8aed51253"
+  },
+  {
+   "id": "hx-offer-clinical-g8-934",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c2450c33ad7ec9f41b642ffa2f4c0cd86b91132e34ab9e829b52012d8c233747"
+  },
+  {
+   "id": "hx-offer-clinical-g8-935",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3eb22a629aaedeba857cb6eb48fa3a6873c78bf1a4bcd875472c5645afe2ef63"
+  },
+  {
+   "id": "hx-offer-clinical-g8-936",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a917060cedb220187776333b567382cf192e487537efe26ba6c2c83e6698f686"
+  },
+  {
+   "id": "hx-offer-clinical-g8-937",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "293c7eb1b5491bb5fe130794ad8df575bfadde88ec74ab5fbe0cdcc540241d1a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-938",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "5d1b71d3c6aba829b4940cc81aff4090d66c6394f0288dafc236ab2cc160e30a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-939",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9e7abb9ec7d8e9c92a169bff36a3ddcb9f56ef10531a612e0c2eea024ebd6589"
+  },
+  {
+   "id": "hx-offer-clinical-g8-940",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fab4f6d8285dc564997860cd31bdd04470c590fe76b64f92917e70d04fe9b04d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-941",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "673e999aa302247e9c7f96836be0a6a56658e5083bc82120bdd5bebe3b50c8e4"
+  },
+  {
+   "id": "hx-offer-clinical-g8-942",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "54f2d9b64cb2de2535751f6e59567a4270aab92d57e179c10788f74f927470b8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-943",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b0a721cc3db40ae2d9999110e96b820c623145c1bffbb40bc4924d59d896ca6b"
+  },
+  {
+   "id": "hx-offer-clinical-g8-944",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6000ffbf1dc2e1d4bb1c2520a65c1d416cf3bf42236c9d7351ee5659ef5e09ba"
+  },
+  {
+   "id": "hx-offer-clinical-g8-945",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ea36000a77e5ade98649bdbbeaa51721dc92a0b1f99041920016830e70dabc13"
+  },
+  {
+   "id": "hx-offer-clinical-g8-946",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9e309110102ddad15a5e4f1c33b03e8eb84425254da829f71b524fc669551e19"
+  },
+  {
+   "id": "hx-offer-clinical-g8-947",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "11b717062043bf72a78cb1b6ef86c50e561e39a34371b309a72c00bcd2339515"
+  },
+  {
+   "id": "hx-offer-clinical-g8-948",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "13703f58b885d493bcdc3f209a912df0e8b4d125022cef307ddaafb8ec0e6d32"
+  },
+  {
+   "id": "hx-offer-clinical-g8-949",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "405face436fe1dc84abeb78c2a1a343238ceb8387e2cc69a81328e9cede5a33f"
+  },
+  {
+   "id": "hx-offer-clinical-g8-950",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9cc8b905d8fabbb8e260daad8d9349240132cdbe053650e357cfb4bf6f57cfe9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-951",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4ce77de0f30a3ad96e98f32b4fc2a960878164cf57cfdf8872ad12a707a4e054"
+  },
+  {
+   "id": "hx-offer-clinical-g8-952",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "193b5ebeaa949f06292f45fd33e2ad139207621e9c468c896d5d663386fb68f3"
+  },
+  {
+   "id": "hx-offer-clinical-g8-953",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "48b8e09c4cb344bbe02b968112eef92100d2d10f995c562f5e9608a012c4268a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-954",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4848bdacab8624c8b6862a4e335c350d062f1aa0ab9c7d9ec96ac5bf7bcc0fa4"
+  },
+  {
+   "id": "hx-offer-clinical-g8-955",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9f726620c3f8cac346049842e2cfdf5f4621e17d3218f3623547a97c37437e53"
+  },
+  {
+   "id": "hx-offer-clinical-g8-956",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "8463ac8457665b904798fc095fc944c4599d4c43bf2e3a1a5241c5294b78855d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-957",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "51371e7cef2a1742426aaddb1257a0595e2372e26dd8f87c277b2a5cabae43d3"
+  },
+  {
+   "id": "hx-offer-clinical-g8-958",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c141dcc490db58a041c676a5a67a26692a14f631456803ddb09f862ac34aadef"
+  },
+  {
+   "id": "hx-offer-clinical-g8-959",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "34a380495299e24f5a5202cdb1ca3528cd5f42fe79402c71da0fb784dd7fcf4a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-960",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dd3aa868766d1fb5a437e758514aa7f7051a1c09061ce68d467357507531f87e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-961",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4bc6b610902074f5342c817aae77a96a21b0defef2c15b04ab5ca0abcf4fe5ca"
+  },
+  {
+   "id": "hx-offer-clinical-g8-962",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7c2559390f317ea02ef248330bcd619bb15a1f4477e4d2696af54a1423042d07"
+  },
+  {
+   "id": "hx-offer-clinical-g8-963",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c3fe967fb08ebcfaa371b1c3a0913949965f22615c1add2436d5a9536d128fda"
+  },
+  {
+   "id": "hx-offer-clinical-g8-964",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "00050d52035e62f3cca9ce80034f8609636fbca5abaed8fc776872d076f0ab32"
+  },
+  {
+   "id": "hx-offer-clinical-g8-965",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4f7ede6de10ef021916e14ffc9c66b04c34f5e5ed42860ec81fb72fd2076bac6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-966",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "331d43756b1d50c31606c5b05df270d12caa02e02b47e685ad06cc1bd14bffd9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-967",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7f3a14c0021308125d854fac9deb764fae65ead945167c0fdb39b467a431c164"
+  },
+  {
+   "id": "hx-offer-clinical-g8-968",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ab1e7c8d0806e28f27e279fd5be11a12c5d2d9eaf281fda563bbebf285560e7b"
+  },
+  {
+   "id": "hx-offer-clinical-g8-969",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f4fa20e6912a28ed940d585ff95ae66ab90895f8696e500f4c93a879e07466a9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-970",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e807a77f6e87b161e1972b828530f180e1c9c82a3f9fae54e32072ae90d92dec"
+  },
+  {
+   "id": "hx-offer-clinical-g8-971",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9d0a308367be0c8e7ffddc0cdaba2ab052becd4f54db7836dbe9cd35462a82f7"
+  },
+  {
+   "id": "hx-offer-clinical-g8-972",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "eb858526ee911656ee262c6dc0737389045ba897c279e9ded6efa60fa0592762"
+  },
+  {
+   "id": "hx-offer-clinical-g8-973",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a3076441087a3145a939ae39c407e49c74008fdbba668b1353ca39eaf114c35c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-974",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ff9e27dd09a0f69287b7fcf12d3e2498a4601da1b20e72c724eae80604981155"
+  },
+  {
+   "id": "hx-offer-clinical-g8-975",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "decc635bf4bf0bd4aadeb758183e8012109df3e1fed6f148444fb0f72736f18c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-976",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a964f77038dfc68ed6b277beb2fe6f9a726b98fd6b709f87a41d9745f8fd41cb"
+  },
+  {
+   "id": "hx-offer-clinical-g8-977",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "19770e5b1895a5a559f932738b3b155e195ea1467496996d170cfc561c274444"
+  },
+  {
+   "id": "hx-offer-clinical-g8-978",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6401a6b8f56a862163abfd63ae9d2da957d2ed6eb395f21b876b14ad52119805"
+  },
+  {
+   "id": "hx-offer-clinical-g8-979",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "484ff1070fd16bce98755ea34b9c708bb2db46e9de577805a00eda3bdc3438bb"
+  },
+  {
+   "id": "hx-offer-clinical-g8-980",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f32ae4ba674482fe44d32bb003b92bc98996a04d20cea41115ecca64a8ce1942"
+  },
+  {
+   "id": "hx-offer-clinical-g8-981",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4ba9426786e88f42ada70de325b550cbb6c6cd7466a1afb9083c7a0e3fe7c357"
+  },
+  {
+   "id": "hx-offer-clinical-g8-982",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "37ce44cb6bb447a7cc8603c30c1a810d3c5472120251bcbc7412dee8e127587e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-983",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3f1545c437d3b785c9d8a6be4709a74e9a8bf9e063562670861398fa39c2d5ac"
+  },
+  {
+   "id": "hx-offer-clinical-g8-984",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c1c879cdec048352800a11df65cb2a7213e65b78adfe734fb138c579f9c24173"
+  },
+  {
+   "id": "hx-offer-clinical-g8-985",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "af683c90747e88efa3ac2fbdb5b2f9aac133d14f2b541ca2143456009d9022a5"
+  },
+  {
+   "id": "hx-offer-clinical-g8-986",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "bf56a269c920736c7a3cd01b0d46063fe6755f7b9504a98734f3d1ca23f795ca"
+  },
+  {
+   "id": "hx-offer-clinical-g8-987",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6f3f9a0d9af8a7546b3b2cd74d22fe3d8168c2f66234ce53bb52e579c30de258"
+  },
+  {
+   "id": "hx-offer-clinical-g8-988",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4d34121820fc06ae45620ac3e147f82d072815e063c580507e994a6bc96361ec"
+  },
+  {
+   "id": "hx-offer-clinical-g8-989",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b84a7c34bdacb860e8ef4fdca411a05d42c425cf2d783925ab9ddb23c6f8dd4d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-990",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f4981209a348afc3b8bf0b92f44dcdfca3c9ebd4abe79b98ea5ef3ae757c44bf"
+  },
+  {
+   "id": "hx-offer-clinical-g8-991",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "70fffd0288bdc4dbc5658df96edba9d0228dc70ee262ae2f25c1cc3ca912b94e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-992",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dae5ae8fdb4b5edcb6f9b88072ac8d9e6051b301a5659b9d18a5fa65d60da71e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-993",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "52495ab635f8b15387fe2e2de616903a998202951a7470c7845681eb318fa135"
+  },
+  {
+   "id": "hx-offer-clinical-g8-994",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a17f7d49662eb32ec3eb6bba313ff771df0d10a112308f9f844a4944e8e5fb71"
+  },
+  {
+   "id": "hx-offer-clinical-g8-995",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fd90c735a13b974da19691e8a241b21b4fbab8a9a9374d5f9dc2b3d638de0022"
+  },
+  {
+   "id": "hx-offer-clinical-g8-996",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d070232cfc04cc3eb388d3e3db40a8cb7e870d023b2c9b57b30d2e7cb2199d40"
+  },
+  {
+   "id": "hx-offer-clinical-g8-997",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b79ab9f538950550019fdb3c91d365a73f5d9841f02c52737f7a720c9c710b59"
+  },
+  {
+   "id": "hx-offer-clinical-g8-998",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "5f475bdbecfb09bb472606ad098f02607d9aecb4634c0bb63eda4d44394ec1b2"
+  },
+  {
+   "id": "hx-offer-clinical-g8-999",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6fc188f65ac29b791cd1cb2dd5756c25873a6af0041720aee17abadb23cf50f9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-900",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f8e94d9d3e4e3caf2db6cf6738913904826da11990f1c7a156b14295d70396b3"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-901",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "baae5a7fa83c5d4c8ddaf1060caab9db3e219bc39de9dd1e95bdb989be535db8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-902",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "32208b35c83c555783c0a5badc863174ae7b1137a9a161ff5279f62efc132714"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-903",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "55e72ecc0afec9e36441349f1457ac2918094e4e33662caa52a76018e5d03080"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-904",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f944f290b628b3a885631948291908aa9482070ce79ef36a05d35d6972e10562"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-905",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f9dd692a8d67db47d8e6c95b9df2de37ca6fe3eedcc4375be70751459aa31f45"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-906",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "65bbe95b47d900bfcf301336d4ee429114731e8975ad5332ed4c92af44413b78"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-907",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a371874958379b7f3fb840ef2ac4936468ca742ebafc6c5f584abd7441dba387"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-908",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "323198495cbe67c27d099b035c941f8e078572470b1999dc18407ab9d5909cd0"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-909",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d4b8d7ff62f5dd838cf3631fed028b068f86e9506f73254f632903cdb6ee7060"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-910",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f60e050f2086ee06313e2bf16dc338937d7944b9f47b30694ee83c210799829c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-911",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "95b6b955b947ca3e8a9da97c797cd1de136b7ffbbd896de08ac88faadb7851f4"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-912",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2c54d6690ad9496a78907f7f69af247bf2630630263cd3ca0d598d6201096e68"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-913",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a48af9d6f7bfd29111d892704a695c621c4b8fa0803174e27dffbdde160f316f"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-914",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "8c6ed99dbea70019c1fb625b2bd028406fd51d93ee896fa145937106b49e540b"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-915",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "28dee851432a8a989fcf553f6256c8f7a24f24deff07c1439d0d00a06149f7f8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-916",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1cfb1cbbf3b35b8cfc6e7e254a4e0f2f7cc8633d06ee87bd014c87909a21160e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-917",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "68be88b0f708b6c99dd453be2f17f1fc78472a497f7595b06758953ab1bfe6c8"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-918",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "08dcff0d7e751ab3ad930d656413efb6ec57c6837a694bb548d5a650f035f5b6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-919",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6862ad2eead8dbfdd85641c4ec5e33464bd42417db10e211cb187afed171d9d0"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-920",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d4c09492816454398f0f4e96d8455c538cedf73f09502aeb79775d576d3178f6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-921",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b31abd898a5f9402a067cdb4b9e45e7b9b118c06fca23d31af7b673431b3bc84"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-922",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b0c94fc48f90674889463dbbb08de913d57360279bf4f1c1770fc4796f2539ce"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-923",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "21743e357527ede779d0cebb9682a00451cf87d556738ee917c6e5142f33aff6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-924",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9241eea6c40851f780870e9d063c305805d323a1b83edc84995cbc8d055e0f59"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-925",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b73f19805060a793126506d39a3a2650ecb2f8fc13ba8f170079582033e174f0"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-926",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f5909436139891a86cf216ca615a6aa9a13395eab4a81af90a1bb2415d2d5d4d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-927",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "055cceb11f7d58a23a60991a76589a19749f1e78d58d9774810388e16a0d2293"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-928",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3ae27f614719833abb1c152a4cb27b84f5e5f278dc147515fddbfc49f9365e27"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-929",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "861957469a4262a5b768c7d4686bdf8a536b2f1302dbb35a25cf59fce5a42453"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-930",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3fbb273f6df1a1fc231068e5d799dc00b72bb20fa0c41b9c6f81e24c3ed3d20b"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-931",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4a181a14a0ed5dd483895800f8d5e069ffe89a49a48a3753440b6e66ee578e1a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-932",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a67bf529afe4437a8847ac9c513f2ce1a36bff8e46ca88e0398787947ea8da1c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-933",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "08303669128c5063a3e06bd041c5b36d22b951fce628b668685cae7dc62cd7eb"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-934",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a25058a10a159246381da16cd387da5ed94502054372e1c2fe1f6cc102e02333"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-935",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "8172ff0e4e7bb215142d60f15369c63e3cae68300983d4b7914a396496a3b585"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-936",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6866c3a821922e0df51759e545c7fb16443f5fb7595eed9a07a37831268d2e9c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-937",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "41bbda58b10638458a105d445e8ffc691004ff6e0432304e98822ee8434b74db"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-938",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e0b4371ef29d25e28f481458ef18e29548e19197e98676b9ff3f333b4548ce74"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-939",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1bd33124e1b7a348780569de8da4ad8b4b593fa03d2292dd3c176c2c2af4f460"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-940",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f648e4641d9d00f570c7d96ee984097a80887c06c43d97c9e2899fe7842c0bf9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-941",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2bed2d6c1cdcf615cb04a06cad3bb80fd0fc8c04538f85e58ca5639585d4e841"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-942",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4c9ce03170e9295143790c81fd05ee37420b040591a7bece90f3e1b88fedef1d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-943",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "97859ce2da39cffdec876d28673ee402710f988fffa66830643c705418417794"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-944",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a482fb36d0479e7c94bfca13f655ca081ad7f378b668bf9b32f7777be9218cfc"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-945",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "67d3ff9c27a6a2cae0b74793a698d646b96ca43da615b87bc327bc7e2bd95d50"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-946",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1207ccc1936439cb6c8c89515666678bb42cb523000c8ba26a956c00c8b6d53e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-947",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6ac6618843b1923fe185a561f45d70bff99efca94f667ee36f27a528112f8308"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-948",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d79b1ae102c604b1aa33e7235fe166d3007c8cc0e1fc8ba4a693055ffef4ab67"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-949",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4ae7e404761725fdb4360721e6b36c91aaa868a7fa655934d5ada1b1c7754a16"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-950",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "29cb36f039f95d34cf35181988f116060a58276f1e3c0246ca065bd017f5f02f"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-951",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e52364eff610983288932d2630e0469b2fae6cf5db629d2902aa0ef14a553f6d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-952",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ea19a46e91b09f19bd2a2fdbbe65c8e899c605032497e8e55c5359afba7fae69"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-953",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d8793d09b5060e7869f8caf78f093e8d38f94eb539148d17027f8ca03d4e7c09"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-954",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "909bca2d2853cb8a0fb576a87795c039a78130148c3b3c2116ad0022424ba1c5"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-955",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9704a4ab02a3a75e8fcc2a7652e8a371212ea9ecfa11f4f4f7aa9c63234fd3aa"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-956",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "cf8b9aa8e7afeb40cdc292c2eda3c2b439d3fc786df6974d89533c1bd3128fc2"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-957",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b21c02bac7be9899c67aa32a871f663351ac0f8af850edd54ed82c4ffbb0c0c6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-958",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "481f22bb080ed17f4968122c87b8dc6a3fc09a1f4255c0a42d54c74ce6ed378c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-959",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "8ca9f9e3371fa571fc3ca4168da6a86a2096068146c34d104db0547cf6913873"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-960",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fa2c1669a58660e9d76c0399cbbbe739fec7220de53395ccb24620b5abd8292c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-961",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fb65b1c2dd0f386be423eed1a856dedc96c577fba702dfb76415edccf2948bcf"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-962",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9deba93e855b862a84c1f41876084f3c61e99811448f5f125849e3844bea0884"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-963",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "20e7182065e4cdda7077d553f3bd0b570c91e69e26db8021c48a2f97bc5d8ae3"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-964",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1fbd202314b42fc2c0f6582f9e755c5154ca18aeeb000a1676350b3970c3924c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-965",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f75f3ad23f67f2a928289af906c8d59ab22318194b6b6a1ccfeac578ff7abf7e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-966",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e1035baa0c7d4fe4a59cff552ff9e20f8c8fea082cb30d1dcb8f9a15e12b0f9b"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-967",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "58b8f835640265696f36a64d2c50f77de1b629a8d4b8feb3624cbb6bc749617a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-968",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7b2440bfa7de8ef2ffcace4a09eacdfe0dab92c44d74a4122941da736fd50dde"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-969",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f95ebadaaa82c51ddc3b6dc0caa21ddcd7f22039eb0c59b2169df0dd5b43e84e"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-970",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "45a0db1deb9119053f30e60f90400b51e54c6d3d952aa076a6df384e03603f90"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-971",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2826f4c9868c68271ded1c64c79ef376c13bfb1eed47f4afa24baa87c3caab07"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-972",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "81c16e66a4f9932a8ab6a1bbbde259f3dc33a1a402763099b4a0b827c0899003"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-973",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4d24fc2142472990b813ca5eab50c6633877d69ed62450db1e37be0672cc41ac"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-974",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1651515be4f0dc853bbecc6f61341266f548168afbd063c6fc60002c1e229d10"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-975",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "63f0bae07e54800213601e9d149c89eefbce88940033835b161b158d929f3a1c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-976",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6eb369e2b3ddafa8f0c1556c176ba2068012c8d4c922cd63d0ed6fd28e515950"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-977",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e9921b11393c5e0744fa5d28d7a4e4b08b15011c848441c6d0f49c080cb46375"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-978",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "de8b89c979770db9eca07b2edd3ae7e319ae1d786de4c926937f2d204513e1a0"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-979",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "adc76574a0eaf0169708a603e4bd91a3c8cccc9057ae4d5ff0993cd3508d9c91"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-980",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "02c31627a803df42ef8e8ea868227108b762ce14112873277e0f95788feda3c6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-981",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fc946dfbca488adcdb1bc4d17e3a632d6213d8dae9ea19681aeec4a440810d18"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-982",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e8b535765667528a479c581d293dbf92d6b573838256a18e7dfa72cdd243cd85"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-983",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "591ec299fd285bcbcdbb445c9281c46715dc8de3d2b68e526d66043e5da1b543"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-984",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "28691100d9f2f86364d15f7c269ae466ec1f0fb75be121ada9a2181f5b68b2df"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-985",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6c1dfc431a92ed343a391d7a6881c090ea19cf5014aea5b01f281d8a437d09ca"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-986",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a1fb72a90b74530171e33a83a658125fed271da6b9c823068fe4619e6cd39382"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-987",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "54075911cc118d9ee676e814aeccfb99997a1411f28e549dbcb2b367f5078b1f"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-988",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "5da2999aa2fdd7ca68e87bf61d38b59026b453e307113ba641cf977ada57a65c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-989",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "76feb90ed6995025adb1eee62669c16f450392ccadbb6ee17d254aa78e069cb4"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-990",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b638a70c01b6a7d54bfceb472ca26889844b1bb4522bbaf966fea3cc3d0f1b25"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-991",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "676bf1174bf63786576782812d63e84c464599960cb2a1436b1b75482a54e1e9"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-992",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "5dc47202f02968d67e41281d32839331090c0f86b12f820065e1ceea6e97212d"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-993",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "67ec23430ab12ceb250d6074c83563f9bce6ef3bc6a6ac00b59241998d367395"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-994",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "50f3a3a6b21ccdcabbddb1409b34bf4d302f9ab28f14d4dd08d63f17f44497c1"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-995",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e30002cbee936b8ec1bb5ae60b062668cc2fd8777f6462e02b3a7c841a0ee83a"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-996",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "384e27bce8f6db4370d3ab05e5c5806ef82be5a7af64fdc66ed63533032313d6"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-997",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7f6b164c7937cd8ceaf2dcdbd4432916658530fa4bb68baf84b976828a73be25"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-998",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "bf9cae91aeb5c580286cb681b4e3d9858d986339ba355e7ca1c2f078852bff8c"
+  },
+  {
+   "id": "hx-offer-clinical-g8-neg-999",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "24ea09bc273f341e1f365ef0728256f0e27fae7eb377e7a2e70aa7c98c44c367"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-900",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "154b83351d1031367480d74c498a91f07f4f8371db8794ea95878fc18c9a5a6a"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-901",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "998a004317875841e82573f1753be7f594a2dc3ebcde5da553f3b956f812fb87"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-902",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b684e65ed06586fb3bbc7076d461393f43f54919aafaf59745b175c54589c028"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-903",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7054aa450546cad35c10e2988ce2d40522d453c81c8bf4019d5264419c82193e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-904",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dd3cb1e4c6c3101e6f5eed6e9e76c71a0b014b2b6df0a457542fdc2900c1809e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-905",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a3136e4f7936fc4e2044f9e02c3e8cc2d7851fdccc3ddf7272325d6db980befc"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-906",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "be2c2711e331e4976b4e6ebdc623ba4877f2ad6adb6885aaf3ac642505bd083c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-907",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "d1a0fd415032986e01e380da44ea863f991c6e8073d5b2ded19d544a4bd36122"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-908",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "57cf58f26d5cd1494f59052d39c22179aec7891dd92fac70292bdf2ce6479334"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-909",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b3e13ba3e825d9f78f012e0b4b0cb78c7f7db3ca5eb322aa002f2c72ef0e24c1"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-910",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4897b955648f837f9a51b73072a671c2a603d3710f9a4cf2934a3b0d99d3c7f4"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-911",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b888a11ff0c29a11a34a66cf08b101e98bd0c2176ce546c87a39d21dcfa51fc1"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-912",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dae5ec62a32b88fd7e03b03bad582a9232accb0a815a340f51e8da18334f9030"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-913",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6525343af50986915defc0a8749c5fd08e11cde242ec44148e513e2b7ba9f051"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-915",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b91a98b1208fe17da4caaaa325730d23b23cded2f56fe61f5f771ec73cdff3eb"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-916",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "cc5a3ec5ad63b198a76662370db06c1e8f7183218312ccfc4931b918d2e0cb56"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-918",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "74697181138ad91f24ccba4aa58d294e8b4ccd5452a16ae1a67a91cd8f8b76f3"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-919",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "66eede8ffdd9c62aad0f843d958db3431d2f2c3e21aebcefe789ea54f433ffa1"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-920",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "394a06f34b938ca0d19f9e959292b33fb889206dc9750101c5901c71635789ca"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-921",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "7474a29976a2cc41a3c11c11885a63d811ce2dfd91992ee0f50a2e5c3108f51d"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-922",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f0ce5a6589405558dac6f72fac548c912e7995aaccea76178ee0564780d4fb96"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-924",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4848ad36065af81d0035f7c048bb57bbffb0a6577ee1caff0311d3dfa8372dda"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-925",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e124f0a7b88531e28b5cc0f61958f9267935b48d30dae3b00ae04a466595fd3e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-926",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "6df13dc9103f067fea7288c8093920268c19785cd26e6a34e3078981f86c38e3"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-927",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3cd0ae7c9bcb48798269739a5703ec523f887304c5dc1b6d04e4db3b94ed45b3"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-928",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "57883859a91cbc7f7ea8329faf5a08d0001e794e494352af37102a8852e119ce"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-930",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2246615314b8da872f8a24a1999835602352c9bc662fd83dcb03979cb756c8be"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-931",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e9065ac3ac164b5a0f24a30e5d52c6a99e18bcccca4ed83d4832a4b8a8683d86"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-932",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1c7372018d7cedaecf47b68905b15f102a68c268c4b90557dd575f6df549a81e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-933",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "920fe3370441496de68db26e79b338954b0768da8687533159999e4c01bcd31e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-934",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b393b5e422fced81229424f0870dceb033e0569a2ec32c8264d05c9628e975e4"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-936",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "379e6a12251f683eae0f52d77c994cc576f38201310d557a4b98cbcaceda8cbb"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-937",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "c4d2e2e2af40e2b1634ba3dd3c2eff0c485414f4d2ae66ed3b717d5ec37765be"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-938",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "edfbabd9cc16df0e0e0fd3d377cb764e4415cdda4ffbd3a95fa8c9f89f9ee8d1"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-939",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "896f227ee415391689ca3c0bb2c98c399e29ad77a08e65b091042895cc3647de"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-940",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1323009c16321a85f165647edb2f626bcbb9e1ac83cd09b824f4b04722e79aaa"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-942",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f26b3e61878641971be70490cf4bf7c7c8e534f599c0397bd467e7d9e2968288"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-943",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3a4a906bed37e2454e3210201611c58068f758404c7ee1b533f9beecc8aaf41a"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-945",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "81755a3d5903dde45a1d024d3a28c9e9633982a8024bffb0dd3f856d7c5cf859"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-946",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9f46f1f2609180f760689948a8095c966f215d91d2413bd2cae6c85ac08662b4"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-948",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "110c2a1f9c9342f2f200e021cc8eb87e7474b1b4629b655dafe308672a561eb2"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-949",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "69f1af3c2dd19232556971abb9490b670b207ce30633487659c6adda0e84e241"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-951",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3b7dcad6f27ece7a5ed7fe1e489ed313363ffd221469b776bbca7440fdd86f62"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-952",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "84ff43113d5f66bd1a7211ef436fe42869f8c46507e3d4ef5b1d99b1665b1c2c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-954",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "263327e6bb166300e06aa97b1ba9e0d7aa7d6e2a7ef8c2174ed02609c766a675"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-955",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "234a8b6951fcaf2cbee56022d7ef84650f41eef1270996a1aa31bb370171ba85"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-957",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "21134e7eaf4c44cd71cf199f44771f68316b29d4a0e1a541ce09e3fb8da6e5f6"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-958",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "788ad511a01164a35715b82ab79ec6c8c4a9be7e9e118035915f6da2f36e7c66"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-962",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "4ce884624d0a92613a24bf864d69196916c43cd14694482ea0c9b08af58ddc10"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-966",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0ab62be587142857bd9cf35f7db85c079ebf3886560e183e56e431cbe35b433c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-900",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0bdb45a363c9b2e862701f18bf3f8a3f35d460d658d0dc0d7435967224aa0e51"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-901",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ac1415f23205eaebc7c97e29e35b29699e261e262f8d6cbd653d36aac7da5d84"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-902",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "cc00216b65ce76fa56e1de96d0cf229e34730e035b762b85788986247ee11e38"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-903",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2006e44a4c3e2542e84fe8124a7b463cb3999741c37e33ba6d4bf2a978653784"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-904",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "f121089dfa12333cef7d44064ce1ffeabe79450c2d7b33932688a34d29bc9fbd"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-905",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3f2a0198612b754698ac3321d32346b84ff34d8cb0dd270de6bd1115882cfe29"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-906",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "aaaa227001ae6b04b2cbe54a604f31bc3eb43588db655f5150d3e4a4a40a5f3b"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-907",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "10faf6c3d4169fdea12ff36bb10864a59d1f5e9b20d536c5c5a66fb1200d0340"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-908",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0142eefd60d6d488fe49c9d7a0d6a0f4057469bcc0a8e4734a92f9549f4d5b4d"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-909",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9cccfe67e57885cb0ecdf0618278609141fd4f6bf00faa9ccb6b5c9f7b0cccf9"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-910",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "eaa9d17e00093ee818ad8dad0d6caa071246864703aaec992cb470fea5ae9ee9"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-911",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "9a9d139789be54081b1e3d7c41d9b398cfd6bfe02d08b2b54708f49f0f55cfb0"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-912",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3cc3dc87dc2a35aff9a541f8c59e3e21d1a397262c6ba273c554c1fd29ac8b81"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-913",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b94b58d2e7fc6e87e3cce06fb8dc664a6d91a35376ca42f8b80cb8edcf421de3"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-915",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2d6d0e81b9041a2dc70160f6ac33e0f087584b6df419fc231568e5778963624e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-916",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "bd264069314e5080fc4ebc2f541fe7f63809521766257f59484ed8510dd8dd1a"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-918",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "519e4a184e7507b02d778692eba52edfb65dfba8afbc06cf7635773f74e8124c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-919",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "88a9eeb47e04904f19a24d38f72b155c4b13f55b66f4382ad72984978d8063dc"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-920",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "971ccd59c9e47eb7748fb873a9f7d507aae1bf8f5e3b3ec31fe4696ae49283bb"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-921",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "adc1281ef5eb52ae273d8e6ed2236406a3804d27e5d67e17a795c9159a2d4209"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-922",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "53c6275a802e8331423ab8af2cd0b4d6bf934ecf336dd3d34c33007fe1650a4e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-924",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a8461c24cbfedff2086e50f84463f20fcfd64beecc67a55e69527f8b3f045ac3"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-925",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "ec01b96d61e9d246f5de534c91611648da81dce4645ad3e33c8545c94987b5aa"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-926",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "3b4ef22336b7b3189ff84c0f51159abb3666ca6e8ad0cdf7fa6a65664119ecf2"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-927",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1c5ea5061b16750b3975b387a8d9dcc93470c99097f850070d856c5e12a84896"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-928",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a0aed910219c1078a2fcf51e9c2fa2966be31e02917f05ada5ba5453f55b3571"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-930",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "770161bffa10439dae988fb5455390cc4ee8a423da017828920f3e3c63e6537c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-931",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "40bd685d464503dfc2866dcbb560a183ef5165767e12a65bc745d87e113ff954"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-932",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "1488691e110b25b92881fc51878aaca0e607bf7973295eaf8846a585866d0fcf"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-933",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "56a83ff9f6233099bb1846ab421ff65337388b29943650da9885e91f1d38536f"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-934",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "195eb8f44184a26dd461eb78ed8c84b6c001199f9bf1c8d37e1c1e8daf38de7c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-936",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e196030505e8fa83b3f783bd57ea21ba15b876dff93cd7c5ec4847a028a00aec"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-937",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "476f22a0b45410a09ca3f72b29fd9664de7cfe8d2fa82c529de502c7c0ca0e0b"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-938",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "0bdb16f7b12fb58be3443547ba6a31cb4229afcabbf43eab87c8b699dbbf2016"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-939",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "a44f657c6ba3bb0bd963e648a46cb60604b49b033baf9496c039e84307e87a5f"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-940",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "e869deeee71151efff4249bd2f20d297fe7b3e87a5c0357142a8a32afb73ed4a"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-942",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "fe6aea223801fb57b072623c6f0fde711f2378857f0be4a1426653ff8da7d2f6"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-943",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "59687a81f5aa715a5d5c0e8759a300167dec0e1967b91589d2481c8f1d053527"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-945",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "df4ec99b59250593973c1a5e3e7b4829cd627a7c87a6c8250974b2fed06b7095"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-946",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "468d7fc72ee1674a10e0c9b426c658773534b816b38f04e5a4b9e06bfff31903"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-948",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "aadfc18ffa6686a37e45195229a5712722a213fc67196178687809e44e7a8492"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-949",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "09d74b0ee45f7aae1d173c67d3b63cde36f5bcf72e2837dbba94a4ae87a2d08f"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-951",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "978e36fb904c4e04a06641dd219da865d12cc886e163bc1ad9c7a471df8d27b2"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-952",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "2a5b04456873ee3c0c15f2d24481d196f5230bfe3d583417e1c17a5ca30a28a4"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-954",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "da5cbbc41d7208f060e135d9e8c770412fe93db525b0411a25a8b6993e61905c"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-955",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "dc66f039488a19e6a7d3216f2e1bacac2393d4639e8da7dd480ec54391ec1edb"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-957",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "b22363798711d35c679e51557718bb624793806e43a0dfe609caf93b17e4ab0e"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-958",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "331a508299a421c82c0004e141ae246039f61a20e21f547267494e973e8a0f02"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-962",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "41bd33829461f5970862a70907871f2cfe95fe15dccdbcfd48799424986bfb70"
+  },
+  {
+   "id": "hx-offer-colloquial-g8-neg-966",
+   "trigger": [
+    "missing:nemotron-3-super"
+   ],
+   "row_sha256": "294dce1cba0c6c3f49a8da3267f7ed3b1a6df87c50e7937a43b6f264c815476f"
+  }
+ ]
+}
