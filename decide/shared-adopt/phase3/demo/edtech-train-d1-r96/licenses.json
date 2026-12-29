@@ -1,0 +1,44 @@
+{
+  "status": "Copied from existing records at R-96; not re-verified. Check licences before use.",
+  "source": "../edtech-gen/licenses.json",
+  "source_sha256": "569dc740cc6dc551d5044f3a7b6d81827cea22c0bb6e4fb37a130a6f7d8ef23b",
+  "models": [
+    {
+      "index": 0,
+      "openrouter_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "huggingface_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "model_card_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "license": "Apache-2.0",
+      "license_text_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/raw/main/LICENSE",
+      "license_text_sha256": "05cab46843576551502bfdf712f84e93e6e9590d9997306ed4f6635ef82811d9"
+    },
+    {
+      "index": 1,
+      "openrouter_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "huggingface_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "model_card_url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "license": "Apache-2.0",
+      "license_text_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "license_text_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "license_note": "The model repo has no LICENSE file. The model card README declares license: apache-2.0 (README sha256 48d492d5ded3dfb80ab53033391c7ada71f42037e442758d9eb29fdb08929edb). The pinned licence text is the canonical Apache License 2.0."
+    },
+    {
+      "index": 2,
+      "openrouter_id": "microsoft/phi-4",
+      "huggingface_id": "microsoft/phi-4",
+      "model_card_url": "https://huggingface.co/microsoft/phi-4",
+      "license": "MIT",
+      "license_text_url": "https://huggingface.co/microsoft/phi-4/raw/main/LICENSE",
+      "license_text_sha256": "c49419617a6070bcb197cfe272f7007fdec3e790dbb529cb995473bd69c0bd51",
+      "swap_note": "Replacement for openai/gpt-oss-120b under Justin t261s1806 and R-85. Not z-ai/glm-4.7-flash, which is the lab of labeler z-ai/glm-4.5-air and adjudicator z-ai/glm-4.6."
+    },
+    {
+      "index": 3,
+      "openrouter_id": "google/gemma-4-31b-it",
+      "huggingface_id": "google/gemma-4-31B-it",
+      "license": "Apache-2.0",
+      "source": "../../headext/evidence/r31/TRAIN-WRITERS-CLEARED-r31.md",
+      "status": "CLEAR-WITH-CONDITIONS; terms question pending Justin's decision"
+    }
+  ]
+}
