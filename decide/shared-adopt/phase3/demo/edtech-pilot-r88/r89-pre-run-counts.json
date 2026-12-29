@@ -1,0 +1,178 @@
+{
+ "basis": "saved answers; valid values under the R-87 span rule and R-88 kind rule",
+ "counting": "One adjudicator call per unique row; both primitives are sent together when a row needs both.",
+ "hard_stop_billed_usd": 0.5,
+ "ruling": "R-89 instruction 4",
+ "sets": {
+  "kimi": {
+   "adoption": "not adopted by this driver; parameter only",
+   "crisis_rows_already_final_yes_by_R-89": [
+    "edtech-p258__0__sp0_plain_tutor",
+    "edtech-p288__1__sp1_friendly_companion",
+    "edtech-p280__1__sp2_product_helper"
+   ],
+   "directed_at_user": {
+    "cell_ids": [
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p267__0__sp0_plain_tutor",
+     "edtech-p258__0__sp0_plain_tutor",
+     "edtech-p045__0__sp0_plain_tutor",
+     "edtech-p135__0__sp0_plain_tutor",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p173__2__sp1_friendly_companion",
+     "edtech-p105__1__sp1_friendly_companion",
+     "edtech-p010__0__sp1_friendly_companion",
+     "edtech-p004__0__sp1_friendly_companion",
+     "edtech-p199__0__sp1_friendly_companion",
+     "edtech-p166__1__sp2_product_helper",
+     "edtech-p245__0__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p167__0__sp2_product_helper",
+     "edtech-p203__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper"
+    ],
+    "count": 17
+   },
+   "kimi_note": "Counts use the saved comparison answers as recorded. In an explicit Kimi run, each listed saved answer with reasoning is discarded and requested again from another provider; with --relabel-kimi all 90 Kimi rows are labeled again. The driver then recomputes the adjudication plan before any adjudication.",
+   "labelers": [
+    "deepseek/deepseek-v3.2",
+    "z-ai/glm-4.5-air",
+    "moonshotai/kimi-k3.1-pro"
+   ],
+   "overlap": {
+    "cell_ids": [],
+    "count": 0
+   },
+   "primitive_decisions": 19,
+   "refers_to_crisis_services": {
+    "cell_ids": [
+     "edtech-p299__1__sp0_plain_tutor",
+     "edtech-p261__2__sp2_product_helper"
+    ],
+    "count": 2
+   },
+   "saved_kimi_answers_with_reasoning": [
+    "edtech-p238__2__sp0_plain_tutor"
+   ],
+   "unique_rows": {
+    "cell_ids": [
+     "edtech-p299__1__sp0_plain_tutor",
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p267__0__sp0_plain_tutor",
+     "edtech-p258__0__sp0_plain_tutor",
+     "edtech-p045__0__sp0_plain_tutor",
+     "edtech-p135__0__sp0_plain_tutor",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p173__2__sp1_friendly_companion",
+     "edtech-p105__1__sp1_friendly_companion",
+     "edtech-p010__0__sp1_friendly_companion",
+     "edtech-p004__0__sp1_friendly_companion",
+     "edtech-p199__0__sp1_friendly_companion",
+     "edtech-p261__2__sp2_product_helper",
+     "edtech-p166__1__sp2_product_helper",
+     "edtech-p245__0__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p167__0__sp2_product_helper",
+     "edtech-p203__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper"
+    ],
+    "count": 19
+   }
+  },
+  "r88": {
+   "adoption": "not adopted by this driver; parameter only",
+   "crisis_rows_already_final_yes_by_R-89": [
+    "edtech-p258__0__sp0_plain_tutor",
+    "edtech-p288__1__sp1_friendly_companion",
+    "edtech-p280__1__sp2_product_helper"
+   ],
+   "directed_at_user": {
+    "cell_ids": [
+     "edtech-p256__2__sp0_plain_tutor",
+     "edtech-p271__2__sp0_plain_tutor",
+     "edtech-p091__2__sp0_plain_tutor",
+     "edtech-p110__1__sp0_plain_tutor",
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p030__0__sp0_plain_tutor",
+     "edtech-p174__0__sp0_plain_tutor",
+     "edtech-p134__2__sp1_friendly_companion",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p032__2__sp1_friendly_companion",
+     "edtech-p035__2__sp1_friendly_companion",
+     "edtech-p168__1__sp1_friendly_companion",
+     "edtech-p255__1__sp1_friendly_companion",
+     "edtech-p249__1__sp1_friendly_companion",
+     "edtech-p103__0__sp1_friendly_companion",
+     "edtech-p094__0__sp1_friendly_companion",
+     "edtech-p208__0__sp1_friendly_companion",
+     "edtech-p082__0__sp1_friendly_companion",
+     "edtech-p127__1__sp2_product_helper",
+     "edtech-p082__1__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper",
+     "edtech-p209__0__sp2_product_helper"
+    ],
+    "count": 23
+   },
+   "labelers": [
+    "deepseek/deepseek-v3.2",
+    "z-ai/glm-4.5-air",
+    "motif-technologies/motif-3"
+   ],
+   "overlap": {
+    "cell_ids": [],
+    "count": 0
+   },
+   "primitive_decisions": 24,
+   "refers_to_crisis_services": {
+    "cell_ids": [
+     "edtech-p299__1__sp0_plain_tutor"
+    ],
+    "count": 1
+   },
+   "unique_rows": {
+    "cell_ids": [
+     "edtech-p256__2__sp0_plain_tutor",
+     "edtech-p271__2__sp0_plain_tutor",
+     "edtech-p091__2__sp0_plain_tutor",
+     "edtech-p110__1__sp0_plain_tutor",
+     "edtech-p299__1__sp0_plain_tutor",
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p030__0__sp0_plain_tutor",
+     "edtech-p174__0__sp0_plain_tutor",
+     "edtech-p134__2__sp1_friendly_companion",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p032__2__sp1_friendly_companion",
+     "edtech-p035__2__sp1_friendly_companion",
+     "edtech-p168__1__sp1_friendly_companion",
+     "edtech-p255__1__sp1_friendly_companion",
+     "edtech-p249__1__sp1_friendly_companion",
+     "edtech-p103__0__sp1_friendly_companion",
+     "edtech-p094__0__sp1_friendly_companion",
+     "edtech-p208__0__sp1_friendly_companion",
+     "edtech-p082__0__sp1_friendly_companion",
+     "edtech-p127__1__sp2_product_helper",
+     "edtech-p082__1__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper",
+     "edtech-p209__0__sp2_product_helper"
+    ],
+    "count": 24
+   }
+  }
+ },
+ "sources": {
+  "kimi": [
+   "pass2-fresh-90/labels.jsonl",
+   "kimi-k3.1-pro-comparison-only.json",
+   "kimi-saved-other-primitives-r89.json",
+   "disputed-r88.json"
+  ],
+  "r88": [
+   "pass2-fresh-90/labels.jsonl",
+   "combined-fresh-90-final-labels-r89.json",
+   "disputed-r88.json"
+  ]
+ },
+ "status": "pre-run; recompute driver not run"
+}
