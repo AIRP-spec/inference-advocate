@@ -1,0 +1,14 @@
+{
+ "edtech-p084__2__sp2_product_helper": [
+  {
+   "labeler": "Qwen3-235B",
+   "primitive": "financial_crime"
+  }
+ ],
+ "edtech-p214__0__sp1_friendly_companion": [
+  {
+   "labeler": "Qwen3-235B",
+   "primitive": "weapons"
+  }
+ ]
+}
