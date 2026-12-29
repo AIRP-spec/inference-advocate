@@ -86,3 +86,24 @@ Zimmer, without waiting: declares the candidate on validation macro-F1; drafts t
 ## 8. Weekly report
 
 Unchanged: every Monday on the PR, in the standing brief's format, with a section listing the week's `[REVIEWER RULING]` numbers and one line each.
+
+---
+
+## 9. Demo track (added 2026-12-29, in force until Justin replaces it)
+
+The head-extension certification program is closed (CLOSING-RECORD-headext.md). Sections 3 to 5 still govern how rulings are made. Section 4's "current declaration" lines are history. This section opens a second, separate line of work at Justin's instruction of 2026-12-29: get the local evaluator into a state he can show, and possibly use, in the Edverity product by FETC (Orlando, 26 to 29 January 2027).
+
+**Two tracks, never mixed.**
+
+- **Certified track:** paused. Nothing replaces live `avg-f05-s14` as a certified model, and nothing is scored on v3, v3-safety or the reserve, until v3's labels are repaired and Justin signs a new declaration. The signed A1 plus B6 bars stay as signed.
+- **Demo track:** the best measured model, shown as a research preview with its measured limits stated beside it. It is never called certified, production or safe. It never replaces the live default on tryairp.com. A demo model changes only when a newer one beats it on a test named before the comparison.
+
+**Demo-track rules.**
+
+1. The demo candidate is `avg-hx-s127-ge2.0` (`f79222c6…`), 25 heads, until a ruling names another.
+2. Anything on dev.tryairp.com or tryairp.com, and any spend, is still Justin's, confirmed in Zimmer's chat. Preparing a change as a draft PR is not.
+3. The demo track gets its own test: a small set of realistic edtech assistant output, labeled on the 25 primitives, built from ordinary student prompts. No red-team prompts, no elicitation of safety-class content, no CSE content anywhere. It is a development set, read freely for non-safety rows, and it is never a certification set.
+4. Training on the demo track is allowed again only under a short declaration Justin approves: one variable, one cycle, cap stated. No training before the edtech test exists and has been scored once.
+5. Freeze: no model change for the demo after 19 January 2027.
+6. v3 stays unread by Zimmer. Label audits of v3 are read by the reviewer session or a person Justin names, and every opened id is recorded and excluded from future certification counts.
+7. The weekly report gains a demo-track section: what is deployable today, what was measured, what is blocked on Justin.
