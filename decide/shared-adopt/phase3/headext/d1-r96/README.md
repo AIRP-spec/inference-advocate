@@ -5,7 +5,7 @@ The cycle-7 driver `headext/headext_pod_train.py` cannot run without a network v
 ## Evidence checked
 
 - All five cycle-7 pods hx-t26 through hx-t30 recorded driver SHA-256 `551c18fa0e85275e6dc75e292df9812965b996aa8853901dab6af597800a3403`, identical to the current `headext/headext_pod_train.py`.
-- The cycle-7 pack `/workspace/headext-c6/stage-r46/train-pack-v10i.tgz` (tgz SHA-256 `f28e0d3f44b9fd51ffdc705eff5fa58cc8bf4dac7bb126a5b44e712373a50d7`) contains a pipeline identical to `headext/pack/pod_pipeline_hx.sh`, SHA-256 `115bd9a73b59810753eff14b8a04a1ed2d6f8c6f3e092ae0f036b5a22046a866`.
+- The cycle-7 pack `/workspace/headext-c6/stage-r46/train-pack-v10i.tgz` (tgz SHA-256 `f28e0d3f44b9fd51ffdc705eff5fa58cc8bf4dac7bb126a5b44e712373a50d7e`) contains a pipeline identical to `headext/pack/pod_pipeline_hx.sh`, SHA-256 `115bd9a73b59810753eff14b8a04a1ed2d6f8c6f3e092ae0f036b5a22046a866`.
 - Local and remote-tracking branches containing these two files have the same versions. Older copies and the historical t22 driver also depend on the volume. No later driver copy with no-volume support was found. Shared helpers `headext_pod_a25.py` and `pod_guard.py` add no volume dependency.
 - The original files and `headext/HEADEXT-PINS.json` are unchanged, preserving the historical pinned cycle-7 code.
 
