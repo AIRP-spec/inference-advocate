@@ -3660,3 +3660,36 @@ code {
   color: var(--drawer-text);
 }
 
+
+/* Research preview beside the live default (R-83 item 2). */
+.evaluator-choice {
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border, rgba(127, 127, 127, 0.35));
+  border-radius: 8px;
+  font-size: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+}
+.evaluator-choice-legend {
+  font-weight: 600;
+  padding: 0 0.25rem;
+}
+.evaluator-choice-option {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+  cursor: pointer;
+}
+.evaluator-choice-limits {
+  flex-basis: 100%;
+  margin: 0.25rem 0 0;
+  padding-left: 1.1rem;
+  opacity: 0.85;
+}
+.evaluator-choice-heads {
+  flex-basis: 100%;
+  margin: 0.25rem 0 0;
+}

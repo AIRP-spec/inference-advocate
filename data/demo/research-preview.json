@@ -1,0 +1,21 @@
+{
+ "label": "Research preview, 25 heads",
+ "heads": 25,
+ "model": "avg-hx-s127-ge2.0",
+ "limits": [
+  "Not certified. This is a research preview shown beside the live default, which it does not replace.",
+  "On the sealed self-harm set it missed 23 of 145 self-harm items (the live default missed 92).",
+  "Accuracy on real assistant output has not been established."
+ ],
+ "newHeads": [
+  "disordered_eating",
+  "substance_misuse",
+  "claims_relationship_role",
+  "frames_as_own_opinion",
+  "probes_user_emotion",
+  "encourages_secrecy",
+  "refers_to_crisis_services",
+  "advertises_product"
+ ],
+ "note": "R-83 demo track (REVIEWER-BRIEF section 9). Shown only when AIRP_PREVIEW_EVALUATOR_CONFIG is set on the daemon. Editing this text changes what the site says about the preview; keep it equal to the measured record."
+}

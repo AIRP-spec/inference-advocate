@@ -92,7 +92,14 @@ export interface PendingProvision {
   summary: string;
 }
 
+/** Present only when the daemon offers the research preview beside the live default (R-83). */
+export interface EvaluatorChoices {
+  default: { evaluator: string };
+  preview: { evaluator: string; label: string; heads: number; limits: string[]; newHeads: string[] };
+}
+
 export interface AdvocateState {
+  evaluatorChoices?: EvaluatorChoices | null;
   sessionId: string;
   attestations: {
     isAdult: boolean;

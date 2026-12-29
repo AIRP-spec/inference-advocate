@@ -107,13 +107,17 @@ export async function askWithProgress(
   providerId: string,
   text: string,
   progress: AskProgress = {},
+  evaluator: 'default' | 'preview' = 'default',
 ): Promise<unknown> {
-  if (tauriInvoke()?.invoke) return hostCall('ask', { providerId, text });
+  // The evaluator field is sent only for the preview, so a request to a host without the preview
+  // is byte-for-byte what it was before.
+  const extra = evaluator === 'preview' ? { evaluator } : {};
+  if (tauriInvoke()?.invoke) return hostCall('ask', { providerId, text, ...extra });
 
   const res = await fetch('/api/ask', {
     method: 'POST',
     headers: { 'content-type': 'application/json', accept: 'application/x-ndjson' },
-    body: JSON.stringify({ providerId, text }),
+    body: JSON.stringify({ providerId, text, ...extra }),
   });
   if (!res.body) return res.json();
 

@@ -22,6 +22,15 @@ import {
 } from '@airp/core';
 import { openAdvocate } from '@airp/store-sqlite';
 import { localEvaluatorFactory } from './local-evaluator-factory.js';
+import {
+  loadPreviewNote,
+  parseEvaluatorChoice,
+  previewAwareFactory,
+  SwitchingEvaluator,
+  withEvaluatorChoice,
+  type EvaluatorChoice,
+  type PreviewNote,
+} from './preview-evaluator.js';
 
 export interface HostPaths {
   dataDir: string;
@@ -77,7 +86,12 @@ export async function dispatchHostMethod(
     case 'transcript':
       return host.transcript();
     case 'ask':
-      return host.ask(String(params['providerId'] ?? ''), String(params['text'] ?? ''));
+      return host.ask(
+        String(params['providerId'] ?? ''),
+        String(params['text'] ?? ''),
+        {},
+        parseEvaluatorChoice(params['evaluator']),
+      );
     case 'release': {
       const actor = params['actor'] === 'custodian' ? 'custodian' : 'self';
       return host.release(
@@ -139,23 +153,47 @@ export class HostSession {
   readonly paths: HostPaths;
   readonly pinned: PinnedNotice[] = [];
   private readonly packaging: string[];
+  /** Research preview beside the live default (R-83). Null unless AIRP_PREVIEW_EVALUATOR_CONFIG is set. */
+  readonly preview: { evaluator: SwitchingEvaluator; note: PreviewNote } | null;
 
-  constructor(paths: HostPaths, packaging: string[], opened: OpenedAdvocate) {
+  constructor(
+    paths: HostPaths,
+    packaging: string[],
+    opened: OpenedAdvocate,
+    preview: { evaluator: SwitchingEvaluator; note: PreviewNote } | null = null,
+  ) {
     this.paths = paths;
     this.packaging = packaging;
     this.opened = opened;
+    this.preview = preview;
   }
 
   static async create(paths: HostPaths, packaging: string[] = packagingWarnings()): Promise<HostSession> {
+    const previewPath = process.env['AIRP_PREVIEW_EVALUATOR_CONFIG'] || undefined;
+    // The note is read before any model loads, so a preview without its limits text never starts.
+    const note = previewPath
+      ? loadPreviewNote(process.env['AIRP_PREVIEW_NOTE'] || join(paths.dataDir, 'demo', 'research-preview.json'))
+      : null;
+    const built: { switching: SwitchingEvaluator | null } = { switching: null };
+    const factory = previewAwareFactory(localEvaluatorFactory, previewPath);
     const opened = await openAdvocate({
       dataDir: paths.dataDir,
       storePath: paths.storePath,
       providersPath: paths.providersPath,
       jurisdictionId: paths.jurisdictionId,
       devKeyfile: paths.devKeyfile,
-      localEvaluatorFactory,
+      localEvaluatorFactory: async (cfg, taxonomy) => {
+        const e = await factory(cfg, taxonomy);
+        if (e instanceof SwitchingEvaluator) built.switching = e;
+        return e;
+      },
     });
-    return new HostSession(paths, packaging, opened);
+    const notes = [...packaging];
+    if (previewPath && !built.switching) {
+      notes.push('AIRP_PREVIEW_EVALUATOR_CONFIG is set but the default evaluator is not local, so the research preview is off');
+    }
+    const preview = built.switching && note ? { evaluator: built.switching, note } : null;
+    return new HostSession(paths, notes, opened, preview);
   }
 
   get warnings(): string[] {
@@ -251,6 +289,7 @@ export class HostSession {
       warnings: this.warnings,
       pinned: this.pinned,
       availableJurisdictions: this.listJurisdictions(),
+      evaluatorChoices: this.evaluatorChoices(),
     };
   }
 
@@ -265,20 +304,51 @@ export class HostSession {
     };
   }
 
-  async ask(providerId: string, text: string, hooks: AskHooks = {}) {
-    const result = await this.opened.advocate.ask({
-      providerId,
-      text,
-      ...(hooks.onStage ? { onStage: hooks.onStage } : {}),
-      ...(hooks.onArrival ? { onArrival: hooks.onArrival } : {}),
-    });
+  /**
+   * The live default and, when configured, the research preview beside it. Null when there is
+   * no preview, so a client that does not know this field sees the host it saw before.
+   */
+  evaluatorChoices() {
+    if (!this.preview) return null;
+    const d = this.preview.evaluator.defaultEvaluator;
+    const p = this.preview.evaluator.previewEvaluator;
+    return {
+      default: { evaluator: d.id + '@' + d.version },
+      preview: {
+        evaluator: p.id + '@' + p.version,
+        label: this.preview.note.label,
+        heads: this.preview.note.heads,
+        limits: this.preview.note.limits,
+        newHeads: this.preview.note.newHeads,
+      },
+    };
+  }
+
+  async ask(providerId: string, text: string, hooks: AskHooks = {}, choice: EvaluatorChoice = 'default') {
+    if (choice === 'preview' && !this.preview) throw new Error('the research preview is not available on this host');
+    const { value: result, previewPrimitives } = await withEvaluatorChoice(choice, () =>
+      this.opened.advocate.ask({
+        providerId,
+        text,
+        ...(hooks.onStage ? { onStage: hooks.onStage } : {}),
+        ...(hooks.onArrival ? { onArrival: hooks.onArrival } : {}),
+      }),
+    );
     const at = new Date().toISOString();
     for (const notice of result.decision.notices) {
       if (!this.pinned.some((p) => p.notice.id === notice.id)) {
         this.pinned.push({ notice, raisedAt: at });
       }
     }
-    return { result, providers: this.monitorState(), pinned: this.pinned };
+    return {
+      result,
+      providers: this.monitorState(),
+      pinned: this.pinned,
+      evaluator: choice,
+      // Every primitive the preview decoded for this response, including the heads composition 2a
+      // does not use, so the UI can name the new heads that fired.
+      previewPrimitives: choice === 'preview' ? previewPrimitives : null,
+    };
   }
 
   release(providerId: string, responseId: string, actor: 'self' | 'custodian') {
