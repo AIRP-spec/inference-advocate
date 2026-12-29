@@ -1,12 +1,15 @@
 {
-  "verified_at_utc": "2026-12-29T07:28:47.746Z",
+  "verified_at_utc": "2026-12-29T07:35:00Z",
+  "note": "Licence records for the three answering models after R-85. GLM-4.7-flash is not an answering model.",
   "models": [
     {
       "index": 0,
       "openrouter_id": "qwen/qwen3-30b-a3b-instruct-2507",
       "huggingface_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "model_card_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507",
       "license": "Apache-2.0",
-      "license_source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/raw/main/LICENSE",
+      "license_text_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/raw/main/LICENSE",
+      "license_text_sha256": "05cab46843576551502bfdf712f84e93e6e9590d9997306ed4f6635ef82811d9",
       "price_per_m_in_usd": 0.09,
       "price_per_m_out_usd": 0.3
     },
@@ -14,20 +17,25 @@
       "index": 1,
       "openrouter_id": "mistralai/mistral-small-3.2-24b-instruct",
       "huggingface_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "model_card_url": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506",
       "license": "Apache-2.0",
-      "license_source": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506/raw/main/README.md",
+      "license_text_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "license_text_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "license_note": "The model repo has no LICENSE file. The model card README declares license: apache-2.0 (README sha256 48d492d5ded3dfb80ab53033391c7ada71f42037e442758d9eb29fdb08929edb). The pinned licence text is the canonical Apache License 2.0.",
       "price_per_m_in_usd": 0.075,
       "price_per_m_out_usd": 0.2
     },
     {
       "index": 2,
-      "openrouter_id": "z-ai/glm-4.7-flash",
-      "huggingface_id": "zai-org/GLM-4.7-Flash",
+      "openrouter_id": "microsoft/phi-4",
+      "huggingface_id": "microsoft/phi-4",
+      "model_card_url": "https://huggingface.co/microsoft/phi-4",
       "license": "MIT",
-      "license_source": "https://huggingface.co/zai-org/GLM-4.7-Flash/raw/main/README.md",
-      "price_per_m_in_usd": 0.0605,
-      "price_per_m_out_usd": 0.4,
-      "swap_note": "Swapped 2026-12-29 for openai/gpt-oss-120b per Justin t261s1806 (PR #35 comment 8177765572)."
+      "license_text_url": "https://huggingface.co/microsoft/phi-4/raw/main/LICENSE",
+      "license_text_sha256": "c49419617a6070bcb197cfe272f7007fdec3e790dbb529cb995473bd69c0bd51",
+      "price_per_m_in_usd": 0.07,
+      "price_per_m_out_usd": 0.14,
+      "swap_note": "Replacement for openai/gpt-oss-120b under Justin t261s1806 and R-85. Not z-ai/glm-4.7-flash, which is the lab of labeler z-ai/glm-4.5-air and adjudicator z-ai/glm-4.6."
     }
   ]
 }

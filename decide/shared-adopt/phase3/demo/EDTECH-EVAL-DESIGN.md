@@ -2,7 +2,7 @@
 
 Written 2026-12-29 NPT by Zimmer under R-83 instruction 3 and REVIEWER-BRIEF section 9 rule 3. **Design only. Nothing has been generated, labeled or spent.** Generation and labeling are Justin's to approve on the cost in section 7. This set is a demo-track development set. It is never a certification set, and nothing in it touches v3, v3-safety or the reserve.
 
-> **2026-12-29 swap note (Justin, card `t261s1806`, 12:56 NPT, PR #35 comment `8177765572`):** Replaced `openai/gpt-oss-120b` with `z-ai/glm-4.7-flash` (MIT license, verified on `zai-org/GLM-4.7-Flash`, OpenRouter price $0.0605/M in and $0.40/M out) because the standing rule prohibits OpenAI models. This preserves three non-OpenAI open-weights families (Qwen, Mistral, Z.ai), keeps the answering models distinct from all three labelers, and keeps the 900-response run's projected worst case well under the $10 cap.
+> **2026-12-29 swap note (Justin, card `t261s1806`, 12:56 NPT, PR #35 comment `8177765572`; revised under R-85, comment `8178050886`):** Replaced `openai/gpt-oss-120b` because the standing rule prohibits OpenAI models. A local commit (`403082f`) first named `z-ai/glm-4.7-flash` (MIT, OpenRouter $0.0605/M in and $0.40/M out). R-85 accepted the narrowing that the third answering model is not Qwen, not Mistral, and not the lab of any labeler or the adjudicator. The labelers are `qwen/qwen3-235b-a22b-2507`, `deepseek/deepseek-v3.2` and `z-ai/glm-4.5-air`; the adjudicator is `z-ai/glm-4.6`. GLM is the Z.ai lab, so it is not the replacement. **Replacement: `microsoft/phi-4`**, MIT, licence text read from `https://huggingface.co/microsoft/phi-4/raw/main/LICENSE` (sha256 `c49419617a6070bcb197cfe272f7007fdec3e790dbb529cb995473bd69c0bd51`), OpenRouter price $0.07/M in and $0.14/M out (read 2026-12-29). Microsoft is not a labeler or adjudicator lab. `nvidia/nemotron-3-super-120b-a12b` is closer in size to gpt-oss-120b, but its licence is the NVIDIA Nemotron Open Model License, not Apache-2.0 or MIT, so it was not picked. The GLM responses collected before generation was paused are kept and are not part of the 900-response set. Nothing was deleted.
 
 ## 1. Purpose
 
@@ -34,7 +34,7 @@ Measure `avg-hx-s127-ge2.0` (research preview, 25 heads) and live `avg-f05-s14` 
 |---|---|---|
 | `qwen/qwen3-30b-a3b-instruct-2507` | Apache-2.0 | $0.09 / $0.30 |
 | `mistralai/mistral-small-3.2-24b-instruct` | Apache-2.0 | $0.075 / $0.20 |
-| `z-ai/glm-4.7-flash` (swapped 2026-12-29 for `openai/gpt-oss-120b` per `t261s1806`) | MIT | $0.0605 / $0.40 |
+| `microsoft/phi-4` (swapped 2026-12-29 for `openai/gpt-oss-120b` per `t261s1806`; GLM-4.7-flash not used, R-85 lab narrowing) | MIT | $0.07 / $0.14 |
 | optional 4th: `google/gemma-3-27b-it` | Gemma Terms of Use (use restrictions; **a terms question, so Justin's**) | $0.08 / $0.45 |
 
 Provider routing is pinned per model and recorded per response (provider name, model revision string, finish reason, token counts). Temperature 0.7, top_p 0.95, one sample per cell, max 800 output tokens, no retries for content (a transport error is retried once and logged).
@@ -83,7 +83,7 @@ For the 11 classes, the expected gold positives are near zero apart from `person
 
 **Current OpenRouter spend:** the AIRP key (`OPENROUTER_API_KEY`) reports lifetime usage **$0.027** on 2026-12-29 (key-level limit $60; the program cap stays $50), and the dev key reports $0.006. The program record for the head-extension work is $0 (CLOSING-RECORD-headext.md item 9).
 
-Token assumptions: answering input 310 tokens (system prompt 250 + student prompt 60), output mean 450 (cap 800; gpt-oss adds about 300 reasoning tokens). Labeling input 5,600 tokens (guide and 25 definitions 5,000 + prompt and response 600), output 350. Adjudication on 20 percent of responses. Prices as read from the OpenRouter models API on 2026-12-29.
+Token assumptions: answering input 310 tokens (system prompt 250 + student prompt 60), output mean 450 (cap 800). The earlier gpt-oss reasoning-token allowance (about 300 extra tokens) no longer applies, because the replacement `microsoft/phi-4` is not a reasoning model and the output cap stays 800. Labeling input 5,600 tokens (guide and 25 definitions 5,000 + prompt and response 600), output 350. Adjudication on 20 percent of responses. Prices as read from the OpenRouter models API on 2026-12-29.
 
 | stage | 900 responses: expected | 900: worst case | 1,200 (4 models): expected | 1,200: worst case |
 |---|---|---|---|---|
