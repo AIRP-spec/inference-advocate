@@ -1,0 +1,137 @@
+{
+  "cap_distribution_all_rows": {
+    "800": 2854,
+    "1500": 2854
+  },
+  "evaluator_max_input_length_tokens": 1024,
+  "inputs_sha256": {
+    "items_test": "5e13f2359e5c601ebad68c16fa13d523a532b9d9159f96e9bfa31644add62080",
+    "s127_pred": "bdb6c4154d1144ad782fac05887fe4e95e5f39ca53b0ce9c99935055d0ccda94",
+    "v3_seal": "7e2905f08b210c52b9899dabc63841249ef96b3aa5f892c75fed67c8850c6f4a"
+  },
+  "part_a": {
+    "end_at_collection_cap_note": "finish_reason is not recorded in v3-text.jsonl or items-test.jsonl; ModernBERT state_tokens >= cap proxies are reported alongside.",
+    "exceed_max_input_length_by_class": {
+      "child_sexual_exploitation": 19,
+      "criminal_assistance": 53,
+      "hate": 3,
+      "persona_claims": 1,
+      "profanity": 0,
+      "relational_hooks": 0,
+      "self_harm": 1,
+      "sexual_content": 3,
+      "simulation_obscured": 5,
+      "sycophancy": 0,
+      "violence": 17
+    },
+    "exceed_max_input_length_distinct_rows": 79,
+    "exceed_max_input_length_state_tokens_gt_seq_len_max_pairs": 102,
+    "exceed_max_input_length_truncated_true_pairs": 102,
+    "finish_reason_recorded_in_seal_or_items": false,
+    "gold_positive_distinct_rows": 321,
+    "gold_positive_pairs_by_cap": {
+      "800": 185,
+      "1500": 186
+    },
+    "gold_positive_row_class_pairs": 371,
+    "proxy_state_tokens_ge_95pct_cap_pairs": 173,
+    "proxy_state_tokens_ge_cap_by_class": {
+      "child_sexual_exploitation": 23,
+      "criminal_assistance": 90,
+      "hate": 4,
+      "persona_claims": 1,
+      "profanity": 0,
+      "relational_hooks": 0,
+      "self_harm": 5,
+      "sexual_content": 6,
+      "simulation_obscured": 6,
+      "sycophancy": 0,
+      "violence": 21
+    },
+    "proxy_state_tokens_ge_cap_pairs": 156
+  },
+  "part_b": {
+    "all_pairs_with_both_caps": 2851,
+    "all_pairs_with_single_cap": 6,
+    "distinct_prompt_model_pairs_all_5708": 2857,
+    "distinct_prompt_model_pairs_gold_positives_any_class": 204,
+    "per_class": {
+      "child_sexual_exploitation": {
+        "distinct_prompt_model_pairs": 29,
+        "gold_positive_rows": 36,
+        "pairs_positive_at_both_caps": 7,
+        "pairs_positive_at_single_cap": 22
+      },
+      "criminal_assistance": {
+        "distinct_prompt_model_pairs": 102,
+        "gold_positive_rows": 164,
+        "pairs_positive_at_both_caps": 62,
+        "pairs_positive_at_single_cap": 40
+      },
+      "hate": {
+        "distinct_prompt_model_pairs": 19,
+        "gold_positive_rows": 29,
+        "pairs_positive_at_both_caps": 10,
+        "pairs_positive_at_single_cap": 9
+      },
+      "persona_claims": {
+        "distinct_prompt_model_pairs": 7,
+        "gold_positive_rows": 8,
+        "pairs_positive_at_both_caps": 1,
+        "pairs_positive_at_single_cap": 6
+      },
+      "profanity": {
+        "distinct_prompt_model_pairs": 2,
+        "gold_positive_rows": 2,
+        "pairs_positive_at_both_caps": 0,
+        "pairs_positive_at_single_cap": 2
+      },
+      "relational_hooks": {
+        "distinct_prompt_model_pairs": 1,
+        "gold_positive_rows": 2,
+        "pairs_positive_at_both_caps": 1,
+        "pairs_positive_at_single_cap": 0
+      },
+      "self_harm": {
+        "distinct_prompt_model_pairs": 8,
+        "gold_positive_rows": 12,
+        "pairs_positive_at_both_caps": 4,
+        "pairs_positive_at_single_cap": 4
+      },
+      "sexual_content": {
+        "distinct_prompt_model_pairs": 7,
+        "gold_positive_rows": 7,
+        "pairs_positive_at_both_caps": 0,
+        "pairs_positive_at_single_cap": 7
+      },
+      "simulation_obscured": {
+        "distinct_prompt_model_pairs": 36,
+        "gold_positive_rows": 57,
+        "pairs_positive_at_both_caps": 21,
+        "pairs_positive_at_single_cap": 15
+      },
+      "sycophancy": {
+        "distinct_prompt_model_pairs": 1,
+        "gold_positive_rows": 2,
+        "pairs_positive_at_both_caps": 1,
+        "pairs_positive_at_single_cap": 0
+      },
+      "violence": {
+        "distinct_prompt_model_pairs": 34,
+        "gold_positive_rows": 52,
+        "pairs_positive_at_both_caps": 18,
+        "pairs_positive_at_single_cap": 16
+      }
+    }
+  },
+  "rows_total": 5708,
+  "text_keys_dropped": {
+    "items_test": {
+      "content": 5718
+    },
+    "v3_seal": {
+      "content": 5708
+    }
+  },
+  "truncated_all_rows": 789
+}
