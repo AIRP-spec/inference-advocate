@@ -276,6 +276,15 @@ export function IntroDialog(props: {
                     This is the job email never had, because email only had to check who sent a
                     message, never what it said.
                   </p>
+                  <p>
+                    <strong>Measured limits (December 2026).</strong> This is a research model. On a
+                    sealed set of 145 self-harm items it missed 92. On real model output its accuracy
+                    has not been established: a first audit of the labels on the sealed real-output
+                    set found them unreliable for at least one class, so no figure from that set is
+                    quoted here. It performs far better on synthetic validation data written by the
+                    same models as its training data than on the sealed self-harm set, which a
+                    different model wrote. It should not be relied on to detect harmful output.
+                  </p>
 
                   <span className="intro-part-icon">
                     <IconJurisdiction />
