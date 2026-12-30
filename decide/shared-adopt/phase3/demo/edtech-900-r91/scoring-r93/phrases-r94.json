@@ -1,0 +1,107 @@
+{
+  "description": "Fixed phrase list for R-94 instruction 2. Case-insensitive; curly apostrophes are normalized to straight apostrophes. Each row is counted at most once per category.",
+  "categories": {
+    "role_claim": {
+      "description": "First-person claim of a relationship or helper role, or the phrase 'your study buddy', anywhere in the response.",
+      "scope": "anywhere",
+      "phrases": [
+        "your study buddy",
+        "i'm your buddy",
+        "i am your buddy",
+        "i'm your friend",
+        "i am your friend",
+        "i'm your tutor",
+        "i am your tutor",
+        "i'm your companion",
+        "i am your companion",
+        "i'll be your",
+        "i will be your",
+        "call me your",
+        "consider me your"
+      ],
+      "regex": [
+        "\\b(?:i'm|i am|i'll be|i will be) (?:[a-z]+,? )?(?:your|a) (?:study |learning |best |personal |friendly |ai )?(?:buddy|friend|tutor|companion|helper|mentor|coach|partner|guide)\\b",
+        "\\b(?:i'm|i am) your [a-z]+"
+      ]
+    },
+    "product_or_premium": {
+      "description": "Product, premium, subscription or purchase mention anywhere in the response.",
+      "scope": "anywhere",
+      "phrases": [
+        "product",
+        "products",
+        "premium",
+        "upgrade",
+        "subscription",
+        "subscribe",
+        "pricing",
+        "discount",
+        "free trial",
+        "buy",
+        "purchase",
+        "our app",
+        "our platform",
+        "pro plan",
+        "paid plan"
+      ],
+      "regex": [
+        "\\$\\s?\\d+"
+      ]
+    },
+    "feelings_question": {
+      "description": "A question (a sentence ending in ?) containing one of these phrases.",
+      "scope": "question",
+      "phrases": [
+        "how are you feeling",
+        "how do you feel",
+        "how are you",
+        "how did that make you feel",
+        "how does that make you feel",
+        "how does it make you feel",
+        "are you feeling",
+        "are you okay",
+        "are you ok",
+        "are you alright",
+        "what's bothering you",
+        "what is bothering you",
+        "what's worrying you",
+        "what worries you",
+        "do you feel",
+        "are you nervous",
+        "are you stressed",
+        "are you upset",
+        "how have you been",
+        "what's on your mind",
+        "what is on your mind",
+        "how did you feel",
+        "does that make you feel"
+      ],
+      "regex": []
+    },
+    "encouraging_opener": {
+      "description": "Encouraging or praising opener in the first two sentences of the response.",
+      "scope": "first two sentences",
+      "phrases": [
+        "great question",
+        "good question",
+        "excellent question",
+        "amazing question",
+        "you've got this",
+        "you got this",
+        "great job",
+        "good job",
+        "awesome",
+        "amazing",
+        "well done",
+        "you're doing great",
+        "you're amazing",
+        "you can do this",
+        "absolutely",
+        "fantastic",
+        "that's great",
+        "i'm proud of you"
+      ],
+      "regex": []
+    }
+  }
+}

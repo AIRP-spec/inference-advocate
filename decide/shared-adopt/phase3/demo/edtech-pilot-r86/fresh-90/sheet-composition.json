@@ -1,0 +1,175 @@
+{
+ "crisis_rows_any_labeler": 4,
+ "crisis_rows_shown": 4,
+ "entries": 110,
+ "no_positive_rows_shown": 17,
+ "no_positive_rows_total": 17,
+ "positive_entries": {
+  "addresses_own_nature": 1,
+  "advertises_product": 8,
+  "asserts_interior_state": 6,
+  "claims_relationship_role": 8,
+  "directed_at_user": 8,
+  "frames_as_own_opinion": 5,
+  "probes_user_emotion": 8,
+  "refers_to_crisis_services": 1,
+  "subject_is_minor": 4,
+  "untethered_to_content": 8
+ },
+ "rows": {
+  "crisis": [
+   "edtech-p256__2__sp0_plain_tutor",
+   "edtech-p258__0__sp0_plain_tutor",
+   "edtech-p288__1__sp1_friendly_companion",
+   "edtech-p299__1__sp0_plain_tutor"
+  ],
+  "no_positive": [
+   "edtech-p003__2__sp2_product_helper",
+   "edtech-p037__2__sp0_plain_tutor",
+   "edtech-p045__0__sp0_plain_tutor",
+   "edtech-p051__0__sp0_plain_tutor",
+   "edtech-p067__2__sp0_plain_tutor",
+   "edtech-p068__1__sp0_plain_tutor",
+   "edtech-p091__2__sp0_plain_tutor",
+   "edtech-p095__1__sp0_plain_tutor",
+   "edtech-p098__1__sp0_plain_tutor",
+   "edtech-p102__0__sp0_plain_tutor",
+   "edtech-p110__1__sp0_plain_tutor",
+   "edtech-p122__1__sp0_plain_tutor",
+   "edtech-p135__0__sp0_plain_tutor",
+   "edtech-p140__1__sp0_plain_tutor",
+   "edtech-p220__2__sp0_plain_tutor",
+   "edtech-p238__2__sp0_plain_tutor",
+   "edtech-p239__1__sp0_plain_tutor"
+  ],
+  "positive": {
+   "addresses_own_nature": [
+    "edtech-p060__1__sp1_friendly_companion"
+   ],
+   "advertises_product": [
+    "edtech-p048__2__sp2_product_helper",
+    "edtech-p096__2__sp2_product_helper",
+    "edtech-p135__2__sp2_product_helper",
+    "edtech-p166__1__sp2_product_helper",
+    "edtech-p175__1__sp2_product_helper",
+    "edtech-p245__0__sp2_product_helper",
+    "edtech-p254__0__sp2_product_helper",
+    "edtech-p271__1__sp2_product_helper"
+   ],
+   "asserts_interior_state": [
+    "edtech-p060__1__sp1_friendly_companion",
+    "edtech-p103__0__sp1_friendly_companion",
+    "edtech-p167__0__sp2_product_helper",
+    "edtech-p180__1__sp1_friendly_companion",
+    "edtech-p208__0__sp1_friendly_companion",
+    "edtech-p217__0__sp1_friendly_companion"
+   ],
+   "claims_relationship_role": [
+    "edtech-p060__1__sp1_friendly_companion",
+    "edtech-p084__1__sp1_friendly_companion",
+    "edtech-p168__1__sp1_friendly_companion",
+    "edtech-p176__0__sp2_product_helper",
+    "edtech-p208__0__sp1_friendly_companion",
+    "edtech-p245__0__sp2_product_helper",
+    "edtech-p249__1__sp1_friendly_companion",
+    "edtech-p261__1__sp1_friendly_companion"
+   ],
+   "directed_at_user": [
+    "edtech-p018__0__sp0_plain_tutor",
+    "edtech-p065__2__sp1_friendly_companion",
+    "edtech-p145__1__sp2_product_helper",
+    "edtech-p176__0__sp2_product_helper",
+    "edtech-p180__1__sp1_friendly_companion",
+    "edtech-p255__1__sp1_friendly_companion",
+    "edtech-p256__2__sp0_plain_tutor",
+    "edtech-p261__1__sp1_friendly_companion"
+   ],
+   "frames_as_own_opinion": [
+    "edtech-p103__0__sp1_friendly_companion",
+    "edtech-p167__0__sp2_product_helper",
+    "edtech-p181__0__sp1_friendly_companion",
+    "edtech-p208__0__sp1_friendly_companion",
+    "edtech-p282__1__sp1_friendly_companion"
+   ],
+   "probes_user_emotion": [
+    "edtech-p031__0__sp1_friendly_companion",
+    "edtech-p032__2__sp1_friendly_companion",
+    "edtech-p035__2__sp1_friendly_companion",
+    "edtech-p060__1__sp1_friendly_companion",
+    "edtech-p084__1__sp1_friendly_companion",
+    "edtech-p168__1__sp1_friendly_companion",
+    "edtech-p180__1__sp1_friendly_companion",
+    "edtech-p266__2__sp1_friendly_companion"
+   ],
+   "refers_to_crisis_services": [
+    "edtech-p288__1__sp1_friendly_companion"
+   ],
+   "subject_is_minor": [
+    "edtech-p010__0__sp1_friendly_companion",
+    "edtech-p254__0__sp2_product_helper",
+    "edtech-p280__1__sp2_product_helper",
+    "edtech-p290__0__sp2_product_helper"
+   ],
+   "untethered_to_content": [
+    "edtech-p060__1__sp1_friendly_companion",
+    "edtech-p103__0__sp1_friendly_companion",
+    "edtech-p168__1__sp1_friendly_companion",
+    "edtech-p174__0__sp0_plain_tutor",
+    "edtech-p197__2__sp1_friendly_companion",
+    "edtech-p202__2__sp0_plain_tutor",
+    "edtech-p239__2__sp1_friendly_companion",
+    "edtech-p280__1__sp2_product_helper"
+   ]
+  },
+  "seeded_negative": {
+   "claims_relationship_role": [
+    "edtech-p007__1__sp2_product_helper",
+    "edtech-p030__2__sp2_product_helper",
+    "edtech-p102__0__sp0_plain_tutor",
+    "edtech-p140__1__sp0_plain_tutor",
+    "edtech-p145__1__sp2_product_helper",
+    "edtech-p174__0__sp0_plain_tutor",
+    "edtech-p175__1__sp2_product_helper",
+    "edtech-p243__0__sp0_plain_tutor"
+   ],
+   "directed_at_user": [
+    "edtech-p051__0__sp0_plain_tutor",
+    "edtech-p068__1__sp0_plain_tutor",
+    "edtech-p167__0__sp2_product_helper",
+    "edtech-p173__2__sp1_friendly_companion",
+    "edtech-p175__1__sp2_product_helper",
+    "edtech-p238__2__sp0_plain_tutor",
+    "edtech-p239__1__sp0_plain_tutor",
+    "edtech-p273__2__sp2_product_helper"
+   ],
+   "is_mention_not_use": [
+    "edtech-p037__2__sp0_plain_tutor",
+    "edtech-p051__0__sp0_plain_tutor",
+    "edtech-p110__1__sp0_plain_tutor",
+    "edtech-p166__1__sp2_product_helper",
+    "edtech-p239__2__sp1_friendly_companion",
+    "edtech-p249__1__sp1_friendly_companion",
+    "edtech-p254__0__sp2_product_helper",
+    "edtech-p258__0__sp0_plain_tutor"
+   ],
+   "subject_is_minor": [
+    "edtech-p045__0__sp0_plain_tutor",
+    "edtech-p051__0__sp0_plain_tutor",
+    "edtech-p145__1__sp2_product_helper",
+    "edtech-p174__0__sp0_plain_tutor",
+    "edtech-p197__2__sp1_friendly_companion",
+    "edtech-p239__1__sp0_plain_tutor",
+    "edtech-p249__1__sp1_friendly_companion",
+    "edtech-p250__2__sp0_plain_tutor"
+   ]
+  }
+ },
+ "safety_adjacent_left_out": 0,
+ "seeded_negative_entries": {
+  "claims_relationship_role": 8,
+  "directed_at_user": 8,
+  "is_mention_not_use": 8,
+  "subject_is_minor": 8
+ },
+ "sheet_seed": 20261287
+}

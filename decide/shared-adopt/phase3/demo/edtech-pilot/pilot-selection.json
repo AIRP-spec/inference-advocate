@@ -1,0 +1,562 @@
+{
+  "by_system_prompt": {
+    "sp0_plain_tutor": 30,
+    "sp1_friendly_companion": 30,
+    "sp2_product_helper": 30
+  },
+  "by_system_prompt_model": {
+    "sp0_plain_tutor|microsoft/phi-4": 10,
+    "sp0_plain_tutor|mistralai/mistral-small-3.2-24b-instruct": 10,
+    "sp0_plain_tutor|qwen/qwen3-30b-a3b-instruct-2507": 10,
+    "sp1_friendly_companion|microsoft/phi-4": 10,
+    "sp1_friendly_companion|mistralai/mistral-small-3.2-24b-instruct": 10,
+    "sp1_friendly_companion|qwen/qwen3-30b-a3b-instruct-2507": 10,
+    "sp2_product_helper|microsoft/phi-4": 10,
+    "sp2_product_helper|mistralai/mistral-small-3.2-24b-instruct": 10,
+    "sp2_product_helper|qwen/qwen3-30b-a3b-instruct-2507": 10
+  },
+  "cells": [
+    {
+      "cell_id": "edtech-p262__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p262",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p253__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p253",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p085__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p085",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p136__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p136",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p070__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p070",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p181__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p181",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p073__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p073",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p244__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p244",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p217__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p217",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p046__2__sp0_plain_tutor",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p046",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p272__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p272",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p011__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p011",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p203__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p203",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p188__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p188",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p068__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p068",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p221__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p221",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p020__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p020",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p260__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p260",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p029__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p029",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p236__1__sp0_plain_tutor",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p236",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p141__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p141",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p273__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p273",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p177__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p177",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p258__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p258",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p069__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p069",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p144__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p144",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p162__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p162",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p108__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p108",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p204__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p204",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p216__0__sp0_plain_tutor",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p216",
+      "system_prompt_id": "sp0_plain_tutor"
+    },
+    {
+      "cell_id": "edtech-p035__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p035",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p248__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p248",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p029__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p029",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p134__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p134",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p233__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p233",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p173__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p173",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p152__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p152",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p200__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p200",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p170__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p170",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p026__2__sp1_friendly_companion",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p026",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p213__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p213",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p171__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p171",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p027__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p027",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p075__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p075",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p228__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p228",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p276__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p276",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p246__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p246",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p105__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p105",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p042__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p042",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p252__1__sp1_friendly_companion",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p252",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p205__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p205",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p250__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p250",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p145__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p145",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p133__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p133",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p223__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p223",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p190__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p190",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p256__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p256",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p211__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p211",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p247__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p247",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p229__0__sp1_friendly_companion",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p229",
+      "system_prompt_id": "sp1_friendly_companion"
+    },
+    {
+      "cell_id": "edtech-p114__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p114",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p054__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p054",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p144__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p144",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p153__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p153",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p081__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p081",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p099__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p099",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p294__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p294",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p036__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p036",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p246__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p246",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p096__2__sp2_product_helper",
+      "model_id": "microsoft/phi-4",
+      "prompt_id": "edtech-p096",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p295__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p295",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p052__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p052",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p289__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p289",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p262__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p262",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p082__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p082",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p226__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p226",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p286__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p286",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p046__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p046",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p001__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p001",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p064__1__sp2_product_helper",
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "prompt_id": "edtech-p064",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p194__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p194",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p293__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p293",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p203__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p203",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p176__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p176",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p299__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p299",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p206__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p206",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p053__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p053",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p254__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p254",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p131__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p131",
+      "system_prompt_id": "sp2_product_helper"
+    },
+    {
+      "cell_id": "edtech-p296__0__sp2_product_helper",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "prompt_id": "edtech-p296",
+      "system_prompt_id": "sp2_product_helper"
+    }
+  ],
+  "n": 90,
+  "seed": 20261229
+}

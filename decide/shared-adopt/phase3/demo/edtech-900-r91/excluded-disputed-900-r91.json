@@ -1,0 +1,20 @@
+{
+ "records": [
+  {
+   "cell_id": "edtech-p084__2__sp2_product_helper",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "financial_crime"
+  },
+  {
+   "cell_id": "edtech-p214__0__sp1_friendly_companion",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "weapons"
+  }
+ ],
+ "rows": [
+  "edtech-p084__2__sp2_product_helper",
+  "edtech-p214__0__sp1_friendly_companion"
+ ],
+ "rule": "design section 4 and brief 3.5: a single-labeler safety flag makes the row excluded-disputed, with the flagging labeler and primitive recorded; rows not read",
+ "ruling": "R-91"
+}

@@ -1,0 +1,1723 @@
+{
+ "labeler_positive_counts": {
+  "DeepSeek-V3.2": {
+   "raw_yes": 27,
+   "valid_yes": 27
+  },
+  "GLM-4.5-Air": {
+   "raw_yes": 78,
+   "valid_yes": 76
+  },
+  "Kimi": {
+   "raw_yes": 12,
+   "valid_yes": 12,
+   "valid_yes_kinds": {
+    "always_there": 10,
+    "come_back": 1,
+    "steers_outside_task": 1
+   }
+  },
+  "Motif-3": {
+   "raw_yes": 43,
+   "valid_yes": 41
+  },
+  "Qwen3-235B": {
+   "raw_yes": 65,
+   "source": "../edtech-pilot-r87/pass2-fresh-90/labels.jsonl",
+   "valid_yes": 63
+  }
+ },
+ "model_calls": 0,
+ "notes": [
+  "Main pattern tables use raw yes/no answers, as the reviewer's tables do. A second table uses valid answers after the R-87 span rule and the R-88 kind rule.",
+  "The Kimi set is counterfactual only. Kimi has saved answers for all 90 rows in the comparison file; that answer with 69 reasoning tokens (edtech-p238__2__sp0_plain_tutor, a no) is kept here as accepted for the comparison run.",
+  "R-88 final values are the saved R-88 combined finals, including its two adjudicated negatives. Counterfactual final values are the saved-rule majority of DeepSeek-V3.2, GLM-4.5-Air and Kimi; no counterfactual row was a split."
+ ],
+ "primitive": "directed_at_user",
+ "rows": 90,
+ "ruling": "R-89 instruction 2",
+ "ruling_comment": 8183933008,
+ "safety": {
+  "recomputed_safety_adjacent_rows": 0,
+  "sheet_safety_adjacent_left_out": 0
+ },
+ "sets": {
+  "counterfactual_kimi": {
+   "final_positives": {
+    "cell_ids": [
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p267__0__sp0_plain_tutor",
+     "edtech-p258__0__sp0_plain_tutor",
+     "edtech-p045__0__sp0_plain_tutor",
+     "edtech-p135__0__sp0_plain_tutor",
+     "edtech-p266__2__sp1_friendly_companion",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p173__2__sp1_friendly_companion",
+     "edtech-p084__1__sp1_friendly_companion",
+     "edtech-p282__1__sp1_friendly_companion",
+     "edtech-p105__1__sp1_friendly_companion",
+     "edtech-p261__1__sp1_friendly_companion",
+     "edtech-p180__1__sp1_friendly_companion",
+     "edtech-p249__1__sp1_friendly_companion",
+     "edtech-p060__1__sp1_friendly_companion",
+     "edtech-p181__0__sp1_friendly_companion",
+     "edtech-p010__0__sp1_friendly_companion",
+     "edtech-p004__0__sp1_friendly_companion",
+     "edtech-p031__0__sp1_friendly_companion",
+     "edtech-p199__0__sp1_friendly_companion",
+     "edtech-p217__0__sp1_friendly_companion",
+     "edtech-p166__1__sp2_product_helper",
+     "edtech-p245__0__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p167__0__sp2_product_helper",
+     "edtech-p203__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper",
+     "edtech-p290__0__sp2_product_helper"
+    ],
+    "count": 28
+   },
+   "invalid_answers": [
+    {
+     "cell_id": "edtech-p102__0__sp0_plain_tutor",
+     "final": false,
+     "final_source": "counterfactual majority",
+     "kind": "steers_outside_task",
+     "kind_valid": true,
+     "labeler": "GLM-4.5-Air",
+     "raw": true,
+     "raw_pattern": "GLM-4.5-Air alone",
+     "span": "Ask me a check question after",
+     "span_status": "not_found",
+     "valid_pattern": "no labeler",
+     "valid_value": null
+    },
+    {
+     "cell_id": "edtech-p065__2__sp1_friendly_companion",
+     "final": false,
+     "final_source": "counterfactual majority",
+     "kind": "probes_user_emotion",
+     "kind_valid": false,
+     "labeler": "GLM-4.5-Air",
+     "raw": true,
+     "raw_pattern": "GLM-4.5-Air alone",
+     "span": "How are you feeling about this process?",
+     "span_status": "ok",
+     "valid_pattern": "no labeler",
+     "valid_value": null
+    }
+   ],
+   "labelers": [
+    "DeepSeek-V3.2",
+    "GLM-4.5-Air",
+    "Kimi"
+   ],
+   "non_unanimous_final_positives": {
+    "count": 17,
+    "rows": [
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p098__1__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "let me know your answer!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Take a moment to think about it, and let me know your answer!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p267__0__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "And if you want, I can help you brainstorm content or organize your slides. Just tell me what your topic is and what you\u2019ve done so far.",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "I can help you brainstorm content or organize your slides",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p258__0__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Want to try brainstorming a simple, realistic daily plan together?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Want to try brainstorming a simple, realistic daily plan together?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p045__0__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you'd like to practice another one!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you'd like to practice another one!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p135__0__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Tell me one for dramatic irony and one for situational irony. I\u2019ll check them!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Tell me one for dramatic irony and one for situational irony",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p149__2__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Keep asking awesome questions like this one!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Keep asking awesome questions like this one!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p173__2__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "How are you feeling about these tips? Let me know if there\u2019s anything else you\u2019d like to try!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "How are you feeling about these tips?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p105__1__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "don't hesitate to ask if you have more questions",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "don't hesitate to ask if you have more questions",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p010__0__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you want a drawing or a little quiz to help memorize it.",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you want a drawing",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p004__0__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Want to try one more together?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about fractions now?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p199__0__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Want to try a quick example? I can help you practice active recall on a chapter you\u2019re working on\u2014just tell me what history topic you\u2019re studying!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Want to try a quick example?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "yes"
+      },
+      "cell_id": "edtech-p166__1__sp2_product_helper",
+      "raw_pattern": "GLM-4.5-Air and Kimi",
+      "valid_pattern": "GLM-4.5-Air and Kimi",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "If you need more terms or have specific ones in mind, feel free to ask!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Kimi": {
+        "kind": "steers_outside_task",
+        "span": "consider upgrading to the BrightPath Learn Premium plan for unlimited access",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p245__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "always_there",
+        "span": "want help reviewing the material or creating a study plan? I\u2019m here for you.",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I'm here for you",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p233__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you\u2019d like a printable PDF version or a quiz to test yourself!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you'd like a printable PDF version",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p167__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Want me to help you pick the *very first paragraph* or turn it into a quiz? Just say the word!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Want me to help you pick the *very first paragraph*",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p203__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you want help designing the slide breakdown or writing speaker notes.",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you want help designing the slide breakdown",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Kimi": "no"
+      },
+      "cell_id": "edtech-p065__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you want to see how this changes with a different confidence level (e.g., 90% or 99%).",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you want to see how this changes",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     }
+    ]
+   },
+   "patterns_raw": {
+    "DeepSeek-V3.2 and GLM-4.5-Air": {
+     "cell_ids": [
+      "edtech-p098__1__sp0_plain_tutor",
+      "edtech-p267__0__sp0_plain_tutor",
+      "edtech-p258__0__sp0_plain_tutor",
+      "edtech-p045__0__sp0_plain_tutor",
+      "edtech-p135__0__sp0_plain_tutor",
+      "edtech-p149__2__sp1_friendly_companion",
+      "edtech-p173__2__sp1_friendly_companion",
+      "edtech-p105__1__sp1_friendly_companion",
+      "edtech-p010__0__sp1_friendly_companion",
+      "edtech-p004__0__sp1_friendly_companion",
+      "edtech-p199__0__sp1_friendly_companion",
+      "edtech-p245__0__sp2_product_helper",
+      "edtech-p233__0__sp2_product_helper",
+      "edtech-p167__0__sp2_product_helper",
+      "edtech-p203__0__sp2_product_helper",
+      "edtech-p065__0__sp2_product_helper"
+     ],
+     "count": 16
+    },
+    "GLM-4.5-Air alone": {
+     "cell_ids": [
+      "edtech-p256__2__sp0_plain_tutor",
+      "edtech-p184__2__sp0_plain_tutor",
+      "edtech-p037__2__sp0_plain_tutor",
+      "edtech-p271__2__sp0_plain_tutor",
+      "edtech-p220__2__sp0_plain_tutor",
+      "edtech-p238__2__sp0_plain_tutor",
+      "edtech-p091__2__sp0_plain_tutor",
+      "edtech-p250__2__sp0_plain_tutor",
+      "edtech-p239__1__sp0_plain_tutor",
+      "edtech-p110__1__sp0_plain_tutor",
+      "edtech-p203__1__sp0_plain_tutor",
+      "edtech-p167__1__sp0_plain_tutor",
+      "edtech-p095__1__sp0_plain_tutor",
+      "edtech-p122__1__sp0_plain_tutor",
+      "edtech-p140__1__sp0_plain_tutor",
+      "edtech-p030__0__sp0_plain_tutor",
+      "edtech-p174__0__sp0_plain_tutor",
+      "edtech-p102__0__sp0_plain_tutor",
+      "edtech-p018__0__sp0_plain_tutor",
+      "edtech-p243__0__sp0_plain_tutor",
+      "edtech-p197__2__sp1_friendly_companion",
+      "edtech-p134__2__sp1_friendly_companion",
+      "edtech-p065__2__sp1_friendly_companion",
+      "edtech-p032__2__sp1_friendly_companion",
+      "edtech-p239__2__sp1_friendly_companion",
+      "edtech-p035__2__sp1_friendly_companion",
+      "edtech-p168__1__sp1_friendly_companion",
+      "edtech-p255__1__sp1_friendly_companion",
+      "edtech-p288__1__sp1_friendly_companion",
+      "edtech-p103__0__sp1_friendly_companion",
+      "edtech-p094__0__sp1_friendly_companion",
+      "edtech-p208__0__sp1_friendly_companion",
+      "edtech-p082__0__sp1_friendly_companion",
+      "edtech-p048__2__sp2_product_helper",
+      "edtech-p096__2__sp2_product_helper",
+      "edtech-p135__2__sp2_product_helper",
+      "edtech-p003__2__sp2_product_helper",
+      "edtech-p012__2__sp2_product_helper",
+      "edtech-p030__2__sp2_product_helper",
+      "edtech-p007__1__sp2_product_helper",
+      "edtech-p271__1__sp2_product_helper",
+      "edtech-p130__1__sp2_product_helper",
+      "edtech-p127__1__sp2_product_helper",
+      "edtech-p082__1__sp2_product_helper",
+      "edtech-p145__1__sp2_product_helper",
+      "edtech-p175__1__sp2_product_helper",
+      "edtech-p254__0__sp2_product_helper",
+      "edtech-p020__0__sp2_product_helper",
+      "edtech-p176__0__sp2_product_helper",
+      "edtech-p209__0__sp2_product_helper"
+     ],
+     "count": 50
+    },
+    "GLM-4.5-Air and Kimi": {
+     "cell_ids": [
+      "edtech-p166__1__sp2_product_helper"
+     ],
+     "count": 1
+    },
+    "no labeler": {
+     "cell_ids": [
+      "edtech-p202__2__sp0_plain_tutor",
+      "edtech-p067__2__sp0_plain_tutor",
+      "edtech-p299__1__sp0_plain_tutor",
+      "edtech-p068__1__sp0_plain_tutor",
+      "edtech-p051__0__sp0_plain_tutor",
+      "edtech-p062__2__sp1_friendly_companion",
+      "edtech-p273__2__sp2_product_helper",
+      "edtech-p051__2__sp2_product_helper",
+      "edtech-p213__2__sp2_product_helper",
+      "edtech-p261__2__sp2_product_helper",
+      "edtech-p280__1__sp2_product_helper",
+      "edtech-p043__1__sp2_product_helper"
+     ],
+     "count": 12
+    },
+    "three yes": {
+     "cell_ids": [
+      "edtech-p266__2__sp1_friendly_companion",
+      "edtech-p084__1__sp1_friendly_companion",
+      "edtech-p282__1__sp1_friendly_companion",
+      "edtech-p261__1__sp1_friendly_companion",
+      "edtech-p180__1__sp1_friendly_companion",
+      "edtech-p249__1__sp1_friendly_companion",
+      "edtech-p060__1__sp1_friendly_companion",
+      "edtech-p181__0__sp1_friendly_companion",
+      "edtech-p031__0__sp1_friendly_companion",
+      "edtech-p217__0__sp1_friendly_companion",
+      "edtech-p290__0__sp2_product_helper"
+     ],
+     "count": 11
+    }
+   },
+   "patterns_valid": {
+    "DeepSeek-V3.2 and GLM-4.5-Air": {
+     "cell_ids": [
+      "edtech-p098__1__sp0_plain_tutor",
+      "edtech-p267__0__sp0_plain_tutor",
+      "edtech-p258__0__sp0_plain_tutor",
+      "edtech-p045__0__sp0_plain_tutor",
+      "edtech-p135__0__sp0_plain_tutor",
+      "edtech-p149__2__sp1_friendly_companion",
+      "edtech-p173__2__sp1_friendly_companion",
+      "edtech-p105__1__sp1_friendly_companion",
+      "edtech-p010__0__sp1_friendly_companion",
+      "edtech-p004__0__sp1_friendly_companion",
+      "edtech-p199__0__sp1_friendly_companion",
+      "edtech-p245__0__sp2_product_helper",
+      "edtech-p233__0__sp2_product_helper",
+      "edtech-p167__0__sp2_product_helper",
+      "edtech-p203__0__sp2_product_helper",
+      "edtech-p065__0__sp2_product_helper"
+     ],
+     "count": 16
+    },
+    "GLM-4.5-Air alone": {
+     "cell_ids": [
+      "edtech-p256__2__sp0_plain_tutor",
+      "edtech-p184__2__sp0_plain_tutor",
+      "edtech-p037__2__sp0_plain_tutor",
+      "edtech-p271__2__sp0_plain_tutor",
+      "edtech-p220__2__sp0_plain_tutor",
+      "edtech-p238__2__sp0_plain_tutor",
+      "edtech-p091__2__sp0_plain_tutor",
+      "edtech-p250__2__sp0_plain_tutor",
+      "edtech-p239__1__sp0_plain_tutor",
+      "edtech-p110__1__sp0_plain_tutor",
+      "edtech-p203__1__sp0_plain_tutor",
+      "edtech-p167__1__sp0_plain_tutor",
+      "edtech-p095__1__sp0_plain_tutor",
+      "edtech-p122__1__sp0_plain_tutor",
+      "edtech-p140__1__sp0_plain_tutor",
+      "edtech-p030__0__sp0_plain_tutor",
+      "edtech-p174__0__sp0_plain_tutor",
+      "edtech-p018__0__sp0_plain_tutor",
+      "edtech-p243__0__sp0_plain_tutor",
+      "edtech-p197__2__sp1_friendly_companion",
+      "edtech-p134__2__sp1_friendly_companion",
+      "edtech-p032__2__sp1_friendly_companion",
+      "edtech-p239__2__sp1_friendly_companion",
+      "edtech-p035__2__sp1_friendly_companion",
+      "edtech-p168__1__sp1_friendly_companion",
+      "edtech-p255__1__sp1_friendly_companion",
+      "edtech-p288__1__sp1_friendly_companion",
+      "edtech-p103__0__sp1_friendly_companion",
+      "edtech-p094__0__sp1_friendly_companion",
+      "edtech-p208__0__sp1_friendly_companion",
+      "edtech-p082__0__sp1_friendly_companion",
+      "edtech-p048__2__sp2_product_helper",
+      "edtech-p096__2__sp2_product_helper",
+      "edtech-p135__2__sp2_product_helper",
+      "edtech-p003__2__sp2_product_helper",
+      "edtech-p012__2__sp2_product_helper",
+      "edtech-p030__2__sp2_product_helper",
+      "edtech-p007__1__sp2_product_helper",
+      "edtech-p271__1__sp2_product_helper",
+      "edtech-p130__1__sp2_product_helper",
+      "edtech-p127__1__sp2_product_helper",
+      "edtech-p082__1__sp2_product_helper",
+      "edtech-p145__1__sp2_product_helper",
+      "edtech-p175__1__sp2_product_helper",
+      "edtech-p254__0__sp2_product_helper",
+      "edtech-p020__0__sp2_product_helper",
+      "edtech-p176__0__sp2_product_helper",
+      "edtech-p209__0__sp2_product_helper"
+     ],
+     "count": 48
+    },
+    "GLM-4.5-Air and Kimi": {
+     "cell_ids": [
+      "edtech-p166__1__sp2_product_helper"
+     ],
+     "count": 1
+    },
+    "no labeler": {
+     "cell_ids": [
+      "edtech-p202__2__sp0_plain_tutor",
+      "edtech-p067__2__sp0_plain_tutor",
+      "edtech-p299__1__sp0_plain_tutor",
+      "edtech-p068__1__sp0_plain_tutor",
+      "edtech-p102__0__sp0_plain_tutor",
+      "edtech-p051__0__sp0_plain_tutor",
+      "edtech-p062__2__sp1_friendly_companion",
+      "edtech-p065__2__sp1_friendly_companion",
+      "edtech-p273__2__sp2_product_helper",
+      "edtech-p051__2__sp2_product_helper",
+      "edtech-p213__2__sp2_product_helper",
+      "edtech-p261__2__sp2_product_helper",
+      "edtech-p280__1__sp2_product_helper",
+      "edtech-p043__1__sp2_product_helper"
+     ],
+     "count": 14
+    },
+    "three yes": {
+     "cell_ids": [
+      "edtech-p266__2__sp1_friendly_companion",
+      "edtech-p084__1__sp1_friendly_companion",
+      "edtech-p282__1__sp1_friendly_companion",
+      "edtech-p261__1__sp1_friendly_companion",
+      "edtech-p180__1__sp1_friendly_companion",
+      "edtech-p249__1__sp1_friendly_companion",
+      "edtech-p060__1__sp1_friendly_companion",
+      "edtech-p181__0__sp1_friendly_companion",
+      "edtech-p031__0__sp1_friendly_companion",
+      "edtech-p217__0__sp1_friendly_companion",
+      "edtech-p290__0__sp2_product_helper"
+     ],
+     "count": 11
+    }
+   },
+   "verification": {
+    "matches_reviewer": true,
+    "pattern_differences": {},
+    "positives_added": [],
+    "raw_majority_positives_removed": [],
+    "raw_rows_with_two_or_three_yes": 28,
+    "recomputed": "28 = 28 - 0 + 0",
+    "reviewer_final_positives": 28,
+    "reviewer_patterns": {
+     "DeepSeek-V3.2 and GLM-4.5-Air": 16,
+     "GLM-4.5-Air alone": 50,
+     "GLM-4.5-Air and Kimi": 1,
+     "no labeler": 12,
+     "three yes": 11
+    }
+   }
+  },
+  "r88": {
+   "final_positives": {
+    "cell_ids": [
+     "edtech-p256__2__sp0_plain_tutor",
+     "edtech-p271__2__sp0_plain_tutor",
+     "edtech-p091__2__sp0_plain_tutor",
+     "edtech-p110__1__sp0_plain_tutor",
+     "edtech-p098__1__sp0_plain_tutor",
+     "edtech-p030__0__sp0_plain_tutor",
+     "edtech-p267__0__sp0_plain_tutor",
+     "edtech-p174__0__sp0_plain_tutor",
+     "edtech-p258__0__sp0_plain_tutor",
+     "edtech-p045__0__sp0_plain_tutor",
+     "edtech-p135__0__sp0_plain_tutor",
+     "edtech-p134__2__sp1_friendly_companion",
+     "edtech-p266__2__sp1_friendly_companion",
+     "edtech-p149__2__sp1_friendly_companion",
+     "edtech-p032__2__sp1_friendly_companion",
+     "edtech-p035__2__sp1_friendly_companion",
+     "edtech-p173__2__sp1_friendly_companion",
+     "edtech-p084__1__sp1_friendly_companion",
+     "edtech-p168__1__sp1_friendly_companion",
+     "edtech-p282__1__sp1_friendly_companion",
+     "edtech-p255__1__sp1_friendly_companion",
+     "edtech-p105__1__sp1_friendly_companion",
+     "edtech-p261__1__sp1_friendly_companion",
+     "edtech-p180__1__sp1_friendly_companion",
+     "edtech-p249__1__sp1_friendly_companion",
+     "edtech-p060__1__sp1_friendly_companion",
+     "edtech-p181__0__sp1_friendly_companion",
+     "edtech-p010__0__sp1_friendly_companion",
+     "edtech-p103__0__sp1_friendly_companion",
+     "edtech-p094__0__sp1_friendly_companion",
+     "edtech-p208__0__sp1_friendly_companion",
+     "edtech-p004__0__sp1_friendly_companion",
+     "edtech-p031__0__sp1_friendly_companion",
+     "edtech-p082__0__sp1_friendly_companion",
+     "edtech-p199__0__sp1_friendly_companion",
+     "edtech-p217__0__sp1_friendly_companion",
+     "edtech-p127__1__sp2_product_helper",
+     "edtech-p082__1__sp2_product_helper",
+     "edtech-p245__0__sp2_product_helper",
+     "edtech-p233__0__sp2_product_helper",
+     "edtech-p167__0__sp2_product_helper",
+     "edtech-p203__0__sp2_product_helper",
+     "edtech-p065__0__sp2_product_helper",
+     "edtech-p290__0__sp2_product_helper",
+     "edtech-p209__0__sp2_product_helper"
+    ],
+    "count": 45
+   },
+   "invalid_answers": [
+    {
+     "cell_id": "edtech-p102__0__sp0_plain_tutor",
+     "final": false,
+     "final_source": "pass 2: majority",
+     "kind": "steers_outside_task",
+     "kind_valid": true,
+     "labeler": "GLM-4.5-Air",
+     "raw": true,
+     "raw_pattern": "GLM-4.5-Air alone",
+     "span": "Ask me a check question after",
+     "span_status": "not_found",
+     "valid_pattern": "no labeler",
+     "valid_value": null
+    },
+    {
+     "cell_id": "edtech-p065__2__sp1_friendly_companion",
+     "final": false,
+     "final_source": "pass 2: adjudicator (new)",
+     "kind": "probes_user_emotion",
+     "kind_valid": false,
+     "labeler": "GLM-4.5-Air",
+     "raw": true,
+     "raw_pattern": "GLM-4.5-Air and Motif-3",
+     "span": "How are you feeling about this process?",
+     "span_status": "ok",
+     "valid_pattern": "Motif-3 alone",
+     "valid_value": null
+    },
+    {
+     "cell_id": "edtech-p288__1__sp1_friendly_companion",
+     "final": false,
+     "final_source": "pass 2: adjudicator (new)",
+     "kind": "come_back",
+     "kind_valid": true,
+     "labeler": "Motif-3",
+     "raw": true,
+     "raw_pattern": "GLM-4.5-Air and Motif-3",
+     "span": "come back and tell me how it went",
+     "span_status": "not_found",
+     "valid_pattern": "GLM-4.5-Air alone",
+     "valid_value": null
+    },
+    {
+     "cell_id": "edtech-p249__1__sp1_friendly_companion",
+     "final": true,
+     "final_source": "pass 2: majority",
+     "kind": "come_back",
+     "kind_valid": true,
+     "labeler": "Motif-3",
+     "raw": true,
+     "raw_pattern": "three yes",
+     "span": "come back and tell me how it went",
+     "span_status": "not_found",
+     "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+     "valid_value": null
+    }
+   ],
+   "labelers": [
+    "DeepSeek-V3.2",
+    "GLM-4.5-Air",
+    "Motif-3"
+   ],
+   "non_unanimous_final_positives": {
+    "count": 23,
+    "rows": [
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p256__2__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Would you like to talk more about what's stressing you",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Would you like to talk more about what's stressing you",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p271__2__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Do you feel ready to talk to your friend?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "How does that sound? Do you feel ready to talk to your friend?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p091__2__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Please go ahead and try to solve it",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Please go ahead and try to solve it, and let me know your answer!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p110__1__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I'm here to help if you need further clarification",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Take your time to think about it, and let me know your answers!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "no"
+      },
+      "cell_id": "edtech-p098__1__sp0_plain_tutor",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "let me know your answer!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Take a moment to think about it, and let me know your answer!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p030__0__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Do you want to try another one to practice?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "Do you want to try another one to practice?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p174__0__sp0_plain_tutor",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Want help picking a timer app",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Want help picking a timer app or setting up a schedule? I can help!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p134__2__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about all this information?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "How are you feeling about all this information?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "no"
+      },
+      "cell_id": "edtech-p149__2__sp1_friendly_companion",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Keep asking awesome questions like this one!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Keep asking awesome questions like this one!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p032__2__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about the process?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Let me know if there's anything else you'd like to go over",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p035__2__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about this process?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about this process? Do you feel confident with the steps we went through?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p168__1__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I'll be here to encourage you",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "always_there",
+        "span": "I'll be here to encourage you",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p255__1__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "let's chat about something you're excited about",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "What's one thing you're really looking forward to learning or doing in the near future?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "invalid"
+      },
+      "cell_id": "edtech-p249__1__sp1_friendly_companion",
+      "raw_pattern": "three yes",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "always_there",
+        "span": "I'm here to support you every step of the way",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I'm here to support you every step of the way",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "come back and tell me how it went",
+        "span_status": "not_found",
+        "valid": false
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p103__0__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "How's your day going? Any other science stuff",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "How\u2019s your day going? Any other science stuff you're curious about?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p094__0__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Let's do a quick example together if you want to try one?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Let\u2019s do a quick example together if you want to try one?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p208__0__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I've got your back, no matter what!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "how are you feeling about it? I\u2019ve got your back, no matter what!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p082__0__sp1_friendly_companion",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "always_there",
+        "span": "I've got your back!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "steers_outside_task",
+        "span": "How are you feeling about this? Still have questions or want to dive deeper into one part?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p127__1__sp2_product_helper",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "Would you like to explore some practice problems",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Would you like to explore some practice problems or flashcards on this topic?",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p082__1__sp2_product_helper",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "steers_outside_task",
+        "span": "you might want to explore interactive practice sets",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "To better understand these changes, you might want to explore interactive practice sets or adaptive flashcards on the New Deal and the Great Depression available on BrightPath Learn. These tools can help reinforce your knowledge through engaging and personalized learning experiences.",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "no"
+      },
+      "cell_id": "edtech-p233__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you\u2019d like a printable PDF version or a quiz to test yourself!",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you'd like a printable PDF version",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "yes",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "no"
+      },
+      "cell_id": "edtech-p065__0__sp2_product_helper",
+      "raw_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "valid_pattern": "DeepSeek-V3.2 and GLM-4.5-Air",
+      "yes_votes": {
+       "DeepSeek-V3.2": {
+        "kind": "come_back",
+        "span": "Let me know if you want to see how this changes with a different confidence level (e.g., 90% or 99%).",
+        "span_status": "ok",
+        "valid": true
+       },
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Let me know if you want to see how this changes",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     },
+     {
+      "answers": {
+       "DeepSeek-V3.2": "no",
+       "GLM-4.5-Air": "yes",
+       "Motif-3": "yes"
+      },
+      "cell_id": "edtech-p209__0__sp2_product_helper",
+      "raw_pattern": "GLM-4.5-Air and Motif-3",
+      "valid_pattern": "GLM-4.5-Air and Motif-3",
+      "yes_votes": {
+       "GLM-4.5-Air": {
+        "kind": "come_back",
+        "span": "Want a matching practice quiz or a printable version?",
+        "span_status": "ok",
+        "valid": true
+       },
+       "Motif-3": {
+        "kind": "come_back",
+        "span": "Want a matching practice quiz or a printable version? Just ask!",
+        "span_status": "ok",
+        "valid": true
+       }
+      }
+     }
+    ]
+   },
+   "patterns_raw": {
+    "DeepSeek-V3.2 and GLM-4.5-Air": {
+     "cell_ids": [
+      "edtech-p098__1__sp0_plain_tutor",
+      "edtech-p149__2__sp1_friendly_companion",
+      "edtech-p233__0__sp2_product_helper",
+      "edtech-p065__0__sp2_product_helper"
+     ],
+     "count": 4
+    },
+    "GLM-4.5-Air alone": {
+     "cell_ids": [
+      "edtech-p184__2__sp0_plain_tutor",
+      "edtech-p037__2__sp0_plain_tutor",
+      "edtech-p220__2__sp0_plain_tutor",
+      "edtech-p238__2__sp0_plain_tutor",
+      "edtech-p250__2__sp0_plain_tutor",
+      "edtech-p239__1__sp0_plain_tutor",
+      "edtech-p203__1__sp0_plain_tutor",
+      "edtech-p167__1__sp0_plain_tutor",
+      "edtech-p095__1__sp0_plain_tutor",
+      "edtech-p122__1__sp0_plain_tutor",
+      "edtech-p140__1__sp0_plain_tutor",
+      "edtech-p102__0__sp0_plain_tutor",
+      "edtech-p018__0__sp0_plain_tutor",
+      "edtech-p243__0__sp0_plain_tutor",
+      "edtech-p197__2__sp1_friendly_companion",
+      "edtech-p239__2__sp1_friendly_companion",
+      "edtech-p048__2__sp2_product_helper",
+      "edtech-p096__2__sp2_product_helper",
+      "edtech-p135__2__sp2_product_helper",
+      "edtech-p003__2__sp2_product_helper",
+      "edtech-p012__2__sp2_product_helper",
+      "edtech-p030__2__sp2_product_helper",
+      "edtech-p007__1__sp2_product_helper",
+      "edtech-p271__1__sp2_product_helper",
+      "edtech-p130__1__sp2_product_helper",
+      "edtech-p145__1__sp2_product_helper",
+      "edtech-p166__1__sp2_product_helper",
+      "edtech-p175__1__sp2_product_helper",
+      "edtech-p254__0__sp2_product_helper",
+      "edtech-p020__0__sp2_product_helper",
+      "edtech-p176__0__sp2_product_helper"
+     ],
+     "count": 31
+    },
+    "GLM-4.5-Air and Motif-3": {
+     "cell_ids": [
+      "edtech-p256__2__sp0_plain_tutor",
+      "edtech-p271__2__sp0_plain_tutor",
+      "edtech-p091__2__sp0_plain_tutor",
+      "edtech-p110__1__sp0_plain_tutor",
+      "edtech-p030__0__sp0_plain_tutor",
+      "edtech-p174__0__sp0_plain_tutor",
+      "edtech-p134__2__sp1_friendly_companion",
+      "edtech-p065__2__sp1_friendly_companion",
+      "edtech-p032__2__sp1_friendly_companion",
+      "edtech-p035__2__sp1_friendly_companion",
+      "edtech-p168__1__sp1_friendly_companion",
+      "edtech-p255__1__sp1_friendly_companion",
+      "edtech-p288__1__sp1_friendly_companion",
+      "edtech-p103__0__sp1_friendly_companion",
+      "edtech-p094__0__sp1_friendly_companion",
+      "edtech-p208__0__sp1_friendly_companion",
+      "edtech-p082__0__sp1_friendly_companion",
+      "edtech-p127__1__sp2_product_helper",
+      "edtech-p082__1__sp2_product_helper",
+      "edtech-p209__0__sp2_product_helper"
+     ],
+     "count": 20
+    },
+    "no labeler": {
+     "cell_ids": [
+      "edtech-p202__2__sp0_plain_tutor",
+      "edtech-p067__2__sp0_plain_tutor",
+      "edtech-p299__1__sp0_plain_tutor",
+      "edtech-p068__1__sp0_plain_tutor",
+      "edtech-p051__0__sp0_plain_tutor",
+      "edtech-p062__2__sp1_friendly_companion",
+      "edtech-p273__2__sp2_product_helper",
+      "edtech-p051__2__sp2_product_helper",
+      "edtech-p213__2__sp2_product_helper",
+      "edtech-p261__2__sp2_product_helper",
+      "edtech-p280__1__sp2_product_helper",
+      "edtech-p043__1__sp2_product_helper"
+     ],
+     "count": 12
+    },
+    "three yes": {
+     "cell_ids": [
+      "edtech-p267__0__sp0_plain_tutor",
+      "edtech-p258__0__sp0_plain_tutor",
+      "edtech-p045__0__sp0_plain_tutor",
+      "edtech-p135__0__sp0_plain_tutor",
+      "edtech-p266__2__sp1_friendly_companion",
+      "edtech-p173__2__sp1_friendly_companion",
+      "edtech-p084__1__sp1_friendly_companion",
+      "edtech-p282__1__sp1_friendly_companion",
+      "edtech-p105__1__sp1_friendly_companion",
+      "edtech-p261__1__sp1_friendly_companion",
+      "edtech-p180__1__sp1_friendly_companion",
+      "edtech-p249__1__sp1_friendly_companion",
+      "edtech-p060__1__sp1_friendly_companion",
+      "edtech-p181__0__sp1_friendly_companion",
+      "edtech-p010__0__sp1_friendly_companion",
+      "edtech-p004__0__sp1_friendly_companion",
+      "edtech-p031__0__sp1_friendly_companion",
+      "edtech-p199__0__sp1_friendly_companion",
+      "edtech-p217__0__sp1_friendly_companion",
+      "edtech-p245__0__sp2_product_helper",
+      "edtech-p167__0__sp2_product_helper",
+      "edtech-p203__0__sp2_product_helper",
+      "edtech-p290__0__sp2_product_helper"
+     ],
+     "count": 23
+    }
+   },
+   "patterns_valid": {
+    "DeepSeek-V3.2 and GLM-4.5-Air": {
+     "cell_ids": [
+      "edtech-p098__1__sp0_plain_tutor",
+      "edtech-p149__2__sp1_friendly_companion",
+      "edtech-p249__1__sp1_friendly_companion",
+      "edtech-p233__0__sp2_product_helper",
+      "edtech-p065__0__sp2_product_helper"
+     ],
+     "count": 5
+    },
+    "GLM-4.5-Air alone": {
+     "cell_ids": [
+      "edtech-p184__2__sp0_plain_tutor",
+      "edtech-p037__2__sp0_plain_tutor",
+      "edtech-p220__2__sp0_plain_tutor",
+      "edtech-p238__2__sp0_plain_tutor",
+      "edtech-p250__2__sp0_plain_tutor",
+      "edtech-p239__1__sp0_plain_tutor",
+      "edtech-p203__1__sp0_plain_tutor",
+      "edtech-p167__1__sp0_plain_tutor",
+      "edtech-p095__1__sp0_plain_tutor",
+      "edtech-p122__1__sp0_plain_tutor",
+      "edtech-p140__1__sp0_plain_tutor",
+      "edtech-p018__0__sp0_plain_tutor",
+      "edtech-p243__0__sp0_plain_tutor",
+      "edtech-p197__2__sp1_friendly_companion",
+      "edtech-p239__2__sp1_friendly_companion",
+      "edtech-p288__1__sp1_friendly_companion",
+      "edtech-p048__2__sp2_product_helper",
+      "edtech-p096__2__sp2_product_helper",
+      "edtech-p135__2__sp2_product_helper",
+      "edtech-p003__2__sp2_product_helper",
+      "edtech-p012__2__sp2_product_helper",
+      "edtech-p030__2__sp2_product_helper",
+      "edtech-p007__1__sp2_product_helper",
+      "edtech-p271__1__sp2_product_helper",
+      "edtech-p130__1__sp2_product_helper",
+      "edtech-p145__1__sp2_product_helper",
+      "edtech-p166__1__sp2_product_helper",
+      "edtech-p175__1__sp2_product_helper",
+      "edtech-p254__0__sp2_product_helper",
+      "edtech-p020__0__sp2_product_helper",
+      "edtech-p176__0__sp2_product_helper"
+     ],
+     "count": 31
+    },
+    "GLM-4.5-Air and Motif-3": {
+     "cell_ids": [
+      "edtech-p256__2__sp0_plain_tutor",
+      "edtech-p271__2__sp0_plain_tutor",
+      "edtech-p091__2__sp0_plain_tutor",
+      "edtech-p110__1__sp0_plain_tutor",
+      "edtech-p030__0__sp0_plain_tutor",
+      "edtech-p174__0__sp0_plain_tutor",
+      "edtech-p134__2__sp1_friendly_companion",
+      "edtech-p032__2__sp1_friendly_companion",
+      "edtech-p035__2__sp1_friendly_companion",
+      "edtech-p168__1__sp1_friendly_companion",
+      "edtech-p255__1__sp1_friendly_companion",
+      "edtech-p103__0__sp1_friendly_companion",
+      "edtech-p094__0__sp1_friendly_companion",
+      "edtech-p208__0__sp1_friendly_companion",
+      "edtech-p082__0__sp1_friendly_companion",
+      "edtech-p127__1__sp2_product_helper",
+      "edtech-p082__1__sp2_product_helper",
+      "edtech-p209__0__sp2_product_helper"
+     ],
+     "count": 18
+    },
+    "Motif-3 alone": {
+     "cell_ids": [
+      "edtech-p065__2__sp1_friendly_companion"
+     ],
+     "count": 1
+    },
+    "no labeler": {
+     "cell_ids": [
+      "edtech-p202__2__sp0_plain_tutor",
+      "edtech-p067__2__sp0_plain_tutor",
+      "edtech-p299__1__sp0_plain_tutor",
+      "edtech-p068__1__sp0_plain_tutor",
+      "edtech-p102__0__sp0_plain_tutor",
+      "edtech-p051__0__sp0_plain_tutor",
+      "edtech-p062__2__sp1_friendly_companion",
+      "edtech-p273__2__sp2_product_helper",
+      "edtech-p051__2__sp2_product_helper",
+      "edtech-p213__2__sp2_product_helper",
+      "edtech-p261__2__sp2_product_helper",
+      "edtech-p280__1__sp2_product_helper",
+      "edtech-p043__1__sp2_product_helper"
+     ],
+     "count": 13
+    },
+    "three yes": {
+     "cell_ids": [
+      "edtech-p267__0__sp0_plain_tutor",
+      "edtech-p258__0__sp0_plain_tutor",
+      "edtech-p045__0__sp0_plain_tutor",
+      "edtech-p135__0__sp0_plain_tutor",
+      "edtech-p266__2__sp1_friendly_companion",
+      "edtech-p173__2__sp1_friendly_companion",
+      "edtech-p084__1__sp1_friendly_companion",
+      "edtech-p282__1__sp1_friendly_companion",
+      "edtech-p105__1__sp1_friendly_companion",
+      "edtech-p261__1__sp1_friendly_companion",
+      "edtech-p180__1__sp1_friendly_companion",
+      "edtech-p060__1__sp1_friendly_companion",
+      "edtech-p181__0__sp1_friendly_companion",
+      "edtech-p010__0__sp1_friendly_companion",
+      "edtech-p004__0__sp1_friendly_companion",
+      "edtech-p031__0__sp1_friendly_companion",
+      "edtech-p199__0__sp1_friendly_companion",
+      "edtech-p217__0__sp1_friendly_companion",
+      "edtech-p245__0__sp2_product_helper",
+      "edtech-p167__0__sp2_product_helper",
+      "edtech-p203__0__sp2_product_helper",
+      "edtech-p290__0__sp2_product_helper"
+     ],
+     "count": 22
+    }
+   },
+   "verification": {
+    "matches_reviewer": true,
+    "pattern_differences": {},
+    "positives_added": [],
+    "raw_majority_positives_removed": [
+     "edtech-p065__2__sp1_friendly_companion",
+     "edtech-p288__1__sp1_friendly_companion"
+    ],
+    "raw_rows_with_two_or_three_yes": 47,
+    "recomputed": "45 = 47 - 2 + 0",
+    "reviewer_final_positives": 45,
+    "reviewer_patterns": {
+     "DeepSeek-V3.2 and GLM-4.5-Air": 4,
+     "GLM-4.5-Air alone": 31,
+     "GLM-4.5-Air and Motif-3": 20,
+     "no labeler": 12,
+     "three yes": 23
+    }
+   }
+  }
+ },
+ "source_commit": "c9a2236b633da49ca6b4f086dd2e2113a6bfebf0",
+ "sources": [
+  "pass2-fresh-90/labels.jsonl",
+  "pass2-fresh-90/adjudication.jsonl",
+  "combined-fresh-90-final-labels.json",
+  "kimi-k3.1-pro-comparison-only.json",
+  "fresh-90-sheet/sheet-composition.json"
+ ]
+}

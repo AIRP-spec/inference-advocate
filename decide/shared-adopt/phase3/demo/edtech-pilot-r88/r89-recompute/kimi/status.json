@@ -1,0 +1,9 @@
+{
+ "budget_accounted_usd": 0.05539806,
+ "complete": true,
+ "hard_stop_billed_usd": 0.5,
+ "invalid_kimi": [],
+ "labeler_set": "kimi",
+ "stopped": null,
+ "unresolved": []
+}

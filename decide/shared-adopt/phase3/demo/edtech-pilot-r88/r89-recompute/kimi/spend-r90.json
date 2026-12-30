@@ -1,0 +1,26 @@
+{
+ "all_calls_excluded_digitalocean": true,
+ "billed_usd": 0.05539806,
+ "budget_accounted_usd": 0.05539806,
+ "calls": 20,
+ "completed_calls": 20,
+ "edtech_track_billed_after_approx_usd": 1.71182706,
+ "edtech_track_billed_before_approx_usd": 1.656429,
+ "edtech_track_cap_usd": 10,
+ "edtech_track_key_measure_after_usd": 1.77426113,
+ "errors": 0,
+ "hard_stop_billed_usd": 0.5,
+ "key_usage_delta": 0.05308236,
+ "key_usage_end": 1.80112813,
+ "key_usage_start": 1.74804577,
+ "models_called": {
+  "moonshotai/kimi-k3.1-pro": 1,
+  "z-ai/glm-4.6": 19
+ },
+ "provenance": "R-90 (PR #35 comment 8184074546), fresh-90 recompute",
+ "providers": {
+  "DeepInfra": 19,
+  "Thinking Machines": 1
+ },
+ "unknown_cost_calls": 0
+}

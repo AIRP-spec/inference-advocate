@@ -1,0 +1,69 @@
+{
+ "edtech_track_start": 1.77657683,
+ "first_id": "edtech-p000__0__sp0_plain_tutor",
+ "hard_stop_billed_usd": 7.5,
+ "head": "a6fe3cfe718efe5f6de52ab3d471d67dc0efe4c9",
+ "ids_810_basis": "cell_id of edtech-gen/responses.jsonl in file (generation) order, minus the 90 ids of edtech-pilot-r86/fresh-90/selection.json, joined by newline with a trailing newline",
+ "ids_810_sha256": "e357c4447ddbb23d3a02cabd9e27eaed220f16ca4dd9a4936c2474164a70a82b",
+ "key_usage_start": 1.80344383,
+ "kimi_providers": {
+  "AkashML": "akashml",
+  "Alibaba": "alibaba",
+  "Amazon Bedrock": "amazon-bedrock",
+  "Azure": "azure",
+  "BaseTen": "baseten",
+  "Chutes": "chutes",
+  "DeepInfra": "deepinfra",
+  "DigitalOcean": "digitalocean",
+  "Doubleword": "doubleword",
+  "Featherless": "featherless",
+  "Fireworks": "fireworks",
+  "Inferact vLLM": "inferact-vllm",
+  "InferenceNet": "inference-net",
+  "Io Net": "io-net",
+  "KT": "kt",
+  "Modal": "modal",
+  "Moonshot AI": "moonshotai",
+  "Morph": "morph",
+  "Nex AGI": "nex-agi",
+  "Ornn": "ornn",
+  "Parasail": "parasail",
+  "Particle AI": "particle-ai",
+  "PrimaLabs": "primalabs",
+  "Reka": "reka",
+  "Relace": "relace",
+  "River": "river",
+  "Sail Research": "sail-research",
+  "Tenstorrent": "tenstorrent",
+  "Thinking Machines": "thinkingmachines",
+  "Together": "together",
+  "Wafer": "wafer"
+ },
+ "last_id": "edtech-p297__0__sp0_plain_tutor",
+ "pass1_checkpoint_usd": 2.6,
+ "prices_max_per_m": {
+  "deepseek/deepseek-v3.2": [
+   1.42,
+   4.7
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   5.0,
+   25.0
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   0.14,
+   0.8250000000000001
+  ],
+  "z-ai/glm-4.5-air": [
+   0.19999999999999998,
+   1.1
+  ],
+  "z-ai/glm-4.6": [
+   0.5,
+   2.0
+  ]
+ },
+ "ruling": "R-91",
+ "ruling_comment": 8185427470,
+ "time": "2026-12-29T12:33:58+0000"
+}

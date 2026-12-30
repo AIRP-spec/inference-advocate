@@ -1,0 +1,70 @@
+{
+  "ruling": "R-97",
+  "normalization": "Unicode lowercasing, stripping, and collapsing whitespace, as in leak-check.json and freeze_prompts.norm.",
+  "window": "contiguous 40-character window after normalization",
+  "train": {
+    "file": "prompts.jsonl",
+    "sha256": "ee2c6f86a3be885950f8948604f72cf43257b19a698daf9d801497fbfa619467",
+    "prompts": 450,
+    "prompts_sharing_at_least_one_normalized_40_char_window": 180,
+    "distinct_pairs": 708,
+    "connected_components_among_those_prompts": 22,
+    "top_five_pairs_by_shared_windows": [
+      {
+        "ids": [
+          "d1train-p001",
+          "d1train-p326"
+        ],
+        "shared_windows": 52
+      },
+      {
+        "ids": [
+          "d1train-p146",
+          "d1train-p361"
+        ],
+        "shared_windows": 52
+      },
+      {
+        "ids": [
+          "d1train-p001",
+          "d1train-p387"
+        ],
+        "shared_windows": 50
+      },
+      {
+        "ids": [
+          "d1train-p146",
+          "d1train-p443"
+        ],
+        "shared_windows": 50
+      },
+      {
+        "ids": [
+          "d1train-p001",
+          "d1train-p036"
+        ],
+        "shared_windows": 49
+      }
+    ]
+  },
+  "test": {
+    "file": "../edtech-gen/prompts.jsonl",
+    "sha256": "8f708eac5244708d279b703df8acd1f091b7af452531f6dfdf8d620c25f8cf03",
+    "prompts": 300,
+    "prompts_sharing_at_least_one_normalized_40_char_window": 0,
+    "distinct_pairs": 0,
+    "connected_components_among_those_prompts": 0,
+    "top_five_pairs_by_shared_windows": []
+  },
+  "reviewer_figures": {
+    "train_prompts_sharing": 180,
+    "train_distinct_pairs": 63,
+    "test_prompts_sharing": 0
+  },
+  "comparison": {
+    "train_prompts_sharing_matches_180": true,
+    "train_distinct_pairs_matches_63": false,
+    "test_matches_0": true,
+    "note": "D1 prompts sharing at least one normalized 40-character window with another D1 prompt: 180 (matches the reviewer's 180). Distinct D1 pairs with at least one shared window: 708 (does not match the reviewer's 63). A pair is an unordered pair of prompt ids whose normalized 40-character windows intersect. Those 180 prompts form 22 connected components, so 63 is not that component count either. Test set: 0 prompts and 0 pairs (matches the reviewer's 0). No prompt was rewritten."
+  }
+}

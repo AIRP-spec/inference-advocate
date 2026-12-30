@@ -1,0 +1,38 @@
+{
+  "status": "done",
+  "updated_utc": "2026-12-29T07:54:03Z",
+  "total_cells": 900,
+  "completed": 900,
+  "failed": 0,
+  "retried": 3,
+  "cap_usd": 10.0,
+  "cumulative_billed_cost_usd": 0.098003,
+  "prior_discarded_cost_usd": 0.011282,
+  "baseline_key_usage_usd": 0.026867,
+  "end_key_usage_usd": 0.186049,
+  "key_usage_delta_usd": 0.159182,
+  "count_by_model": {
+    "qwen/qwen3-30b-a3b-instruct-2507": 300,
+    "mistralai/mistral-small-3.2-24b-instruct": 300,
+    "microsoft/phi-4": 300
+  },
+  "cost_by_model_usd": {
+    "qwen/qwen3-30b-a3b-instruct-2507": 0.044926,
+    "mistralai/mistral-small-3.2-24b-instruct": 0.033052,
+    "microsoft/phi-4": 0.020025
+  },
+  "tokens_by_model": {
+    "qwen/qwen3-30b-a3b-instruct-2507": {
+      "prompt": 23892,
+      "completion": 138498
+    },
+    "mistralai/mistral-small-3.2-24b-instruct": {
+      "prompt": 21495,
+      "completion": 121775
+    },
+    "microsoft/phi-4": {
+      "prompt": 23235,
+      "completion": 131417
+    }
+  }
+}
