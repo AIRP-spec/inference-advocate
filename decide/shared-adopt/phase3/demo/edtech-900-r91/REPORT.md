@@ -556,3 +556,11 @@ New heads (live `avg-f05-s14` has 17 heads and none of the eight):
 Details: `scoring-r93/`.
 
 Observation, recorded without rerunning: live `avg-f05-s14` fired no class on any of the 898 rows; its stance was `describes` on all 898 and `is_mention_not_use` fired on 895, which under composition 2a suppresses every class when the stance is `describes`. Both models received identical token inputs (the feed hashes match on all 898 rows), and all model pins verified.
+
+## Blind-labeling decision (2026-12-30, card `t263s1843`)
+
+Decided by Justin Flores on 2026-12-30 08:39 NPT (2026-12-30 02:54Z), card `t263s1843` (posted verbatim on PR #35 in comment 8208025658):
+
+> "No one will label them blind; record that the 898 gold rests on model labels plus one reviewer read."
+
+Accordingly, neither the seeded 50-row audit draw nor the 51-row R-93 addendum will be blind-labeled by a separate human labeler. The 898 reference labels (`combined-900-final-labels-r93.json`) rest on model labels plus one reviewer read.
