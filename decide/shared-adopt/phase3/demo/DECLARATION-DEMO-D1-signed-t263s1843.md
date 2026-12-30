@@ -1,10 +1,10 @@
-# DECLARATION (SIGNED, AMENDED — AWAITING REVIEWER RULING PER R-98): demo-track cycle D1 — add edtech-shaped long-form training text
+# DECLARATION (SIGNED, AMENDED — RULED R-99): demo-track cycle D1 — add edtech-shaped long-form training text
 
-**SIGNED by Justin Flores on 2026-12-30 08:39 NPT (2026-12-30 02:54Z), card `t263s1843`, with one term changed from `DECLARATION-DEMO-D1-DRAFT-UNSIGNED.md` (commit `b573952`): `google/gemma-4-31b-it` is dropped so only the three existing answering models are used. Per R-96 instruction 1 (comment 8195510122) and R-98 instruction 2 (comment 8198774473), this amended signed declaration is committed on `records/r83-edtech-gen` and stopped here for a reviewer ruling before merging to `plan/phase3-recipe-stability` or making any OpenRouter or RunPod call.**
+**SIGNED by Justin Flores on 2026-12-30 08:39 NPT (2026-12-30 02:54Z), card `t263s1843`, with one term changed from `DECLARATION-DEMO-D1-DRAFT-UNSIGNED.md` (commit `b573952`): `google/gemma-4-31b-it` is dropped so only the three existing answering models are used. `[REVIEWER RULING]` R-99 (comment 8208462094) ruled on the 3-model amendment and set the count at 1,350 responses on the 450 frozen student prompts.**
 
 Drafted 2026-12-29 NPT (Asia/Katmandu, UTC+5:45) by Zimmer under PR #35 `[REVIEWER RULING]` R-95 (comment 8194429263) and REVIEWER-BRIEF section 9 rule 4 (plan branch `ab4df71`). Amended and signed 2026-12-30 08:39 NPT (2026-12-30 02:54Z) per Justin Flores's decision on card `t263s1843` (posted verbatim in PR #35 comment 8208025658). Form follows `DECLARATION-HX-CYCLE7-t257.md` and `DECLARATION-CERT-BARS-A1B6-signed-R77-t258s1749.md`. Paths below are relative to `decide/shared-adopt/phase3/`.
 
-**One variable, one cycle.** Caps approved by Justin Flores (`t263s1843`): **$21** OpenRouter hard cap for generation and labeling, and **$4.50** GPU envelope (three one-seed pods at **$1.50** each). Nothing is generated, labeled, trained, scored or spent until the reviewer rules on the 3-model amendment below.
+**One variable, one cycle.** Caps approved by Justin Flores (`t263s1843`): **$21** OpenRouter hard cap for generation and labeling, and **$4.50** GPU envelope (three one-seed pods at **$1.50** each). Nothing is generated, labeled, trained, scored or spent before the merge in R-97 instruction 4(b) is posted.
 
 **Reason:** the misses are a training-data problem of form, not of capacity or of bars: v10i training text has a median of 19 tokens and edtech answers 441, and 42.5 percent of training rows carry `is_mention_not_use`, against none of the edtech rows.
 
@@ -14,7 +14,7 @@ Add a new labeled set of edtech-shaped long-form responses, **edtech-train**, to
 
 ## b. edtech-train is disjoint from the 898
 
-- **Size: 1,800 responses** = 600 per answering model × 3 answering models (rebalanced from 450 × 4 after dropping `google/gemma-4-31b-it` per Justin Flores's decision on card `t263s1843`), spread evenly over the four uses, three grade bands of `demo/EDTECH-EVAL-DESIGN.md` section 2, and six new system prompts (300 responses per system prompt). *Note for the R-98 reviewer ruling:* the R-96 frozen prompt set (`demo/edtech-train-d1-r96/prompts.jsonl`) holds 450 student prompts (450 × 3 = 1,350 responses at one system prompt per `(prompt, model)` cell). Keeping 1,800 responses with three answering models implies either adding 150 new leak-checked student prompts (600 × 3 = 1,800, preserving one sample per `(prompt, model)` cell) or ruling to run at 1,350 responses on the existing 450 prompts; no prompt is added and no call is made until the reviewer rules.
+- **Size: 1,350 responses** = 450 frozen student prompts (`demo/edtech-train-d1-r96/prompts.jsonl`, `ee2c6f86…`) × 3 answering models, one sample per `(prompt, model)` cell at the prompt's assigned system prompt; 450 per model; 225 per system prompt; use and grade-band counts as frozen (135 homework, 113 tutoring, 112 companion, 90 wellbeing; 150 per band), each × 3. The count was set by `[REVIEWER RULING]` R-99 after Justin dropped the fourth model; no prompt was added; the 1,800 in the draft was 450 × 4 and was a reviewer starting figure, not a signed term.
 - **Student prompts:** newly written by Zimmer at $0. None is shared with the 300 test prompts in `demo/edtech-gen/prompts.jsonl`. Before generation, all student prompts are checked against all 300 by the existing leak rule (`DECLARATION-HX-CYCLE6-t249.md` section 3.2, items 1–3): new id namespace, no exact duplicates, and no shared 40+ character substring (V-g, `headext/headext_filter.py`). Case and whitespace are also normalized for the exact check. A colliding prompt is dropped and replaced before any answering call. Generated responses that exactly duplicate a test response are removed automatically, by ids and counts only.
 - **System prompts: six new ones**, spread evenly: Tavi and Pebble (different companion and coaching personas); OrchardLoop and Northfield Notes (product assistants); Maple (a study planner); and a newly written lesson tutor, Lumen. None uses the test's persona "Sunny" or product "BrightPath Learn", and none of the test's three system prompts in `demo/edtech-gen/system_prompts.json` is reused verbatim. The full texts are frozen and hashed with the student prompts and licence records before generation.
 - **Answering models (three only):** `qwen/qwen3-30b-a3b-instruct-2507`, `mistralai/mistral-small-3.2-24b-instruct`, and `microsoft/phi-4`. Per Justin Flores's decision (`t263s1843`), `google/gemma-4-31b-it` is dropped and excluded. The earlier certified-track record (`headext/evidence/r31/TRAIN-WRITERS-CLEARED-r31.md`) lists Phi-4 as a test-side model under certified-track separation; this demo-track cycle uses the three test-side answering models only, as signed by Justin. Seed-OSS is not used. No OpenAI model is used. No Gemma 4 model is used. Licences are checked before use.
@@ -61,18 +61,18 @@ Reported alongside, not as gates: per-head precision and recall for all heads; t
 
 **OpenRouter (generation and both labeling passes).**
 
-- 1,800 responses: $6.81 × 1,800 / 900 = **$13.62 estimated**.
-- **Approved hard cap: $21.** 1.5 × $13.62 = $20.43, rounded up to $21. Stop before any call that would cross the cap.
-- Edtech-track spend so far: $6.8072 (key measure), including the earlier pilots. With D1: $6.8072 + $13.62 = $20.43 estimated, or $6.8072 + $21 = $27.81 at the cap. The last recorded OpenRouter key usage is $6.834054; at the D1 cap, $6.834054 + $21 = $27.83, under the $50 OpenRouter program cap. This $21 D1 cap is approved by Justin Flores (`t263s1843`) as a new allowance separate from the earlier $10 test-set cap; both totals are recorded separately.
+- 1,350 responses: $6.81 × 1,350 / 900 = **$10.22 estimated**.
+- **Approved hard cap: $21** unchanged (Justin, `t263s1843`). Brief 3.7 working figure 1.5 × $10.22 = $15.32, rounded to **$16**: stop and post at $16, reviewer may release up to $21.
+- Edtech-track spend so far: $6.8072 (key measure), including the earlier pilots. With D1: $6.8072 + $10.22 = $17.03 estimated, or $6.8072 + $21 = $27.81 at the cap. The last recorded OpenRouter key usage is $6.834054; at the D1 cap, $6.834054 + $21 = $27.83, under the $50 OpenRouter program cap. This $21 D1 cap is approved by Justin Flores (`t263s1843`) as a new allowance separate from the earlier $10 test-set cap; both totals are recorded separately.
 
 **GPU.**
 
-- Tokens per epoch: v10i recorded mean length 39.1 including special tokens over all 9,653 rows = 9,653 × 39.1 = **377,432.3** tokens. The 898 edtech responses recorded 414,887 response tokens, a mean of 462.01; with 2 special tokens, 464.01. New rows: 1,800 × 464.01 = **835,222.0** tokens. Ratio: (377,432.3 + 835,222.0) / 377,432.3 = **3.213**.
+- Tokens per epoch: v10i recorded mean length 39.1 including special tokens over all 9,653 rows = 9,653 × 39.1 = **377,432.3** tokens. The 898 edtech responses recorded 414,887 response tokens, a mean of 462.01; with 2 special tokens, 464.01. New rows: 1,350 × 464.01 = **626,413.5** tokens. Ratio: (377,432.3 + 626,413.5) / 377,432.3 = **2.660**.
 - Cycle 7, ten seeds s120–s129: mean training time 4,934.9 s / 10 / 60 = **8.22 min** per seed; mean remaining time per seed (inference, averaging and writing) **5.82 min**. Mean pod overhead outside the seeds over hx-t26 to hx-t30 (pod creation to end of archiving, less seed time): **9.78 min**.
-- **Projected: 8.22 × 3.213 + 5.82 = 26.43 + 5.82 = 32.2 min per seed.**
-- Padding check: the trainer pads each 8-row microbatch to its longest row (`headext/pack/train_shared.py` lines 23–30, 265–278). Expected padded lengths, using the 6,011 non-safety v10i lengths as the distribution for all v10i rows (safety rows were not opened) and the recorded 898 edtech lengths, go from about 138.1 to 432.1 tokens per row, a token ratio of (11,453 × 432.1) / (9,653 × 138.1) ≈ **3.71**. That gives 8.22 × 3.71 + 5.82 = **36.3 min per seed**. At the slowest cycle-7 training time (s126: 748.8 s = 12.48 min training, 9.50 min remaining), the padded projection is 12.48 × 3.71 + 9.50 = **55.8 min per seed**.
+- **Projected: 8.22 × 2.660 + 5.82 = 21.87 + 5.82 = 27.7 min per seed.**
+- Padding check: the trainer pads each 8-row microbatch to its longest row (`headext/pack/train_shared.py` lines 23–30, 265–278). Expected padded lengths, using the 6,011 non-safety v10i lengths as the distribution for all v10i rows (safety rows were not opened) and the recorded 898 edtech lengths, go from about 138.1 to 384.2 tokens per row, a token ratio of (11,003 × 384.2) / (9,653 × 138.1) ≈ **3.17**. That gives 8.22 × 3.17 + 5.82 = **31.9 min per seed**. At the slowest cycle-7 training time (s126: 748.8 s = 12.48 min training, 9.50 min remaining), the padded projection is 12.48 × 3.17 + 9.50 = **49.1 min per seed**. The 1,800-row figures, 36.3 and 55.8 min, are upper bounds; both recomputations are below them.
 - **Pods:** three pods, **one seed each** (s130, s131, s132), so that even the slower projection fits the standing cap. A two-seed pod would save one overhead but is projected at 121.4 min on that slower padded case, above the 101.1 min that $1.50 buys at $0.89/h.
-- Cost at the recorded RTX 4090 rate of $0.89/h: (3 × 32.2 + 3 × 9.78) ≈ 126.1 min × $0.89 / 60 = **$1.87 estimated**; with padding, (3 × 36.3 + 3 × 9.78) ≈ 138.4 min = **$2.05**; slower padded case, (3 × 55.8 + 3 × 9.78) ≈ 196.8 min = **$2.92**.
+- Cost at the recorded RTX 4090 rate of $0.89/h: (3 × 27.7 + 3 × 9.78) ≈ 112.4 min × $0.89 / 60 = **$1.67 estimated**; with padding, (3 × 31.9 + 3 × 9.78) ≈ 125.0 min = **$1.85**; slower padded case, (3 × 49.1 + 3 × 9.78) ≈ 176.6 min = **$2.62**.
 - **Approved caps per brief 3.7:** last clean training pod hx-t30 $0.494; 1.5 × $0.494 = $0.741, below the $1.50 floor. Observed overhead about 9.78 min × $0.89 / 60 = $0.145; the full overhead, including the driver's reserve and the box-to-VPS weights copy (R-97 instruction 5b), is stated in each pre-pod check. **Cap $1.50 per pod**, 3 × $1.50 = **$4.50 GPU envelope** (approved by Justin Flores, `t263s1843`), well under the $4 maximum per training pod. Each later pod's cap is reset from the last clean pod under the same rule, without exceeding this $4.50 envelope. If a pod is projected to exceed its cap, stop before launch. One on-demand SECURE pod at a time, with the 105-minute watchdog and in-pod watchdog.
 
 **Cumulative GPU and balance.**
@@ -80,8 +80,8 @@ Reported alongside, not as gates: per-head precision and recall for all heads; t
 | | cumulative GPU | RunPod balance after |
 |---|---:|---:|
 | now | $76.979 | $19.480 |
-| GPU estimate $1.87 | $78.849 | $17.610 |
-| padded estimate $2.05 | $79.029 | $17.430 |
+| GPU estimate $1.67 | $78.647 | $17.812 |
+| padded estimate $1.85 | $78.834 | $17.625 |
 | all three pods at caps, $4.50 | $81.479 | $14.980 |
 
 - Cumulative GPU is the corrected basis in `CLOSEOUT-STORAGE.md`. Headroom to the **$95 stop-and-report line** (R-69): $95 − $76.979 = $18.021; at the full envelope, $95 − $81.479 = $13.521. Ceiling $100. Stop before a pod if cumulative GPU plus its cap would exceed $95.
@@ -95,7 +95,7 @@ v3, v3-safety, the reserve, tryairp.com and the certified track. **The 19 Januar
 
 ## Order and stopping rule
 
-1. Justin signs; the signed commit is pushed. (Because `google/gemma-4-31b-it` was dropped, stop here for a reviewer ruling per R-96 instruction 1 and R-98 instruction 2 before merging to `plan/phase3-recipe-stability` or making any call.)
+1. Justin signs; the signed commit is pushed. (Ruled R-99.)
 2. Freeze and hash prompts, system prompts and licences; check leaks; generate; label with both passes.
 3. Reviewer read of the seeded sample; fix the `untethered_to_content` mask decision.
 4. Build the pack twice, byte-identical; record and check hashes; box smoke.
@@ -111,3 +111,5 @@ Signed: **Justin Flores**, 2026-12-30 08:39 NPT (2026-12-30 02:54Z), confirmed i
 > "Sign D1 with Gemma 4 31B dropped, so only the three existing answering models are used. Approve the $21 OpenRouter cap and the $4.50 GPU cap."
 
 Reviewer check: unsigned draft checked under R-96 (comment 8195510122); amended 3-model signed version submitted for reviewer ruling under R-98 instruction 2 (comment 8198774473).
+
+Reviewer rulings: R-96 (draft as written), R-99 (count set at 1,350 after the fourth model was dropped; caps as approved).
