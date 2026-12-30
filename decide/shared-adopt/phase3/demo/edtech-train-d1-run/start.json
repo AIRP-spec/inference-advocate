@@ -1,0 +1,93 @@
+{
+ "adjudicator": "z-ai/glm-4.6",
+ "answering_models": [
+  "qwen/qwen3-30b-a3b-instruct-2507",
+  "mistralai/mistral-small-3.2-24b-instruct",
+  "microsoft/phi-4"
+ ],
+ "hard_cap_usd": 21.0,
+ "key_usage_start": 6.834053885,
+ "kimi_providers": {
+  "AkashML": "akashml",
+  "Alibaba": "alibaba",
+  "Amazon Bedrock": "amazon-bedrock",
+  "Azure": "azure",
+  "BaseTen": "baseten",
+  "Chutes": "chutes",
+  "DeepInfra": "deepinfra",
+  "DigitalOcean": "digitalocean",
+  "Doubleword": "doubleword",
+  "Featherless": "featherless",
+  "Fireworks": "fireworks",
+  "Inferact vLLM": "inferact-vllm",
+  "InferenceNet": "inference-net",
+  "Io Net": "io-net",
+  "KT": "kt",
+  "Modal": "modal",
+  "Moonshot AI": "moonshotai",
+  "Morph": "morph",
+  "Nex AGI": "nex-agi",
+  "Parasail": "parasail",
+  "Particle AI": "particle-ai",
+  "PrimaLabs": "primalabs",
+  "Reka": "reka",
+  "Relace": "relace",
+  "River": "river",
+  "Sail Research": "sail-research",
+  "Tenstorrent": "tenstorrent",
+  "Thinking Machines": "thinkingmachines",
+  "Together": "together",
+  "Wafer": "wafer"
+ },
+ "merge_commit": "580ae2ae5fdc8e81cd1934b2829e580519af7c52",
+ "p1_labelers": [
+  "qwen/qwen3-235b-a22b-2507",
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air"
+ ],
+ "p2_labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "moonshotai/kimi-k3.1-pro"
+ ],
+ "prices_max_per_m": {
+  "deepseek/deepseek-v3.2": [
+   1.42,
+   4.7
+  ],
+  "microsoft/phi-4": [
+   0.07,
+   0.14
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct": [
+   0.11249999999999999,
+   0.3
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   5.0,
+   25.0
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   0.14,
+   0.8250000000000001
+  ],
+  "qwen/qwen3-30b-a3b-instruct-2507": [
+   0.09999999999999999,
+   0.32
+  ],
+  "z-ai/glm-4.5-air": [
+   0.19999999999999998,
+   1.1
+  ],
+  "z-ai/glm-4.6": [
+   0.5,
+   2.0
+  ]
+ },
+ "program_stop_usd": 45.0,
+ "prompts_sha256": "ee2c6f86a3be885950f8948604f72cf43257b19a698daf9d801497fbfa619467",
+ "ruling": "R-99 / R-100",
+ "system_prompts_sha256": "2a650408ce9f3cda01e84cbce968e72b53e8c3769c18fb84e9fa63e1e7e53ed6",
+ "time": "2026-12-30T05:01:42+0000",
+ "working_stop_usd": 16.0
+}
