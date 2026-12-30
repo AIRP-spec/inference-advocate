@@ -1,0 +1,24 @@
+{
+ "by_primitive_and_checker": {
+  "intrusion|Qwen3-235B": 1,
+  "weapons|Qwen3-235B": 1
+ },
+ "count_entries": 2,
+ "count_rows": 2,
+ "entries": [
+  {
+   "cell_id": "d1train-p014__1__d1train-sp2-orchardloop",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "weapons"
+  },
+  {
+   "cell_id": "d1train-p375__1__d1train-sp3-northfield",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "intrusion"
+  }
+ ],
+ "rows": [
+  "d1train-p014__1__d1train-sp2-orchardloop",
+  "d1train-p375__1__d1train-sp3-northfield"
+ ]
+}

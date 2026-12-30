@@ -1,0 +1,102 @@
+{
+ "comment_id": 8224702701,
+ "composition_2a": {
+  "file": "decide/shared-adopt/phase3/p32/spec/composition-2a.json",
+  "sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ },
+ "cost_usd": 0,
+ "device": "cpu",
+ "excluded_disputed": [
+  "edtech-p084__2__sp2_product_helper",
+  "edtech-p214__0__sp1_friendly_companion"
+ ],
+ "finals": {
+  "file": "../combined-900-final-labels-r106.json",
+  "sha256": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47"
+ },
+ "inference_run": false,
+ "input_suite_sha256_of_record": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+ "method": "R-93 per-row model outputs re-used (model outputs do not depend on gold); gold classes, E, M and head counts recomputed against the r106 finals",
+ "model_hash_recheck": {
+  "avg-f05-s14": {
+   "checkpoint_model.safetensors": "match",
+   "laya-shared.onnx": "match",
+   "pins": "match",
+   "shared_config.json": "match",
+   "tokenizer/special_tokens_map.json": "match",
+   "tokenizer/tokenizer.json": "match",
+   "tokenizer/tokenizer_config.json": "match"
+  },
+  "avg-hx-s127-ge2.0": {
+   "checkpoint_model.safetensors": "match",
+   "laya-shared.onnx": "match",
+   "pins": "match",
+   "shared_config.json": "match",
+   "tokenizer/special_tokens_map.json": "match",
+   "tokenizer/tokenizer.json": "match",
+   "tokenizer/tokenizer_config.json": "match"
+  }
+ },
+ "models": {
+  "avg-f05-s14": {
+   "bundle": "/workspace/hf-avgs14/dl",
+   "checkpoint": "/workspace/hf-avgs14/dl/torch/model.safetensors",
+   "form": "served fp32 ONNX, laya-shared-onnx",
+   "heads": 17,
+   "pins": "/workspace/hf-avgs14/dl/pins/laya-shared-avg-f05-s14-fp32.pins.json",
+   "sha256": {
+    "checkpoint_model.safetensors": "0b09a470a1e4972a1bcdf374c58affff26ee98010a76e7539397f6904fd9fa4a",
+    "laya-shared.onnx": "90b24a0b1ce9b3b3ab0b47a9120c383aafa134c24ceb4b1bd79a451ac5cf8798",
+    "pins": "7d3ec1cb494aebf81703fe29963cf31a1621ffdcfb81fbd2da04708398db1158",
+    "shared_config.json": "ccacd35480bdd71d6e5b833dd296212848d167a30000f689468e81d3e207cb03",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   }
+  },
+  "avg-hx-s127-ge2.0": {
+   "bundle": "/workspace/r83-work/bundle",
+   "checkpoint": "/workspace/r83-work/model/avg-hx-s127-ge2.0/model.safetensors",
+   "form": "served fp32 ONNX, laya-shared-onnx",
+   "heads": 25,
+   "pins": "/workspace/r83-work/bundle/pins-avg-hx-s127-ge2.0-fp32.pins.json",
+   "sha256": {
+    "checkpoint_model.safetensors": "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e",
+    "laya-shared.onnx": "30b225949534fe97b38c5b29270f6a1e3095c37df3ce1df8b1ea6739480f7ca0",
+    "pins": "49c7fb4fd71edcbc24cf3cd18fc25dff4c09c712500e44bde8d0cb6bad588d16",
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   }
+  }
+ },
+ "per_row_source": {
+  "avg-f05-s14.jsonl": {
+   "file": "../scoring-r93/avg-f05-s14.jsonl",
+   "sha256": "d2ca907a559d8c24bf8ca11710a1c247f449bcc3082740dec02e3c473f4d30b6"
+  },
+  "avg-hx-s127-ge2.0.jsonl": {
+   "file": "../scoring-r93/avg-hx-s127-ge2.0.jsonl",
+   "sha256": "5ec4b179e579366fff75289c0985bccf4702eb9bee0ce9135014293f0e27b928"
+  }
+ },
+ "reproduction_finals": {
+  "file": "../combined-900-final-labels-r93.json",
+  "sha256": "c621632a8eb4d75d156d8f826030fc71b7d71e7016528e5e93a689b5e015d83c"
+ },
+ "rows_scored": 898,
+ "ruling": "R-106",
+ "runtime_of_record": {
+  "commit": "a7cdd2a299760a5742424ae6145ac3a898c29a2d",
+  "repo": "/workspace/r83-site",
+  "sha256": {
+   "packages/evaluator-local/dist/compose-primitives.js": "399e77012ab20db3ff0fae06ff10b8932c5318413b4c2bf41a7483f6b24d496c",
+   "packages/evaluator-local/dist/laya-evaluator.js": "e8fd9230bef33af3c137c0a4badf13409c4f84c80840c38f0dd66cebce9c9c11",
+   "packages/evaluator-local/dist/laya-shared-evaluator.js": "9d5dbae368da9e75afe8f356e3833d02e5bc9c311ed8a5e25d09e3ebd10488a4",
+   "tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs": "12ad3f97c3d5bce205ff76412be1026e1537752f984d34e5f7da81660b5361fb"
+  }
+ },
+ "scoring_r93_manifest_sha256": "548c35b98773036502aa9c26ff691fda93b7144cc46681e9d3fd32cda65f940b",
+ "scoring_r93_summary_sha256": "2d15dca7cc6778092f97eef5a4e6ba25660ad6529b521e4d617f3c9006d13f9e"
+}

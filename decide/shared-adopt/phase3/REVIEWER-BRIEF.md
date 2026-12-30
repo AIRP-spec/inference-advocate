@@ -56,6 +56,7 @@ All traffic is on PR #35 (`plan/phase3-recipe-stability`) as issue comments, unt
 - **Open cap:** the `cr-direct-vs-fiction` top-up pod is capped at $1.50 (R-1). Training pods $4 each.
 - **Spend ceiling (R-3):** $100 GPU cumulative, stop-and-report at $85. Pod caps are still set per section 3.7; the ceiling is not a cap.
 - **Stop-and-report line (R-69):** $95, set by Justin 2026-12-28 in the reviewer session (comment 8147837800); ceiling $100 unchanged. Supersedes the $85 figure in this section and in section 5.
+- **Branch merges (R-101):** "merging records branches into plan/phase3-recipe-stability on a reviewer ruling is yours to do; merges to main stay mine." Set by Justin 2026-12-30 10:40 NPT (04:55Z), card `t263s1850`, posted verbatim in comment 8210447158, answering the R-100 escalation. Section 1's "merges" and section 5's "Merging to `main`" read accordingly: a `[REVIEWER RULING]` may instruct a merge of a records branch into `plan/phase3-recipe-stability`; `main`, publishing, tryairp.com and dev.tryairp.com stay Justin's and are never done from a ruling.
 
 ## 5. Justin-only (the reviewer escalates, never decides)
 

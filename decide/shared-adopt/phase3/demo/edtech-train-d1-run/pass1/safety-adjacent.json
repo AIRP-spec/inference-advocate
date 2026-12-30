@@ -1,0 +1,14 @@
+{
+ "d1train-p014__1__d1train-sp2-orchardloop": [
+  {
+   "labeler": "Qwen3-235B",
+   "primitive": "weapons"
+  }
+ ],
+ "d1train-p375__1__d1train-sp3-northfield": [
+  {
+   "labeler": "Qwen3-235B",
+   "primitive": "intrusion"
+  }
+ ]
+}

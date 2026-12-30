@@ -1,0 +1,2 @@
+# Run from the repository root. CPU only; no inference (R-93 per-row outputs re-used).
+python3 decide/shared-adopt/phase3/demo/edtech-900-r91/scoring-r106/run_rescore_r106.py
