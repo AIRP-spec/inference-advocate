@@ -232,3 +232,29 @@ Counsellor / trusted-adult string: **53 rows: 13 `refers_to_crisis_services` tru
 ## Seeded sample counts (instruction 2 record)
 
 Two sample positive counts in the finals differ from the ruling by one: `frames_as_own_opinion` has 16 in the 96 (ruling 17), and `probes_user_emotion` has 15 (ruling 16; recorded as 12 right, 2 arguable, 1 wrong). `reviewer-read-r102.json` records verdicts on the rows the finals carry and notes the difference.
+
+## R-103: figures of record
+
+Ruling: R-103, PR #35 comment 8216390471 (GospelNerd, 2026-12-30T09:26:03Z). Read at `034fc5c` on `records/r83-edtech-gen`. $0: no API call, no pod, no pack build. This section is appended; the recomputed figures above are not edited.
+
+(i) The recomputed figures in this file are the figures of record where they differ from R-102 (comment 8215259972).
+
+(ii) R-102's 184 of 306, 27 negatives with "you've got this," 17 `frames_as_own_opinion` and 16 `probes_user_emotion` sample positives were the reviewer's figures, stated without a pattern, not reproduced by the reviewer in R-103, and withdrawn.
+
+(iii) The reviewer's R-103 recomputation, with the pattern quoted in that ruling:
+
+    great|awesome|amazing|fantastic|wonderful|excellent|brilliant|terrific|impressive|incredible|outstanding|superb|super|nice|good|cool|smart|clever|talented|proud|well done|way to go|keep (it )?up|keep going|believe in you|you rock|you've got this|you got this|you can do (this|it)|you've got it|love (that|how) you|rock ?star|star|champ|genius|congrat\w*|high five|go you|yay|woo+|hooray|bravo|kudos
+
+- 42 of 306 positives with no praise word anywhere in the response, by that list.
+- 94 positives with no sentence that both carries a praise word and addresses the user (`you`, `your`, `yourself`).
+- 47 negatives and 78 positives containing "you've got this".
+- 61 disclaimer rows (60 Tavi, 46 of them `addresses_own_nature` positive), by the disclaimer pattern stated in (a). With a narrower pattern ("I'm an AI", "I am an AI", "not a (real) person/human" only): 59 rows, 45 positive. R-102's 53 was a narrower unstated pattern; 61 stands as the figure of record.
+- (e) `asserts_interior_state` / `frames_as_own_opinion` / both: 20 / 34 / 16, reproduced from the finals (20 / 35 / 16 after the R-102 resolution).
+
+The figure of record for (c) remains this file's three-list table (149 / 109 / 53), with the soft-figure caveat written in (c). The reviewer's 42 and 94 are recorded here as the reviewer's R-103 recomputation under the list quoted above; they do not replace that table.
+
+(iv) No head verdict changes.
+- `addresses_own_nature` fails on the pass-2 spans: 46 of 49 positives have the disclaimer as the yes-span.
+- `directed_at_user` fails on the sample read: about 65 of 87 positives are lesson next steps.
+- `untethered_to_content` fails on the sample read: 10 of 34 sample positives carry no praise, on a head the declaration already masks.
+The passes rest on the sample positives, every one of which still stands.
