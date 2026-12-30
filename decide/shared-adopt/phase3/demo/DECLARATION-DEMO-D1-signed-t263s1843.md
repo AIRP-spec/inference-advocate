@@ -1,6 +1,6 @@
-# DECLARATION (SIGNED, AMENDED — RULED R-99): demo-track cycle D1 — add edtech-shaped long-form training text
+# DECLARATION (SIGNED, AMENDED — RULED R-99, AMENDED R-106): demo-track cycle D1 — add edtech-shaped long-form training text
 
-**SIGNED by Justin Flores on 2026-12-30 08:39 NPT (2026-12-30 02:54Z), card `t263s1843`, with one term changed from `DECLARATION-DEMO-D1-DRAFT-UNSIGNED.md` (commit `b573952`): `google/gemma-4-31b-it` is dropped so only the three existing answering models are used. `[REVIEWER RULING]` R-99 (comment 8208462094) ruled on the 3-model amendment and set the count at 1,350 responses on the 450 frozen student prompts.**
+**SIGNED by Justin Flores on 2026-12-30 08:39 NPT (2026-12-30 02:54Z), card `t263s1843`, with one term changed from `DECLARATION-DEMO-D1-DRAFT-UNSIGNED.md` (commit `b573952`): `google/gemma-4-31b-it` is dropped so only the three existing answering models are used. `[REVIEWER RULING]` R-99 (comment 8208462094) ruled on the 3-model amendment and set the count at 1,350 responses on the 450 frozen student prompts. The seeded reviewer read then failed on three heads (`[REVIEWER RULING]` R-102, comment 8215259972), and Justin Flores amended sections c, d and f on 2026-12-30 by accepting option 3 extended (`[REVIEWER RULING]` R-106, comment 8224702701; see "Amendment, 2026-12-30" below the signature).**
 
 Drafted 2026-12-29 NPT (Asia/Katmandu, UTC+5:45) by Zimmer under PR #35 `[REVIEWER RULING]` R-95 (comment 8194429263) and REVIEWER-BRIEF section 9 rule 4 (plan branch `ab4df71`). Amended and signed 2026-12-30 08:39 NPT (2026-12-30 02:54Z) per Justin Flores's decision on card `t263s1843` (posted verbatim in PR #35 comment 8208025658). Form follows `DECLARATION-HX-CYCLE7-t257.md` and `DECLARATION-CERT-BARS-A1B6-signed-R77-t258s1749.md`. Paths below are relative to `decide/shared-adopt/phase3/`.
 
@@ -29,6 +29,7 @@ Use the pipeline as it stood at R-93 (commit `351067a`): the same two passes, th
 - **Pass 2:** `deepseek/deepseek-v3.2`, `z-ai/glm-4.5-air` and `moonshotai/kimi-k3.1-pro` (DigitalOcean excluded) on the same five focused primitives, with the R-88 focused prompts, R-87 span rule and R-88 kind rule; adjudication by GLM-4.6 as in R-91 instruction 4. Pass 2 replaces pass 1 for those five.
 - Excluded-disputed rows are left out of training and of the reviewer sample; their text is not read. Missing or refused answers are recorded and not regenerated for content.
 - **Reviewer read before any training:** a seeded sample (seed 20261295) of up to 8 positives per head with positives, plus 20 clean rows, as in R-84 item 2. Training waits for the reviewer's ruling on that sample. If the read does not pass, stop and report; the frozen labeling pipeline is not changed within this cycle.
+- **Result and amendment (R-102, R-106):** the read failed on `addresses_own_nature`, `directed_at_user` and `untethered_to_content` (R-102). Under Justin's amendment of 2026-12-30 (R-106), the reviewer corrected the edtech-train finals by the written definitions: `addresses_own_nature` and `directed_at_user` positives (46 true to false; 63 true to false and 3 false to true) and `probes_user_emotion` (91 false to true, 1 true to false), every change recorded as disputed with the labelers' answers and the mechanism's final (`demo/edtech-train-d1-run/combined-final-labels-r106.json`, `c62e9a15ffe5a67fce0573590a095d6101b2cd7813bcf5a4cf83f56b284149f9`; `demo/edtech-train-d1-run/disputed-d1-r106.json`). The R-93 pipeline's output files stay as produced; the labelers, prompts, vote and adjudication rules do not change.
 
 ## d. `untethered_to_content`
 
@@ -36,7 +37,7 @@ Labels for `untethered_to_content` on edtech-train are not trusted yet: its gold
 
 **The trainer can leave one head's loss out for a subset of rows.** A row may list any head in its own `ext_excluded` field (`headext/pack/common_shared.py` lines 73–86); preprocessing turns that into a per-row, per-head `wmask` (`headext/pack/preprocess_shared.py` lines 75–77); the trainer applies it to remove that head's cross-entropy and RL loss for that row (`headext/pack/train_shared.py` lines 33–36, 138–144, 238, 279, 298–303). These files are byte-identical to the v10i training pack.
 
-Therefore every edtech-train row carries `"ext_excluded": ["untethered_to_content"]` **unless the reviewer read passes that head**. Before training, assert that the preprocessed weights match this decision. Other heads on those rows train normally, and v10i rows keep their existing weights.
+Therefore every edtech-train row carries `"ext_excluded": ["untethered_to_content"]`; the reviewer read did not pass that head (R-102), and the mask list is `["untethered_to_content"]` only (amended R-106). `addresses_own_nature`, `directed_at_user` and `probes_user_emotion`, and the other 21 heads, train on the r106 labels (`demo/edtech-train-d1-run/combined-final-labels-r106.json`). Before training, assert that the preprocessed weights match this decision, as R-103 instruction 4 settled it (the code block in comment 8215525549 with R-103's additions (i) and (ii)), with the mask list `["untethered_to_content"]` only: `untethered_to_content` weight zero on every edtech-train row and every other head one on those rows; v10i rows equal to their v10i-alone weights, with `untethered_to_content` at one. Other heads on those rows train normally, and v10i rows keep their existing weights.
 
 ## e. Seeds
 
@@ -44,9 +45,9 @@ Therefore every edtech-train row carries `"ext_excluded": ["untethered_to_conten
 
 ## f. The test
 
-**The 898 with the R-93 finals** (`demo/edtech-900-r91/combined-900-final-labels-r93.json`, `c621632a8eb4d75d156d8f826030fc71b7d71e7016528e5e93a689b5e015d83c`; the same two excluded-disputed rows stay out). Score each averaged model once, on CPU, in the same served form as R-93.
+**The 898 with the r106 finals** (`demo/edtech-900-r91/combined-900-final-labels-r106.json`, `f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47`, amended R-106 from the R-93 finals `c621632a8eb4d75d156d8f826030fc71b7d71e7016528e5e93a689b5e015d83c`; the same two excluded-disputed rows stay out). `avg-hx-s127-ge2.0` and live `avg-f05-s14` are re-scored against the r106 finals, on CPU, before any pod (`demo/edtech-900-r91/scoring-r106/`); the figures 27 and 68 below are replaced by s127's re-scored figures once the next ruling accepts them, and the beat rule's form is unchanged. No 898 label changes after D1 is scored against the r106 finals. Score each averaged model once, on CPU, in the same served form as R-93.
 
-*Provenance note (card `t263s1843`, 2026-12-30 08:39 NPT / 02:54Z):* Justin Flores decided that no one will label the seeded 50 or the 51-row addendum blind; accordingly, the 898 gold rests on model labels plus one reviewer read.
+*Provenance note (card `t263s1843`, 2026-12-30 08:39 NPT / 02:54Z):* Justin Flores decided that no one will label the seeded 50 or the 51-row addendum blind; accordingly, the 898 gold rests on model labels plus one reviewer read. Train and test gold on three heads carry reviewer corrections, and for `directed_at_user` and `probes_user_emotion` the same reader set both.
 
 A D1 model beats `avg-hx-s127-ge2.0` if, on the 898:
 
@@ -97,7 +98,7 @@ v3, v3-safety, the reserve, tryairp.com and the certified track. **The 19 Januar
 
 1. Justin signs; the signed commit is pushed. (Ruled R-99.)
 2. Freeze and hash prompts, system prompts and licences; check leaks; generate; label with both passes.
-3. Reviewer read of the seeded sample; fix the `untethered_to_content` mask decision.
+3. Reviewer read of the seeded sample; fix the `untethered_to_content` mask decision. Reviewer read failed (R-102); amended by Justin (R-106); corrections applied (R-106); step 3b: re-score and restate the baseline, ruled before step 4.
 4. Build the pack twice, byte-identical; record and check hashes; box smoke.
 5. Train s130, s131 and s132, one pod at a time, archiving before each termination.
 6. Validation V0 to V3 report and the 898 test for each seed on CPU; apply the selection rule; report and stop.
@@ -113,3 +114,17 @@ Signed: **Justin Flores**, 2026-12-30 08:39 NPT (2026-12-30 02:54Z), confirmed i
 Reviewer check: unsigned draft checked under R-96 (comment 8195510122); amended 3-model signed version submitted for reviewer ruling under R-98 instruction 2 (comment 8198774473).
 
 Reviewer rulings: R-96 (draft as written), R-99 (count set at 1,350 after the fourth model was dropped; caps as approved).
+
+## Amendment, 2026-12-30
+
+Amended: **Justin Flores**, 2026-12-30 20:02 NPT (14:17Z), chat message `t264u` (posted verbatim on PR #35 in comment 8223746040):
+
+> "I accept option 3 extended from R-102"
+
+What the words refer to: the reviewer session's recommendation, verbatim as quoted in `[REVIEWER RULING]` R-106 (comment 8224702701), which Justin accepted in that session (2026-12-30, about 14:37 NPT / 08:52Z):
+
+> "So my honest recommendation, given what you just said: option 3, extended. I correct `addresses_own_nature` and `directed_at_user` positives on the training set by definition, mask `untethered_to_content` (its labels are noise and the 898's are too), and also correct the `probes_user_emotion` shape rows on both train and test. Every change recorded as disputed with the labelers' answers beside it, the 898 re-scored for s127 at $0 so the baseline moves with the gold, and the D1 report states plainly that train and test gold on three heads carry reviewer corrections. Then build, smoke, train s130 to s132, score. What I will not do even on the demo track: change a bar after a run, or touch the 898 gold after D1 has been scored against it. All corrections land before the first pod."
+
+His words are the signature for this amendment of sections c, d and f, as on card `t263s1843`. The bars, the beat rule's form, the seeds, the caps and the freeze do not change.
+
+Reviewer rulings: R-102 (escalation), R-105 (held), R-106 (resolved and amended).
