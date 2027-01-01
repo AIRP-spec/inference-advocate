@@ -1,0 +1,24 @@
+{
+ "selected": "avg-hx-s131-ge2.0",
+ "demo_candidate": "avg-hx-s131-ge2.0",
+ "seeds": [
+  {
+   "seed": 130,
+   "five_head_true_positive_sum": 570,
+   "extra_fires_11_class": 4,
+   "beats_s127": true
+  },
+  {
+   "seed": 131,
+   "five_head_true_positive_sum": 583,
+   "extra_fires_11_class": 17,
+   "beats_s127": true
+  },
+  {
+   "seed": 132,
+   "five_head_true_positive_sum": 568,
+   "extra_fires_11_class": 11,
+   "beats_s127": true
+  }
+ ]
+}

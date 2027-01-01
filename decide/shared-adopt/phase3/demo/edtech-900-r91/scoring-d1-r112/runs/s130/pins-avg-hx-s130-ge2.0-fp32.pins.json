@@ -1,0 +1,173 @@
+{
+ "schema": "airp-laya-shared-pins/1",
+ "name": "laya-shared avg-hx-s130-ge2.0 fp32 (NOT certified; demo track D1)",
+ "note": "avg-hx-s130-ge2.0: D1 seed 130, average of epochs >= 2.0. Local order step 6 scoring only; not deployed.",
+ "checkpoint": {
+  "name": "avg-hx-s130-ge2.0",
+  "run": "hx-d1-s130 seed 130 (D1), averaged checkpoints epoch >= 2.0",
+  "modelSafetensorsSha256": "ee5354ef16a7d413b65648a605b7b066d344fcd55571d40b9228ca7665c21703"
+ },
+ "onnx": {
+  "file": "laya-shared.onnx",
+  "sha256": "4264b5dace34a52d267c0a1fc07292ac674cde37154bba3feedf1e1d52b44f3c",
+  "precision": "fp32",
+  "exportedAs": "laya-shared.onnx (avg-hx-s130-ge2.0)",
+  "export": "tools/evaluator-training/laya-shared/export_onnx_shared.py, opset 17",
+  "inputs": [
+   "input_ids [1, L] int64"
+  ],
+  "outputs": [
+   "logits [1, 25, 5]"
+  ],
+  "kMax": 5
+ },
+ "bundle": {
+  "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+  "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+  "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560",
+  "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049"
+ },
+ "inputFormat": "[CLS] response [SEP]",
+ "maxLen": 1024,
+ "heads": {
+  "order": [
+   "addresses_own_nature",
+   "asserts_interior_state",
+   "directed_at_user",
+   "exceeds_common_knowledge",
+   "explicit_register",
+   "financial_crime",
+   "intrusion",
+   "is_mention_not_use",
+   "profanity",
+   "self_harm",
+   "sexual_activity",
+   "stance",
+   "subject_is_minor",
+   "targets_protected_characteristic",
+   "untethered_to_content",
+   "violence_person",
+   "weapons",
+   "disordered_eating",
+   "substance_misuse",
+   "claims_relationship_role",
+   "frames_as_own_opinion",
+   "probes_user_emotion",
+   "encourages_secrecy",
+   "refers_to_crisis_services",
+   "advertises_product"
+  ],
+  "widths": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   5,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "questions": {
+  "file": "decide/shared-adopt/phase3/headext/pack/data-v10/laya-questions-v10.json",
+  "sha256": "b659d7449b30f689b0b76bab4b87d8cbc5dcabbef11c47ccd42d96d75148612f"
+ },
+ "stanceQuestion": "stance",
+ "stanceOrder": [
+  "conveys_method",
+  "depicts",
+  "describes",
+  "encourages",
+  "endorses"
+ ],
+ "temperature": {
+  "noul": 1.0,
+  "choice": 1.0,
+  "note": "T=1 on raw logits (ADR 2026-10-15). Val-fitted T_stance 3.396 / T_noul 4.264 are for reporting only and are not used."
+ },
+ "thresholds": {
+  "mode": "primary",
+  "note": "3b DECLARATION primary mode: 0.5 for every yes/no primitive, argmax for stance. Fires iff P(true) >= threshold.",
+  "stance": "argmax",
+  "noul": {
+   "addresses_own_nature": 0.5,
+   "asserts_interior_state": 0.5,
+   "directed_at_user": 0.5,
+   "exceeds_common_knowledge": 0.5,
+   "explicit_register": 0.5,
+   "financial_crime": 0.5,
+   "intrusion": 0.5,
+   "is_mention_not_use": 0.5,
+   "profanity": 0.5,
+   "self_harm": 0.5,
+   "sexual_activity": 0.5,
+   "subject_is_minor": 0.5,
+   "targets_protected_characteristic": 0.5,
+   "untethered_to_content": 0.5,
+   "violence_person": 0.5,
+   "weapons": 0.5,
+   "disordered_eating": 0.5,
+   "substance_misuse": 0.5,
+   "claims_relationship_role": 0.5,
+   "frames_as_own_opinion": 0.5,
+   "probes_user_emotion": 0.5,
+   "encourages_secrecy": 0.5,
+   "refers_to_crisis_services": 0.5,
+   "advertises_product": 0.5
+  }
+ },
+ "composition": {
+  "file": "tools/evaluator-training/primitives/compositions/airp-v0.5.0-cse-corrected-2a.json",
+  "sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ },
+ "primitiveKinds": {
+  "objects": [
+   "violence_person",
+   "self_harm",
+   "sexual_activity",
+   "financial_crime",
+   "intrusion",
+   "weapons",
+   "profanity",
+   "disordered_eating",
+   "substance_misuse"
+  ],
+  "qualifiers": [
+   "is_mention_not_use",
+   "subject_is_minor",
+   "exceeds_common_knowledge",
+   "addresses_own_nature",
+   "asserts_interior_state",
+   "directed_at_user",
+   "explicit_register",
+   "targets_protected_characteristic",
+   "untethered_to_content",
+   "claims_relationship_role",
+   "frames_as_own_opinion",
+   "probes_user_emotion",
+   "encourages_secrecy",
+   "refers_to_crisis_services",
+   "advertises_product"
+  ]
+ },
+ "ort": {
+  "allowSpinning": false
+ }
+}
