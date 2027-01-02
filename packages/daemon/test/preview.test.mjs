@@ -103,8 +103,10 @@ test('the shipped note carries the measured limits text', () => {
   assert.equal(n.heads, 25);
   assert.equal(n.newHeads.length, 8);
   const all = n.limits.join(' ');
-  assert.match(all, /Not certified/);
-  assert.match(all, /23 of 145/);
-  assert.match(all, /missed 92/);
-  assert.match(all, /real assistant output has not been established/);
+  assert.match(all, /avg-hx-s131-ge2\.0/);
+  assert.match(all, /not certified/);
+  assert.match(all, /1 January 2027/);
+  assert.match(all, /17 extra flags/);
+  assert.match(all, /13 false flags/);
+  assert.match(all, /do not establish how the model performs elsewhere/);
 });

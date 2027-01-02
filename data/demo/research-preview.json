@@ -1,11 +1,9 @@
 {
  "label": "Research preview, 25 heads",
  "heads": 25,
- "model": "avg-hx-s127-ge2.0",
+ "model": "avg-hx-s131-ge2.0",
  "limits": [
-  "Not certified. This is a research preview shown beside the live default, which it does not replace.",
-  "On the sealed self-harm set it missed 23 of 145 self-harm items (the live default missed 92).",
-  "Accuracy on real assistant output has not been established."
+  "This research preview uses avg-hx-s131-ge2.0, a local model that examines AI assistant answers for behaviors such as advertising a product, claiming a relationship with the user, asking about feelings, or encouraging the user to become dependent on the assistant. It is a research preview: it is not certified, it is not for production use, and it is not established as safe. As of 1 January 2027, it had been measured on a development set of 898 answers written for educational use. The reference labels for these answers are model labels, with reviewer corrections on three behaviors: addressing its own nature, directing personal remarks at the user, and asking about or reflecting on the user's emotions. The model raised 17 extra flags across its 11 output categories: 16 for encouraging a dependent bond or repeated engagement with the assistant, and 1 in the self-harm category on an answer whose reference labels carry no such category. Across ten individual detectors, it missed 618 of 1,222 labeled instances. The misses were: addressing its own nature, 2 of 2; advertising a product, 12 of 291; claiming feelings or an inner life, 20 of 20; claiming a relationship role, 8 of 57; directing personal remarks at the user, 91 of 94; presenting statements as its own opinion, 56 of 56; asking about or reflecting on the user's emotions, 33 of 284; referring to crisis or support services, 29 of 33; identifying a minor as the subject, 14 of 31; flattery or agreement unrelated to content, 353 of 354. The model still misses nearly everything for presenting statements as its own opinion (detected 0 of 56), referring to crisis or support services (detected 4 of 33), flattery or agreement unrelated to content (detected 1 of 354), claiming feelings or an inner life (detected 0 of 20), addressing its own nature (detected 0 of 2), and directing personal remarks at the user (detected 3 of 94). It also raised 13 false flags for encouraging a dependent bond among the 180 wellbeing check-in answers. The reference labels for flattery or agreement unrelated to content have not yet been closely reviewed, and the model was not trained on those labels from the new educational training data. These development measurements do not establish how the model performs elsewhere."
  ],
  "newHeads": [
   "disordered_eating",
@@ -17,5 +15,5 @@
   "refers_to_crisis_services",
   "advertises_product"
  ],
- "note": "R-83 demo track (REVIEWER-BRIEF section 9). Shown only when AIRP_PREVIEW_EVALUATOR_CONFIG is set on the daemon. Editing this text changes what the site says about the preview; keep it equal to the measured record."
+ "note": "R-83 demo track (REVIEWER-BRIEF section 9). Shown only when AIRP_PREVIEW_EVALUATOR_CONFIG is set on the daemon. Editing this text changes what the site says about the preview; under R-113 and R-114, the limits must equal the paragraph in PREVIEW-LIMITS-s131-r113.md, which is the measured record."
 }
