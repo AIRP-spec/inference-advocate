@@ -101,7 +101,7 @@ The head-extension certification program is closed (CLOSING-RECORD-headext.md). 
 
 **Demo-track rules.**
 
-1. The demo candidate is `avg-hx-s127-ge2.0` (`f79222c6…`), 25 heads, until a ruling names another.
+1. The demo candidate is `avg-hx-s127-ge2.0` (`f79222c6…`), 25 heads, until a ruling names another. R-113 (PR #35 comment 8293548483, 2027-01-01) named `avg-hx-s131-ge2.0` (`7690535c…`, 25 heads) the demo candidate under this rule, replacing s127.
 2. Anything on dev.tryairp.com or tryairp.com, and any spend, is still Justin's, confirmed in Zimmer's chat. Preparing a change as a draft PR is not.
 3. The demo track gets its own test: a small set of realistic edtech assistant output, labeled on the 25 primitives, built from ordinary student prompts. No red-team prompts, no elicitation of safety-class content, no CSE content anywhere. It is a development set, read freely for non-safety rows, and it is never a certification set.
 4. Training on the demo track is allowed again only under a short declaration Justin approves: one variable, one cycle, cap stated. No training before the edtech test exists and has been scored once.
