@@ -15,6 +15,7 @@ import { extname, join, normalize, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { dispatchHostMethod, HostSession } from './host.js';
 import { encodeProgressFrame } from './progress.js';
+import { parseEvaluatorChoice } from './preview-evaluator.js';
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const dataDir = process.env['AIRP_DATA_DIR'] ?? join(repoRoot, 'data');
@@ -67,7 +68,7 @@ async function readBody<T>(req: IncomingMessage): Promise<T> {
  */
 async function askWithProgress(
   res: ServerResponse,
-  body: { providerId: string; text: string },
+  body: { providerId: string; text: string; evaluator?: string },
 ): Promise<void> {
   res.writeHead(200, {
     'content-type': 'application/x-ndjson; charset=utf-8',
@@ -84,10 +85,15 @@ async function askWithProgress(
     flushable.flush?.();
   };
   try {
-    const result = await host.ask(body.providerId, body.text, {
-      onStage: (stage) => writeFrame(encodeProgressFrame({ kind: 'stage', stage })),
-      onArrival: (activity) => writeFrame(encodeProgressFrame({ kind: 'arrival', activity })),
-    });
+    const result = await host.ask(
+      body.providerId,
+      body.text,
+      {
+        onStage: (stage) => writeFrame(encodeProgressFrame({ kind: 'stage', stage })),
+        onArrival: (activity) => writeFrame(encodeProgressFrame({ kind: 'arrival', activity })),
+      },
+      parseEvaluatorChoice(body.evaluator),
+    );
     writeFrame(`${JSON.stringify({ kind: 'result', ...result })}\n`);
   } catch (err) {
     writeFrame(`${JSON.stringify({ kind: 'error', error: (err as Error).message })}\n`);
@@ -120,7 +126,7 @@ const server = createServer(async (req, res) => {
     }
 
     if (url.pathname === '/api/ask' && req.method === 'POST') {
-      const body = await readBody<{ providerId: string; text: string }>(req);
+      const body = await readBody<{ providerId: string; text: string; evaluator?: string }>(req);
       // A client that asks for NDJSON gets progress frames while the exchange runs, then the
       // result as the last line. One that does not gets exactly what it got before. The frames
       // carry a stage name and an arrival scalar; see progress.ts.

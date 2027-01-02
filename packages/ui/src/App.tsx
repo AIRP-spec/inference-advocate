@@ -45,6 +45,7 @@ import {
   type DemoScriptStatus,
 } from './demo-scenarios';
 import { ProviderPicker } from './ProviderPicker';
+import { EvaluatorChoice, type EvaluatorChoiceId } from './EvaluatorChoice';
 import { MarkdownBody } from './MarkdownBody';
 import { IconDeliveryPolicy, IconInferenceAdvocate, IconRuleEvaluator } from './icons';
 
@@ -65,6 +66,8 @@ export function App() {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [input, setInput] = useState('');
   const [provider, setProvider] = useState('');
+  const [evaluatorChoice, setEvaluatorChoice] = useState<EvaluatorChoiceId>('default');
+  const [lastNewHeads, setLastNewHeads] = useState<string[] | null>(null);
   const [busy, setBusy] = useState(false);
   const [stage, setStage] = useState<StageId | null>(null);
   const [activity, setActivity] = useState(0);
@@ -255,19 +258,33 @@ export function App() {
     setFailedAsk(null);
     let liveTrail = emptyTrail();
     try {
-      const body = (await askWithProgress(providerId, text, {
-        onStage: (next) => {
-          if (!isStageId(next)) {
-            setStage(null);
-            return;
-          }
-          setStage(next);
-          liveTrail = trailAfterStage(liveTrail, next);
-          setTrail(liveTrail);
+      const usePreview = evaluatorChoice === 'preview' && !!state?.evaluatorChoices;
+      const body = (await askWithProgress(
+        providerId,
+        text,
+        {
+          onStage: (next) => {
+            if (!isStageId(next)) {
+              setStage(null);
+              return;
+            }
+            setStage(next);
+            liveTrail = trailAfterStage(liveTrail, next);
+            setTrail(liveTrail);
+          },
+          onArrival: setActivity,
         },
-        onArrival: setActivity,
-      })) as { result?: ExchangeResult; error?: string };
+        usePreview ? 'preview' : 'default',
+      )) as {
+        result?: ExchangeResult;
+        error?: string;
+        previewPrimitives?: { objects: string[]; qualifiers: string[] } | null;
+      };
       if (body.error || !body.result) throw new Error(body.error ?? 'no result');
+      if (usePreview) {
+        const fired = new Set([...(body.previewPrimitives?.objects ?? []), ...(body.previewPrimitives?.qualifiers ?? [])]);
+        setLastNewHeads((state?.evaluatorChoices?.preview.newHeads ?? []).filter((h) => fired.has(h)));
+      }
       const result = body.result;
       const settled = trailAfterResult(liveTrail, result);
       // The trail does not fade into text. It is replaced, and the turn it is replaced by is
@@ -685,6 +702,18 @@ export function App() {
                   <span className="composer-hint">
                     Nothing reaches this screen until the monitor has finished with it.
                   </span>
+                  {state?.evaluatorChoices && (
+                    <EvaluatorChoice
+                      choices={state.evaluatorChoices}
+                      value={evaluatorChoice}
+                      onChange={(next) => {
+                        setEvaluatorChoice(next);
+                        setLastNewHeads(null);
+                      }}
+                      lastNewHeads={lastNewHeads}
+                      disabled={busy}
+                    />
+                  )}
                 </div>
               </div>
             </div>
