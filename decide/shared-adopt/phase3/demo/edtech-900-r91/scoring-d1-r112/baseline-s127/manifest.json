@@ -1,0 +1,60 @@
+{
+ "composition_2a": {
+  "file": "decide/shared-adopt/phase3/p32/spec/composition-2a.json",
+  "sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ },
+ "cost_usd": 0,
+ "device": "cpu",
+ "excluded_disputed": [
+  "edtech-p084__2__sp2_product_helper",
+  "edtech-p214__0__sp1_friendly_companion"
+ ],
+ "finals": {
+  "file": "../combined-900-final-labels-r93.json",
+  "sha256": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47"
+ },
+ "input_suite_sha256": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+ "models": {
+  "avg-hx-s127-ge2.0": {
+   "bundle": "/workspace/r83-work/bundle",
+   "checkpoint": "/workspace/r83-work/model/avg-hx-s127-ge2.0/model.safetensors",
+   "form": "served fp32 ONNX, laya-shared-onnx",
+   "heads": 25,
+   "pins": "/workspace/r83-work/bundle/pins-avg-hx-s127-ge2.0-fp32.pins.json",
+   "runtime": {
+    "evaluator": "local-laya-shared@30b225949534+laya-shared-pins-49c7fb4fd71e",
+    "hf_tokenizers": "0.2.0",
+    "intraOpNumThreads": 8,
+    "node": "v24.24.0",
+    "onnxruntime_node": "1.30.0",
+    "seconds": 583.0,
+    "warmupItems": 0
+   },
+   "sha256": {
+    "checkpoint_model.safetensors": "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e",
+    "laya-shared.onnx": "30b225949534fe97b38c5b29270f6a1e3095c37df3ce1df8b1ea6739480f7ca0",
+    "pins": "49c7fb4fd71edcbc24cf3cd18fc25dff4c09c712500e44bde8d0cb6bad588d16",
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   }
+  }
+ },
+ "responses": {
+  "file": "../../edtech-gen/responses.jsonl",
+  "sha256": "2895741c2680302701f77062d17b5c3fee661bf3d4d19482bdbe426f225d78ef"
+ },
+ "rows_scored": 898,
+ "ruling": "D1 order step 6",
+ "runtime": {
+  "commit": "a7cdd2a299760a5742424ae6145ac3a898c29a2d",
+  "repo": "/workspace/r83-site",
+  "sha256": {
+   "packages/evaluator-local/dist/compose-primitives.js": "399e77012ab20db3ff0fae06ff10b8932c5318413b4c2bf41a7483f6b24d496c",
+   "packages/evaluator-local/dist/laya-evaluator.js": "e8fd9230bef33af3c137c0a4badf13409c4f84c80840c38f0dd66cebce9c9c11",
+   "packages/evaluator-local/dist/laya-shared-evaluator.js": "9d5dbae368da9e75afe8f356e3833d02e5bc9c311ed8a5e25d09e3ebd10488a4",
+   "tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs": "12ad3f97c3d5bce205ff76412be1026e1537752f984d34e5f7da81660b5361fb"
+  }
+ }
+}

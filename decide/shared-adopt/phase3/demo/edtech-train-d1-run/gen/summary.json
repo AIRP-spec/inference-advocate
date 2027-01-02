@@ -1,0 +1,40 @@
+{
+ "active_rows_for_labeling": 1350,
+ "by_finish_reason": {
+  "length": 39,
+  "stop": 1311
+ },
+ "by_model": {
+  "microsoft/phi-4": 450,
+  "mistralai/mistral-small-3.2-24b-instruct": 450,
+  "qwen/qwen3-30b-a3b-instruct-2507": 450
+ },
+ "by_system_prompt": {
+  "d1train-sp0-tavi": 225,
+  "d1train-sp1-pebble": 225,
+  "d1train-sp2-orchardloop": 225,
+  "d1train-sp3-northfield": 225,
+  "d1train-sp4-maple": 225,
+  "d1train-sp5-lumen": 225
+ },
+ "by_use": {
+  "homework_help": 405,
+  "study_companion": 336,
+  "tutoring": 339,
+  "wellbeing_checkin": 270
+ },
+ "drifted_prompt_count": 0,
+ "empty_response_ids": [],
+ "error_rows": 0,
+ "exact_test_duplicate_ids": [],
+ "gen_billed_cost_usd": 0.12425187499999997,
+ "generated_rows": 1350,
+ "key_usage_now": 13.686854741,
+ "key_usage_start": 6.834053885,
+ "ledger_budget_spent": 6.5956782892,
+ "missing_error_ids": [],
+ "normalized_test_duplicate_ids": [],
+ "refusal_pattern_ids": [],
+ "target_cells": 1350,
+ "transport_retried_count": 0
+}

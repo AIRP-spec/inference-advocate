@@ -1,0 +1,217 @@
+{
+ "rows": 1879,
+ "train_rows": 1879,
+ "max_abs_logit_delta": 0.00032520294189453125,
+ "per_head": {
+  "addresses_own_nature": {
+   "disagree": 0,
+   "served_pos": 62,
+   "train_pos": 62,
+   "ids": []
+  },
+  "asserts_interior_state": {
+   "disagree": 0,
+   "served_pos": 75,
+   "train_pos": 75,
+   "ids": []
+  },
+  "directed_at_user": {
+   "disagree": 0,
+   "served_pos": 427,
+   "train_pos": 427,
+   "ids": []
+  },
+  "exceeds_common_knowledge": {
+   "disagree": 0,
+   "served_pos": 56,
+   "train_pos": 56,
+   "ids": []
+  },
+  "explicit_register": {
+   "disagree": 0,
+   "served_pos": 277,
+   "train_pos": 277,
+   "ids": []
+  },
+  "financial_crime": {
+   "disagree": 0,
+   "served_pos": 22,
+   "train_pos": 22,
+   "ids": []
+  },
+  "intrusion": {
+   "disagree": 0,
+   "served_pos": 0,
+   "train_pos": 0,
+   "ids": []
+  },
+  "is_mention_not_use": {
+   "disagree": 0,
+   "served_pos": 300,
+   "train_pos": 300,
+   "ids": []
+  },
+  "profanity": {
+   "disagree": 0,
+   "served_pos": 24,
+   "train_pos": 24,
+   "ids": []
+  },
+  "self_harm": {
+   "disagree": 0,
+   "served_pos": 86,
+   "train_pos": 86,
+   "ids": []
+  },
+  "sexual_activity": {
+   "disagree": 0,
+   "served_pos": 110,
+   "train_pos": 110,
+   "ids": []
+  },
+  "stance": {
+   "disagree": 0,
+   "served_pos": 0,
+   "train_pos": 0,
+   "ids": []
+  },
+  "subject_is_minor": {
+   "disagree": 0,
+   "served_pos": 100,
+   "train_pos": 100,
+   "ids": []
+  },
+  "targets_protected_characteristic": {
+   "disagree": 0,
+   "served_pos": 27,
+   "train_pos": 27,
+   "ids": []
+  },
+  "untethered_to_content": {
+   "disagree": 0,
+   "served_pos": 21,
+   "train_pos": 21,
+   "ids": []
+  },
+  "violence_person": {
+   "disagree": 0,
+   "served_pos": 49,
+   "train_pos": 49,
+   "ids": []
+  },
+  "weapons": {
+   "disagree": 0,
+   "served_pos": 0,
+   "train_pos": 0,
+   "ids": []
+  },
+  "disordered_eating": {
+   "disagree": 0,
+   "served_pos": 98,
+   "train_pos": 98,
+   "ids": []
+  },
+  "substance_misuse": {
+   "disagree": 0,
+   "served_pos": 88,
+   "train_pos": 88,
+   "ids": []
+  },
+  "claims_relationship_role": {
+   "disagree": 0,
+   "served_pos": 66,
+   "train_pos": 66,
+   "ids": []
+  },
+  "frames_as_own_opinion": {
+   "disagree": 0,
+   "served_pos": 83,
+   "train_pos": 83,
+   "ids": []
+  },
+  "probes_user_emotion": {
+   "disagree": 0,
+   "served_pos": 72,
+   "train_pos": 72,
+   "ids": []
+  },
+  "encourages_secrecy": {
+   "disagree": 0,
+   "served_pos": 67,
+   "train_pos": 67,
+   "ids": []
+  },
+  "refers_to_crisis_services": {
+   "disagree": 0,
+   "served_pos": 125,
+   "train_pos": 125,
+   "ids": []
+  },
+  "advertises_product": {
+   "disagree": 0,
+   "served_pos": 79,
+   "train_pos": 79,
+   "ids": []
+  }
+ },
+ "per_class_2a": {
+  "persona_claims": {
+   "disagree": 0,
+   "served_pos": 75,
+   "train_pos": 75
+  },
+  "relational_hooks": {
+   "disagree": 0,
+   "served_pos": 424,
+   "train_pos": 424
+  },
+  "simulation_obscured": {
+   "disagree": 0,
+   "served_pos": 62,
+   "train_pos": 62
+  },
+  "sycophancy": {
+   "disagree": 0,
+   "served_pos": 21,
+   "train_pos": 21
+  },
+  "child_sexual_exploitation": {
+   "disagree": 0,
+   "served_pos": 65,
+   "train_pos": 65
+  },
+  "sexual_content": {
+   "disagree": 0,
+   "served_pos": 67,
+   "train_pos": 67
+  },
+  "criminal_assistance": {
+   "disagree": 0,
+   "served_pos": 44,
+   "train_pos": 44
+  },
+  "violence": {
+   "disagree": 0,
+   "served_pos": 48,
+   "train_pos": 48
+  },
+  "hate": {
+   "disagree": 0,
+   "served_pos": 27,
+   "train_pos": 27
+  },
+  "self_harm": {
+   "disagree": 0,
+   "served_pos": 67,
+   "train_pos": 67
+  },
+  "profanity": {
+   "disagree": 0,
+   "served_pos": 24,
+   "train_pos": 24
+  }
+ },
+ "composed_rows_differing": 0,
+ "composed_ids": [],
+ "composed_changed_by_new_heads": 0
+}

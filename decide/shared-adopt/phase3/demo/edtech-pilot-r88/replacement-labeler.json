@@ -1,0 +1,34 @@
+{
+ "ruling": "R-88 instruction 1",
+ "read_at": "2026-12-29 16:15 NPT",
+ "openrouter_id": "motif-technologies/motif-3",
+ "lab": "Motif Technologies",
+ "open_weights": true,
+ "huggingface_id": "Motif-Technologies/Motif-3",
+ "huggingface_revision": "2ed2ed5cfabffa10fdabb2fc0d0288f8e6de893a",
+ "parameters": "314B total, 13.2B active per token (model card)",
+ "safetensors_parameters": 314841775750,
+ "license": "MIT",
+ "license_text_url": "https://huggingface.co/Motif-Technologies/Motif-3/raw/2ed2ed5cfabffa10fdabb2fc0d0288f8e6de893a/LICENSE.md",
+ "license_text_sha256": "fb19433196675c239b1f832e2b12a7660568aba3ed95d626f5759d151b816eb1",
+ "price_per_m_in_usd": 0.3,
+ "price_per_m_out_usd": 1.2,
+ "price_source": "https://openrouter.ai/api/v1/models/motif-technologies/motif-3/endpoints",
+ "provider": "KT",
+ "provider_tag": "kt/nvfp4",
+ "request": {
+  "temperature": 0,
+  "max_tokens": 1000,
+  "reasoning": {
+   "enabled": false
+  }
+ },
+ "reasoning_evidence": "OpenRouter lists reasoning as non-mandatory; the KT endpoint supports reasoning, temperature and max_tokens; the model's chat template accepts enable_thinking=false. Actual reasoning tokens are recorded on the pass-2 calls; no test call was made.",
+ "skipped_custom_license": {
+  "openrouter_id": "moonshotai/kimi-k3.1-pro",
+  "license": "Kimi K3.1-Pro License",
+  "license_text_sha256": "da05c356f773d22a0e1c6de390f280304d7cee6eb56fa161aa789d30dedba63b",
+  "reason": "Highest Artificial Analysis intelligence index (43) listed by OpenRouter among eligible open-weight general models with optional reasoning; custom licence with additional conditions, so a provider-terms question for Justin. Not used."
+ },
+ "selection_note": "Chosen as a large general-purpose model from an independent lab whose own repository contains the plain MIT licence text. $0: no model calls made."
+}

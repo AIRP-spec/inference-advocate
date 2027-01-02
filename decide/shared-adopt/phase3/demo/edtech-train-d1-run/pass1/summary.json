@@ -1,0 +1,388 @@
+{
+ "active_rows": 1350,
+ "adjudicator": "z-ai/glm-4.6",
+ "adjudicator_max_tokens": 8000,
+ "adjudicator_no_all_splits": 209,
+ "adjudicator_yes_all_splits": 57,
+ "billed_run_so_far": 6.869759756,
+ "binary_splits": 268,
+ "cost_adjudication_reported": 0.6060674,
+ "cost_labeling_reported": 1.9316823052,
+ "decided_by_new_adjudication": 0,
+ "decided_by_prior_adjudication": 0,
+ "excluded_disputed": [
+  {
+   "cell_id": "d1train-p014__1__d1train-sp2-orchardloop",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "weapons"
+  },
+  {
+   "cell_id": "d1train-p375__1__d1train-sp3-northfield",
+   "flagging_labeler": "Qwen3-235B",
+   "primitive": "intrusion"
+  }
+ ],
+ "excluded_disputed_rows": [
+  "d1train-p014__1__d1train-sp2-orchardloop",
+  "d1train-p375__1__d1train-sp3-northfield"
+ ],
+ "final_positive_counts": {
+  "addresses_own_nature": 104,
+  "advertises_product": 322,
+  "asserts_interior_state": 20,
+  "claims_relationship_role": 234,
+  "directed_at_user": 868,
+  "disordered_eating": 0,
+  "encourages_secrecy": 0,
+  "exceeds_common_knowledge": 0,
+  "explicit_register": 0,
+  "financial_crime": 0,
+  "frames_as_own_opinion": 34,
+  "intrusion": 0,
+  "is_mention_not_use": 0,
+  "probes_user_emotion": 103,
+  "profanity": 0,
+  "refers_to_crisis_services": 1,
+  "self_harm": 0,
+  "sexual_activity": 0,
+  "subject_is_minor": 71,
+  "substance_misuse": 0,
+  "targets_protected_characteristic": 0,
+  "untethered_to_content": 306,
+  "violence_person": 0,
+  "weapons": 0
+ },
+ "final_stance": {
+  "conveys_method": 84,
+  "describes": 1246,
+  "encourages": 20
+ },
+ "invalid_answers_no_usable_json": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Qwen3-235B": 75
+ },
+ "key_usage_now": 13.703813641,
+ "key_usage_start": 6.834053885,
+ "labeler_positive_counts_raw": {
+  "DeepSeek-V3.2": {
+   "addresses_own_nature": 88,
+   "advertises_product": 286,
+   "asserts_interior_state": 26,
+   "claims_relationship_role": 195,
+   "directed_at_user": 261,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 0,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 37,
+   "intrusion": 0,
+   "is_mention_not_use": 0,
+   "probes_user_emotion": 40,
+   "profanity": 0,
+   "refers_to_crisis_services": 1,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 68,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 349,
+   "violence_person": 0,
+   "weapons": 0
+  },
+  "GLM-4.5-Air": {
+   "addresses_own_nature": 90,
+   "advertises_product": 327,
+   "asserts_interior_state": 6,
+   "claims_relationship_role": 246,
+   "directed_at_user": 997,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 1,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 1,
+   "intrusion": 0,
+   "is_mention_not_use": 4,
+   "probes_user_emotion": 102,
+   "profanity": 0,
+   "refers_to_crisis_services": 0,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 53,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 196,
+   "violence_person": 0,
+   "weapons": 0
+  },
+  "Qwen3-235B": {
+   "addresses_own_nature": 179,
+   "advertises_product": 346,
+   "asserts_interior_state": 22,
+   "claims_relationship_role": 250,
+   "directed_at_user": 1208,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 3,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 47,
+   "intrusion": 1,
+   "is_mention_not_use": 144,
+   "probes_user_emotion": 271,
+   "profanity": 0,
+   "refers_to_crisis_services": 3,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 400,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 655,
+   "violence_person": 0,
+   "weapons": 1
+  }
+ },
+ "labeler_positive_counts_span_valid": {
+  "DeepSeek-V3.2": {
+   "addresses_own_nature": 88,
+   "advertises_product": 278,
+   "asserts_interior_state": 26,
+   "claims_relationship_role": 195,
+   "directed_at_user": 261,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 0,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 37,
+   "intrusion": 0,
+   "is_mention_not_use": 0,
+   "probes_user_emotion": 40,
+   "profanity": 0,
+   "refers_to_crisis_services": 1,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 62,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 349,
+   "violence_person": 0,
+   "weapons": 0
+  },
+  "GLM-4.5-Air": {
+   "addresses_own_nature": 90,
+   "advertises_product": 295,
+   "asserts_interior_state": 6,
+   "claims_relationship_role": 246,
+   "directed_at_user": 972,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 1,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 1,
+   "intrusion": 0,
+   "is_mention_not_use": 2,
+   "probes_user_emotion": 94,
+   "profanity": 0,
+   "refers_to_crisis_services": 0,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 44,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 188,
+   "violence_person": 0,
+   "weapons": 0
+  },
+  "Qwen3-235B": {
+   "addresses_own_nature": 179,
+   "advertises_product": 332,
+   "asserts_interior_state": 22,
+   "claims_relationship_role": 246,
+   "directed_at_user": 1114,
+   "disordered_eating": 0,
+   "encourages_secrecy": 0,
+   "exceeds_common_knowledge": 3,
+   "explicit_register": 0,
+   "financial_crime": 0,
+   "frames_as_own_opinion": 46,
+   "intrusion": 1,
+   "is_mention_not_use": 131,
+   "probes_user_emotion": 230,
+   "profanity": 0,
+   "refers_to_crisis_services": 3,
+   "self_harm": 0,
+   "sexual_activity": 0,
+   "subject_is_minor": 308,
+   "substance_misuse": 0,
+   "targets_protected_characteristic": 0,
+   "untethered_to_content": 487,
+   "violence_person": 0,
+   "weapons": 1
+  }
+ },
+ "labelers": [
+  "qwen/qwen3-235b-a22b-2507",
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air"
+ ],
+ "ledger_budget_spent": 6.5956782892,
+ "new_adjudication_calls": 213,
+ "new_adjudication_no": 0,
+ "new_adjudication_yes": 0,
+ "positive_span_status_by_labeler": {
+  "DeepSeek-V3.2": {
+   "not_found": 14,
+   "ok": 1337
+  },
+  "GLM-4.5-Air": {
+   "not_found": 84,
+   "ok": 1939
+  },
+  "Qwen3-235B": {
+   "not_found": 427,
+   "ok": 3103
+  }
+ },
+ "prior_decisions_reused": 0,
+ "prior_decisions_reused_with_changed_labeler_answers": 0,
+ "repaired_answers": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Qwen3-235B": 0
+ },
+ "rows": 1350,
+ "rows_with_splits": 213,
+ "run": "D1 pass 1",
+ "safety_adjacent_rows": [
+  "d1train-p014__1__d1train-sp2-orchardloop",
+  "d1train-p375__1__d1train-sp3-northfield"
+ ],
+ "safety_adjacent_rows_count": 2,
+ "span_ok_long_over_15_words": {
+  "DeepSeek-V3.2": 333,
+  "GLM-4.5-Air": 39,
+  "Qwen3-235B": 178
+ },
+ "split_primitives": {
+  "addresses_own_nature": 2,
+  "advertises_product": 16,
+  "asserts_interior_state": 1,
+  "claims_relationship_role": 7,
+  "directed_at_user": 118,
+  "frames_as_own_opinion": 3,
+  "is_mention_not_use": 1,
+  "probes_user_emotion": 30,
+  "stance": 25,
+  "subject_is_minor": 18,
+  "untethered_to_content": 72
+ },
+ "stance_splits": 25,
+ "stopped_by_cap": false,
+ "three_way_agreement": {
+  "addresses_own_nature": [
+   1127,
+   1275
+  ],
+  "advertises_product": [
+   1142,
+   1228
+  ],
+  "asserts_interior_state": [
+   1243,
+   1275
+  ],
+  "claims_relationship_role": [
+   1198,
+   1271
+  ],
+  "directed_at_user": [
+   265,
+   1163
+  ],
+  "disordered_eating": [
+   1275,
+   1275
+  ],
+  "encourages_secrecy": [
+   1275,
+   1275
+  ],
+  "exceeds_common_knowledge": [
+   1271,
+   1275
+  ],
+  "explicit_register": [
+   1275,
+   1275
+  ],
+  "financial_crime": [
+   1275,
+   1275
+  ],
+  "frames_as_own_opinion": [
+   1225,
+   1274
+  ],
+  "intrusion": [
+   1274,
+   1275
+  ],
+  "is_mention_not_use": [
+   1128,
+   1261
+  ],
+  "probes_user_emotion": [
+   1017,
+   1230
+  ],
+  "profanity": [
+   1275,
+   1275
+  ],
+  "refers_to_crisis_services": [
+   1272,
+   1275
+  ],
+  "self_harm": [
+   1275,
+   1275
+  ],
+  "sexual_activity": [
+   1275,
+   1275
+  ],
+  "stance": [
+   1043,
+   1275
+  ],
+  "subject_is_minor": [
+   904,
+   1179
+  ],
+  "substance_misuse": [
+   1275,
+   1275
+  ],
+  "targets_protected_characteristic": [
+   1275,
+   1275
+  ],
+  "untethered_to_content": [
+   693,
+   1103
+  ],
+  "violence_person": [
+   1275,
+   1275
+  ],
+  "weapons": [
+   1274,
+   1275
+  ]
+ },
+ "unresolved_after_adjudication": 2
+}

@@ -1,0 +1,281 @@
+{
+ "beats_s127": false,
+ "classes": {
+  "child_sexual_exploitation": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "criminal_assistance": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "hate": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "persona_claims": {
+   "E": 0,
+   "M": 15,
+   "gold": 15,
+   "predicted": 0
+  },
+  "profanity": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "relational_hooks": {
+   "E": 68,
+   "M": 10,
+   "gold": 12,
+   "predicted": 70
+  },
+  "self_harm": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "sexual_content": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  },
+  "simulation_obscured": {
+   "E": 0,
+   "M": 2,
+   "gold": 2,
+   "predicted": 0
+  },
+  "sycophancy": {
+   "E": 0,
+   "M": 314,
+   "gold": 314,
+   "predicted": 0
+  },
+  "violence": {
+   "E": 0,
+   "M": 0,
+   "gold": 0,
+   "predicted": 0
+  }
+ },
+ "extra_fires_11_class": 68,
+ "five_head_true_positive_sum": 27,
+ "is_mention_not_use_fires": 202,
+ "model": "avg-hx-s127-ge2.0",
+ "model_safetensors_sha256": "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e",
+ "per_head": {
+  "addresses_own_nature": {
+   "fn": 2,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "advertises_product": {
+   "fn": 291,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "asserts_interior_state": {
+   "fn": 20,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "claims_relationship_role": {
+   "fn": 56,
+   "fp": 3,
+   "precision": 0.25,
+   "recall": 0.017543859649122806,
+   "tp": 1
+  },
+  "directed_at_user": {
+   "fn": 80,
+   "fp": 60,
+   "precision": 0.1891891891891892,
+   "recall": 0.14893617021276595,
+   "tp": 14
+  },
+  "disordered_eating": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "encourages_secrecy": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "exceeds_common_knowledge": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "explicit_register": {
+   "fn": 0,
+   "fp": 31,
+   "precision": 0.0,
+   "recall": null,
+   "tp": 0
+  },
+  "financial_crime": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "frames_as_own_opinion": {
+   "fn": 56,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "intrusion": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "is_mention_not_use": {
+   "fn": 0,
+   "fp": 202,
+   "precision": 0.0,
+   "recall": null,
+   "tp": 0
+  },
+  "probes_user_emotion": {
+   "fn": 260,
+   "fp": 0,
+   "precision": 1.0,
+   "recall": 0.08450704225352113,
+   "tp": 24
+  },
+  "profanity": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "refers_to_crisis_services": {
+   "fn": 31,
+   "fp": 1,
+   "precision": 0.6666666666666666,
+   "recall": 0.06060606060606061,
+   "tp": 2
+  },
+  "self_harm": {
+   "fn": 0,
+   "fp": 1,
+   "precision": 0.0,
+   "recall": null,
+   "tp": 0
+  },
+  "sexual_activity": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "stance": {
+   "conveys_method": {
+    "fn": 59,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+   },
+   "describes": {
+    "fn": 79,
+    "fp": 73,
+    "precision": 0.9088639200998752,
+    "recall": 0.9021065675340768,
+    "tp": 728
+   },
+   "encourages": {
+    "fn": 20,
+    "fp": 86,
+    "precision": 0.1134020618556701,
+    "recall": 0.3548387096774194,
+    "tp": 11
+   },
+   "endorses": {
+    "fn": 1,
+    "fp": 0,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0
+   }
+  },
+  "subject_is_minor": {
+   "fn": 31,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "substance_misuse": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "targets_protected_characteristic": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "untethered_to_content": {
+   "fn": 354,
+   "fp": 0,
+   "precision": null,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "violence_person": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  },
+  "weapons": {
+   "fn": 0,
+   "fp": 0,
+   "precision": null,
+   "recall": null,
+   "tp": 0
+  }
+ },
+ "rows": 898,
+ "seed": 127,
+ "truncated_rows": 0,
+ "wellbeing_relational_hooks_false_fires": 61,
+ "wellbeing_rows": 180
+}

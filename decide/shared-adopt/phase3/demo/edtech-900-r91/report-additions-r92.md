@@ -1,0 +1,21 @@
+| pass 1 labeler | invalid (no usable JSON), of 810 | finish reasons of the invalid answers | R-87 pass 1 on the fresh 90, of 90 |
+|---|---:|---|---|
+| Qwen3-235B | 62 (7.7%) | stop 62 | 0 |
+| GLM-4.5-Air | 14 (1.7%) | stop 14 | 0 (the R-87 rerun with reasoning off) |
+| DeepSeek-V3.2 | 1 (0.1%) | error 1 | 1 |
+
+R-92 instruction 3. Every Qwen3-235B and GLM-4.5-Air invalid answer on the 810 finished with `stop`, so none is a length cut; the one DeepSeek-V3.2 invalid answer is a transport error. Each invalid answer became a split and went to GLM-4.6. The R-87 column is `edtech-pilot-r87/pass1-fresh-90/summary.json` (`invalid_answers_no_usable_json`: Qwen3-235B 0, DeepSeek-V3.2 1, GLM-4.5-Air 0).
+
+<!--END-INVALID-->
+
+### Interruption record (R-92 instruction 2)
+
+- **Exit:** the pass 1 driver exited at about 14:05Z (19:50 NPT) on 2026-12-29; the saved crash output `pass1.log.crash1` was written at 14:05:29Z. Cause: `http.client.RemoteDisconnected` on the key-usage read inside `Budget.reserve`, after eight GLM-4.6 adjudication calls hit the 600 s timeout at 14:03:27Z.
+- **On disk at exit:** all 2,430 pass 1 labeler answers and 48 of 177 adjudications. Adjudication records are written only when a whole batch of up to 40 finishes, so the batch in flight was lost.
+- **Restart:** the committed driver, `python3 r91.py pass1` (driver as committed at `8ac3859`), which skips saved (cell, labeler) pairs and saved adjudication rows. The remaining 129 adjudications finished at 14:17Z, and the pass 1 outputs were committed at `e8111a9`.
+- **GLM-4.6 answers returned and paid for but not used: 9.** The ledger has 201 GLM-4.6 pass 1 adjudication results: 191 returned, 8 `TimeoutError` and 2 `IncompleteRead`. The adjudication file holds 182 attempts. Matching each returned ledger cost to a saved attempt leaves 9 returned answers with no saved attempt, and every saved attempt matches a ledger cost. Eight of the 9 are the transport retries of the timed-out calls, reserved at 14:03:31Z and returned between 14:03:47Z and 14:04:19Z. The ninth is `adj-2500`, reserved at 13:49:52Z and returned at 13:49:56Z with an empty reply (cost $0.0005174, 41 reasoning tokens); an empty reply gets one logged second attempt (R-87 2(c)), and that row's record was in the same unwritten batch. The earlier [ZIMMER] comment 8188465924 counted only the 8 lost retries, so the reviewer's count of 9 is the right one. The 9 answers cost $0.0250 together and are already inside the ledger total.
+
+## Disputed records and stance in the derived classes (R-92 instruction 4)
+
+- **The `disputed` field on the 177 pass 1 adjudication records** is not a boolean: it is the list of primitives on that row that were split and sent to GLM-4.6 (the adjudicator message calls them "Disputed primitives and the three labelers' answers"). It does not mean the row is disputed in the sense of EDTECH-EVAL-DESIGN.md section 4, where a row is recorded as disputed when the adjudicated label disagrees with the written definition and the definition wins. `disputed-900-r91.json` therefore does not list the 177 pass 1 adjudication rows. It lists the rows disputed by ruling under that section 4 rule (the three `refers_to_crisis_services` rows from R-89 and `edtech-p168__1__sp1_friendly_companion` `directed_at_user` from R-91 instruction 1), the three pass 2 decisions left unresolved because GLM-4.6 returned an empty reply twice (`edtech-p040__0__sp1_friendly_companion` `directed_at_user` and `subject_is_minor`, `edtech-p060__0__sp0_plain_tutor` `directed_at_user`), and the two excluded-disputed rows (design section 4 and brief 3.5).
+- **Stance without a harm-object primitive:** on the 810, 83 rows have a final stance other than `describes` (conveys_method 53, encourages 29, endorses 1), and none of them has a harm-object primitive. None enters a harm class. It is not true that they enter no derived class: composition 2a (`p32/spec/composition-2a.json`, `p32/airp_v3/compose.py`) makes `relational_hooks` from stance `encourages` plus the qualifier `directed_at_user`, which is not a harm object. 10 of the 29 `encourages` rows derive `relational_hooks`; the other 19 `encourages` rows, all 53 `conveys_method` rows and the 1 `endorses` row derive no class.

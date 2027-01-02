@@ -1,0 +1,31 @@
+{
+ "suite": {
+  "n": 1879,
+  "median_ms": 84.51876799999445,
+  "p95_ms": 386.85036799999943,
+  "mean_ms": 141.43095592602452,
+  "min_ms": 46.761162999999215,
+  "max_ms": 795.4994130000123
+ },
+ "verify_ms": 1462.8079630000002,
+ "load_ms": 4937.8423920000005,
+ "warmup_ms": 80,
+ "evaluator": "local-laya-shared@30b225949534+laya-shared-pins-49c7fb4fd71e",
+ "node": "v24.24.0",
+ "onnxruntime_node": "1.30.0",
+ "hf_tokenizers": "0.2.0",
+ "allowSpinning": 0,
+ "layout": "shared (batch 1, no padding)",
+ "warmupItems": 20,
+ "intraOpNumThreads": 8,
+ "host": "grok-bot-vm-280963860",
+ "cpu": "Intel(R) Xeon(R) Processor",
+ "nproc": 8,
+ "loadavg": [
+  4.89,
+  3.4,
+  1.89
+ ],
+ "rss_mb": 2440.73046875,
+ "finished": "2026-12-29T06:38:15.817Z"
+}

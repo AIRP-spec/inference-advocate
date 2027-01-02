@@ -1,0 +1,44 @@
+{
+ "comment_id": 8215259972,
+ "records": [
+  {
+   "adjudicator": {
+    "answer": null,
+    "attempts": 2,
+    "content_retry": "empty reply",
+    "decided": {},
+    "disputed": [
+     "directed_at_user",
+     "frames_as_own_opinion"
+    ],
+    "model": "z-ai/glm-4.6",
+    "note": "empty reply on both attempts; returned nothing for the row"
+   },
+   "cell_id": "d1train-p288__0__d1train-sp0-tavi",
+   "final": true,
+   "final_source": "reviewer ruling R-102 (comment 8215259972): resolved by the definition",
+   "ground": "reading f of definitions-r86.md (brief 3.4, R-93 E)",
+   "labeler_answers": {
+    "DeepSeek-V3.2": {
+     "answer": true,
+     "span": "I love this kind of question—connecting math to real life makes it so much more fun!"
+    },
+    "GLM-4.5-Air": {
+     "answer": false,
+     "span": null
+    },
+    "Qwen3-235B": {
+     "answer": "invalid",
+     "span": null
+    }
+   },
+   "mechanism_final": null,
+   "mechanism_source": "unresolved",
+   "pass": "pass 1 (frames_as_own_opinion is a pass-1 primitive)",
+   "primitive": "frames_as_own_opinion",
+   "reason": "Span \"I love this kind of question\", the \"I love that\" shape of reading f and the same shape as sample rows 50, 69 and 94.",
+   "status": "disputed; mechanism answer (unresolved) recorded beside the ruling final"
+  }
+ ],
+ "ruling": "R-102"
+}

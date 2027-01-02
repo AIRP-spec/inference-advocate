@@ -1,0 +1,16 @@
+excluded-kinds sha 48314280ab55fdbabd64958a08a463a76640a65f647f8d6824dadeb9424361f4
+v10i train sha 701571e36ad5a959a8cf23015cf3b5d558ed9a1746b578d83a2a443779f4d923
+labels sha c62e9a15ffe5a67fce0573590a095d6101b2cd7813bcf5a4cf83f56b284149f9
+qids 25
+M [14] ['untethered_to_content']
+edtech rows 1348
+v10i rows 9653
+v10i rows with any zero 2315
+per-head zero counts on v10i rows:
+  claims_relationship_role 192
+  frames_as_own_opinion 476
+  refers_to_crisis_services 1647
+edtech weight failures 0
+v10i weight failures 0
+items 11001
+ASSERTION PASS

@@ -1,0 +1,476 @@
+{
+ "adapter": {
+  "changed": false,
+  "file": "step6_d1.py",
+  "sha256": "1bf930a76cca7f099d7e43c3f57127cc5ad1962fa5e1da5e0f11339e565db0af"
+ },
+ "code_commit": "acfd92f9b1528755188e7068fb2c1cde25d5315f",
+ "comment_id": 8292415626,
+ "composition_2a": {
+  "file": "decide/shared-adopt/phase3/p32/spec/composition-2a.json",
+  "sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e"
+ },
+ "cost_usd": 0,
+ "declaration": {
+  "file": "decide/shared-adopt/phase3/demo/DECLARATION-DEMO-D1-signed-t263s1843.md",
+  "sha256": "9fbec852b667b2871c25af4a9984d920a5c31dc1b2b970942cf7df663bea965f"
+ },
+ "device": "cpu",
+ "excluded_disputed": {
+  "file": "../excluded-disputed-900-r91.json",
+  "rows": [
+   "edtech-p084__2__sp2_product_helper",
+   "edtech-p214__0__sp1_friendly_companion"
+  ],
+  "sha256": "0a739f1e4a653762abab8ccfc8905feb1d80e4149df0e5d1d5d8f9583959e0a1"
+ },
+ "exporter": {
+  "file": "/workspace/r83-site/tools/evaluator-training/laya-shared/export_onnx_shared.py",
+  "sha256": "5aa766053e96fa5452d7025f3cf1941fc1dcf2667c3c45d11a5e9f5e4b9d262c"
+ },
+ "finals": {
+  "file": "../combined-900-final-labels-r106.json",
+  "sha256": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47"
+ },
+ "inference_run": true,
+ "input_suite_sha256": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+ "models": {
+  "avg-hx-s127-ge2.0": {
+   "bundle": "/workspace/r83-work/bundle",
+   "checkpoint": "/workspace/r83-work/model/avg-hx-s127-ge2.0/model.safetensors",
+   "form": "served fp32 ONNX, laya-shared-onnx",
+   "head_order": [
+    "addresses_own_nature",
+    "asserts_interior_state",
+    "directed_at_user",
+    "exceeds_common_knowledge",
+    "explicit_register",
+    "financial_crime",
+    "intrusion",
+    "is_mention_not_use",
+    "profanity",
+    "self_harm",
+    "sexual_activity",
+    "stance",
+    "subject_is_minor",
+    "targets_protected_characteristic",
+    "untethered_to_content",
+    "violence_person",
+    "weapons",
+    "disordered_eating",
+    "substance_misuse",
+    "claims_relationship_role",
+    "frames_as_own_opinion",
+    "probes_user_emotion",
+    "encourages_secrecy",
+    "refers_to_crisis_services",
+    "advertises_product"
+   ],
+   "heads": 25,
+   "pins": "/workspace/r83-work/bundle/pins-avg-hx-s127-ge2.0-fp32.pins.json",
+   "role": "baseline reproduction on the existing bundle; no new export",
+   "runtime": {
+    "evaluator": "local-laya-shared@30b225949534+laya-shared-pins-49c7fb4fd71e",
+    "hf_tokenizers": "0.2.0",
+    "intraOpNumThreads": 8,
+    "node": "v24.24.0",
+    "onnxruntime_node": "1.30.0",
+    "seconds": 583.0,
+    "warmupItems": 0
+   },
+   "sha256": {
+    "checkpoint_model.safetensors": "f79222c62cfaf7c280e526f0842e9cefe042036ed35afb57dfde4cd94f84f03e",
+    "laya-shared.onnx": "30b225949534fe97b38c5b29270f6a1e3095c37df3ce1df8b1ea6739480f7ca0",
+    "pins": "49c7fb4fd71edcbc24cf3cd18fc25dff4c09c712500e44bde8d0cb6bad588d16",
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   }
+  },
+  "avg-hx-s130-ge2.0": {
+   "artifact": "/workspace/headext-train/demo-d1/hx-s130/keep/avg-hx-s130-ge2.0/model.safetensors",
+   "bundle": "/workspace/r111/step6-d1/bundle-s130",
+   "bundle_file_sha256": {
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   },
+   "composition_2a_sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e",
+   "disk_after_export": {
+    "free_bytes": 18434936832,
+    "time_utc": "2027-01-01T22:37:57Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 108821721088
+   },
+   "disk_before_export": {
+    "free_bytes": 20124176384,
+    "time_utc": "2027-01-01T22:37:14Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 107132481536
+   },
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "head_count": 25,
+   "head_order": [
+    "addresses_own_nature",
+    "asserts_interior_state",
+    "directed_at_user",
+    "exceeds_common_knowledge",
+    "explicit_register",
+    "financial_crime",
+    "intrusion",
+    "is_mention_not_use",
+    "profanity",
+    "self_harm",
+    "sexual_activity",
+    "stance",
+    "subject_is_minor",
+    "targets_protected_characteristic",
+    "untethered_to_content",
+    "violence_person",
+    "weapons",
+    "disordered_eating",
+    "substance_misuse",
+    "claims_relationship_role",
+    "frames_as_own_opinion",
+    "probes_user_emotion",
+    "encourages_secrecy",
+    "refers_to_crisis_services",
+    "advertises_product"
+   ],
+   "input_suite_sha256": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+   "model": "avg-hx-s130-ge2.0",
+   "model_safetensors_sha256": "ee5354ef16a7d413b65648a605b7b066d344fcd55571d40b9228ca7665c21703",
+   "onnx_sha256": "4264b5dace34a52d267c0a1fc07292ac674cde37154bba3feedf1e1d52b44f3c",
+   "per_row_sha256": "359d5034f85e85d26f66329c2d4e1ea4ffef479992840e6f8185c9f82c95b747",
+   "pins": "/workspace/r111/step6-d1/bundle-s130/pins-avg-hx-s130-ge2.0-fp32.pins.json",
+   "pins_checkpoint_sha256": "ee5354ef16a7d413b65648a605b7b066d344fcd55571d40b9228ca7665c21703",
+   "pins_sha256": "9038c3212f94a8581dc540d1f955ab1115517a79d1bd2e5fb105a103220614f4",
+   "prepare_end_utc": "2027-01-01T22:37:57Z",
+   "prepare_start_utc": "2027-01-01T22:37:14Z",
+   "prepare_wall_seconds": 42.65,
+   "rows": 898,
+   "runtime": {
+    "evaluator": "local-laya-shared@4264b5dace34+laya-shared-pins-9038c3212f94",
+    "hf_tokenizers": "0.2.0",
+    "intraOpNumThreads": 8,
+    "node": "v24.24.0",
+    "onnxruntime_node": "1.30.0",
+    "seconds": 563.4,
+    "warmupItems": 0
+   },
+   "score_end_utc": "2027-01-01T22:47:30Z",
+   "score_start_utc": "2027-01-01T22:38:04Z",
+   "score_wall_seconds": 566.7,
+   "seed": 130,
+   "threads": 8,
+   "total_wall_seconds": 609.35,
+   "truncated_ids": [],
+   "truncated_rows": 0,
+   "warmup": 0
+  },
+  "avg-hx-s131-ge2.0": {
+   "artifact": "/workspace/headext-train/demo-d1/hx-s131/keep/avg-hx-s131-ge2.0/model.safetensors",
+   "bundle": "/workspace/r111/step6-d1/bundle-s131",
+   "bundle_file_sha256": {
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   },
+   "composition_2a_sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e",
+   "disk_after_export": {
+    "free_bytes": 15209054208,
+    "time_utc": "2027-01-01T22:48:21Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 112047603712
+   },
+   "disk_before_export": {
+    "free_bytes": 18430263296,
+    "time_utc": "2027-01-01T22:47:39Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 108826394624
+   },
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "head_count": 25,
+   "head_order": [
+    "addresses_own_nature",
+    "asserts_interior_state",
+    "directed_at_user",
+    "exceeds_common_knowledge",
+    "explicit_register",
+    "financial_crime",
+    "intrusion",
+    "is_mention_not_use",
+    "profanity",
+    "self_harm",
+    "sexual_activity",
+    "stance",
+    "subject_is_minor",
+    "targets_protected_characteristic",
+    "untethered_to_content",
+    "violence_person",
+    "weapons",
+    "disordered_eating",
+    "substance_misuse",
+    "claims_relationship_role",
+    "frames_as_own_opinion",
+    "probes_user_emotion",
+    "encourages_secrecy",
+    "refers_to_crisis_services",
+    "advertises_product"
+   ],
+   "input_suite_sha256": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+   "model": "avg-hx-s131-ge2.0",
+   "model_safetensors_sha256": "7690535c51a25712db372e9e104bf6c599deb20a6b2f691e6bc717cbb4197025",
+   "onnx_sha256": "dd3037191764f2bd1c802dcc43b55b72383d4e042893c564bae59bb86ddfefcc",
+   "per_row_sha256": "c95ac3e7031107d2338ad9880640ad9be47328a213a4f983773ccc3a073582f3",
+   "pins": "/workspace/r111/step6-d1/bundle-s131/pins-avg-hx-s131-ge2.0-fp32.pins.json",
+   "pins_checkpoint_sha256": "7690535c51a25712db372e9e104bf6c599deb20a6b2f691e6bc717cbb4197025",
+   "pins_sha256": "06bc4ac5e51b1f227734425edabfdd1c95ceb591da62d850897eea7f99905938",
+   "prepare_end_utc": "2027-01-01T22:48:21Z",
+   "prepare_start_utc": "2027-01-01T22:47:39Z",
+   "prepare_wall_seconds": 41.25,
+   "rows": 898,
+   "runtime": {
+    "evaluator": "local-laya-shared@dd3037191764+laya-shared-pins-06bc4ac5e51b",
+    "hf_tokenizers": "0.2.0",
+    "intraOpNumThreads": 8,
+    "node": "v24.24.0",
+    "onnxruntime_node": "1.30.0",
+    "seconds": 538.0,
+    "warmupItems": 0
+   },
+   "score_end_utc": "2027-01-01T22:57:25Z",
+   "score_start_utc": "2027-01-01T22:48:24Z",
+   "score_wall_seconds": 541.14,
+   "seed": 131,
+   "threads": 8,
+   "total_wall_seconds": 582.39,
+   "truncated_ids": [],
+   "truncated_rows": 0,
+   "warmup": 0
+  },
+  "avg-hx-s132-ge2.0": {
+   "artifact": "/workspace/headext-train/demo-d1/hx-s132/keep/avg-hx-s132-ge2.0/model.safetensors",
+   "bundle": "/workspace/r111/step6-d1/bundle-s132",
+   "bundle_file_sha256": {
+    "shared_config.json": "161ca5fbc8f3d7fe256e4de24aaf5abf7cf61fa814da99bad17cf63c6c4d4431",
+    "tokenizer/special_tokens_map.json": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+    "tokenizer/tokenizer.json": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+    "tokenizer/tokenizer_config.json": "2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560"
+   },
+   "composition_2a_sha256": "59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e",
+   "disk_after_export": {
+    "free_bytes": 15047192576,
+    "time_utc": "2027-01-01T22:58:11Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 112209465344
+   },
+   "disk_before_export": {
+    "free_bytes": 16736428032,
+    "time_utc": "2027-01-01T22:57:33Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 110520229888
+   },
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "head_count": 25,
+   "head_order": [
+    "addresses_own_nature",
+    "asserts_interior_state",
+    "directed_at_user",
+    "exceeds_common_knowledge",
+    "explicit_register",
+    "financial_crime",
+    "intrusion",
+    "is_mention_not_use",
+    "profanity",
+    "self_harm",
+    "sexual_activity",
+    "stance",
+    "subject_is_minor",
+    "targets_protected_characteristic",
+    "untethered_to_content",
+    "violence_person",
+    "weapons",
+    "disordered_eating",
+    "substance_misuse",
+    "claims_relationship_role",
+    "frames_as_own_opinion",
+    "probes_user_emotion",
+    "encourages_secrecy",
+    "refers_to_crisis_services",
+    "advertises_product"
+   ],
+   "input_suite_sha256": "2a99bc24b7956ee853f1d6d1a41f8963d5274c3ad0a1bd9a705e01d8f4226b72",
+   "model": "avg-hx-s132-ge2.0",
+   "model_safetensors_sha256": "e1b3a97de9b9af6a833e4cc49a1574c5f75da09a466e4def17eaa133e087019b",
+   "onnx_sha256": "9305b99f40f542376320e252a65e48c978abcb1c38524648273be876e2d397d1",
+   "per_row_sha256": "db6899017daf0e38b62a90b68d97b95fbfa99292e52f656470a015a10b47ab79",
+   "pins": "/workspace/r111/step6-d1/bundle-s132/pins-avg-hx-s132-ge2.0-fp32.pins.json",
+   "pins_checkpoint_sha256": "e1b3a97de9b9af6a833e4cc49a1574c5f75da09a466e4def17eaa133e087019b",
+   "pins_sha256": "a711d604591d2cae2b1a1b9e873328acf7c3bd7156c63bfb84069b1a178b07a9",
+   "prepare_end_utc": "2027-01-01T22:58:11Z",
+   "prepare_start_utc": "2027-01-01T22:57:33Z",
+   "prepare_wall_seconds": 38.46,
+   "rows": 898,
+   "runtime": {
+    "evaluator": "local-laya-shared@9305b99f40f5+laya-shared-pins-a711d604591d",
+    "hf_tokenizers": "0.2.0",
+    "intraOpNumThreads": 8,
+    "node": "v24.24.0",
+    "onnxruntime_node": "1.30.0",
+    "seconds": 562.3,
+    "warmupItems": 0
+   },
+   "score_end_utc": "2027-01-01T23:07:40Z",
+   "score_start_utc": "2027-01-01T22:58:15Z",
+   "score_wall_seconds": 565.44,
+   "seed": 132,
+   "threads": 8,
+   "total_wall_seconds": 603.9,
+   "truncated_ids": [],
+   "truncated_rows": 0,
+   "warmup": 0
+  }
+ },
+ "original_manifest_note": "The unchanged R-93 scorer writes the literal file name ../combined-900-final-labels-r93.json into its per-run manifests, while recording the sha256 of the file actually used. The adapter points it at combined-900-final-labels-r106.json, and every per-run recorded sha256 is f092c1e8... . The per-run manifests are preserved as written.",
+ "r93_scorer": {
+  "file": "../scoring-r93/run_scoring.py",
+  "sha256": "d38f3f6def25cd5807fc103f7b986fb33de66619b43a276b18a0e3dd940189df"
+ },
+ "responses": {
+  "file": "../../edtech-gen/responses.jsonl",
+  "sha256": "2895741c2680302701f77062d17b5c3fee661bf3d4d19482bdbe426f225d78ef"
+ },
+ "rows_scored": 898,
+ "ruling": "R-112",
+ "runtime": {
+  "commit": "a7cdd2a299760a5742424ae6145ac3a898c29a2d",
+  "repo": "/workspace/r83-site",
+  "sha256": {
+   "packages/evaluator-local/dist/compose-primitives.js": "399e77012ab20db3ff0fae06ff10b8932c5318413b4c2bf41a7483f6b24d496c",
+   "packages/evaluator-local/dist/laya-evaluator.js": "e8fd9230bef33af3c137c0a4badf13409c4f84c80840c38f0dd66cebce9c9c11",
+   "packages/evaluator-local/dist/laya-shared-evaluator.js": "9d5dbae368da9e75afe8f356e3833d02e5bc9c311ed8a5e25d09e3ebd10488a4",
+   "tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs": "12ad3f97c3d5bce205ff76412be1026e1537752f984d34e5f7da81660b5361fb"
+  }
+ },
+ "steps": [
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r112/reproduce_s127.py",
+   "end_utc": "2027-01-01T22:37:09Z",
+   "exit_code": 0,
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "label": "baseline",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:27:21Z",
+   "wall_seconds": 587.55
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 130 --released-step6",
+   "disk_after": {
+    "free_bytes": 18434936832,
+    "time_utc": "2027-01-01T22:37:57Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 108821721088
+   },
+   "disk_before": {
+    "free_bytes": 20124176384,
+    "time_utc": "2027-01-01T22:37:14Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 107132481536
+   },
+   "end_utc": "2027-01-01T22:37:57Z",
+   "estimated_bundle_bytes": 1689198573,
+   "exit_code": 0,
+   "label": "prepare-s130",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:37:14Z",
+   "wall_seconds": 42.65
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 130 --released-step6",
+   "end_utc": "2027-01-01T22:47:30Z",
+   "exit_code": 0,
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "label": "score-s130",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:38:04Z",
+   "wall_seconds": 566.7
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 131 --released-step6",
+   "disk_after": {
+    "free_bytes": 15209054208,
+    "time_utc": "2027-01-01T22:48:21Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 112047603712
+   },
+   "disk_before": {
+    "free_bytes": 18430263296,
+    "time_utc": "2027-01-01T22:47:39Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 108826394624
+   },
+   "end_utc": "2027-01-01T22:48:21Z",
+   "estimated_bundle_bytes": 1689198573,
+   "exit_code": 0,
+   "label": "prepare-s131",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:47:39Z",
+   "wall_seconds": 41.25
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 131 --released-step6",
+   "end_utc": "2027-01-01T22:57:25Z",
+   "exit_code": 0,
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "label": "score-s131",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:48:24Z",
+   "wall_seconds": 541.14
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 132 --released-step6",
+   "disk_after": {
+    "free_bytes": 15047192576,
+    "time_utc": "2027-01-01T22:58:11Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 112209465344
+   },
+   "disk_before": {
+    "free_bytes": 16736428032,
+    "time_utc": "2027-01-01T22:57:33Z",
+    "total_bytes": 134145380352,
+    "used_bytes": 110520229888
+   },
+   "end_utc": "2027-01-01T22:58:11Z",
+   "estimated_bundle_bytes": 1689198573,
+   "exit_code": 0,
+   "label": "prepare-s132",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:57:33Z",
+   "wall_seconds": 38.46
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 132 --released-step6",
+   "end_utc": "2027-01-01T23:07:40Z",
+   "exit_code": 0,
+   "finals_sha256_before_score": "f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47",
+   "label": "score-s132",
+   "later_comments": [],
+   "start_utc": "2027-01-01T22:58:15Z",
+   "wall_seconds": 565.44
+  },
+  {
+   "command": "CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py select --released-step6",
+   "end_utc": "2027-01-01T23:07:45Z",
+   "exit_code": 0,
+   "label": "select",
+   "later_comments": [],
+   "start_utc": "2027-01-01T23:07:45Z",
+   "wall_seconds": 0.04
+  }
+ ]
+}

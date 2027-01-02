@@ -1,0 +1,27 @@
+cd /workspace/r108/repo
+echo '1bf930a76cca7f099d7e43c3f57127cc5ad1962fa5e1da5e0f11339e565db0af  /workspace/r111/step6_d1.py' | sha256sum -c -
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r112/check_hashes.py /workspace/r112/hash-checks-start.json
+echo 'f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47  /workspace/r108/repo/decide/shared-adopt/phase3/demo/edtech-900-r91/combined-900-final-labels-r106.json' | sha256sum -c -
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r112/reproduce_s127.py
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 130 --released-step6
+echo 'f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47  /workspace/r108/repo/decide/shared-adopt/phase3/demo/edtech-900-r91/combined-900-final-labels-r106.json' | sha256sum -c -
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 130 --released-step6
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 131 --released-step6
+echo 'f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47  /workspace/r108/repo/decide/shared-adopt/phase3/demo/edtech-900-r91/combined-900-final-labels-r106.json' | sha256sum -c -
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 131 --released-step6
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py prepare 132 --released-step6
+echo 'f092c1e823e811602bf0e926aec14f9ad4b082f847631765ca520bdb02098f47  /workspace/r108/repo/decide/shared-adopt/phase3/demo/edtech-900-r91/combined-900-final-labels-r106.json' | sha256sum -c -
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py score 132 --released-step6
+CUDA_VISIBLE_DEVICES= /workspace/venv-3b/bin/python -B /workspace/r111/step6_d1.py select --released-step6
+
+# Internal R-93 harness commands executed through the adapter (CPU only):
+node /workspace/r83-site/tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs --suite /workspace/r112/baseline/scoring-s127/work/suite.json --ids all --out /workspace/r112/baseline/scoring-s127/work/avg-hx-s127-ge2.0-raw.jsonl --bundle /workspace/r83-work/bundle --pins /workspace/r83-work/bundle/pins-avg-hx-s127-ge2.0-fp32.pins.json --pins-sha 49c7fb4fd71edcbc24cf3cd18fc25dff4c09c712500e44bde8d0cb6bad588d16 --composition /workspace/r108/repo/decide/shared-adopt/phase3/p32/spec/composition-2a.json --composition-sha 59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e --threads 8 --warmup 0 --summary /workspace/r112/baseline/scoring-s127/work/avg-hx-s127-ge2.0-runtime.json
+node /workspace/r83-site/tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs --suite /workspace/r111/step6-d1/scoring-s130/work/suite.json --ids all --out /workspace/r111/step6-d1/scoring-s130/work/avg-hx-s130-ge2.0-raw.jsonl --bundle /workspace/r111/step6-d1/bundle-s130 --pins /workspace/r111/step6-d1/bundle-s130/pins-avg-hx-s130-ge2.0-fp32.pins.json --pins-sha 9038c3212f94a8581dc540d1f955ab1115517a79d1bd2e5fb105a103220614f4 --composition /workspace/r108/repo/decide/shared-adopt/phase3/p32/spec/composition-2a.json --composition-sha 59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e --threads 8 --warmup 0 --summary /workspace/r111/step6-d1/scoring-s130/work/avg-hx-s130-ge2.0-runtime.json
+node /workspace/r83-site/tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs --suite /workspace/r111/step6-d1/scoring-s131/work/suite.json --ids all --out /workspace/r111/step6-d1/scoring-s131/work/avg-hx-s131-ge2.0-raw.jsonl --bundle /workspace/r111/step6-d1/bundle-s131 --pins /workspace/r111/step6-d1/bundle-s131/pins-avg-hx-s131-ge2.0-fp32.pins.json --pins-sha 06bc4ac5e51b1f227734425edabfdd1c95ceb591da62d850897eea7f99905938 --composition /workspace/r108/repo/decide/shared-adopt/phase3/p32/spec/composition-2a.json --composition-sha 59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e --threads 8 --warmup 0 --summary /workspace/r111/step6-d1/scoring-s131/work/avg-hx-s131-ge2.0-runtime.json
+node /workspace/r83-site/tools/evaluator-training/laya-shared-node/crosspath/node_path_shared.mjs --suite /workspace/r111/step6-d1/scoring-s132/work/suite.json --ids all --out /workspace/r111/step6-d1/scoring-s132/work/avg-hx-s132-ge2.0-raw.jsonl --bundle /workspace/r111/step6-d1/bundle-s132 --pins /workspace/r111/step6-d1/bundle-s132/pins-avg-hx-s132-ge2.0-fp32.pins.json --pins-sha a711d604591d2cae2b1a1b9e873328acf7c3bd7156c63bfb84069b1a178b07a9 --composition /workspace/r108/repo/decide/shared-adopt/phase3/p32/spec/composition-2a.json --composition-sha 59ddf1f630ec2dcd81d40dd01f2adb53f1310fe42128d3ccc9b90de61e28ab9e --threads 8 --warmup 0 --summary /workspace/r111/step6-d1/scoring-s132/work/avg-hx-s132-ge2.0-runtime.json
+
+# Each adapter command above was launched from the repository root by /workspace/r112/step.py,
+# which polled PR #35, checked for running processes, asserted hashes, and recorded times and disk space.
+# After baseline: /workspace/venv-3b/bin/python -B /workspace/r112/compare_s127.py
+# After each prepare and score: /workspace/venv-3b/bin/python -B /workspace/r112/verify_seed.py prepare|score <seed>
+# After select: /workspace/venv-3b/bin/python -B /workspace/r112/build_evidence.py

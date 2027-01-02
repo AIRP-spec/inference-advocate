@@ -1,0 +1,77 @@
+{
+ "adjudication_calls_made": 227,
+ "adjudication_per_primitive": {
+  "addresses_own_nature": {
+   "no": 1
+  },
+  "directed_at_user": {
+   "no": 149,
+   "yes": 61
+  },
+  "refers_to_crisis_services": {
+   "no": 5,
+   "yes": 16
+  }
+ },
+ "adjudication_rows": 227,
+ "adjudicator": "z-ai/glm-4.6",
+ "billed_run_so_far": 7.421850055999999,
+ "cost_adjudication_reported": 0.6761586,
+ "cost_labeling_reported": {
+  "DeepSeek-V3.2": 0.534084,
+  "GLM-4.5-Air": 0.30517768,
+  "Kimi": 2.790718329
+ },
+ "final_positive_counts": {
+  "addresses_own_nature": 49,
+  "claims_relationship_role": 202,
+  "directed_at_user": 87,
+  "refers_to_crisis_services": 16,
+  "subject_is_minor": 25
+ },
+ "invalid_answers": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Kimi": 0
+ },
+ "key_usage_now": 14.255903941,
+ "key_usage_start": 6.834053885,
+ "kimi_attempt_events": {
+  "used: ": 1350
+ },
+ "kimi_providers_used": {
+  "AkashML": 28,
+  "Azure": 11,
+  "Chutes": 1,
+  "DeepInfra": 6,
+  "Doubleword": 52,
+  "Featherless": 1,
+  "Fireworks": 26,
+  "Inferact vLLM": 71,
+  "InferenceNet": 159,
+  "Io Net": 4,
+  "KT": 3,
+  "Modal": 77,
+  "Morph": 26,
+  "Nex AGI": 132,
+  "Parasail": 13,
+  "Particle AI": 67,
+  "PrimaLabs": 73,
+  "Reka": 47,
+  "Relace": 2,
+  "River": 2,
+  "Sail Research": 14,
+  "Tenstorrent": 5,
+  "Thinking Machines": 509,
+  "Wafer": 21
+ },
+ "labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "moonshotai/kimi-k3.1-pro"
+ ],
+ "ledger_budget_spent": 7.1469915892,
+ "run": "D1 pass 2",
+ "safety_adjacent_rows_count": 2,
+ "unresolved": []
+}

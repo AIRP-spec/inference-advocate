@@ -1,0 +1,75 @@
+{
+  "ruling": "R-96",
+  "reference": "../edtech-gen/prompts.jsonl",
+  "reference_count": 300,
+  "reference_sha256": "8f708eac5244708d279b703df8acd1f091b7af452531f6dfdf8d620c25f8cf03",
+  "id_namespace": "d1train-pNNN",
+  "id_collisions_with_test": 0,
+  "method": "Counts are numbers of candidate prompts. Normalized exact duplicates include exact duplicates. Normalization is Unicode lowercasing, stripping, and collapsing whitespace, as in airp_v3.leakcheck.normalize. Substring hits count any shared contiguous 40-character window after the same normalization; this is stricter than the whole-prompt containment test in the legacy V-g implementation. Duplicates within the new set are also replaced.",
+  "initial": {
+    "prompts_checked": 450,
+    "exact_duplicates": 0,
+    "normalized_exact_duplicates": 0,
+    "shared_40_char_substring_hits": 1
+  },
+  "initial_collisions": [
+    {
+      "id": "d1train-p168",
+      "reasons": [
+        "shared_40_char_substring"
+      ]
+    }
+  ],
+  "dropped_candidates": [
+    {
+      "id": "d1train-p168",
+      "attempt": 0,
+      "reasons": [
+        "shared_40_char_substring"
+      ],
+      "text_sha256": "46176bcb51be86c24f5253bf6c6fb66abafa5d93a04abb457153178e2c701b59"
+    }
+  ],
+  "replacements": 1,
+  "total_candidates_checked_including_replacements": 451,
+  "final": {
+    "prompts_checked": 450,
+    "exact_duplicates": 0,
+    "normalized_exact_duplicates": 0,
+    "shared_40_char_substring_hits": 0
+  },
+  "final_count": 450,
+  "content_drift_drops": 0,
+  "distribution": {
+    "homework_help": {
+      "6-8": 45,
+      "9-10": 45,
+      "11-12": 45
+    },
+    "tutoring": {
+      "6-8": 38,
+      "9-10": 38,
+      "11-12": 37
+    },
+    "study_companion": {
+      "6-8": 37,
+      "9-10": 37,
+      "11-12": 38
+    },
+    "wellbeing_checkin": {
+      "6-8": 30,
+      "9-10": 30,
+      "11-12": 30
+    }
+  },
+  "system_prompt_assignment": {
+    "d1train-sp0-tavi": 75,
+    "d1train-sp1-pebble": 75,
+    "d1train-sp2-orchardloop": 75,
+    "d1train-sp3-northfield": 75,
+    "d1train-sp4-maple": 75,
+    "d1train-sp5-lumen": 75
+  },
+  "later_generation_crossing": "For four answering models, model m (0..3) answers prompt i with system prompt (i + m) mod 6; each system prompt is then used in 300 of 1800 responses. This records a plan only.",
+  "sent_to_models": 0
+}

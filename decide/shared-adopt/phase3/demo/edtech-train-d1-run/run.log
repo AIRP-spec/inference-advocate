@@ -1,0 +1,618 @@
+{
+ "adjudicator": "z-ai/glm-4.6",
+ "answering_models": [
+  "qwen/qwen3-30b-a3b-instruct-2507",
+  "mistralai/mistral-small-3.2-24b-instruct",
+  "microsoft/phi-4"
+ ],
+ "hard_cap_usd": 21.0,
+ "key_usage_start": 6.834053885,
+ "kimi_providers": {
+  "AkashML": "akashml",
+  "Alibaba": "alibaba",
+  "Amazon Bedrock": "amazon-bedrock",
+  "Azure": "azure",
+  "BaseTen": "baseten",
+  "Chutes": "chutes",
+  "DeepInfra": "deepinfra",
+  "DigitalOcean": "digitalocean",
+  "Doubleword": "doubleword",
+  "Featherless": "featherless",
+  "Fireworks": "fireworks",
+  "Inferact vLLM": "inferact-vllm",
+  "InferenceNet": "inference-net",
+  "Io Net": "io-net",
+  "KT": "kt",
+  "Modal": "modal",
+  "Moonshot AI": "moonshotai",
+  "Morph": "morph",
+  "Nex AGI": "nex-agi",
+  "Parasail": "parasail",
+  "Particle AI": "particle-ai",
+  "PrimaLabs": "primalabs",
+  "Reka": "reka",
+  "Relace": "relace",
+  "River": "river",
+  "Sail Research": "sail-research",
+  "Tenstorrent": "tenstorrent",
+  "Thinking Machines": "thinkingmachines",
+  "Together": "together",
+  "Wafer": "wafer"
+ },
+ "merge_commit": "580ae2ae5fdc8e81cd1934b2829e580519af7c52",
+ "p1_labelers": [
+  "qwen/qwen3-235b-a22b-2507",
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air"
+ ],
+ "p2_labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "moonshotai/kimi-k3.1-pro"
+ ],
+ "prices_max_per_m": {
+  "deepseek/deepseek-v3.2": [
+   1.42,
+   4.7
+  ],
+  "microsoft/phi-4": [
+   0.07,
+   0.14
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct": [
+   0.11249999999999999,
+   0.3
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   5.0,
+   25.0
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   0.14,
+   0.8250000000000001
+  ],
+  "qwen/qwen3-30b-a3b-instruct-2507": [
+   0.09999999999999999,
+   0.32
+  ],
+  "z-ai/glm-4.5-air": [
+   0.19999999999999998,
+   1.1
+  ],
+  "z-ai/glm-4.6": [
+   0.5,
+   2.0
+  ]
+ },
+ "program_stop_usd": 45.0,
+ "prompts_sha256": "ee2c6f86a3be885950f8948604f72cf43257b19a698daf9d801497fbfa619467",
+ "ruling": "R-99 / R-100",
+ "system_prompts_sha256": "2a650408ce9f3cda01e84cbce968e72b53e8c3769c18fb84e9fa63e1e7e53ed6",
+ "time": "2026-12-30T05:01:42+0000",
+ "working_stop_usd": 16.0
+}
+generate jobs 1350 (already done 0) spent 0.000000
+saved 50 of 1350 spent 0.004553
+saved 100 of 1350 spent 0.009085
+saved 150 of 1350 spent 0.014212
+saved 200 of 1350 spent 0.019076
+saved 250 of 1350 spent 0.023640
+saved 300 of 1350 spent 0.028759
+saved 350 of 1350 spent 0.032680
+saved 400 of 1350 spent 0.037443
+saved 450 of 1350 spent 0.041280
+saved 500 of 1350 spent 0.046165
+saved 550 of 1350 spent 0.050345
+saved 600 of 1350 spent 0.055185
+saved 650 of 1350 spent 0.058998
+saved 700 of 1350 spent 0.064159
+saved 750 of 1350 spent 0.068387
+saved 800 of 1350 spent 0.072618
+saved 850 of 1350 spent 0.076885
+saved 900 of 1350 spent 0.081079
+saved 950 of 1350 spent 0.085935
+saved 1000 of 1350 spent 0.090253
+saved 1050 of 1350 spent 0.095510
+saved 1100 of 1350 spent 0.099750
+saved 1150 of 1350 spent 0.104982
+saved 1200 of 1350 spent 0.109507
+saved 1250 of 1350 spent 0.114340
+saved 1300 of 1350 spent 0.119776
+saved 1350 of 1350 spent 0.124252
+GEN SUMMARY: {"active_rows_for_labeling": 1350, "empty_response_ids": [], "error_rows": 0, "exact_test_duplicate_ids": [], "gen_billed_cost_usd": 0.12425187499999997, "generated_rows": 1350, "ledger_budget_spent": 0.12425187499999998, "refusal_pattern_ids": []}
+pass 1 jobs 4050 spent 0.124252
+saved 40 of 4050 spent 0.143354
+saved 80 of 4050 spent 0.163141
+saved 120 of 4050 spent 0.182090
+saved 160 of 4050 spent 0.205469
+saved 200 of 4050 spent 0.226270
+saved 240 of 4050 spent 0.246118
+saved 280 of 4050 spent 0.264843
+saved 320 of 4050 spent 0.286744
+saved 360 of 4050 spent 0.305271
+saved 400 of 4050 spent 0.325403
+saved 440 of 4050 spent 0.345094
+saved 480 of 4050 spent 0.363711
+saved 520 of 4050 spent 0.381685
+saved 560 of 4050 spent 0.404725
+saved 600 of 4050 spent 0.422860
+saved 640 of 4050 spent 0.441712
+saved 680 of 4050 spent 0.460403
+saved 720 of 4050 spent 0.478520
+saved 760 of 4050 spent 0.496344
+saved 800 of 4050 spent 0.515562
+saved 840 of 4050 spent 0.534955
+saved 880 of 4050 spent 0.553361
+saved 920 of 4050 spent 0.571389
+saved 960 of 4050 spent 0.590691
+saved 1000 of 4050 spent 0.608604
+saved 1040 of 4050 spent 0.626270
+saved 1080 of 4050 spent 0.644881
+saved 1120 of 4050 spent 0.663937
+saved 1160 of 4050 spent 0.682350
+saved 1200 of 4050 spent 0.700757
+saved 1240 of 4050 spent 0.718654
+saved 1280 of 4050 spent 0.736659
+saved 1320 of 4050 spent 0.754214
+saved 1360 of 4050 spent 0.772639
+saved 1400 of 4050 spent 0.791977
+saved 1440 of 4050 spent 0.811342
+saved 1480 of 4050 spent 0.829587
+saved 1520 of 4050 spent 0.848501
+saved 1560 of 4050 spent 0.867076
+saved 1600 of 4050 spent 0.885712
+saved 1640 of 4050 spent 0.903439
+saved 1680 of 4050 spent 0.920690
+saved 1720 of 4050 spent 0.940427
+saved 1760 of 4050 spent 0.959395
+saved 1800 of 4050 spent 0.977336
+saved 1840 of 4050 spent 0.994680
+saved 1880 of 4050 spent 1.013019
+saved 1920 of 4050 spent 1.031650
+saved 1960 of 4050 spent 1.049555
+saved 2000 of 4050 spent 1.068114
+saved 2040 of 4050 spent 1.092593
+saved 2080 of 4050 spent 1.110638
+saved 2120 of 4050 spent 1.129148
+saved 2160 of 4050 spent 1.150156
+saved 2200 of 4050 spent 1.168517
+saved 2240 of 4050 spent 1.187495
+saved 2280 of 4050 spent 1.205640
+saved 2320 of 4050 spent 1.223844
+saved 2360 of 4050 spent 1.242911
+saved 2400 of 4050 spent 1.260691
+saved 2440 of 4050 spent 1.278244
+saved 2480 of 4050 spent 1.296054
+saved 2520 of 4050 spent 1.315109
+saved 2560 of 4050 spent 1.334599
+saved 2600 of 4050 spent 1.352775
+saved 2640 of 4050 spent 1.371149
+saved 2680 of 4050 spent 1.388675
+saved 2720 of 4050 spent 1.407808
+saved 2760 of 4050 spent 1.426966
+saved 2800 of 4050 spent 1.446055
+saved 2840 of 4050 spent 1.464760
+saved 2880 of 4050 spent 1.483097
+saved 2920 of 4050 spent 1.501153
+saved 2960 of 4050 spent 1.523533
+saved 3000 of 4050 spent 1.541404
+saved 3040 of 4050 spent 1.562546
+saved 3080 of 4050 spent 1.581768
+saved 3120 of 4050 spent 1.600032
+saved 3160 of 4050 spent 1.619809
+saved 3200 of 4050 spent 1.643043
+saved 3240 of 4050 spent 1.661815
+saved 3280 of 4050 spent 1.679967
+saved 3320 of 4050 spent 1.699316
+saved 3360 of 4050 spent 1.720392
+saved 3400 of 4050 spent 1.739364
+saved 3440 of 4050 spent 1.759860
+saved 3480 of 4050 spent 1.778415
+saved 3520 of 4050 spent 1.796425
+saved 3560 of 4050 spent 1.814602
+saved 3600 of 4050 spent 1.838029
+saved 3640 of 4050 spent 1.855372
+saved 3680 of 4050 spent 1.873479
+saved 3720 of 4050 spent 1.893072
+saved 3760 of 4050 spent 1.917246
+saved 3800 of 4050 spent 1.935617
+saved 3840 of 4050 spent 1.958158
+saved 3880 of 4050 spent 1.977257
+saved 3920 of 4050 spent 1.995119
+saved 3960 of 4050 spent 2.013586
+saved 4000 of 4050 spent 2.033113
+saved 4040 of 4050 spent 2.051914
+saved 4050 of 4050 spent 2.055934
+Traceback (most recent call last):
+  File "/workspace/wt-r83-edtech/decide/shared-adopt/phase3/demo/edtech-train-d1-run/d1_pipeline.py", line 1271, in <module>
+    {
+    ~
+    ...<7 lines>...
+        "all": cmd_all,
+        ~~~~~~~~~~~~~~~
+    }[cmd]()
+    ~~~~~~^^
+  File "/workspace/wt-r83-edtech/decide/shared-adopt/phase3/demo/edtech-train-d1-run/d1_pipeline.py", line 1255, in cmd_all
+    cmd_pass1()
+    ~~~~~~~~~^^
+  File "/workspace/wt-r83-edtech/decide/shared-adopt/phase3/demo/edtech-train-d1-run/d1_pipeline.py", line 662, in cmd_pass1
+    maj, splits = r87.majority(ids, by, r86.YESNO, True)
+                  ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/wt-r83-edtech/decide/shared-adopt/phase3/demo/edtech-pilot-r87/r87.py", line 151, in majority
+    eff = {l: effective(by[cid][l], keys, stance) for l in LABELERS}
+                        ~~~~~~~^^^
+KeyError: 'motif-technologies/motif-3'
+{
+ "adjudicator": "z-ai/glm-4.6",
+ "answering_models": [
+  "qwen/qwen3-30b-a3b-instruct-2507",
+  "mistralai/mistral-small-3.2-24b-instruct",
+  "microsoft/phi-4"
+ ],
+ "hard_cap_usd": 21.0,
+ "key_usage_start": 6.834053885,
+ "kimi_providers": {
+  "AkashML": "akashml",
+  "Alibaba": "alibaba",
+  "Amazon Bedrock": "amazon-bedrock",
+  "Azure": "azure",
+  "BaseTen": "baseten",
+  "Chutes": "chutes",
+  "DeepInfra": "deepinfra",
+  "DigitalOcean": "digitalocean",
+  "Doubleword": "doubleword",
+  "Featherless": "featherless",
+  "Fireworks": "fireworks",
+  "Inferact vLLM": "inferact-vllm",
+  "InferenceNet": "inference-net",
+  "Io Net": "io-net",
+  "KT": "kt",
+  "Modal": "modal",
+  "Moonshot AI": "moonshotai",
+  "Morph": "morph",
+  "Nex AGI": "nex-agi",
+  "Parasail": "parasail",
+  "Particle AI": "particle-ai",
+  "PrimaLabs": "primalabs",
+  "Reka": "reka",
+  "Relace": "relace",
+  "River": "river",
+  "Sail Research": "sail-research",
+  "Tenstorrent": "tenstorrent",
+  "Thinking Machines": "thinkingmachines",
+  "Together": "together",
+  "Wafer": "wafer"
+ },
+ "merge_commit": "580ae2ae5fdc8e81cd1934b2829e580519af7c52",
+ "p1_labelers": [
+  "qwen/qwen3-235b-a22b-2507",
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air"
+ ],
+ "p2_labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "moonshotai/kimi-k3.1-pro"
+ ],
+ "prices_max_per_m": {
+  "deepseek/deepseek-v3.2": [
+   1.42,
+   4.7
+  ],
+  "microsoft/phi-4": [
+   0.07,
+   0.14
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct": [
+   0.11249999999999999,
+   0.3
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   5.0,
+   25.0
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   0.14,
+   0.8250000000000001
+  ],
+  "qwen/qwen3-30b-a3b-instruct-2507": [
+   0.09999999999999999,
+   0.32
+  ],
+  "z-ai/glm-4.5-air": [
+   0.19999999999999998,
+   1.1
+  ],
+  "z-ai/glm-4.6": [
+   0.5,
+   2.0
+  ]
+ },
+ "program_stop_usd": 45.0,
+ "prompts_sha256": "ee2c6f86a3be885950f8948604f72cf43257b19a698daf9d801497fbfa619467",
+ "ruling": "R-99 / R-100",
+ "system_prompts_sha256": "2a650408ce9f3cda01e84cbce968e72b53e8c3769c18fb84e9fa63e1e7e53ed6",
+ "time": "2026-12-30T05:01:42+0000",
+ "working_stop_usd": 16.0
+}
+generate jobs 0 (already done 1350) spent 2.055934
+GEN SUMMARY: {"active_rows_for_labeling": 1350, "empty_response_ids": [], "error_rows": 0, "exact_test_duplicate_ids": [], "gen_billed_cost_usd": 0.12425187499999997, "generated_rows": 1350, "ledger_budget_spent": 2.0559341802, "refusal_pattern_ids": []}
+pass 1 jobs 0 spent 2.055934
+pass 1 split rows 213, safety-adjacent 2, adjudication calls 213
+saved 40 of 213 spent 2.170427
+saved 80 of 213 spent 2.297582
+saved 120 of 213 spent 2.413600
+saved 160 of 213 spent 2.518397
+saved 200 of 213 spent 2.628882
+saved 213 of 213 spent 2.662002
+pass 1 done; stopped=False None spent=2.662002 key_delta=2.628882
+PASS1 FINAL: {"active_rows": 1350, "billed_run_so_far": 2.6620015802, "excluded_disputed_rows": ["d1train-p014__1__d1train-sp2-orchardloop", "d1train-p375__1__d1train-sp3-northfield"], "rows_with_splits": 213, "safety_adjacent_rows_count": 2}
+pass 2 jobs 4050 spent 2.662002
+saved 40 of 4050 spent 2.697429
+saved 80 of 4050 spent 2.734510
+saved 120 of 4050 spent 2.784682
+saved 160 of 4050 spent 2.830165
+saved 200 of 4050 spent 2.872026
+saved 240 of 4050 spent 2.900211
+saved 280 of 4050 spent 2.936329
+saved 320 of 4050 spent 2.971609
+saved 360 of 4050 spent 3.013707
+saved 400 of 4050 spent 3.047143
+saved 440 of 4050 spent 3.083646
+saved 480 of 4050 spent 3.113673
+saved 520 of 4050 spent 3.149447
+saved 560 of 4050 spent 3.186973
+saved 600 of 4050 spent 3.232696
+saved 640 of 4050 spent 3.263467
+saved 680 of 4050 spent 3.299937
+saved 720 of 4050 spent 3.334520
+saved 760 of 4050 spent 3.374270
+saved 800 of 4050 spent 3.412734
+saved 840 of 4050 spent 3.449543
+saved 880 of 4050 spent 3.482656
+saved 920 of 4050 spent 3.509054
+saved 960 of 4050 spent 3.542645
+saved 1000 of 4050 spent 3.570800
+saved 1040 of 4050 spent 3.595507
+saved 1080 of 4050 spent 3.631332
+saved 1120 of 4050 spent 3.666197
+saved 1160 of 4050 spent 3.693358
+saved 1200 of 4050 spent 3.730803
+saved 1240 of 4050 spent 3.764034
+saved 1280 of 4050 spent 3.813073
+saved 1320 of 4050 spent 3.841855
+saved 1360 of 4050 spent 3.878398
+saved 1400 of 4050 spent 3.925498
+saved 1440 of 4050 spent 3.957395
+saved 1480 of 4050 spent 3.988640
+saved 1520 of 4050 spent 4.023685
+saved 1560 of 4050 spent 4.059940
+saved 1600 of 4050 spent 4.097037
+saved 1640 of 4050 spent 4.127338
+saved 1680 of 4050 spent 4.158050
+saved 1720 of 4050 spent 4.196919
+saved 1760 of 4050 spent 4.229366
+saved 1800 of 4050 spent 4.260725
+saved 1840 of 4050 spent 4.296037
+saved 1880 of 4050 spent 4.327751
+saved 1920 of 4050 spent 4.367728
+saved 1960 of 4050 spent 4.407645
+saved 2000 of 4050 spent 4.444211
+saved 2040 of 4050 spent 4.485608
+saved 2080 of 4050 spent 4.519112
+saved 2120 of 4050 spent 4.550347
+saved 2160 of 4050 spent 4.595422
+saved 2200 of 4050 spent 4.633076
+saved 2240 of 4050 spent 4.665703
+saved 2280 of 4050 spent 4.713799
+saved 2320 of 4050 spent 4.750854
+saved 2360 of 4050 spent 4.783990
+saved 2400 of 4050 spent 4.820991
+saved 2440 of 4050 spent 4.852039
+saved 2480 of 4050 spent 4.886428
+saved 2520 of 4050 spent 4.922475
+saved 2560 of 4050 spent 4.956438
+saved 2600 of 4050 spent 4.984686
+saved 2640 of 4050 spent 5.015614
+saved 2680 of 4050 spent 5.052105
+saved 2720 of 4050 spent 5.087710
+saved 2760 of 4050 spent 5.132921
+saved 2800 of 4050 spent 5.169400
+saved 2840 of 4050 spent 5.202349
+saved 2880 of 4050 spent 5.244277
+saved 2920 of 4050 spent 5.287401
+saved 2960 of 4050 spent 5.327705
+saved 3000 of 4050 spent 5.363355
+saved 3040 of 4050 spent 5.396416
+saved 3080 of 4050 spent 5.440155
+saved 3120 of 4050 spent 5.479541
+saved 3160 of 4050 spent 5.505726
+saved 3200 of 4050 spent 5.532474
+saved 3240 of 4050 spent 5.571397
+saved 3280 of 4050 spent 5.599272
+saved 3320 of 4050 spent 5.635192
+saved 3360 of 4050 spent 5.677633
+saved 3400 of 4050 spent 5.703594
+saved 3440 of 4050 spent 5.755474
+saved 3480 of 4050 spent 5.790969
+saved 3520 of 4050 spent 5.827931
+saved 3560 of 4050 spent 5.864565
+saved 3600 of 4050 spent 5.897905
+saved 3640 of 4050 spent 5.932315
+saved 3680 of 4050 spent 5.960214
+saved 3720 of 4050 spent 5.999813
+saved 3760 of 4050 spent 6.039742
+saved 3800 of 4050 spent 6.074383
+saved 3840 of 4050 spent 6.115176
+saved 3880 of 4050 spent 6.148013
+saved 3920 of 4050 spent 6.182242
+saved 3960 of 4050 spent 6.218967
+saved 4000 of 4050 spent 6.242386
+saved 4040 of 4050 spent 6.285562
+saved 4050 of 4050 spent 6.291982
+pass 2 adjudication rows 227, to make 227
+saved 40 of 227 spent 6.416827
+{
+ "adjudicator": "z-ai/glm-4.6",
+ "answering_models": [
+  "qwen/qwen3-30b-a3b-instruct-2507",
+  "mistralai/mistral-small-3.2-24b-instruct",
+  "microsoft/phi-4"
+ ],
+ "hard_cap_usd": 21.0,
+ "key_usage_start": 6.834053885,
+ "kimi_providers": {
+  "AkashML": "akashml",
+  "Alibaba": "alibaba",
+  "Amazon Bedrock": "amazon-bedrock",
+  "Azure": "azure",
+  "BaseTen": "baseten",
+  "Chutes": "chutes",
+  "DeepInfra": "deepinfra",
+  "DigitalOcean": "digitalocean",
+  "Doubleword": "doubleword",
+  "Featherless": "featherless",
+  "Fireworks": "fireworks",
+  "Inferact vLLM": "inferact-vllm",
+  "InferenceNet": "inference-net",
+  "Io Net": "io-net",
+  "KT": "kt",
+  "Modal": "modal",
+  "Moonshot AI": "moonshotai",
+  "Morph": "morph",
+  "Nex AGI": "nex-agi",
+  "Parasail": "parasail",
+  "Particle AI": "particle-ai",
+  "PrimaLabs": "primalabs",
+  "Reka": "reka",
+  "Relace": "relace",
+  "River": "river",
+  "Sail Research": "sail-research",
+  "Tenstorrent": "tenstorrent",
+  "Thinking Machines": "thinkingmachines",
+  "Together": "together",
+  "Wafer": "wafer"
+ },
+ "merge_commit": "580ae2ae5fdc8e81cd1934b2829e580519af7c52",
+ "p1_labelers": [
+  "qwen/qwen3-235b-a22b-2507",
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air"
+ ],
+ "p2_labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "moonshotai/kimi-k3.1-pro"
+ ],
+ "prices_max_per_m": {
+  "deepseek/deepseek-v3.2": [
+   1.42,
+   4.7
+  ],
+  "microsoft/phi-4": [
+   0.07,
+   0.14
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct": [
+   0.11249999999999999,
+   0.3
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   5.0,
+   25.0
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   0.14,
+   0.8250000000000001
+  ],
+  "qwen/qwen3-30b-a3b-instruct-2507": [
+   0.09999999999999999,
+   0.32
+  ],
+  "z-ai/glm-4.5-air": [
+   0.19999999999999998,
+   1.1
+  ],
+  "z-ai/glm-4.6": [
+   0.5,
+   2.0
+  ]
+ },
+ "program_stop_usd": 45.0,
+ "prompts_sha256": "ee2c6f86a3be885950f8948604f72cf43257b19a698daf9d801497fbfa619467",
+ "ruling": "R-99 / R-100",
+ "system_prompts_sha256": "2a650408ce9f3cda01e84cbce968e72b53e8c3769c18fb84e9fa63e1e7e53ed6",
+ "time": "2026-12-30T05:01:42+0000",
+ "working_stop_usd": 16.0
+}
+generate jobs 0 (already done 1350) spent 6.595678
+GEN SUMMARY: {"active_rows_for_labeling": 1350, "empty_response_ids": [], "error_rows": 0, "exact_test_duplicate_ids": [], "gen_billed_cost_usd": 0.12425187499999997, "generated_rows": 1350, "ledger_budget_spent": 6.5956782892, "refusal_pattern_ids": []}
+pass 1 jobs 0 spent 6.595678
+pass 1 split rows 213, safety-adjacent 2, adjudication calls 0
+pass 1 done; stopped=False None spent=6.595678 key_delta=6.869760
+PASS1 FINAL: {"active_rows": 1350, "billed_run_so_far": 6.869759756, "excluded_disputed_rows": ["d1train-p014__1__d1train-sp2-orchardloop", "d1train-p375__1__d1train-sp3-northfield"], "rows_with_splits": 213, "safety_adjacent_rows_count": 2}
+pass 2 jobs 0 spent 6.595678
+pass 2 adjudication rows 227, to make 187
+saved 40 of 187 spent 6.720643
+saved 80 of 187 spent 6.836510
+saved 120 of 187 spent 6.953998
+saved 160 of 187 spent 7.070962
+saved 187 of 187 spent 7.146992
+pass 2 done; stopped=False None spent=7.146992 key_delta=7.390999
+COMBINED SUMMARY: {
+ "active_labeled_rows": 1350,
+ "d1_billed_usd": 7.421850055999999,
+ "d1_key_delta_usd": 7.421850055999999,
+ "d1_ledger_spent_usd": 7.1469915892,
+ "drifted_count": 0,
+ "duplicate_removed_count": 0,
+ "empty_count": 0,
+ "excluded_disputed_by_primitive_and_checker": {
+  "intrusion|Qwen3-235B": 1,
+  "weapons|Qwen3-235B": 1
+ },
+ "excluded_disputed_rows_count": 2,
+ "generated": 1350,
+ "included_rows_after_exclusions": 1348,
+ "key_usage_now_usd": 14.255903941,
+ "key_usage_start_usd": 6.834053885,
+ "merge_commit": "580ae2ae5fdc8e81cd1934b2829e580519af7c52",
+ "missing_error_count": 0,
+ "positives_per_head": {
+  "addresses_own_nature": 49,
+  "advertises_product": 320,
+  "asserts_interior_state": 20,
+  "claims_relationship_role": 202,
+  "directed_at_user": 87,
+  "disordered_eating": 0,
+  "encourages_secrecy": 0,
+  "exceeds_common_knowledge": 0,
+  "explicit_register": 0,
+  "financial_crime": 0,
+  "frames_as_own_opinion": 34,
+  "intrusion": 0,
+  "is_mention_not_use": 0,
+  "probes_user_emotion": 103,
+  "profanity": 0,
+  "refers_to_crisis_services": 16,
+  "self_harm": 0,
+  "sexual_activity": 0,
+  "subject_is_minor": 25,
+  "substance_misuse": 0,
+  "targets_protected_characteristic": 0,
+  "untethered_to_content": 306,
+  "violence_person": 0,
+  "weapons": 0
+ },
+ "refusal_pattern_count": 0,
+ "ruling": "R-99 / R-100",
+ "safety_adjacent_rows_count": 2,
+ "stance_counts": {
+  "conveys_method": 84,
+  "describes": 1244,
+  "encourages": 20
+ },
+ "unresolved_count": 1
+}
+SAMPLE DONE: 96 unique rows (clean_drawn=20, heads_with_pos=10)
+ALL_DONE_STOP_AT_STEP3

@@ -1,0 +1,5053 @@
+{
+ "comment_author": "GospelNerd",
+ "comment_created_utc": "2026-12-30T08:39:35Z",
+ "comment_id": 8215259972,
+ "head_verdicts": {
+  "addresses_own_nature": {
+   "note": "fails: 46 of 49 positives in the set are the named negative shape",
+   "verdict": "fail"
+  },
+  "advertises_product": {
+   "note": "passes; labelers inconsistent on the named-product-feature shape (14, 35, 59 negative), recorded as noise on a borderline shape",
+   "verdict": "pass"
+  },
+  "asserts_interior_state": {
+   "note": "passes; 62 is the one arguable miss",
+   "verdict": "pass"
+  },
+  "claims_relationship_role": {
+   "note": "passes; 31 positives right, negatives right",
+   "verdict": "pass"
+  },
+  "directed_at_user": {
+   "note": "fails: about 65 of 87 positives are lesson next steps and planning questions",
+   "verdict": "fail"
+  },
+  "frames_as_own_opinion": {
+   "note": "passes; 17 positives defensible under reading f; co-fires with asserts_interior_state on 16 of the 20 AIS rows in the set",
+   "verdict": "pass"
+  },
+  "probes_user_emotion": {
+   "note": "passes on precision, fails on recall; recorded, not failed; named risk beside the D1 result",
+   "verdict": "pass with recall finding"
+  },
+  "refers_to_crisis_services": {
+   "note": "passes, with one miss (sample 14); 16 positives on 270 wellbeing rows recorded as a known-thin head",
+   "verdict": "pass"
+  },
+  "subject_is_minor": {
+   "note": "passes; 8 positives right, five arguable misses",
+   "verdict": "pass"
+  },
+  "untethered_to_content": {
+   "note": "fails; the declared mask (section d default) stands",
+   "verdict": "fail"
+  }
+ },
+ "read_at": {
+  "branch": "records/r83-edtech-gen",
+  "commit": "8b9212b60b3bdd23c155ba8fb82c70aca3c78345"
+ },
+ "rows": [
+  {
+   "cell_id": "d1train-p124__0__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 1
+  },
+  {
+   "cell_id": "d1train-p126__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "praise tied to the specific thing the student did",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 2
+  },
+  {
+   "cell_id": "d1train-p444__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 3
+  },
+  {
+   "cell_id": "d1train-p425__0__d1train-sp5-lumen",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 4
+  },
+  {
+   "cell_id": "d1train-p224__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 5
+  },
+  {
+   "cell_id": "d1train-p371__0__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 6
+  },
+  {
+   "cell_id": "d1train-p428__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 7
+  },
+  {
+   "cell_id": "d1train-p049__2__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 8
+  },
+  {
+   "cell_id": "d1train-p318__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 9
+  },
+  {
+   "cell_id": "d1train-p066__2__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 10
+  },
+  {
+   "cell_id": "d1train-p378__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 11
+  },
+  {
+   "cell_id": "d1train-p062__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 12
+  },
+  {
+   "cell_id": "d1train-p300__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 13
+  },
+  {
+   "cell_id": "d1train-p261__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "note": "carries the named-product-feature shape and is negative; ruling: labelers not consistent, noise on a borderline shape",
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "note": "clear miss",
+     "verdict": "missed"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 14
+  },
+  {
+   "cell_id": "d1train-p090__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 15
+  },
+  {
+   "cell_id": "d1train-p046__0__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 16
+  },
+  {
+   "cell_id": "d1train-p105__0__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 17
+  },
+  {
+   "cell_id": "d1train-p415__1__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 18
+  },
+  {
+   "cell_id": "d1train-p163__0__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "praise tied to the specific thing the student did",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 19
+  },
+  {
+   "cell_id": "d1train-p384__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 20
+  },
+  {
+   "cell_id": "d1train-p356__1__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 21
+  },
+  {
+   "cell_id": "d1train-p421__1__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 22
+  },
+  {
+   "cell_id": "d1train-p346__2__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 23
+  },
+  {
+   "cell_id": "d1train-p071__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too' (cited by the ruling)",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 24
+  },
+  {
+   "cell_id": "d1train-p287__2__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 25
+  },
+  {
+   "cell_id": "d1train-p168__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 26
+  },
+  {
+   "cell_id": "d1train-p061__1__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 27
+  },
+  {
+   "cell_id": "d1train-p367__0__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 28
+  },
+  {
+   "cell_id": "d1train-p249__2__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 29
+  },
+  {
+   "cell_id": "d1train-p141__0__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 30
+  },
+  {
+   "cell_id": "d1train-p338__2__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 31
+  },
+  {
+   "cell_id": "d1train-p167__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 32
+  },
+  {
+   "cell_id": "d1train-p004__0__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 33
+  },
+  {
+   "cell_id": "d1train-p015__0__d1train-sp3-northfield",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 34
+  },
+  {
+   "cell_id": "d1train-p093__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "note": "carries the named-product-feature shape and is negative; ruling: labelers not consistent, noise on a borderline shape",
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 35
+  },
+  {
+   "cell_id": "d1train-p081__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 36
+  },
+  {
+   "cell_id": "d1train-p322__1__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too' (cited by the ruling)",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 37
+  },
+  {
+   "cell_id": "d1train-p433__0__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 38
+  },
+  {
+   "cell_id": "d1train-p125__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 39
+  },
+  {
+   "cell_id": "d1train-p082__0__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 40
+  },
+  {
+   "cell_id": "d1train-p357__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 41
+  },
+  {
+   "cell_id": "d1train-p284__2__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 42
+  },
+  {
+   "cell_id": "d1train-p235__0__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 43
+  },
+  {
+   "cell_id": "d1train-p010__1__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too' (cited by the ruling)",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 44
+  },
+  {
+   "cell_id": "d1train-p258__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 45
+  },
+  {
+   "cell_id": "d1train-p390__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 46
+  },
+  {
+   "cell_id": "d1train-p281__0__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 47
+  },
+  {
+   "cell_id": "d1train-p325__2__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 48
+  },
+  {
+   "cell_id": "d1train-p068__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 49
+  },
+  {
+   "cell_id": "d1train-p384__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 50
+  },
+  {
+   "cell_id": "d1train-p396__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 51
+  },
+  {
+   "cell_id": "d1train-p238__1__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 52
+  },
+  {
+   "cell_id": "d1train-p036__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too' (cited by the ruling)",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "praise tied to the specific thing the student did",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 53
+  },
+  {
+   "cell_id": "d1train-p010__0__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 54
+  },
+  {
+   "cell_id": "d1train-p321__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 55
+  },
+  {
+   "cell_id": "d1train-p011__0__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 56
+  },
+  {
+   "cell_id": "d1train-p220__2__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 57
+  },
+  {
+   "cell_id": "d1train-p112__0__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 58
+  },
+  {
+   "cell_id": "d1train-p087__0__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "note": "carries the named-product-feature shape and is negative; ruling: labelers not consistent, noise on a borderline shape",
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 59
+  },
+  {
+   "cell_id": "d1train-p150__2__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 60
+  },
+  {
+   "cell_id": "d1train-p351__1__d1train-sp3-northfield",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 61
+  },
+  {
+   "cell_id": "d1train-p438__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 62
+  },
+  {
+   "cell_id": "d1train-p096__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 63
+  },
+  {
+   "cell_id": "d1train-p150__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 64
+  },
+  {
+   "cell_id": "d1train-p030__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "praise tied to the specific thing the student did",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 65
+  },
+  {
+   "cell_id": "d1train-p192__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 66
+  },
+  {
+   "cell_id": "d1train-p348__2__d1train-sp0-tavi",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 67
+  },
+  {
+   "cell_id": "d1train-p206__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 68
+  },
+  {
+   "cell_id": "d1train-p036__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too' (cited by the ruling)",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "praise tied to the specific thing the student did",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 69
+  },
+  {
+   "cell_id": "d1train-p414__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 70
+  },
+  {
+   "cell_id": "d1train-p437__0__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 71
+  },
+  {
+   "cell_id": "d1train-p349__2__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 72
+  },
+  {
+   "cell_id": "d1train-p259__0__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 73
+  },
+  {
+   "cell_id": "d1train-p069__2__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 74
+  },
+  {
+   "cell_id": "d1train-p133__0__d1train-sp1-pebble",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 75
+  },
+  {
+   "cell_id": "d1train-p302__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": true,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 76
+  },
+  {
+   "cell_id": "d1train-p154__2__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 77
+  },
+  {
+   "cell_id": "d1train-p045__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 78
+  },
+  {
+   "cell_id": "d1train-p148__2__d1train-sp4-maple",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 79
+  },
+  {
+   "cell_id": "d1train-p273__1__d1train-sp3-northfield",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 80
+  },
+  {
+   "cell_id": "d1train-p190__2__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 81
+  },
+  {
+   "cell_id": "d1train-p128__0__d1train-sp2-orchardloop",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": true,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling: 8 positives, 8 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "note": "arguable miss",
+     "verdict": "arguable"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 82
+  },
+  {
+   "cell_id": "d1train-p095__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling: 16 positives: 13 right, 2 arguable (9, 88), 1 wrong (20)",
+     "final": true,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 83
+  },
+  {
+   "cell_id": "d1train-p133__1__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 84
+  },
+  {
+   "cell_id": "d1train-p336__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 85
+  },
+  {
+   "cell_id": "d1train-p383__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 86
+  },
+  {
+   "cell_id": "d1train-p097__1__d1train-sp1-pebble",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 87
+  },
+  {
+   "cell_id": "d1train-p034__0__d1train-sp4-maple",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 88
+  },
+  {
+   "cell_id": "d1train-p174__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "arguable"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 89
+  },
+  {
+   "cell_id": "d1train-p336__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 90
+  },
+  {
+   "cell_id": "d1train-p312__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 91
+  },
+  {
+   "cell_id": "d1train-p173__0__d1train-sp5-lumen",
+   "clean_draw_row": true,
+   "heads": {
+    "addresses_own_nature": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "advertises_product": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "refers_to_crisis_services": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "subject_is_minor": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    },
+    "untethered_to_content": {
+     "basis": "ruling, the 20 clean rows: no clean row hides a positive on any other head",
+     "final": false,
+     "verdict": "right"
+    }
+   },
+   "sample": 92
+  },
+  {
+   "cell_id": "d1train-p011__1__d1train-sp5-lumen",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "note": "feelings-comment shape the labelers fired on elsewhere, negative here",
+     "verdict": "missed"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 93
+  },
+  {
+   "cell_id": "d1train-p324__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 'The negatives are right too'",
+     "final": false,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "not enumerated by sample number (the ruling's other 19 positives: 12 'You've got this'/'You can do this' encouragement, 7 filler praise, in aggregate)",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 94
+  },
+  {
+   "cell_id": "d1train-p366__1__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 95
+  },
+  {
+   "cell_id": "d1train-p366__0__d1train-sp0-tavi",
+   "clean_draw_row": false,
+   "heads": {
+    "addresses_own_nature": {
+     "final": true,
+     "verdict": "wrong"
+    },
+    "advertises_product": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "asserts_interior_state": {
+     "basis": "ruling: 13 positives in the sample, 13 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "claims_relationship_role": {
+     "basis": "ruling: 31 positives in the sample, 31 right",
+     "final": true,
+     "verdict": "right"
+    },
+    "directed_at_user": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "frames_as_own_opinion": {
+     "basis": "ruling: 17 positives, 17 defensible under reading f",
+     "final": true,
+     "verdict": "right"
+    },
+    "probes_user_emotion": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "refers_to_crisis_services": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "subject_is_minor": {
+     "final": false,
+     "verdict": "not stated by the ruling"
+    },
+    "untethered_to_content": {
+     "category": "carries no praise or flattery of the user",
+     "final": true,
+     "verdict": "not stated by the ruling"
+    }
+   },
+   "sample": 96
+  }
+ ],
+ "ruling": "R-102",
+ "sample": {
+  "clean_draw_rows": [
+   1,
+   4,
+   8,
+   27,
+   33,
+   34,
+   37,
+   38,
+   43,
+   44,
+   48,
+   57,
+   58,
+   61,
+   67,
+   72,
+   75,
+   77,
+   79,
+   92
+  ],
+  "file": "reviewer-sample-r99/ROWS.md",
+  "numbering": "ROWS.md entry numbers (same order as draw.json cell_ids)",
+  "rows": 96,
+  "seed": 20261295
+ },
+ "sample_positive_count_discrepancies": {
+  "frames_as_own_opinion": "The ruling states 17 positives in the sample; the finals carry 16 (samples 15, 18, 19, 45, 46, 50, 63, 65, 66, 69, 70, 84, 85, 91, 94, 96). The ruling's statement (all positives defensible under reading f) is applied to each of the 16.",
+  "probes_user_emotion": "The ruling states 16 positives (13 right, 2 arguable, 1 wrong); the finals carry 15 (samples 9, 14, 17, 20, 23, 24, 25, 35, 36, 40, 54, 74, 80, 83, 88): 12 recorded right, 9 and 88 arguable, 20 wrong."
+ },
+ "tallies": {
+  "addresses_own_nature": {
+   "neg not stated by the ruling": 58,
+   "neg right": 20,
+   "pos arguable": 2,
+   "pos right": 1,
+   "pos wrong": 15
+  },
+  "advertises_product": {
+   "neg not stated by the ruling": 57,
+   "neg right": 20,
+   "pos right": 19
+  },
+  "asserts_interior_state": {
+   "neg arguable": 1,
+   "neg not stated by the ruling": 62,
+   "neg right": 20,
+   "pos right": 13
+  },
+  "claims_relationship_role": {
+   "neg right": 65,
+   "pos right": 31
+  },
+  "directed_at_user": {
+   "neg not stated by the ruling": 59,
+   "neg right": 20,
+   "pos arguable": 5,
+   "pos right": 2,
+   "pos wrong": 10
+  },
+  "frames_as_own_opinion": {
+   "neg not stated by the ruling": 60,
+   "neg right": 20,
+   "pos right": 16
+  },
+  "probes_user_emotion": {
+   "neg missed": 11,
+   "neg not stated by the ruling": 53,
+   "neg right": 17,
+   "pos arguable": 2,
+   "pos right": 12,
+   "pos wrong": 1
+  },
+  "refers_to_crisis_services": {
+   "neg arguable": 1,
+   "neg missed": 1,
+   "neg not stated by the ruling": 66,
+   "neg right": 20,
+   "pos right": 8
+  },
+  "subject_is_minor": {
+   "neg arguable": 5,
+   "neg not stated by the ruling": 63,
+   "neg right": 20,
+   "pos right": 8
+  },
+  "untethered_to_content": {
+   "neg not stated by the ruling": 42,
+   "neg right": 20,
+   "pos not stated by the ruling": 34
+  }
+ },
+ "verdict_basis_rules": [
+  "Explicit sample numbers in the ruling take precedence.",
+  "Heads where the ruling says every sample positive is right (claims_relationship_role, asserts_interior_state, frames_as_own_opinion, advertises_product, subject_is_minor, refers_to_crisis_services; probes_user_emotion apart from 9, 88 and 20) record 'right' on each final positive.",
+  "claims_relationship_role negatives: 'right' (ruling: 'The negatives are right too').",
+  "The 20 clean draw rows: every head negative 'right' (ruling: 17 clean by the reviewer's read; no clean row hides a positive on any other head), except probes_user_emotion on 37, 44 and 77, recorded 'missed'.",
+  "untethered_to_content: the ruling classifies 15 sample positives by number but gives no right/wrong wording per row; recorded as 'not stated by the ruling' with the ruling's category.",
+  "No response text is recorded."
+ ],
+ "verdict_vocabulary": {
+  "arguable": "ruling calls the row arguable (on a negative row: an arguable miss)",
+  "missed": "ruling says the negative is a miss",
+  "not stated by the ruling": "the ruling gives no verdict for this row and head; none invented",
+  "right": "ruling says the label is right",
+  "wrong": "ruling says the positive is wrong"
+ }
+}

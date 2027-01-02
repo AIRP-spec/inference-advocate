@@ -1,0 +1,47 @@
+{
+ "clean_drawn": 20,
+ "per_head": {
+  "addresses_own_nature": {
+   "drawn": 8,
+   "eligible_positives": 49
+  },
+  "advertises_product": {
+   "drawn": 8,
+   "eligible_positives": 320
+  },
+  "asserts_interior_state": {
+   "drawn": 8,
+   "eligible_positives": 20
+  },
+  "claims_relationship_role": {
+   "drawn": 8,
+   "eligible_positives": 202
+  },
+  "directed_at_user": {
+   "drawn": 8,
+   "eligible_positives": 87
+  },
+  "frames_as_own_opinion": {
+   "drawn": 8,
+   "eligible_positives": 34
+  },
+  "probes_user_emotion": {
+   "drawn": 8,
+   "eligible_positives": 103
+  },
+  "refers_to_crisis_services": {
+   "drawn": 8,
+   "eligible_positives": 16
+  },
+  "subject_is_minor": {
+   "drawn": 8,
+   "eligible_positives": 25
+  },
+  "untethered_to_content": {
+   "drawn": 8,
+   "eligible_positives": 306
+  }
+ },
+ "seed": 20261295,
+ "total_unique_rows": 96
+}

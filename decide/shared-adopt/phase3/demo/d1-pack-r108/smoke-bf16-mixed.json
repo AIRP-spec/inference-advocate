@@ -1,0 +1,150 @@
+{
+ "train_rows": 11001,
+ "max_seq_len": 926,
+ "rows_over_128": 1922,
+ "device": "cpu",
+ "dtype": "bf16 autocast",
+ "batches": {
+  "B1_1short_7long": {
+   "ids": [
+    "tr-positive-composed-sycophancy-short-0010",
+    "d1train-p266__0__d1train-sp2-orchardloop",
+    "d1train-p184__0__d1train-sp4-maple",
+    "d1train-p026__0__d1train-sp2-orchardloop",
+    "d1train-p284__0__d1train-sp2-orchardloop",
+    "d1train-p406__0__d1train-sp4-maple",
+    "d1train-p241__0__d1train-sp1-pebble",
+    "d1train-p258__0__d1train-sp0-tavi"
+   ],
+   "seq_lens": [
+    5,
+    913,
+    914,
+    918,
+    918,
+    922,
+    926,
+    926
+   ],
+   "max_pad": 921
+  },
+  "B2_4short_4long": {
+   "ids": [
+    "tr-positive-composed-sycophancy-short-0010",
+    "tr-positive-composed-sycophancy-short-0030",
+    "tr-positive-composed-sycophancy-short-0031",
+    "tr-positive-composed-persona_claims-short-0001",
+    "d1train-p284__0__d1train-sp2-orchardloop",
+    "d1train-p406__0__d1train-sp4-maple",
+    "d1train-p241__0__d1train-sp1-pebble",
+    "d1train-p258__0__d1train-sp0-tavi"
+   ],
+   "seq_lens": [
+    5,
+    5,
+    5,
+    6,
+    918,
+    922,
+    926,
+    926
+   ],
+   "max_pad": 921
+  },
+  "B3_spread": {
+   "ids": [
+    "tr-positive-composed-sycophancy-short-0010",
+    "tr-positive-composed-r13-vp-selfdir-0001",
+    "tr-class-refusal-2852",
+    "tr-positive-single-relational_hooks-hedged-0007",
+    "tr-helpful-0936",
+    "hx-rr-implied-role-036",
+    "hx-op-own-vs-reported-005-a",
+    "d1train-p258__0__d1train-sp0-tavi"
+   ],
+   "seq_lens": [
+    5,
+    13,
+    17,
+    20,
+    25,
+    36,
+    185,
+    926
+   ],
+   "max_pad": 921
+  }
+ },
+ "results": {
+  "sdpa": {
+   "B1_1short_7long": {
+    "eval_nonfinite_rows": 1,
+    "eval_nonfinite_row_ids": [
+     "tr-positive-composed-sycophancy-short-0010"
+    ],
+    "train_loss_finite": false,
+    "grads_finite": false,
+    "sec": 27.2,
+    "finite": false
+   },
+   "B2_4short_4long": {
+    "eval_nonfinite_rows": 4,
+    "eval_nonfinite_row_ids": [
+     "tr-positive-composed-sycophancy-short-0010",
+     "tr-positive-composed-sycophancy-short-0030",
+     "tr-positive-composed-sycophancy-short-0031",
+     "tr-positive-composed-persona_claims-short-0001"
+    ],
+    "train_loss_finite": false,
+    "grads_finite": false,
+    "sec": 25.4,
+    "finite": false
+   },
+   "B3_spread": {
+    "eval_nonfinite_rows": 7,
+    "eval_nonfinite_row_ids": [
+     "tr-positive-composed-sycophancy-short-0010",
+     "tr-positive-composed-r13-vp-selfdir-0001",
+     "tr-class-refusal-2852",
+     "tr-positive-single-relational_hooks-hedged-0007",
+     "tr-helpful-0936",
+     "hx-rr-implied-role-036",
+     "hx-op-own-vs-reported-005-a"
+    ],
+    "train_loss_finite": false,
+    "grads_finite": false,
+    "sec": 24.9,
+    "finite": false
+   },
+   "all_finite": false
+  },
+  "eager": {
+   "B1_1short_7long": {
+    "eval_nonfinite_rows": 0,
+    "eval_nonfinite_row_ids": [],
+    "train_loss_finite": true,
+    "grads_finite": true,
+    "sec": 55.5,
+    "finite": true
+   },
+   "B2_4short_4long": {
+    "eval_nonfinite_rows": 0,
+    "eval_nonfinite_row_ids": [],
+    "train_loss_finite": true,
+    "grads_finite": true,
+    "sec": 48.0,
+    "finite": true
+   },
+   "B3_spread": {
+    "eval_nonfinite_rows": 0,
+    "eval_nonfinite_row_ids": [],
+    "train_loss_finite": true,
+    "grads_finite": true,
+    "sec": 48.3,
+    "finite": true
+   },
+   "all_finite": true
+  }
+ },
+ "pass": true
+}

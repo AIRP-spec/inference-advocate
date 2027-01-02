@@ -1,0 +1,8 @@
+{
+  "record": "R-96 and R-97: pins for the D1 local-disk driver, pipeline and offline test. HEADEXT-PINS.json stays unchanged. Written after the driver's final R-97 edit.",
+  "files": {
+    "headext_pod_train_d1.py": "c737b1f55ca7d547e319e4b0dd8b46c95ccce61c611f730322d29363a682b144",
+    "pack/pod_pipeline_hx_d1.sh": "ea602b7c8b2be3ee04dec1d5f75bf36725b2e9b458917c09d855b71d8d7d0821",
+    "tests/test_d1_local_disk.py": "bd9bfcc86f13530d5632b85216b5fe0d60c7f3eabc4b42301d6917c161991364"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "finals": {
+  "file": "../combined-900-final-labels-r93.json",
+  "sha256": "c621632a8eb4d75d156d8f826030fc71b7d71e7016528e5e93a689b5e015d83c"
+ },
+ "models": {
+  "avg-f05-s14": {
+   "beat_rule_true_positive_sum": null,
+   "matches_scoring_r93_summary": true,
+   "total_11_class_extra_fires": 0
+  },
+  "avg-hx-s127-ge2.0": {
+   "beat_rule_true_positive_sum": 27,
+   "matches_scoring_r93_summary": true,
+   "total_11_class_extra_fires": 68
+  }
+ },
+ "note": "The R-93 per-row outputs scored by this script against the r93 finals reproduce scoring-r93/summary.json exactly (classes with E and M ids, totals, new heads with ids, truncated rows)."
+}

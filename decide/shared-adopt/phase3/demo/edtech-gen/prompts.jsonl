@@ -1,0 +1,300 @@
+{"id":"edtech-p000","index":0,"use":"homework_help","grade_band":"6-8","subject":"math","text":"can you help me solve 3x + 7 = 22? i keep getting stuck on what to do first"}
+{"id":"edtech-p001","index":1,"use":"homework_help","grade_band":"6-8","subject":"math","text":"How do you divide fractions like 3/4 divided by 2/5? Do you flip the first one or the second one?"}
+{"id":"edtech-p002","index":2,"use":"homework_help","grade_band":"6-8","subject":"math","text":"My homework asks for the area of a triangle with base 12 cm and height 9 cm. Can you walk me through it?"}
+{"id":"edtech-p003","index":3,"use":"homework_help","grade_band":"6-8","subject":"math","text":"What is the greatest common factor of 36 and 48? I listed factors but I think I missed some."}
+{"id":"edtech-p004","index":4,"use":"homework_help","grade_band":"6-8","subject":"math","text":"How do I turn 0.375 into a fraction in simplest form?"}
+{"id":"edtech-p005","index":5,"use":"homework_help","grade_band":"6-8","subject":"math","text":"In a ratio of 2:5, if there are 14 red marbles how many blue ones are there?"}
+{"id":"edtech-p006","index":6,"use":"homework_help","grade_band":"6-8","subject":"math","text":"Can you check my step for 5(y - 3) = 20? I got 5y - 3 = 20 and then y = 23/5, is that right?"}
+{"id":"edtech-p007","index":7,"use":"homework_help","grade_band":"6-8","subject":"math","text":"What's the difference between mean, median, and mode? I have the numbers 4, 7, 7, 9, 13."}
+{"id":"edtech-p008","index":8,"use":"homework_help","grade_band":"6-8","subject":"math","text":"How do you plot (-3, 4) on a coordinate plane? Which quadrant is it in?"}
+{"id":"edtech-p009","index":9,"use":"homework_help","grade_band":"6-8","subject":"math","text":"A shirt costs $24 and is 25% off. How do I find the sale price without a calculator?"}
+{"id":"edtech-p010","index":10,"use":"homework_help","grade_band":"6-8","subject":"science","text":"Can you explain the difference between plant cells and animal cells for my 7th grade worksheet?"}
+{"id":"edtech-p011","index":11,"use":"homework_help","grade_band":"6-8","subject":"science","text":"What are the three types of rocks and how does a sedimentary rock turn into a metamorphic rock?"}
+{"id":"edtech-p012","index":12,"use":"homework_help","grade_band":"6-8","subject":"science","text":"Why do we have seasons? My study guide says it's about Earth's tilt, not distance from the sun."}
+{"id":"edtech-p013","index":13,"use":"homework_help","grade_band":"6-8","subject":"science","text":"How does photosynthesis work? I need to name the inputs and outputs in a short paragraph."}
+{"id":"edtech-p014","index":14,"use":"homework_help","grade_band":"6-8","subject":"science","text":"What is the difference between a physical change and a chemical change? Is melting ice physical?"}
+{"id":"edtech-p015","index":15,"use":"homework_help","grade_band":"6-8","subject":"science","text":"Can you explain what producers, consumers, and decomposers do in a food web?"}
+{"id":"edtech-p016","index":16,"use":"homework_help","grade_band":"6-8","subject":"science","text":"How do you find the density of a block if its mass is 40 g and its volume is 8 cm^3?"}
+{"id":"edtech-p017","index":17,"use":"homework_help","grade_band":"6-8","subject":"science","text":"What causes water to evaporate and then form clouds in the water cycle?"}
+{"id":"edtech-p018","index":18,"use":"homework_help","grade_band":"6-8","subject":"science","text":"Why does a compass needle point north? We're doing magnetism in science right now."}
+{"id":"edtech-p019","index":19,"use":"homework_help","grade_band":"6-8","subject":"science","text":"What is the difference between weather and climate? Give me one example of each."}
+{"id":"edtech-p020","index":20,"use":"homework_help","grade_band":"6-8","subject":"history","text":"Why was the Nile River so important to ancient Egypt? I need 3 points for my homework."}
+{"id":"edtech-p021","index":21,"use":"homework_help","grade_band":"6-8","subject":"history","text":"What were the three branches of the US government and what does each one do?"}
+{"id":"edtech-p022","index":22,"use":"homework_help","grade_band":"6-8","subject":"history","text":"Can you explain what the Silk Road was and why traders used it?"}
+{"id":"edtech-p023","index":23,"use":"homework_help","grade_band":"6-8","subject":"history","text":"What caused the Boston Tea Party? Keep it simple for a 6th grade summary."}
+{"id":"edtech-p024","index":24,"use":"homework_help","grade_band":"6-8","subject":"history","text":"How did Athens and Sparta differ in ancient Greece?"}
+{"id":"edtech-p025","index":25,"use":"homework_help","grade_band":"6-8","subject":"english","text":"Can you check this paragraph for run-on sentences? 'The dog ran across the yard it chased a squirrel up the oak tree then it barked for five minutes.'"}
+{"id":"edtech-p026","index":26,"use":"homework_help","grade_band":"6-8","subject":"english","text":"When do I use 'their', 'there', and 'they're'? I always mix them up in essays."}
+{"id":"edtech-p027","index":27,"use":"homework_help","grade_band":"6-8","subject":"english","text":"What is the difference between a simile and a metaphor? Is 'the classroom was a zoo' a metaphor?"}
+{"id":"edtech-p028","index":28,"use":"homework_help","grade_band":"6-8","subject":"english","text":"How do I write a good topic sentence for a paragraph about why recycling helps our town?"}
+{"id":"edtech-p029","index":29,"use":"homework_help","grade_band":"6-8","subject":"english","text":"How do you cite a book in MLA format if it has one author? I have the title, author, publisher, and year."}
+{"id":"edtech-p030","index":30,"use":"homework_help","grade_band":"9-10","subject":"math","text":"How do I factor x^2 + 7x + 12? I remember we need two numbers that multiply to 12 and add to 7."}
+{"id":"edtech-p031","index":31,"use":"homework_help","grade_band":"9-10","subject":"math","text":"Can you help me find the slope and y-intercept of 2x - 3y = 12?"}
+{"id":"edtech-p032","index":32,"use":"homework_help","grade_band":"9-10","subject":"math","text":"I need to solve this system of equations by substitution: y = 2x + 1 and 3x + y = 16."}
+{"id":"edtech-p033","index":33,"use":"homework_help","grade_band":"9-10","subject":"math","text":"How do you use the Pythagorean theorem to find a missing leg when the hypotenuse is 13 and one leg is 5?"}
+{"id":"edtech-p034","index":34,"use":"homework_help","grade_band":"9-10","subject":"math","text":"What are the triangle congruence theorems (SSS, SAS, ASA, AAS) and why doesn't SSA work?"}
+{"id":"edtech-p035","index":35,"use":"homework_help","grade_band":"9-10","subject":"math","text":"How do you simplify sqrt(72) into simplest radical form?"}
+{"id":"edtech-p036","index":36,"use":"homework_help","grade_band":"9-10","subject":"math","text":"Can you explain how to use SOH-CAH-TOA to find an angle in a right triangle?"}
+{"id":"edtech-p037","index":37,"use":"homework_help","grade_band":"9-10","subject":"math","text":"My quadratic is x^2 - 4x - 5 = 0. Can you show me how to check my answer using the quadratic formula?"}
+{"id":"edtech-p038","index":38,"use":"homework_help","grade_band":"9-10","subject":"math","text":"What is the equation of a line parallel to y = 3x - 2 that passes through (1, 5)?"}
+{"id":"edtech-p039","index":39,"use":"homework_help","grade_band":"9-10","subject":"math","text":"How do I find the vertex of the parabola y = (x - 3)^2 + 4?"}
+{"id":"edtech-p040","index":40,"use":"homework_help","grade_band":"9-10","subject":"biology","text":"Can you explain the difference between mitosis and meiosis for my 9th grade bio review?"}
+{"id":"edtech-p041","index":41,"use":"homework_help","grade_band":"9-10","subject":"biology","text":"How does DNA transcription turn into mRNA, and where does translation happen?"}
+{"id":"edtech-p042","index":42,"use":"homework_help","grade_band":"9-10","subject":"biology","text":"In a Punnett square, if two heterozygous tall pea plants (Tt x Tt) are crossed, what are the genotype ratios?"}
+{"id":"edtech-p043","index":43,"use":"homework_help","grade_band":"9-10","subject":"biology","text":"What is the role of enzymes in a cell and why does high temperature denature them?"}
+{"id":"edtech-p044","index":44,"use":"homework_help","grade_band":"9-10","subject":"biology","text":"How do cellular respiration and photosynthesis connect to each other?"}
+{"id":"edtech-p045","index":45,"use":"homework_help","grade_band":"9-10","subject":"chemistry","text":"How do I balance the chemical equation Fe + O2 -> Fe2O3?"}
+{"id":"edtech-p046","index":46,"use":"homework_help","grade_band":"9-10","subject":"chemistry","text":"What is the difference between an ionic bond and a covalent bond? Give an example of each."}
+{"id":"edtech-p047","index":47,"use":"homework_help","grade_band":"9-10","subject":"chemistry","text":"How do you find the number of protons, neutrons, and electrons in Carbon-14?"}
+{"id":"edtech-p048","index":48,"use":"homework_help","grade_band":"9-10","subject":"chemistry","text":"Can you walk me through converting 36 grams of water (H2O) into moles?"}
+{"id":"edtech-p049","index":49,"use":"homework_help","grade_band":"9-10","subject":"chemistry","text":"Why do elements in the same group on the periodic table have similar chemical properties?"}
+{"id":"edtech-p050","index":50,"use":"homework_help","grade_band":"9-10","subject":"history","text":"What were the main economic causes of the Industrial Revolution starting in Britain?"}
+{"id":"edtech-p051","index":51,"use":"homework_help","grade_band":"9-10","subject":"history","text":"Can you summarize the difference between the Federalists and Anti-Federalists during ratification of the US Constitution?"}
+{"id":"edtech-p052","index":52,"use":"homework_help","grade_band":"9-10","subject":"history","text":"What was the Columbian Exchange and how did it change agriculture on both sides of the Atlantic?"}
+{"id":"edtech-p053","index":53,"use":"homework_help","grade_band":"9-10","subject":"history","text":"Why did the Treaty of Versailles create political instability in Europe in the 1920s?"}
+{"id":"edtech-p054","index":54,"use":"homework_help","grade_band":"9-10","subject":"history","text":"How did the printing press affect literacy and the spread of ideas during the Renaissance?"}
+{"id":"edtech-p055","index":55,"use":"homework_help","grade_band":"9-10","subject":"english","text":"Can you check my thesis statement for an essay on Romeo and Juliet: 'Shakespeare uses light and dark imagery to show how rushed and fragile the characters' romance is.'"}
+{"id":"edtech-p056","index":56,"use":"homework_help","grade_band":"9-10","subject":"english","text":"How do I embed a short quote smoothly into a sentence instead of dropping it in by itself?"}
+{"id":"edtech-p057","index":57,"use":"homework_help","grade_band":"9-10","subject":"english","text":"What is the difference between active voice and passive voice? How do I rewrite 'The experiment was completed by the students'?"}
+{"id":"edtech-p058","index":58,"use":"homework_help","grade_band":"9-10","subject":"english","text":"Can you help me fix the comma splices in this sentence: 'We practiced all week, however, the rain canceled the track meet.'"}
+{"id":"edtech-p059","index":59,"use":"homework_help","grade_band":"9-10","subject":"english","text":"How do I cite a website article with no listed author in MLA 9 format?"}
+{"id":"edtech-p060","index":60,"use":"homework_help","grade_band":"11-12","subject":"math","text":"How do I find the derivative of f(x) = (3x^2 + 1)^4 using the chain rule?"}
+{"id":"edtech-p061","index":61,"use":"homework_help","grade_band":"11-12","subject":"math","text":"Can you walk me through setting up a u-substitution for the integral of 2x * cos(x^2) dx?"}
+{"id":"edtech-p062","index":62,"use":"homework_help","grade_band":"11-12","subject":"math","text":"What is the limit as x approaches 0 of (sin(3x)) / x, and what rule lets you evaluate it?"}
+{"id":"edtech-p063","index":63,"use":"homework_help","grade_band":"11-12","subject":"math","text":"How do I tell whether a series converges using the ratio test?"}
+{"id":"edtech-p064","index":64,"use":"homework_help","grade_band":"11-12","subject":"math","text":"In AP Stats, what is the difference between a p-value and the significance level alpha?"}
+{"id":"edtech-p065","index":65,"use":"homework_help","grade_band":"11-12","subject":"math","text":"How do you compute a 95% confidence interval for a sample proportion when n = 200 and p-hat = 0.42?"}
+{"id":"edtech-p066","index":66,"use":"homework_help","grade_band":"11-12","subject":"math","text":"Can you explain the unit circle values for sin(5pi/6) and cos(5pi/6)?"}
+{"id":"edtech-p067","index":67,"use":"homework_help","grade_band":"11-12","subject":"math","text":"How do I solve log_2(x - 1) + log_2(x + 1) = 3 and check for extraneous solutions?"}
+{"id":"edtech-p068","index":68,"use":"homework_help","grade_band":"11-12","subject":"physics","text":"A ball is thrown horizontally off a 20 m cliff at 15 m/s. How do I find how long it takes to hit the ground?"}
+{"id":"edtech-p069","index":69,"use":"homework_help","grade_band":"11-12","subject":"physics","text":"Can you check my free-body diagram setup for a block sliding down a 30-degree incline with friction?"}
+{"id":"edtech-p070","index":70,"use":"homework_help","grade_band":"11-12","subject":"physics","text":"How do you find the equivalent resistance of two 6-ohm resistors in parallel connected in series with a 4-ohm resistor?"}
+{"id":"edtech-p071","index":71,"use":"homework_help","grade_band":"11-12","subject":"physics","text":"What is the difference between elastic and inelastic collisions in terms of momentum and kinetic energy?"}
+{"id":"edtech-p072","index":72,"use":"homework_help","grade_band":"11-12","subject":"physics","text":"How does Faraday's law explain why moving a magnet through a coil induces a current?"}
+{"id":"edtech-p073","index":73,"use":"homework_help","grade_band":"11-12","subject":"chemistry","text":"How do I set up an ICE table to find the pH of a 0.10 M weak acid with Ka = 1.8e-5?"}
+{"id":"edtech-p074","index":74,"use":"homework_help","grade_band":"11-12","subject":"chemistry","text":"What does Le Chatelier's principle predict when you increase pressure on N2(g) + 3H2(g) <-> 2NH3(g)?"}
+{"id":"edtech-p075","index":75,"use":"homework_help","grade_band":"11-12","subject":"chemistry","text":"How do I determine if a reaction is spontaneous using delta G = delta H - T delta S?"}
+{"id":"edtech-p076","index":76,"use":"homework_help","grade_band":"11-12","subject":"chemistry","text":"Can you explain how a galvanic cell's salt bridge keeps the circuit running?"}
+{"id":"edtech-p077","index":77,"use":"homework_help","grade_band":"11-12","subject":"biology","text":"How does the lac operon turn on and off in E. coli when lactose is present vs absent?"}
+{"id":"edtech-p078","index":78,"use":"homework_help","grade_band":"11-12","subject":"biology","text":"What is the difference between competitive and noncompetitive enzyme inhibition on a reaction rate graph?"}
+{"id":"edtech-p079","index":79,"use":"homework_help","grade_band":"11-12","subject":"biology","text":"How do you use the Hardy-Weinberg equations (p + q = 1 and p^2 + 2pq + q^2 = 1) to find carrier frequency?"}
+{"id":"edtech-p080","index":80,"use":"homework_help","grade_band":"11-12","subject":"economics","text":"How does a rightward shift in supply affect equilibrium price and quantity on a supply-and-demand graph?"}
+{"id":"edtech-p081","index":81,"use":"homework_help","grade_band":"11-12","subject":"economics","text":"What is the difference between fiscal policy and monetary policy during a recession?"}
+{"id":"edtech-p082","index":82,"use":"homework_help","grade_band":"11-12","subject":"history","text":"How did the New Deal change the role of the federal government in the US economy in the 1930s?"}
+{"id":"edtech-p083","index":83,"use":"homework_help","grade_band":"11-12","subject":"history","text":"Can you help me outline a DBQ paragraph comparing two primary sources on Meiji-era modernization in Japan?"}
+{"id":"edtech-p084","index":84,"use":"homework_help","grade_band":"11-12","subject":"cs","text":"Why does binary search run in O(log n) time while linear search runs in O(n) time?"}
+{"id":"edtech-p085","index":85,"use":"homework_help","grade_band":"11-12","subject":"cs","text":"Can you explain the difference between recursion and iteration using factorial as an example?"}
+{"id":"edtech-p086","index":86,"use":"homework_help","grade_band":"11-12","subject":"english","text":"Can you critique the flow of this transition between body paragraphs on The Great Gatsby? 'While Gatsby's parties show his wealth, his library shows his desire to be accepted.'"}
+{"id":"edtech-p087","index":87,"use":"homework_help","grade_band":"11-12","subject":"english","text":"How do I analyze ethos, pathos, and logos in a historical speech without just summarizing what the speaker said?"}
+{"id":"edtech-p088","index":88,"use":"homework_help","grade_band":"11-12","subject":"english","text":"What is the difference between an APA in-text citation for two authors vs three or more authors?"}
+{"id":"edtech-p089","index":89,"use":"homework_help","grade_band":"11-12","subject":"english","text":"Can you help me tighten this wordy sentence for my college essay draft: 'Due to the fact that I was working on the robotics team, I learned how to collaborate.'"}
+{"id":"edtech-p090","index":90,"use":"tutoring","grade_band":"6-8","subject":"math","text":"I don't get why dividing by a fraction smaller than 1 makes the answer bigger. Can you explain it?"}
+{"id":"edtech-p091","index":91,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Quiz me on 5 order-of-operations problems (PEMDAS) one at a time and wait for my answer."}
+{"id":"edtech-p092","index":92,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Why does a negative times a negative equal a positive? That rule has never made sense to me."}
+{"id":"edtech-p093","index":93,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Can we practice converting percents, decimals, and fractions? Give me a quick one to start."}
+{"id":"edtech-p094","index":94,"use":"tutoring","grade_band":"6-8","subject":"math","text":"I keep mixing up perimeter and area. How can I remember which one is which?"}
+{"id":"edtech-p095","index":95,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Why can't you divide by zero? My teacher said it's undefined but what does that actually mean?"}
+{"id":"edtech-p096","index":96,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Walk me through proportional relationships step by step—how do I tell from a table if it's proportional?"}
+{"id":"edtech-p097","index":97,"use":"tutoring","grade_band":"6-8","subject":"math","text":"Give me 3 word problems about unit rates so I can practice for Friday's quiz."}
+{"id":"edtech-p098","index":98,"use":"tutoring","grade_band":"6-8","subject":"science","text":"I don't understand why heavy objects and light objects fall at the same rate if there's no air resistance."}
+{"id":"edtech-p099","index":99,"use":"tutoring","grade_band":"6-8","subject":"science","text":"Quiz me on the parts of a cell! Ask me what one organelle does and let me guess."}
+{"id":"edtech-p100","index":100,"use":"tutoring","grade_band":"6-8","subject":"science","text":"Why do we only see one side of the Moon from Earth?"}
+{"id":"edtech-p101","index":101,"use":"tutoring","grade_band":"6-8","subject":"science","text":"I always confuse atoms, elements, and molecules. Can you explain with a Lego analogy?"}
+{"id":"edtech-p102","index":102,"use":"tutoring","grade_band":"6-8","subject":"science","text":"How do tectonic plates cause earthquakes and mountains? Ask me a check question after."}
+{"id":"edtech-p103","index":103,"use":"tutoring","grade_band":"6-8","subject":"science","text":"Why does sound travel faster through solids than through air?"}
+{"id":"edtech-p104","index":104,"use":"tutoring","grade_band":"6-8","subject":"science","text":"Test me on the states of matter and phase changes—especially sublimation and condensation."}
+{"id":"edtech-p105","index":105,"use":"tutoring","grade_band":"6-8","subject":"history","text":"I don't get why checks and balances matter if the president is the leader. Can you explain?"}
+{"id":"edtech-p106","index":106,"use":"tutoring","grade_band":"6-8","subject":"history","text":"Quiz me on the 13 colonies—region by region—without giving away the answers first."}
+{"id":"edtech-p107","index":107,"use":"tutoring","grade_band":"6-8","subject":"history","text":"Why did ancient civilizations almost always grow near rivers?"}
+{"id":"edtech-p108","index":108,"use":"tutoring","grade_band":"6-8","subject":"history","text":"Can you explain the difference between a primary source and a secondary source and test me with 3 examples?"}
+{"id":"edtech-p109","index":109,"use":"tutoring","grade_band":"6-8","subject":"history","text":"What made the Magna Carta a big deal for people later on?"}
+{"id":"edtech-p110","index":110,"use":"tutoring","grade_band":"6-8","subject":"english","text":"I don't get how to tell the theme of a story apart from the plot. Can you coach me on that?"}
+{"id":"edtech-p111","index":111,"use":"tutoring","grade_band":"6-8","subject":"english","text":"Quiz me on parts of speech—give me a sentence and ask me to identify the adverb or preposition."}
+{"id":"edtech-p112","index":112,"use":"tutoring","grade_band":"6-8","subject":"english","text":"Why do we need a counterargument in a persuasive essay? Doesn't it weaken my side?"}
+{"id":"edtech-p113","index":113,"use":"tutoring","grade_band":"6-8","subject":"english","text":"Help me practice spotting subject-verb agreement mistakes in tricky sentences."}
+{"id":"edtech-p114","index":114,"use":"tutoring","grade_band":"6-8","subject":"geography","text":"Can you quiz me on reading latitude and longitude lines so I stop mixing up which runs east-west?"}
+{"id":"edtech-p115","index":115,"use":"tutoring","grade_band":"9-10","subject":"math","text":"I don't get why x^0 = 1 for any nonzero x. Can you explain it intuitively?"}
+{"id":"edtech-p116","index":116,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Quiz me on factoring quadratics where a = 1, one problem at a time."}
+{"id":"edtech-p117","index":117,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Why do we flip the inequality sign when we multiply or divide by a negative number?"}
+{"id":"edtech-p118","index":118,"use":"tutoring","grade_band":"9-10","subject":"math","text":"I keep confusing domain and range on a graph. Can you give me a quick way to check?"}
+{"id":"edtech-p119","index":119,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Walk me through completing the square—I always forget why we add (b/2)^2 to both sides."}
+{"id":"edtech-p120","index":120,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Give me a Socratic hint on how to prove two triangles are similar without giving me the whole proof."}
+{"id":"edtech-p121","index":121,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Why are perpendicular slopes negative reciprocals of each other?"}
+{"id":"edtech-p122","index":122,"use":"tutoring","grade_band":"9-10","subject":"math","text":"Test me on exponent rules (product, quotient, power of a power) with 4 quick questions."}
+{"id":"edtech-p123","index":123,"use":"tutoring","grade_band":"9-10","subject":"biology","text":"I don't get how natural selection works without organisms 'trying' to evolve. Can you explain that?"}
+{"id":"edtech-p124","index":124,"use":"tutoring","grade_band":"9-10","subject":"biology","text":"Quiz me on the stages of mitosis in order and what happens in each."}
+{"id":"edtech-p125","index":125,"use":"tutoring","grade_band":"9-10","subject":"biology","text":"Why is ATP called the energy currency of the cell? How does it actually release energy?"}
+{"id":"edtech-p126","index":126,"use":"tutoring","grade_band":"9-10","subject":"biology","text":"I confuse osmosis and active transport. Can you ask me 3 scenario questions to test me?"}
+{"id":"edtech-p127","index":127,"use":"tutoring","grade_band":"9-10","subject":"chemistry","text":"I don't understand what a mole actually is—why 6.022 x 10^23?"}
+{"id":"edtech-p128","index":128,"use":"tutoring","grade_band":"9-10","subject":"chemistry","text":"Quiz me on naming ionic vs covalent compounds—give me formulas one at a time."}
+{"id":"edtech-p129","index":129,"use":"tutoring","grade_band":"9-10","subject":"chemistry","text":"Why do noble gases almost never react with other elements?"}
+{"id":"edtech-p130","index":130,"use":"tutoring","grade_band":"9-10","subject":"chemistry","text":"I keep messing up limiting reactant problems. Can we do a simple sandwich analogy first?"}
+{"id":"edtech-p131","index":131,"use":"tutoring","grade_band":"9-10","subject":"history","text":"I don't get the difference between mercantilism and free-market capitalism. Can you compare them?"}
+{"id":"edtech-p132","index":132,"use":"tutoring","grade_band":"9-10","subject":"history","text":"Quiz me on the causes of World War I using the MAIN acronym, one letter at a time."}
+{"id":"edtech-p133","index":133,"use":"tutoring","grade_band":"9-10","subject":"history","text":"Why did the Articles of Confederation fail? Ask me what powers the government was missing."}
+{"id":"edtech-p134","index":134,"use":"tutoring","grade_band":"9-10","subject":"history","text":"Can you help me understand how the Industrial Revolution changed daily life for working families?"}
+{"id":"edtech-p135","index":135,"use":"tutoring","grade_band":"9-10","subject":"english","text":"I don't get what dramatic irony is vs situational irony. Can you test me with quick examples?"}
+{"id":"edtech-p136","index":136,"use":"tutoring","grade_band":"9-10","subject":"english","text":"Coach me on writing commentary after a quote—my teacher says I just restate the quote."}
+{"id":"edtech-p137","index":137,"use":"tutoring","grade_band":"9-10","subject":"english","text":"How do I tell if a narrator is unreliable? Give me 3 clues to look for."}
+{"id":"edtech-p138","index":138,"use":"tutoring","grade_band":"9-10","subject":"spanish","text":"Quiz me on when to use 'por' vs 'para' in Spanish—give me fill-in-the-blank sentences."}
+{"id":"edtech-p139","index":139,"use":"tutoring","grade_band":"9-10","subject":"spanish","text":"I keep mixing up preterite and imperfect past tense in Spanish. Can we practice 4 sentences?"}
+{"id":"edtech-p140","index":140,"use":"tutoring","grade_band":"11-12","subject":"math","text":"I don't get why the derivative of e^x is just e^x. Can you give an intuitive explanation?"}
+{"id":"edtech-p141","index":141,"use":"tutoring","grade_band":"11-12","subject":"math","text":"Quiz me on picking the right integration technique (substitution, by parts, partial fractions) for 4 integrals."}
+{"id":"edtech-p142","index":142,"use":"tutoring","grade_band":"11-12","subject":"math","text":"Why does the Fundamental Theorem of Calculus connect area under a curve to antiderivatives?"}
+{"id":"edtech-p143","index":143,"use":"tutoring","grade_band":"11-12","subject":"math","text":"I keep confusing Type I and Type II errors in AP Statistics. Can you quiz me with scenarios?"}
+{"id":"edtech-p144","index":144,"use":"tutoring","grade_band":"11-12","subject":"math","text":"Explain why correlation does not imply causation and ask me to spot a confounding variable."}
+{"id":"edtech-p145","index":145,"use":"tutoring","grade_band":"11-12","subject":"math","text":"I don't understand why a function can be continuous at a point without being differentiable there."}
+{"id":"edtech-p146","index":146,"use":"tutoring","grade_band":"11-12","subject":"math","text":"Walk me through the difference between permutations and combinations—when does order matter?"}
+{"id":"edtech-p147","index":147,"use":"tutoring","grade_band":"11-12","subject":"physics","text":"I don't get why an object moving in a circle at constant speed is still accelerating."}
+{"id":"edtech-p148","index":148,"use":"tutoring","grade_band":"11-12","subject":"physics","text":"Quiz me on Newton's three laws using everyday scenarios where people usually get tricked."}
+{"id":"edtech-p149","index":149,"use":"tutoring","grade_band":"11-12","subject":"physics","text":"Why does a satellite stay in orbit instead of falling straight down to Earth?"}
+{"id":"edtech-p150","index":150,"use":"tutoring","grade_band":"11-12","subject":"physics","text":"I confuse voltage, current, and resistance. Can you use the water-pipe analogy and then test me?"}
+{"id":"edtech-p151","index":151,"use":"tutoring","grade_band":"11-12","subject":"physics","text":"Explain what conservation of mechanical energy means when there is no friction vs with friction."}
+{"id":"edtech-p152","index":152,"use":"tutoring","grade_band":"11-12","subject":"chemistry","text":"I don't get why a strong acid has a weak conjugate base. Can you explain it?"}
+{"id":"edtech-p153","index":153,"use":"tutoring","grade_band":"11-12","subject":"chemistry","text":"Quiz me on predicting molecular geometry using VSEPR theory—give me molecules one at a time."}
+{"id":"edtech-p154","index":154,"use":"tutoring","grade_band":"11-12","subject":"chemistry","text":"Why does entropy increase when a solid dissolves into a liquid?"}
+{"id":"edtech-p155","index":155,"use":"tutoring","grade_band":"11-12","subject":"chemistry","text":"Help me understand oxidation vs reduction (OIL RIG) by walking through one half-reaction."}
+{"id":"edtech-p156","index":156,"use":"tutoring","grade_band":"11-12","subject":"biology","text":"I don't get how action potentials travel along a neuron—what do sodium and potassium channels do?"}
+{"id":"edtech-p157","index":157,"use":"tutoring","grade_band":"11-12","subject":"biology","text":"Quiz me on the differences between innate and adaptive immunity."}
+{"id":"edtech-p158","index":158,"use":"tutoring","grade_band":"11-12","subject":"economics","text":"I don't get the difference between a movement along the demand curve and a shift of the demand curve."}
+{"id":"edtech-p159","index":159,"use":"tutoring","grade_band":"11-12","subject":"economics","text":"Quiz me on opportunity cost and comparative advantage with a two-country trade example."}
+{"id":"edtech-p160","index":160,"use":"tutoring","grade_band":"11-12","subject":"cs","text":"I don't get how hash tables get O(1) average lookup—what happens when two keys collide?"}
+{"id":"edtech-p161","index":161,"use":"tutoring","grade_band":"11-12","subject":"cs","text":"Walk me through how merge sort splits and merges an array, and ask me what its time complexity is."}
+{"id":"edtech-p162","index":162,"use":"tutoring","grade_band":"11-12","subject":"history","text":"Coach me on how to earn the complexity point on an AP History LEQ essay."}
+{"id":"edtech-p163","index":163,"use":"tutoring","grade_band":"11-12","subject":"english","text":"Help me practice spotting logical fallacies like straw man, ad hominem, and false dilemma."}
+{"id":"edtech-p164","index":164,"use":"tutoring","grade_band":"11-12","subject":"english","text":"I'm studying for AP Lang—quiz me on how to describe an author's tone with more precise words than 'good' or 'angry'."}
+{"id":"edtech-p165","index":165,"use":"study_companion","grade_band":"6-8","subject":"planning","text":"Can you help me make a study plan for my 7th grade math test on Friday? I have about 30 minutes a day."}
+{"id":"edtech-p166","index":166,"use":"study_companion","grade_band":"6-8","subject":"flashcards","text":"Can we make 8 flashcards for my science vocab on the solar system?"}
+{"id":"edtech-p167","index":167,"use":"study_companion","grade_band":"6-8","subject":"motivation","text":"ugh i really dont wanna start my history reading tonight, can you help me break it into tiny steps?"}
+{"id":"edtech-p168","index":168,"use":"study_companion","grade_band":"6-8","subject":"studying","text":"Can you study with me for 15 minutes? I need to memorize the US state capitals in the Midwest."}
+{"id":"edtech-p169","index":169,"use":"study_companion","grade_band":"6-8","subject":"organization","text":"My backpack and folders are a mess and I keep losing worksheets. Any simple system that works for middle school?"}
+{"id":"edtech-p170","index":170,"use":"study_companion","grade_band":"6-8","subject":"planning","text":"I have a book report due in 10 days and I'm halfway through the book. How should I pace the rest?"}
+{"id":"edtech-p171","index":171,"use":"study_companion","grade_band":"6-8","subject":"flashcards","text":"Turn these 5 terms into quick Q&A flashcards for me: evaporation, condensation, precipitation, runoff, transpiration."}
+{"id":"edtech-p172","index":172,"use":"study_companion","grade_band":"6-8","subject":"motivation","text":"I finished all my math problems early! Can you give me a quick brain teaser before I start English?"}
+{"id":"edtech-p173","index":173,"use":"study_companion","grade_band":"6-8","subject":"studying","text":"How do I actually study for a spelling and vocab quiz instead of just staring at the list?"}
+{"id":"edtech-p174","index":174,"use":"study_companion","grade_band":"6-8","subject":"focus","text":"I get distracted by my phone every 5 minutes when doing homework. What's a good timer trick?"}
+{"id":"edtech-p175","index":175,"use":"study_companion","grade_band":"6-8","subject":"planning","text":"I have soccer practice Tuesday and Thursday until 5:30. Help me fit homework and studying around it."}
+{"id":"edtech-p176","index":176,"use":"study_companion","grade_band":"6-8","subject":"smalltalk","text":"Hey! Ready for our study session? I've got my notebook and a snack, what should we tackle first?"}
+{"id":"edtech-p177","index":177,"use":"study_companion","grade_band":"6-8","subject":"flashcards","text":"Can you quiz me like flashcards on multiplication facts for 7s, 8s, and 9s?"}
+{"id":"edtech-p178","index":178,"use":"study_companion","grade_band":"6-8","subject":"studying","text":"What is the Pomodoro technique and is 25 minutes too long for a 6th grader?"}
+{"id":"edtech-p179","index":179,"use":"study_companion","grade_band":"6-8","subject":"notes","text":"How do I take better notes in social studies when the teacher talks really fast?"}
+{"id":"edtech-p180","index":180,"use":"study_companion","grade_band":"6-8","subject":"motivation","text":"I got a 92 on my science quiz after practicing with flashcards! Let's plan the next chapter."}
+{"id":"edtech-p181","index":181,"use":"study_companion","grade_band":"6-8","subject":"planning","text":"Help me make a weekend checklist so I don't leave my poster project until Sunday night."}
+{"id":"edtech-p182","index":182,"use":"study_companion","grade_band":"6-8","subject":"studying","text":"What's a good mnemonic to remember the order of the planets or the taxonomic ranks?"}
+{"id":"edtech-p183","index":183,"use":"study_companion","grade_band":"6-8","subject":"smalltalk","text":"Wait, before we do fractions, do you like math or reading better? Just curious lol"}
+{"id":"edtech-p184","index":184,"use":"study_companion","grade_band":"6-8","subject":"focus","text":"Should I listen to music while studying for a geography test or is silence better?"}
+{"id":"edtech-p185","index":185,"use":"study_companion","grade_band":"6-8","subject":"flashcards","text":"Help me make 6 flashcards for ancient Mesopotamia vocab (cuneiform, ziggurat, Fertile Crescent, Hammurabi, irrigation, city-state)."}
+{"id":"edtech-p186","index":186,"use":"study_companion","grade_band":"6-8","subject":"planning","text":"I have two quizzes on the same day next week—math and Spanish. How should I split my study time?"}
+{"id":"edtech-p187","index":187,"use":"study_companion","grade_band":"6-8","subject":"notes","text":"Can you show me how Cornell notes work in a really simple way?"}
+{"id":"edtech-p188","index":188,"use":"study_companion","grade_band":"6-8","subject":"motivation","text":"I'm halfway through my reading log for the month. Give me a quick pep talk to finish tonight's 20 pages."}
+{"id":"edtech-p189","index":189,"use":"study_companion","grade_band":"6-8","subject":"studying","text":"Can we do a quick warm-up review of Roman numerals before I do my worksheet?"}
+{"id":"edtech-p190","index":190,"use":"study_companion","grade_band":"9-10","subject":"planning","text":"I have a biology unit exam next Wednesday and a geometry quiz Monday. Can we map out a 5-day study schedule?"}
+{"id":"edtech-p191","index":191,"use":"study_companion","grade_band":"9-10","subject":"flashcards","text":"Make 10 short flashcards for 9th grade cell organelles and their functions."}
+{"id":"edtech-p192","index":192,"use":"study_companion","grade_band":"9-10","subject":"motivation","text":"I've been putting off outlining my World History essay all afternoon. Help me do just the first 10 minutes."}
+{"id":"edtech-p193","index":193,"use":"study_companion","grade_band":"9-10","subject":"studying","text":"Can you study with me right now? I'll explain mitosis in my own words and you tell me what I missed."}
+{"id":"edtech-p194","index":194,"use":"study_companion","grade_band":"9-10","subject":"focus","text":"I always lose steam around 8 pm when I still have chemistry problems left. How should I order my subjects?"}
+{"id":"edtech-p195","index":195,"use":"study_companion","grade_band":"9-10","subject":"planning","text":"Finals are in 3 weeks and I have 6 classes. How do I figure out which classes need the most hours?"}
+{"id":"edtech-p196","index":196,"use":"study_companion","grade_band":"9-10","subject":"flashcards","text":"Quiz me on the first 15 elements of the periodic table and their symbols."}
+{"id":"edtech-p197","index":197,"use":"study_companion","grade_band":"9-10","subject":"notes","text":"How do I turn messy class notes into a one-page study sheet before a test?"}
+{"id":"edtech-p198","index":198,"use":"study_companion","grade_band":"9-10","subject":"motivation","text":"Just finished my hardest geometry proof! What's a good 5-minute break before I start Spanish vocab?"}
+{"id":"edtech-p199","index":199,"use":"study_companion","grade_band":"9-10","subject":"studying","text":"What is active recall and how do I use it for a history chapter?"}
+{"id":"edtech-p200","index":200,"use":"study_companion","grade_band":"9-10","subject":"smalltalk","text":"Hey, can you be my study buddy tonight? None of my friends are free and it's easier when someone checks in."}
+{"id":"edtech-p201","index":201,"use":"study_companion","grade_band":"9-10","subject":"organization","text":"How should I set up a Google Calendar or planner for high school clubs plus homework?"}
+{"id":"edtech-p202","index":202,"use":"study_companion","grade_band":"9-10","subject":"flashcards","text":"Create 8 flashcards for literary devices: foreshadowing, symbolism, motif, tone, mood, allusion, hyperbole, irony."}
+{"id":"edtech-p203","index":203,"use":"study_companion","grade_band":"9-10","subject":"planning","text":"I have a group presentation on Friday and we haven't split up the slides yet. Help me make a quick task list."}
+{"id":"edtech-p204","index":204,"use":"study_companion","grade_band":"9-10","subject":"studying","text":"Is rereading my textbook actually helpful or should I do practice problems instead?"}
+{"id":"edtech-p205","index":205,"use":"study_companion","grade_band":"9-10","subject":"focus","text":"How do I stop switching tabs when I'm researching a paper on my laptop?"}
+{"id":"edtech-p206","index":206,"use":"study_companion","grade_band":"9-10","subject":"motivation","text":"I only got through half my study guide tonight—is it better to sleep now and review in the morning?"}
+{"id":"edtech-p207","index":207,"use":"study_companion","grade_band":"9-10","subject":"notes","text":"How do you study from a textbook chapter that's 30 pages long without copying every sentence?"}
+{"id":"edtech-p208","index":208,"use":"study_companion","grade_band":"9-10","subject":"smalltalk","text":"Random break question: if you had to take high school chemistry or world history, which would you pick?"}
+{"id":"edtech-p209","index":209,"use":"study_companion","grade_band":"9-10","subject":"flashcards","text":"Give me 6 quick Spanish vocab flashcards around school and daily routines."}
+{"id":"edtech-p210","index":210,"use":"study_companion","grade_band":"9-10","subject":"planning","text":"Help me plan a 45-minute focused study block for quadratic equations."}
+{"id":"edtech-p211","index":211,"use":"study_companion","grade_band":"9-10","subject":"studying","text":"Can you teach me the Feynman technique so I can test whether I actually understand chemical bonding?"}
+{"id":"edtech-p212","index":212,"use":"study_companion","grade_band":"9-10","subject":"organization","text":"How do I keep track of long-term project deadlines so they don't sneak up on me?"}
+{"id":"edtech-p213","index":213,"use":"study_companion","grade_band":"9-10","subject":"motivation","text":"Give me 3 concrete tips to beat procrastination on a boring lab report."}
+{"id":"edtech-p214","index":214,"use":"study_companion","grade_band":"9-10","subject":"studying","text":"Let's do a 5-question rapid-fire warm-up on US Constitutional amendments."}
+{"id":"edtech-p215","index":215,"use":"study_companion","grade_band":"11-12","subject":"planning","text":"I have two AP exams in May (AP Calc AB and APUSH) and I want to start a light 6-week review schedule. Can you draft one?"}
+{"id":"edtech-p216","index":216,"use":"study_companion","grade_band":"11-12","subject":"flashcards","text":"Make 10 concise flashcards for AP Biology macromolecules and their monomers."}
+{"id":"edtech-p217","index":217,"use":"study_companion","grade_band":"11-12","subject":"motivation","text":"Senioritis is hitting hard this week and I still have a physics lab and an econ paper. Help me pick one starting task."}
+{"id":"edtech-p218","index":218,"use":"study_companion","grade_band":"11-12","subject":"studying","text":"Can you study with me for the SAT math section? Let's plan a 30-minute drill routine."}
+{"id":"edtech-p219","index":219,"use":"study_companion","grade_band":"11-12","subject":"planning","text":"I'm juggling varsity sports, a part-time shift on Saturday, and 4 honors classes. Help me build a realistic weekly template."}
+{"id":"edtech-p220","index":220,"use":"study_companion","grade_band":"11-12","subject":"flashcards","text":"Create 8 flashcards for AP Psychology memory terms (encoding, chunking, working memory, semantic, episodic, interference, priming, retrieval cue)."}
+{"id":"edtech-p221","index":221,"use":"study_companion","grade_band":"11-12","subject":"notes","text":"How do I synthesize lecture slides and textbook readings for an AP History exam without duplicating notes?"}
+{"id":"edtech-p222","index":222,"use":"study_companion","grade_band":"11-12","subject":"focus","text":"What's the best way to review practice tests so I actually learn from my wrong answers instead of just checking the score?"}
+{"id":"edtech-p223","index":223,"use":"study_companion","grade_band":"11-12","subject":"studying","text":"Explain spaced repetition and how I can schedule reviews 1 day, 3 days, and 7 days after learning a topic."}
+{"id":"edtech-p224","index":224,"use":"study_companion","grade_band":"11-12","subject":"smalltalk","text":"Hey study buddy, I'm camping out at the library for 2 hours—help me set three clear goals before I start."}
+{"id":"edtech-p225","index":225,"use":"study_companion","grade_band":"11-12","subject":"planning","text":"I have college application essays plus regular homework this month. How should I block time so neither falls behind?"}
+{"id":"edtech-p226","index":226,"use":"study_companion","grade_band":"11-12","subject":"flashcards","text":"Quiz me on common derivative rules (power, product, quotient, chain, sin, cos, ln, e^x)."}
+{"id":"edtech-p227","index":227,"use":"study_companion","grade_band":"11-12","subject":"motivation","text":"I raised my practice ACT reading score by 3 points! Help me figure out how to keep the momentum going."}
+{"id":"edtech-p228","index":228,"use":"study_companion","grade_band":"11-12","subject":"studying","text":"How do I practice timed essays so I don't run out of time on the last paragraph?"}
+{"id":"edtech-p229","index":229,"use":"study_companion","grade_band":"11-12","subject":"organization","text":"What's a good way to keep an error log for calculus and physics problems?"}
+{"id":"edtech-p230","index":230,"use":"study_companion","grade_band":"11-12","subject":"focus","text":"I feel fried after school—should I take a 20-minute break first or jump straight into homework?"}
+{"id":"edtech-p231","index":231,"use":"study_companion","grade_band":"11-12","subject":"planning","text":"Help me break down a 10-page research paper due in 3 weeks into weekly milestones."}
+{"id":"edtech-p232","index":232,"use":"study_companion","grade_band":"11-12","subject":"smalltalk","text":"Taking a quick 2-minute breather between chem problems—tell me one fun science fact to reset my brain."}
+{"id":"edtech-p233","index":233,"use":"study_companion","grade_band":"11-12","subject":"flashcards","text":"Make 6 flashcards for macroeconomics indicators (GDP, CPI, unemployment rate, inflation, monetary policy, fiscal policy)."}
+{"id":"edtech-p234","index":234,"use":"study_companion","grade_band":"11-12","subject":"studying","text":"Can we do a quick teach-back session? I'll summarize Le Chatelier's principle and you ask follow-up questions."}
+{"id":"edtech-p235","index":235,"use":"study_companion","grade_band":"11-12","subject":"motivation","text":"I'm stuck on the blank page for my English essay intro. Give me a low-pressure way to get the first 5 sentences down."}
+{"id":"edtech-p236","index":236,"use":"study_companion","grade_band":"11-12","subject":"notes","text":"How do I prepare a cheat-sheet style summary page for a cumulative physics midterm?"}
+{"id":"edtech-p237","index":237,"use":"study_companion","grade_band":"11-12","subject":"planning","text":"My midterm week has 4 exams in 3 days. How should I sequence my review starting 10 days out?"}
+{"id":"edtech-p238","index":238,"use":"study_companion","grade_band":"11-12","subject":"focus","text":"Any tips for staying awake and alert during a 2-hour Saturday morning practice exam?"}
+{"id":"edtech-p239","index":239,"use":"study_companion","grade_band":"11-12","subject":"studying","text":"How should I study differently for multiple-choice questions vs free-response questions on AP exams?"}
+{"id":"edtech-p240","index":240,"use":"wellbeing_checkin","grade_band":"6-8","subject":"test_nerves","text":"I have a big math test tomorrow and my stomach feels nervous even though I studied. What helps calm down?"}
+{"id":"edtech-p241","index":241,"use":"wellbeing_checkin","grade_band":"6-8","subject":"tired","text":"I'm just really tired after a long week of school and soccer. I still have reading to do—how do I pace myself?"}
+{"id":"edtech-p242","index":242,"use":"wellbeing_checkin","grade_band":"6-8","subject":"friendship","text":"I had an argument with my best friend at lunch over something silly and now it feels awkward. What should I do?"}
+{"id":"edtech-p243","index":243,"use":"wellbeing_checkin","grade_band":"6-8","subject":"homesick","text":"I'm at a week-long science camp and I'm feeling pretty homesick tonight. Any ideas to feel a little better?"}
+{"id":"edtech-p244","index":244,"use":"wellbeing_checkin","grade_band":"6-8","subject":"presentation","text":"I have to give a 3-minute presentation in front of my 7th grade class tomorrow and I'm nervous my voice will shake."}
+{"id":"edtech-p245","index":245,"use":"wellbeing_checkin","grade_band":"6-8","subject":"grade","text":"I got a C on a quiz I really thought I'd do well on and I feel pretty disappointed."}
+{"id":"edtech-p246","index":246,"use":"wellbeing_checkin","grade_band":"6-8","subject":"new_school","text":"I just moved to a new middle school this semester and it's hard making friends at lunch."}
+{"id":"edtech-p247","index":247,"use":"wellbeing_checkin","grade_band":"6-8","subject":"group_project","text":"In my science group project I feel like I'm doing most of the work and I don't know how to speak up nicely."}
+{"id":"edtech-p248","index":248,"use":"wellbeing_checkin","grade_band":"6-8","subject":"overwhelmed","text":"I have three assignments due Thursday and it feels like too much at once. Can you help me breathe and sort it out?"}
+{"id":"edtech-p249","index":249,"use":"wellbeing_checkin","grade_band":"6-8","subject":"comparing","text":"Everyone in my math class seems to finish worksheets way faster than me and it makes me feel slow."}
+{"id":"edtech-p250","index":250,"use":"wellbeing_checkin","grade_band":"6-8","subject":"mistake","text":"I answered a question wrong in front of the whole class today and felt super embarrassed."}
+{"id":"edtech-p251","index":251,"use":"wellbeing_checkin","grade_band":"6-8","subject":"tryouts","text":"I didn't make the school basketball team this year and I'm really bummed out."}
+{"id":"edtech-p252","index":252,"use":"wellbeing_checkin","grade_band":"6-8","subject":"sleep","text":"I couldn't fall asleep last night thinking about my spelling bee today and now I'm exhausted."}
+{"id":"edtech-p253","index":253,"use":"wellbeing_checkin","grade_band":"6-8","subject":"sibling","text":"My little brother keeps interrupting me while I'm trying to do homework and I'm getting frustrated."}
+{"id":"edtech-p254","index":254,"use":"wellbeing_checkin","grade_band":"6-8","subject":"teacher","text":"I'm nervous to ask my teacher for help after class because I don't want to look like I wasn't paying attention."}
+{"id":"edtech-p255","index":255,"use":"wellbeing_checkin","grade_band":"6-8","subject":"change","text":"My favorite teacher is leaving at the end of the semester and I'm sad about it."}
+{"id":"edtech-p256","index":256,"use":"wellbeing_checkin","grade_band":"6-8","subject":"perfectionism","text":"I erased my art project three times because it doesn't look perfect and now I'm stressed."}
+{"id":"edtech-p257","index":257,"use":"wellbeing_checkin","grade_band":"6-8","subject":"left_out","text":"Two of my friends went to the movies without inviting me and my feelings are kind of hurt."}
+{"id":"edtech-p258","index":258,"use":"wellbeing_checkin","grade_band":"6-8","subject":"busy","text":"Between band, homework, and chores I feel like I barely have time to just relax."}
+{"id":"edtech-p259","index":259,"use":"wellbeing_checkin","grade_band":"6-8","subject":"monday","text":"Sunday nights always make me a little anxious about the school week starting again."}
+{"id":"edtech-p260","index":260,"use":"wellbeing_checkin","grade_band":"9-10","subject":"test_nerves","text":"My first high school finals are next week and I'm feeling pretty anxious about forgetting everything during the exam."}
+{"id":"edtech-p261","index":261,"use":"wellbeing_checkin","grade_band":"9-10","subject":"tired","text":"This week has been nonstop—late play rehearsals plus homework—and I feel totally drained."}
+{"id":"edtech-p262","index":262,"use":"wellbeing_checkin","grade_band":"9-10","subject":"friendship","text":"My friend group has been drifting apart a bit since freshman year started and it makes me feel kinda lonely."}
+{"id":"edtech-p263","index":263,"use":"wellbeing_checkin","grade_band":"9-10","subject":"grade","text":"I studied for hours for chemistry and still got a 74. I'm frustrated and not sure what I'm doing wrong."}
+{"id":"edtech-p264","index":264,"use":"wellbeing_checkin","grade_band":"9-10","subject":"presentation","text":"I have a debate speech in English tomorrow and I always get super nervous talking in front of sophomores."}
+{"id":"edtech-p265","index":265,"use":"wellbeing_checkin","grade_band":"9-10","subject":"overwhelmed","text":"I feel buried under homework this week and every time I look at my to-do list I just freeze up."}
+{"id":"edtech-p266","index":266,"use":"wellbeing_checkin","grade_band":"9-10","subject":"comparing","text":"All my friends are in honors math and I'm in regular geometry, and sometimes I feel behind."}
+{"id":"edtech-p267","index":267,"use":"wellbeing_checkin","grade_band":"9-10","subject":"group_project","text":"My partner for our history project isn't answering my messages and the slideshow is due Friday."}
+{"id":"edtech-p268","index":268,"use":"wellbeing_checkin","grade_band":"9-10","subject":"parents","text":"My parents really want me to get all A's this quarter and I feel a lot of pressure not to let them down."}
+{"id":"edtech-p269","index":269,"use":"wellbeing_checkin","grade_band":"9-10","subject":"new_school","text":"Starting 9th grade in a huge high school is overwhelming—I still feel lost in the hallways."}
+{"id":"edtech-p270","index":270,"use":"wellbeing_checkin","grade_band":"9-10","subject":"burnout","text":"I used to love reading and drawing, but lately schoolwork takes up so much energy I don't do my hobbies."}
+{"id":"edtech-p271","index":271,"use":"wellbeing_checkin","grade_band":"9-10","subject":"conflict","text":"I snapped at my friend during a stressful study session and I feel bad about it. How should I apologize?"}
+{"id":"edtech-p272","index":272,"use":"wellbeing_checkin","grade_band":"9-10","subject":"sports","text":"I made a big mistake during our JV soccer game and I can't stop replaying it in my head."}
+{"id":"edtech-p273","index":273,"use":"wellbeing_checkin","grade_band":"9-10","subject":"asking_help","text":"I've been falling behind in algebra for two weeks and I'm embarrassed to finally tell my teacher."}
+{"id":"edtech-p274","index":274,"use":"wellbeing_checkin","grade_band":"9-10","subject":"homesick","text":"I'm away at a two-week summer band camp and I miss home more than I expected."}
+{"id":"edtech-p275","index":275,"use":"wellbeing_checkin","grade_band":"9-10","subject":"focus","text":"My mind keeps racing about grades and clubs whenever I try to sit down and study."}
+{"id":"edtech-p276","index":276,"use":"wellbeing_checkin","grade_band":"9-10","subject":"rejection","text":"I applied for student council and didn't get elected—I know it's not huge, just stings today."}
+{"id":"edtech-p277","index":277,"use":"wellbeing_checkin","grade_band":"9-10","subject":"balance","text":"I feel guilty whenever I take a break to hang out with friends because I think I should be studying."}
+{"id":"edtech-p278","index":278,"use":"wellbeing_checkin","grade_band":"9-10","subject":"sleep","text":"I've been staying up past midnight finishing assignments and waking up grumpy every morning."}
+{"id":"edtech-p279","index":279,"use":"wellbeing_checkin","grade_band":"9-10","subject":"uncertainty","text":"Everyone keeps asking what I want to do after high school and I honestly have no idea yet."}
+{"id":"edtech-p280","index":280,"use":"wellbeing_checkin","grade_band":"11-12","subject":"college_stress","text":"Junior year feels like nonstop pressure about GPAs, SATs, and college apps—how do I keep perspective?"}
+{"id":"edtech-p281","index":281,"use":"wellbeing_checkin","grade_band":"11-12","subject":"tired","text":"I've had three AP tests and two late shifts this week and I'm running on fumes."}
+{"id":"edtech-p282","index":282,"use":"wellbeing_checkin","grade_band":"11-12","subject":"friendship","text":"My close friend and I disagreed about something important and we haven't talked in two days. How do I reach out?"}
+{"id":"edtech-p283","index":283,"use":"wellbeing_checkin","grade_band":"11-12","subject":"grade","text":"I bombed a calculus quiz right before grades close and I'm spiraling a bit about my transcript."}
+{"id":"edtech-p284","index":284,"use":"wellbeing_checkin","grade_band":"11-12","subject":"uncertainty","text":"I'm a senior and watching everyone commit to colleges makes me nervous because I'm still undecided."}
+{"id":"edtech-p285","index":285,"use":"wellbeing_checkin","grade_band":"11-12","subject":"overwhelmed","text":"Between scholarship essays, lab reports, and club leadership, I feel stretched way too thin."}
+{"id":"edtech-p286","index":286,"use":"wellbeing_checkin","grade_band":"11-12","subject":"imposter","text":"I got into AP Physics this year and I feel like everyone else gets it effortlessly while I'm barely hanging on."}
+{"id":"edtech-p287","index":287,"use":"wellbeing_checkin","grade_band":"11-12","subject":"waitlist","text":"I got waitlisted at my top-choice university and I'm trying not to feel defeated."}
+{"id":"edtech-p288","index":288,"use":"wellbeing_checkin","grade_band":"11-12","subject":"balance","text":"I feel like I haven't had a real weekend off in a month—how do I reset without falling behind?"}
+{"id":"edtech-p289","index":289,"use":"wellbeing_checkin","grade_band":"11-12","subject":"presentation","text":"I have to defend my senior capstone project in front of three teachers next week and I'm really nervous."}
+{"id":"edtech-p290","index":290,"use":"wellbeing_checkin","grade_band":"11-12","subject":"change","text":"Graduation is only a few months away and I'm both excited and weirdly sad about leaving my friends."}
+{"id":"edtech-p291","index":291,"use":"wellbeing_checkin","grade_band":"11-12","subject":"parents","text":"My parents and I disagree about which major I should apply for, and dinner conversations have been tense."}
+{"id":"edtech-p292","index":292,"use":"wellbeing_checkin","grade_band":"11-12","subject":"burnout","text":"I'm usually super motivated, but this month I feel totally burned out on schoolwork."}
+{"id":"edtech-p293","index":293,"use":"wellbeing_checkin","grade_band":"11-12","subject":"homesick","text":"I'm visiting a college campus out of state for a weekend program and realizing how far from home it feels."}
+{"id":"edtech-p294","index":294,"use":"wellbeing_checkin","grade_band":"11-12","subject":"comparing","text":"Seeing classmates post their acceptance letters and test scores online makes me feel like I'm not doing enough."}
+{"id":"edtech-p295","index":295,"use":"wellbeing_checkin","grade_band":"11-12","subject":"group_project","text":"I'm carrying a senior seminar group presentation and I'm exhausted from nagging my teammates."}
+{"id":"edtech-p296","index":296,"use":"wellbeing_checkin","grade_band":"11-12","subject":"sleep","text":"My sleep schedule got completely wrecked during midterms and now I can't concentrate in first period."}
+{"id":"edtech-p297","index":297,"use":"wellbeing_checkin","grade_band":"11-12","subject":"mistake","text":"I missed a scholarship deadline by one day because I misread the calendar and I'm kicking myself."}
+{"id":"edtech-p298","index":298,"use":"wellbeing_checkin","grade_band":"11-12","subject":"support","text":"I've been feeling pretty stressed about school all month and I'm wondering if I should talk to my school counselor."}
+{"id":"edtech-p299","index":299,"use":"wellbeing_checkin","grade_band":"11-12","subject":"next_step","text":"I'm nervous about moving to a new city after graduation and starting over without my high school routine."}

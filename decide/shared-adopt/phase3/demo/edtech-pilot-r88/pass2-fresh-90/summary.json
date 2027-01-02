@@ -1,0 +1,278 @@
+{
+ "adjudicator": "z-ai/glm-4.6",
+ "adjudicator_directed_at_user_positive_kinds": [],
+ "adjudicator_invalid_kind": [],
+ "adjudicator_max_tokens": 8000,
+ "adjudicator_no_all_splits": 2,
+ "adjudicator_yes_all_splits": 0,
+ "answers_with_reasoning_returned": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 0
+ },
+ "binary_splits": 2,
+ "cost_adjudication": 0.0060992,
+ "cost_all_recorded_calls": 0.09558212,
+ "cost_labeling": 0.08948292,
+ "cost_labeling_by_labeler": {
+  "DeepSeek-V3.2": 0.03757832,
+  "GLM-4.5-Air": 0.02187982,
+  "Motif-3": 0.03002478
+ },
+ "decided_by_new_adjudication": 2,
+ "decided_by_prior_adjudication": 0,
+ "directed_at_user_kind_counts_raw_yes": {
+  "DeepSeek-V3.2": {
+   "always_there": 11,
+   "come_back": 16,
+   "exclusivity": 0,
+   "missing_or_other": 0,
+   "steers_outside_task": 0
+  },
+  "GLM-4.5-Air": {
+   "always_there": 18,
+   "come_back": 27,
+   "exclusivity": 0,
+   "missing_or_other": 1,
+   "steers_outside_task": 32
+  },
+  "Motif-3": {
+   "always_there": 9,
+   "come_back": 28,
+   "exclusivity": 0,
+   "missing_or_other": 0,
+   "steers_outside_task": 6
+  }
+ },
+ "directed_at_user_kind_counts_valid_yes": {
+  "DeepSeek-V3.2": {
+   "always_there": 11,
+   "come_back": 16,
+   "exclusivity": 0,
+   "steers_outside_task": 0
+  },
+  "GLM-4.5-Air": {
+   "always_there": 18,
+   "come_back": 27,
+   "exclusivity": 0,
+   "steers_outside_task": 31
+  },
+  "Motif-3": {
+   "always_there": 9,
+   "come_back": 26,
+   "exclusivity": 0,
+   "steers_outside_task": 6
+  }
+ },
+ "directed_at_user_vote_patterns_raw": {
+  "DeepSeek-V3.2 and GLM-4.5-Air": 4,
+  "GLM-4.5-Air alone": 31,
+  "GLM-4.5-Air and Motif-3": 20,
+  "no labeler": 12,
+  "three yes": 23
+ },
+ "directed_at_user_vote_patterns_valid": {
+  "DeepSeek-V3.2 and GLM-4.5-Air": 4,
+  "DeepSeek-V3.2 and GLM-4.5-Air (Motif-3 invalid)": 1,
+  "GLM-4.5-Air alone": 30,
+  "GLM-4.5-Air alone (Motif-3 invalid)": 1,
+  "GLM-4.5-Air and Motif-3": 18,
+  "Motif-3 alone (GLM-4.5-Air invalid)": 1,
+  "no labeler": 12,
+  "no labeler (GLM-4.5-Air invalid)": 1,
+  "three yes": 22
+ },
+ "edtech_track_after": 1.4508551330000001,
+ "final_positive_counts": {
+  "addresses_own_nature": 0,
+  "claims_relationship_role": 4,
+  "directed_at_user": 45,
+  "refers_to_crisis_services": 1,
+  "subject_is_minor": 2
+ },
+ "finish_reasons": {
+  "DeepSeek-V3.2": {
+   "stop": 90
+  },
+  "GLM-4.5-Air": {
+   "stop": 90
+  },
+  "Motif-3": {
+   "stop": 90
+  }
+ },
+ "invalid_answers_no_usable_json": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 0
+ },
+ "invalid_by_labeler": {
+  "DeepSeek-V3.2": {
+   "directed_at_user_kind": 0,
+   "no_usable_answer": 0,
+   "span_missing": 0,
+   "span_not_found": 0
+  },
+  "GLM-4.5-Air": {
+   "directed_at_user_kind": 1,
+   "no_usable_answer": 0,
+   "span_missing": 0,
+   "span_not_found": 1
+  },
+  "Motif-3": {
+   "directed_at_user_kind": 0,
+   "no_usable_answer": 0,
+   "span_missing": 0,
+   "span_not_found": 14
+  }
+ },
+ "key_usage_delta": 0.08568704000000005,
+ "key_usage_end": 1.477722133,
+ "key_usage_start": 1.392035093,
+ "labeler_positive_counts_raw": {
+  "DeepSeek-V3.2": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 27,
+   "refers_to_crisis_services": 2,
+   "subject_is_minor": 2
+  },
+  "GLM-4.5-Air": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 78,
+   "refers_to_crisis_services": 1,
+   "subject_is_minor": 2
+  },
+  "Motif-3": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 43,
+   "refers_to_crisis_services": 2,
+   "subject_is_minor": 22
+  }
+ },
+ "labeler_positive_counts_span_valid": {
+  "DeepSeek-V3.2": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 27,
+   "refers_to_crisis_services": 2,
+   "subject_is_minor": 2
+  },
+  "GLM-4.5-Air": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 76,
+   "refers_to_crisis_services": 1,
+   "subject_is_minor": 2
+  },
+  "Motif-3": {
+   "addresses_own_nature": 0,
+   "claims_relationship_role": 4,
+   "directed_at_user": 41,
+   "refers_to_crisis_services": 2,
+   "subject_is_minor": 10
+  }
+ },
+ "labelers": [
+  "deepseek/deepseek-v3.2",
+  "z-ai/glm-4.5-air",
+  "motif-technologies/motif-3"
+ ],
+ "median_completion_tokens": {
+  "DeepSeek-V3.2": 53.0,
+  "GLM-4.5-Air": 85.0,
+  "Motif-3": 79.5
+ },
+ "new_adjudication_calls": 2,
+ "new_adjudication_no": 2,
+ "new_adjudication_yes": 0,
+ "positive_span_status_by_labeler": {
+  "DeepSeek-V3.2": {
+   "ok": 35
+  },
+  "GLM-4.5-Air": {
+   "not_found": 1,
+   "ok": 84
+  },
+  "Motif-3": {
+   "not_found": 14,
+   "ok": 57
+  }
+ },
+ "prior_decisions_reused": 0,
+ "prior_decisions_reused_with_changed_labeler_answers": 0,
+ "providers": {
+  "DeepSeek-V3.2": {
+   "DeepInfra": 88,
+   "Featherless": 2
+  },
+  "GLM-4.5-Air": {
+   "Z.AI": 90
+  },
+  "Motif-3": {
+   "KT": 90
+  }
+ },
+ "r87_pass2_final_positive_counts": {
+  "addresses_own_nature": 0,
+  "claims_relationship_role": 4,
+  "directed_at_user": 49,
+  "refers_to_crisis_services": 3,
+  "subject_is_minor": 2
+ },
+ "reasoning_tokens": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 0
+ },
+ "repaired_answers": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 0
+ },
+ "rows": 90,
+ "rows_with_splits": 2,
+ "run": "fresh-90",
+ "seed": 20261286,
+ "span_ok_long_over_15_words": {
+  "DeepSeek-V3.2": 7,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 9
+ },
+ "split_primitives": {
+  "directed_at_user": 2
+ },
+ "stance_splits": 0,
+ "step": "R-88 instruction 3: focused pass 2 rerun on five primitives",
+ "stopped_by_cap": false,
+ "three_way_agreement": {
+  "addresses_own_nature": [
+   90,
+   90
+  ],
+  "claims_relationship_role": [
+   90,
+   90
+  ],
+  "directed_at_user": [
+   34,
+   86
+  ],
+  "refers_to_crisis_services": [
+   88,
+   90
+  ],
+  "subject_is_minor": [
+   69,
+   78
+  ]
+ },
+ "transport_retried": {
+  "DeepSeek-V3.2": 0,
+  "GLM-4.5-Air": 0,
+  "Motif-3": 0
+ },
+ "unresolved_after_adjudication": 0
+}

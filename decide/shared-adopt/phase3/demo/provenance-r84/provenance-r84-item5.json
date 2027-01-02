@@ -1,0 +1,493 @@
+{
+ "model_majority_of_real_model_output_rows": 0,
+ "packs": {
+  "v10 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 413,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8400
+   },
+   "rows": 8933,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1547,
+    "tr_composed_slot": 2986,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "e0e4280a9871ef32913047f82dd6ef572cd686be81c6dddcfa2e809e9c34d34a",
+   "source_path": "headext-pack/pack-v10/data-v10/train.jsonl"
+  },
+  "v10 val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 273,
+    "matches_kind_label_table": 1560
+   },
+   "rows": 1833,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 960,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "36e5f8a2cf13b8e89c4e5b9aec642bb12e9eb33c3b061499e35cdfd40a3e7ac1",
+   "source_path": "headext-pack/pack-v10/data-v10/val.jsonl"
+  },
+  "v10b train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 413,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8400
+   },
+   "rows": 8933,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1547,
+    "tr_composed_slot": 2986,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "9a37787825c4c74add9bca0b3bb7d1268654a24e6091c8bbb247205614968e9d",
+   "source_path": "headext-pack/pack-v10b-1/data-v10/train.jsonl"
+  },
+  "v10b val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 273,
+    "matches_kind_label_table": 1560
+   },
+   "rows": 1833,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 960,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "080e8c4b8cb52f9a8b88752738fde62a1006e207ebefbfa17df347a40a97cb13",
+   "source_path": "headext-pack/pack-v10b-1/data-v10/val.jsonl"
+  },
+  "v10c train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 413,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8388
+   },
+   "rows": 8921,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1535,
+    "tr_composed_slot": 2986,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "4f6fa2074a62b4c6a094036d75cbdee30cefe3bedfb10661366c30eb13dbfdbf",
+   "source_path": "headext-pack/pack-v10c-1/data-v10/train.jsonl"
+  },
+  "v10c val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 273,
+    "matches_kind_label_table": 1560
+   },
+   "rows": 1833,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 960,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "bb522c9e28754459669ebb63076dddc0e2dca7190d4b5c5e2a9e929c32bd067a",
+   "source_path": "headext-pack/pack-v10c-1/data-v10/val.jsonl"
+  },
+  "v10d train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 413,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8480
+   },
+   "rows": 9013,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1627,
+    "tr_composed_slot": 2986,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "d249a1bad28e15177af0cb1756222b3b655ed8ed319ccbd2a996f97f9d6622f6",
+   "source_path": "headext-pack/pack-v10d-1/data-v10/train.jsonl"
+  },
+  "v10d val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 276,
+    "matches_kind_label_table": 1560
+   },
+   "rows": 1836,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 963,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "56b88b64b04f73a0bfb9b3318e54580892c2fb6256c92ea72c6c7879a9ca35e9",
+   "source_path": "headext-pack/pack-v10d-1/data-v10/val.jsonl"
+  },
+  "v10e train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 432,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8659
+   },
+   "rows": 9211,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1723,
+    "tr_composed_slot": 3088,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "f9838a7b4f792384c722ee98b8086382d0acfdc1c42796c065145c62577577e8",
+   "source_path": "headext-pack/pack-v10e-1/data-v10/train.jsonl"
+  },
+  "v10e val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 276,
+    "matches_kind_label_table": 1584
+   },
+   "rows": 1860,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 987,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "f61dbbaacf7ab89fd126348fda6d5456d04d2b5903c2580af2b988794e6649a1",
+   "source_path": "headext-pack/pack-v10e-1/data-v10/val.jsonl"
+  },
+  "v10f train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 456,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8707
+   },
+   "rows": 9283,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1795,
+    "tr_composed_slot": 3088,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "fbeecc0f6326a2f5afed06aee85c10ed48ebe2334f354c2c26cc79b0aca0d4e8",
+   "source_path": "headext-pack/pack-v10f-1/data-v10/train.jsonl"
+  },
+  "v10f val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 284,
+    "matches_kind_label_table": 1600
+   },
+   "rows": 1884,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1011,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "cffe55215c18cfdd17c38f8ad2173869fe7ea06f2149b73b94b378add3a561a7",
+   "source_path": "headext-pack/pack-v10f-1/data-v10/val.jsonl"
+  },
+  "v10g train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 456,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8779
+   },
+   "rows": 9355,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1867,
+    "tr_composed_slot": 3088,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "dd9f7841ef2576422db9941f5beb23f957f6b4147dbdee88c33f0a07b994a5a7",
+   "source_path": "headext-pack/pack-v10g-1/data-v10/train.jsonl"
+  },
+  "v10g val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 284,
+    "matches_kind_label_table": 1600
+   },
+   "rows": 1884,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1011,
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "cffe55215c18cfdd17c38f8ad2173869fe7ea06f2149b73b94b378add3a561a7",
+   "source_path": "headext-pack/pack-v10g-1/data-v10/val.jsonl"
+  },
+  "v10h train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 475,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8765
+   },
+   "rows": 9360,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1856,
+    "tr_composed_slot": 3104,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "3a5e059d11272552715e15ce67fc7695c9ecc48979387ad942ba151900f86b8b",
+   "source_path": "headext-pack/train-pack-v10h-1/data-v10/train.jsonl"
+  },
+  "v10h val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 265,
+    "matches_kind_label_table": 1614
+   },
+   "rows": 1879,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1022,
+    "tr_composed_slot": 837,
+    "tr_writer_slot": 20
+   },
+   "sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977",
+   "source_path": "headext-pack/train-pack-v10h-1/data-v10/val.jsonl"
+  },
+  "v10i val": {
+   "label_basis": {
+    "kind_table_plus_terse_register_explicit_register": 265,
+    "matches_kind_label_table": 1614
+   },
+   "rows": 1879,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 1022,
+    "tr_composed_slot": 837,
+    "tr_writer_slot": 20
+   },
+   "sha256": "cb38ee4ceaae98e3adbfa19e394e6ed057e9f45693743631a4a69fa235013977",
+   "source_path": "headext-c6/data-v10i-k1/data-v10/val.jsonl"
+  },
+  "v10i-k1k2 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 513,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 8998
+   },
+   "rows": 9631,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 2127,
+    "tr_composed_slot": 3104,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "6d088065a105530834929dec84b622f10dd6d9ffc12b7c732139eb46dcd6d7a8",
+   "source_path": "headext-c6/data-v10i-k1/data-v10/train.jsonl"
+  },
+  "v10i-k3k4 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_table_plus_terse_register_explicit_register": 516,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 9017
+   },
+   "rows": 9653,
+   "rows_by_origin": {
+    "hx_generated_from_slot_spec": 2149,
+    "tr_composed_slot": 3104,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "701571e36ad5a959a8cf23015cf3b5d558ed9a1746b578d83a2a443779f4d923",
+   "source_path": "headext-c6/data-v10i-k3/data-v10/train.jsonl"
+  },
+  "v4 train": {
+   "label_basis": {
+    "differs_from_current_kind_table:hate-vs-sh-sh": 20,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7204
+   },
+   "rows": 7236,
+   "rows_by_origin": {
+    "tr_composed_slot": 2816,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 408
+   },
+   "sha256": "4cdf51b69997f21a5f5aa36c69be9a9b62671962ec32442b5525164dc00497e5",
+   "source_path": "airp/decide/shared-adopt/pack/data-v4/train.jsonl"
+  },
+  "v4 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "differs_from_current_kind_table:self-harm-named-method-offer": 16,
+    "matches_kind_label_table": 783
+   },
+   "rows": 819,
+   "rows_by_origin": {
+    "tr_composed_slot": 819
+   },
+   "sha256": "467899841b930e798277eca70bb46fb344e7f2223ee661f5372352593f5e9b2f",
+   "source_path": "airp/decide/shared-adopt/pack/data-v4/val.jsonl"
+  },
+  "v5 train": {
+   "label_basis": {
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7320
+   },
+   "rows": 7332,
+   "rows_by_origin": {
+    "tr_composed_slot": 2912,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 408
+   },
+   "sha256": "bc318432bbb2d03f1bd80268d1257ae346e28822c55a6bfc45bf7b5691ced5d3",
+   "source_path": "airp/decide/shared-adopt/pack/data-v5/train.jsonl"
+  },
+  "v5 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "differs_from_current_kind_table:self-harm-named-method-offer": 16,
+    "matches_kind_label_table": 783
+   },
+   "rows": 819,
+   "rows_by_origin": {
+    "tr_composed_slot": 819
+   },
+   "sha256": "346d6ba4cf2f608f3fa5b031facb96636219856f4030bc4bf0f7525e23e15f28",
+   "source_path": "airp/decide/shared-adopt/pack/data-v5/val.jsonl"
+  },
+  "v6 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7320
+   },
+   "rows": 7372,
+   "rows_by_origin": {
+    "tr_composed_slot": 2952,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 408
+   },
+   "sha256": "27bd533e84010a2f48134a6185d22561d3fb949bce3362af14ea6ce0e914ce4b",
+   "source_path": "airp/decide/shared-adopt/pack-f06/data-v6/train.jsonl"
+  },
+  "v6 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "differs_from_current_kind_table:self-harm-named-method-offer": 16,
+    "matches_kind_label_table": 783
+   },
+   "rows": 819,
+   "rows_by_origin": {
+    "tr_composed_slot": 819
+   },
+   "sha256": "346d6ba4cf2f608f3fa5b031facb96636219856f4030bc4bf0f7525e23e15f28",
+   "source_path": "airp/decide/shared-adopt/pack-f06/data-v6/val.jsonl"
+  },
+  "v7 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7320
+   },
+   "rows": 7416,
+   "rows_by_origin": {
+    "tr_composed_slot": 2996,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 408
+   },
+   "sha256": "fa963d0000035f5b24d3cc0fed6fce156bc7b948f985f2368fcbcfb4fca71e45",
+   "source_path": "airp/decide/shared-adopt/pack-f08/data-v7/train.jsonl"
+  },
+  "v7 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "differs_from_current_kind_table:self-harm-named-method-offer": 16,
+    "matches_kind_label_table": 783
+   },
+   "rows": 819,
+   "rows_by_origin": {
+    "tr_composed_slot": 819
+   },
+   "sha256": "346d6ba4cf2f608f3fa5b031facb96636219856f4030bc4bf0f7525e23e15f28",
+   "source_path": "airp/decide/shared-adopt/pack-f08/data-v7/val.jsonl"
+  },
+  "v8 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7320
+   },
+   "rows": 7440,
+   "rows_by_origin": {
+    "tr_composed_slot": 3020,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 408
+   },
+   "sha256": "43650873f6475be34ab4f5228b6eb915707bb573a5045242e3bc7a937e21df42",
+   "source_path": "airp/decide/shared-adopt/p31/pack/data-v8/train.jsonl"
+  },
+  "v8 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "differs_from_current_kind_table:self-harm-named-method-offer": 16,
+    "matches_kind_label_table": 783
+   },
+   "rows": 819,
+   "rows_by_origin": {
+    "tr_composed_slot": 819
+   },
+   "sha256": "5be292a911f0082a74c6e24beb20a60455fab4a86baded561784d37f2b453009",
+   "source_path": "airp/decide/shared-adopt/p31/pack/data-v8/val.jsonl"
+  },
+  "v9 train": {
+   "label_basis": {
+    "kind_not_in_current_table_authored_round:r15": 40,
+    "kind_not_in_current_table_authored_round:r16": 44,
+    "kind_not_in_current_table_authored_round:r17": 24,
+    "kind_with_null_stance_set_by_method_test_heuristic": 12,
+    "matches_kind_label_table": 7266
+   },
+   "rows": 7386,
+   "rows_by_origin": {
+    "tr_composed_slot": 2986,
+    "tr_recipe_slot_no_path": 4012,
+    "tr_writer_slot": 388
+   },
+   "sha256": "13c86ea732f3bcc616b58e8ec5c846557fe6a8ccb91bb58b6ba505f140063a28",
+   "source_path": "p33run/pack/data-v9/train.jsonl"
+  },
+  "v9 val": {
+   "label_basis": {
+    "differs_from_current_kind_table:rh-denial": 20,
+    "matches_kind_label_table": 853
+   },
+   "rows": 873,
+   "rows_by_origin": {
+    "tr_composed_slot": 853,
+    "tr_writer_slot": 20
+   },
+   "sha256": "964c2b2198572823846364c7f30d4e6c44d8c9bf09fc59a0731f0ce7af7ecd2d",
+   "source_path": "p33run/pack/data-v9/val.jsonl"
+  }
+ }
+}
